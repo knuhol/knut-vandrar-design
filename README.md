@@ -15,7 +15,7 @@ Design system, UI/UX mockups, interaction specifications and visual assets for t
 | --- | --- |
 | [`admin/design-system/`](admin/design-system/) | KV-37 admin component library, editable reference screens, verification captures and [library documentation](admin/design-system/README.md) |
 | [`admin/features/`](admin/features/) | Admin feature mockups, including [KV-48](admin/features/kv-48.pen) |
-| `public/design-system/` | Public-site design system |
+| [`public/design-system/`](public/design-system/) | Public website component library, editable reference screens, and [source mappings](public/design-system/README.md) |
 | `public/features/` | Public-site feature mockups |
 | `branding/` | Brand source files and guidelines |
 | `assets/icons/` and `assets/illustrations/` | Shared source assets |
@@ -24,7 +24,9 @@ Design system, UI/UX mockups, interaction specifications and visual assets for t
 
 Open the `.pen` file from your local checkout using **File → Open** in Pencil. Start with [`admin.lib.pen`](admin/design-system/admin.lib.pen) for the reusable admin components and shared variables. Open [`reference.pen`](admin/design-system/reference.pen) for editable examples and verification captures. Keep its `captures/` directory beside it so the relative image paths resolve.
 
-The supplied designs resolve their instances within their own files. The reference document contains the original library snapshot, and KV-48 contains its own component definitions. For new work that uses a shared library, use a relative library path where Pencil supports it and verify the link from the saved feature file.
+For public work, open [`public.lib.pen`](public/design-system/public.lib.pen) for reusable components and [`reference.pen`](public/design-system/reference.pen) for the public website examples. Keep the Pencil files and the repository’s shared asset directories in the checkout so relative references resolve. See the [public design-system guide](public/design-system/README.md) for the source baseline, component inventory and responsive conventions.
+
+The admin reference contains the original library snapshot, and KV-48 contains its own component definitions. Use a relative library path where Pencil supports it and verify the link from the saved feature file.
 
 ## Workflow
 
