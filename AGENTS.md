@@ -16,16 +16,17 @@
 
 ## Admin design
 
-Use the accepted KV-37 admin implementation and its [extracted component library](admin/design-system/README.md) as the visual baseline. The admin interface is English-only and uses a dark theme. Prioritize low cognitive load, accessibility, predictability and efficient scanning.
+Use the accepted admin application revision recorded in the [admin design system](admin/design-system/README.md) as the visual baseline. Use the approved Locations workspace for listing density and relationship interactions. The admin interface is English-only and uses a dark theme. Prioritize low cognitive load, accessibility, predictability and efficient scanning.
 
 - Use the established components directly. Keep typography, spacing, alignment, iconography and controls consistent.
+- Use the shared Roboto typography in both standard admin and Field. Use sentence case for field labels and preserve proper nouns and abbreviations. Required labels use 16 px medium (500) primary text. Optional labels use 16 px regular (400) secondary text. Omit asterisks. Use a rounded 2 px leading border in the panel’s semantic colour for required controls. Measure padding from the inner border and preserve dimensions through hover, focus and validation. Apply hover highlight to all sides. Retain the app’s disabled and read-only treatment.
 - Prefer compact, readable layouts and avoid unnecessary containers, nested panels, badges, labels and controls.
 - Use whitespace, alignment and typography for separation. Add a divider only where separation would otherwise be unclear. Avoid repeating information already visible elsewhere.
 - Use semantic colors purposefully and sparingly. Apply entity-specific colors to icons. Make entity names readable in the standard text color and convey important states through text, iconography or other cues alongside color.
 - Give primary actions clear visual priority over secondary actions. Prefer inline editing for configuration tables. Use switches for genuine binary settings and explicit buttons for editorial decisions.
 - Preserve predictable save behavior and clearly communicate unsaved changes.
 - Keep content visible by default. Use progressive disclosure where it genuinely reduces complexity.
-- Consider desktop, mobile, keyboard and touch interactions.
+- Use shared label and control tracks. Give long-text editors the full available width. Let tab strips scroll horizontally. Keep keyboard shortcut hints inside the related action button and hide them on touch-only devices.
 - Apply new principles to approved designs only when those designs are in scope.
 
 ## Linear and publication

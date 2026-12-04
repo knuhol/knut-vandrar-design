@@ -3252,6 +3252,2189 @@
               "width": 390
             }
           ]
+        },
+        {
+          "type": "frame",
+          "id": "xPKHn",
+          "x": 3630,
+          "y": 0,
+          "name": "Required fields · Semantic borders and labels",
+          "width": 830,
+          "fill": "$background",
+          "layout": "vertical",
+          "gap": 12,
+          "padding": 24,
+          "children": [
+            {
+              "type": "frame",
+              "id": "jiZFI",
+              "name": "Route template identity",
+              "width": "fill_container",
+              "fill": "$panel-template",
+              "cornerRadius": "$corner",
+              "stroke": "$entity-template",
+              "strokeWidth": {
+                "left": 3
+              },
+              "strokeAlignment": "inner",
+              "layout": "vertical",
+              "gap": 8,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "gQHHg",
+                  "name": "Section heading",
+                  "fill": "$entity-template",
+                  "content": "Template identity",
+                  "lineHeight": "$lh-list",
+                  "fontFamily": "$font-admin",
+                  "fontSize": "$font-list",
+                  "fontWeight": "$weight-semibold"
+                },
+                {
+                  "type": "frame",
+                  "id": "V5dcG",
+                  "name": "Route template name",
+                  "width": 320,
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "p5tpn",
+                      "name": "Field label",
+                      "fill": "$text",
+                      "content": "Template name",
+                      "lineHeight": "$lh-body",
+                      "fontFamily": "$font-admin",
+                      "fontSize": "$font-body",
+                      "fontWeight": "$weight-medium"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "SJSe6",
+                      "name": "Outlined input",
+                      "width": "fill_container",
+                      "height": 40,
+                      "fill": "$background",
+                      "cornerRadius": "$corner",
+                      "stroke": "$input-border",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "gap": 8,
+                      "padding": [
+                        0,
+                        14,
+                        0,
+                        15
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "J7SClb",
+                          "name": "Input value",
+                          "fill": "$text",
+                          "content": "Kungsleden route template",
+                          "lineHeight": "$lh-field",
+                          "fontFamily": "$font-admin",
+                          "fontSize": "$font-body",
+                          "fontWeight": "$weight-normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "tPjbE",
+                          "layoutPosition": "absolute",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Required left border",
+                          "width": 8,
+                          "height": 40,
+                          "cornerRadius": [
+                            "$corner",
+                            0,
+                            0,
+                            "$corner"
+                          ],
+                          "stroke": "$entity-template",
+                          "strokeWidth": {
+                            "left": "$required-field-border"
+                          },
+                          "strokeAlignment": "inner",
+                          "layout": "none"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ckr5c",
+                  "name": "Attach to trail",
+                  "width": 320,
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "eRqch",
+                      "name": "Field label",
+                      "fill": "$text-muted",
+                      "content": "Attach to trail",
+                      "lineHeight": "$lh-body",
+                      "fontFamily": "$font-admin",
+                      "fontSize": "$font-body",
+                      "fontWeight": "$weight-normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Ruewf",
+                      "name": "Outlined input",
+                      "width": "fill_container",
+                      "height": 40,
+                      "fill": "$background",
+                      "cornerRadius": "$corner",
+                      "stroke": "$input-border",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "gap": 8,
+                      "padding": [
+                        0,
+                        14
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "GPMaN",
+                          "name": "Input value",
+                          "fill": "$text",
+                          "content": "Search locations",
+                          "lineHeight": "$lh-field",
+                          "fontFamily": "$font-admin",
+                          "fontSize": "$font-body",
+                          "fontWeight": "$weight-normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "dtmfv",
+              "name": "Page body",
+              "width": "fill_container",
+              "fill": "$panel-page",
+              "cornerRadius": "$corner",
+              "stroke": "$entity-page",
+              "strokeWidth": {
+                "left": 3
+              },
+              "strokeAlignment": "inner",
+              "layout": "vertical",
+              "gap": 8,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "oPVdF",
+                  "name": "Section heading",
+                  "fill": "$entity-page",
+                  "content": "Page body",
+                  "lineHeight": "$lh-list",
+                  "fontFamily": "$font-admin",
+                  "fontSize": "$font-list",
+                  "fontWeight": "$weight-semibold"
+                },
+                {
+                  "type": "frame",
+                  "id": "JQkpK",
+                  "name": "Body Markdown",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "JIAWr",
+                      "name": "Field label",
+                      "fill": "$text",
+                      "content": "Body Markdown",
+                      "lineHeight": "$lh-body",
+                      "fontFamily": "$font-admin",
+                      "fontSize": "$font-body",
+                      "fontWeight": "$weight-medium"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "vTFQx",
+                      "name": "Textarea",
+                      "width": "fill_container",
+                      "height": 70,
+                      "fill": "$background",
+                      "cornerRadius": "$corner",
+                      "stroke": "$input-border",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "gap": 8,
+                      "padding": [
+                        8,
+                        14,
+                        0,
+                        15
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "DcPfr",
+                          "name": "Input value",
+                          "fill": "$text",
+                          "content": "The trail continues north along the valley.",
+                          "lineHeight": "$lh-field",
+                          "fontFamily": "$font-admin",
+                          "fontSize": "$font-body",
+                          "fontWeight": "$weight-normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "HpkVH",
+                          "layoutPosition": "absolute",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Required left border",
+                          "width": 8,
+                          "height": 70,
+                          "cornerRadius": [
+                            "$corner",
+                            0,
+                            0,
+                            "$corner"
+                          ],
+                          "stroke": "$entity-page",
+                          "strokeWidth": {
+                            "left": "$required-field-border"
+                          },
+                          "strokeAlignment": "inner",
+                          "layout": "none"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "SvpTy",
+              "name": "Overnight stays",
+              "width": "fill_container",
+              "fill": "$panel-hike",
+              "cornerRadius": "$corner",
+              "stroke": "$entity-hike",
+              "strokeWidth": {
+                "left": 3
+              },
+              "strokeAlignment": "inner",
+              "layout": "vertical",
+              "gap": 8,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "W5BnZ",
+                  "name": "Section heading",
+                  "fill": "$entity-hike",
+                  "content": "Overnight stays",
+                  "lineHeight": "$lh-list",
+                  "fontFamily": "$font-admin",
+                  "fontSize": "$font-list",
+                  "fontWeight": "$weight-semibold"
+                },
+                {
+                  "type": "frame",
+                  "id": "Zd4VM",
+                  "name": "Name",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Y8d8vI",
+                      "name": "Field label",
+                      "fill": "$text-muted",
+                      "content": "Accommodation name",
+                      "lineHeight": "$lh-body",
+                      "fontFamily": "$font-admin",
+                      "fontSize": "$font-body",
+                      "fontWeight": "$weight-normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "PhAUR",
+                      "name": "Outlined input",
+                      "width": "fill_container",
+                      "height": 56,
+                      "fill": "$background",
+                      "cornerRadius": "$corner",
+                      "stroke": "$input-border",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "gap": 10,
+                      "padding": [
+                        0,
+                        14,
+                        0,
+                        0
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "l2L4q",
+                          "name": "Required type selector",
+                          "width": 52,
+                          "height": 24,
+                          "stroke": "$divider",
+                          "strokeWidth": {
+                            "right": 1
+                          },
+                          "strokeAlignment": "inner",
+                          "gap": 5,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "jJ6hJ",
+                              "name": "Accommodation type",
+                              "width": 16,
+                              "height": 16,
+                              "icon": "tent",
+                              "library": "lucide",
+                              "fill": "$text"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "ypieS",
+                              "name": "Choose accommodation type",
+                              "width": 14,
+                              "height": 14,
+                              "icon": "chevron-down",
+                              "library": "lucide",
+                              "fill": "$text"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "UIflq",
+                          "name": "Input value",
+                          "fill": "$text",
+                          "content": "Trail shelter",
+                          "lineHeight": "$lh-field",
+                          "fontFamily": "$font-admin",
+                          "fontSize": "$font-body",
+                          "fontWeight": "$weight-normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "rv6Cp",
+                          "layoutPosition": "absolute",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Required left border",
+                          "width": 8,
+                          "height": 56,
+                          "cornerRadius": [
+                            "$corner",
+                            0,
+                            0,
+                            "$corner"
+                          ],
+                          "stroke": "$entity-hike",
+                          "strokeWidth": {
+                            "left": "$required-field-border"
+                          },
+                          "strokeAlignment": "inner",
+                          "layout": "none"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Fnt6c",
+          "x": 3630,
+          "y": 950,
+          "name": "Field workspace · desktop / 1440 × 900",
+          "clip": true,
+          "width": 1440,
+          "height": 900,
+          "fill": "$background",
+          "layout": "vertical",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "BN2mZ",
+              "name": "Field shell · 640 px maximum",
+              "width": 640,
+              "layout": "vertical",
+              "gap": 12,
+              "padding": [
+                16,
+                16,
+                32,
+                16
+              ],
+              "children": [
+                {
+                  "id": "G20hqb",
+                  "type": "ref",
+                  "ref": "E8TnV7",
+                  "name": "Field workspace / Ongoing hike",
+                  "width": "fill_container",
+                  "padding": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "dI1jm",
+          "x": 2820,
+          "y": 2050,
+          "name": "Required fields · Mobile page editor",
+          "clip": true,
+          "width": 390,
+          "height": 844,
+          "fill": "$background",
+          "layout": "vertical",
+          "children": [
+            {
+              "id": "zyZz9",
+              "type": "ref",
+              "ref": "mYSEM",
+              "name": "Navigation / Mobile header",
+              "width": "fill_container"
+            },
+            {
+              "type": "frame",
+              "id": "AeZ8t",
+              "name": "Page editor workspace",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "pGANX",
+                  "name": "Page title",
+                  "fill": "$text",
+                  "content": "About",
+                  "lineHeight": "$lh-title",
+                  "fontFamily": "$font-admin",
+                  "fontSize": "$font-title",
+                  "fontWeight": "$weight-medium"
+                },
+                {
+                  "type": "frame",
+                  "id": "YYG7F",
+                  "name": "Page body",
+                  "width": "fill_container",
+                  "fill": "$panel-page",
+                  "cornerRadius": "$corner",
+                  "stroke": "$entity-page",
+                  "strokeWidth": {
+                    "left": 3
+                  },
+                  "strokeAlignment": "inner",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "KvwFF",
+                      "name": "Section heading",
+                      "fill": "$entity-page",
+                      "content": "Page body",
+                      "lineHeight": "$lh-list",
+                      "fontFamily": "$font-admin",
+                      "fontSize": "$font-list",
+                      "fontWeight": "$weight-semibold"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "JxaVr",
+                      "name": "Body Markdown",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "S0xbAc",
+                          "name": "Field label",
+                          "fill": "$text",
+                          "content": "Body Markdown",
+                          "lineHeight": "$lh-body",
+                          "fontFamily": "$font-admin",
+                          "fontSize": "$font-body",
+                          "fontWeight": "$weight-medium"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "K90eCe",
+                          "name": "Textarea",
+                          "width": "fill_container",
+                          "height": 112,
+                          "fill": "$background",
+                          "cornerRadius": "$corner",
+                          "stroke": "$input-border",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "gap": 8,
+                          "padding": [
+                            8,
+                            14,
+                            0,
+                            15
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "tdvdJ",
+                              "name": "Input value",
+                              "fill": "$text",
+                              "content": "The trail continues north along the valley.",
+                              "lineHeight": "$lh-field",
+                              "fontFamily": "$font-admin",
+                              "fontSize": "$font-body",
+                              "fontWeight": "$weight-normal"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "pOOmb",
+                              "layoutPosition": "absolute",
+                              "x": 0,
+                              "y": 0,
+                              "name": "Required left border",
+                              "width": 8,
+                              "height": 112,
+                              "cornerRadius": [
+                                "$corner",
+                                0,
+                                0,
+                                "$corner"
+                              ],
+                              "stroke": "$entity-page",
+                              "strokeWidth": {
+                                "left": "$required-field-border"
+                              },
+                              "strokeAlignment": "inner",
+                              "layout": "none"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "pQ9Y7",
+                          "name": "Preview Markdown",
+                          "height": 44,
+                          "cornerRadius": 4,
+                          "stroke": "$primary-outline",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "padding": [
+                            0,
+                            15
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "GkfuR",
+                              "name": "Label",
+                              "fill": "$primary",
+                              "content": "Preview Markdown",
+                              "lineHeight": "$lh-body",
+                              "fontFamily": "$font-admin",
+                              "fontSize": "$font-body",
+                              "fontWeight": "$weight-medium"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "twZk5",
+          "x": 4550,
+          "y": 0,
+          "name": "Required fields · Desktop page editor",
+          "clip": true,
+          "width": 1440,
+          "height": 900,
+          "fill": "$background",
+          "children": [
+            {
+              "id": "a20odK",
+              "type": "ref",
+              "ref": "f41vH",
+              "name": "Navigation / Desktop sidebar",
+              "height": "fill_container",
+              "descendants": {
+                "C0XpTh": {
+                  "fill": "#00000000",
+                  "stroke": "#00000000"
+                },
+                "XmE7u": {
+                  "fill": "$active-nav",
+                  "stroke": "$primary",
+                  "strokeWidth": {
+                    "left": 2
+                  }
+                }
+              }
+            },
+            {
+              "type": "frame",
+              "id": "rj08b",
+              "name": "Page editor workspace",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "padding": 24,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "tW2gG",
+                  "name": "Page title",
+                  "fill": "$text",
+                  "content": "About",
+                  "lineHeight": "$lh-title",
+                  "fontFamily": "$font-admin",
+                  "fontSize": "$font-title",
+                  "fontWeight": "$weight-medium"
+                },
+                {
+                  "type": "frame",
+                  "id": "bscL3",
+                  "name": "Page body",
+                  "width": "fill_container",
+                  "fill": "$panel-page",
+                  "cornerRadius": "$corner",
+                  "stroke": "$entity-page",
+                  "strokeWidth": {
+                    "left": 3
+                  },
+                  "strokeAlignment": "inner",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "saswk",
+                      "name": "Section heading",
+                      "fill": "$entity-page",
+                      "content": "Page body",
+                      "lineHeight": "$lh-list",
+                      "fontFamily": "$font-admin",
+                      "fontSize": "$font-list",
+                      "fontWeight": "$weight-semibold"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "tlCAx",
+                      "name": "Body Markdown",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "WlslR",
+                          "name": "Field label",
+                          "fill": "$text",
+                          "content": "Body Markdown",
+                          "lineHeight": "$lh-body",
+                          "fontFamily": "$font-admin",
+                          "fontSize": "$font-body",
+                          "fontWeight": "$weight-medium"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "S7nolC",
+                          "name": "Textarea",
+                          "width": "fill_container",
+                          "height": 112,
+                          "fill": "$background",
+                          "cornerRadius": "$corner",
+                          "stroke": "$input-border",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "gap": 8,
+                          "padding": [
+                            8,
+                            14,
+                            0,
+                            15
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "otbgc",
+                              "name": "Input value",
+                              "fill": "$text",
+                              "content": "The trail continues north along the valley.",
+                              "lineHeight": "$lh-field",
+                              "fontFamily": "$font-admin",
+                              "fontSize": "$font-body",
+                              "fontWeight": "$weight-normal"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "ndfcY",
+                              "layoutPosition": "absolute",
+                              "x": 0,
+                              "y": 0,
+                              "name": "Required left border",
+                              "width": 8,
+                              "height": 112,
+                              "cornerRadius": [
+                                "$corner",
+                                0,
+                                0,
+                                "$corner"
+                              ],
+                              "stroke": "$entity-page",
+                              "strokeWidth": {
+                                "left": "$required-field-border"
+                              },
+                              "strokeAlignment": "inner",
+                              "layout": "none"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "IrL1S",
+                          "name": "Preview Markdown",
+                          "height": 44,
+                          "cornerRadius": 4,
+                          "stroke": "$primary-outline",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "padding": [
+                            0,
+                            15
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "S4VshW",
+                              "name": "Label",
+                              "fill": "$primary",
+                              "content": "Preview Markdown",
+                              "lineHeight": "$lh-body",
+                              "fontFamily": "$font-admin",
+                              "fontSize": "$font-body",
+                              "fontWeight": "$weight-medium"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "yaKnb",
+          "x": 3360,
+          "y": 2050,
+          "name": "Field workspace · Overnight review / 390 px",
+          "clip": true,
+          "width": 390,
+          "height": 1100,
+          "fill": "$background",
+          "layout": "vertical",
+          "gap": 12,
+          "padding": [
+            12,
+            12,
+            32,
+            12
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "J170H",
+              "name": "Kungsleden",
+              "fill": "$text",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Kungsleden",
+              "lineHeight": "$lh-title",
+              "fontFamily": "$font-admin",
+              "fontSize": "$font-title",
+              "fontWeight": "$weight-medium"
+            },
+            {
+              "id": "zBNP4",
+              "type": "ref",
+              "ref": "jjMSP",
+              "name": "Hike lifecycle"
+            },
+            {
+              "id": "EKHCE",
+              "type": "ref",
+              "ref": "XvK7k",
+              "name": "Hike overview",
+              "width": "fill_container"
+            },
+            {
+              "type": "frame",
+              "id": "A3mG5x",
+              "name": "Overnight review",
+              "width": "fill_container",
+              "fill": "$panel-hike",
+              "cornerRadius": "$corner",
+              "stroke": "$entity-hike",
+              "strokeWidth": {
+                "left": 3
+              },
+              "strokeAlignment": "inner",
+              "layout": "vertical",
+              "gap": 8,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "mnZw5",
+                  "name": "Section heading",
+                  "fill": "$entity-hike",
+                  "content": "Overnight stays",
+                  "lineHeight": "$lh-list",
+                  "fontFamily": "$font-admin",
+                  "fontSize": "$font-list",
+                  "fontWeight": "$weight-semibold"
+                },
+                {
+                  "type": "text",
+                  "id": "tDPwU",
+                  "name": "Night 1 · Unreviewed",
+                  "fill": "$text",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Night 1 · Unreviewed",
+                  "lineHeight": "$lh-body",
+                  "fontFamily": "$font-admin",
+                  "fontSize": "$font-list",
+                  "fontWeight": "$weight-medium"
+                },
+                {
+                  "type": "text",
+                  "id": "BLrWC",
+                  "name": "Fri, 4 Dec 2026 · Stay ongoing",
+                  "fill": "$text-muted",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Fri, 4 Dec 2026 · Stay ongoing",
+                  "lineHeight": "$lh-small",
+                  "fontFamily": "$font-admin",
+                  "fontSize": "$font-small",
+                  "fontWeight": "$weight-normal"
+                },
+                {
+                  "type": "text",
+                  "id": "PhTA1",
+                  "name": "No nearby accommodation found.",
+                  "fill": "$text-muted",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "No nearby accommodation found.",
+                  "lineHeight": "$lh-small",
+                  "fontFamily": "$font-admin",
+                  "fontSize": "$font-small",
+                  "fontWeight": "$weight-normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "PfRNA",
+                  "name": "Name",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "pRrtY",
+                      "name": "Field label",
+                      "fill": "$text-muted",
+                      "content": "Accommodation name",
+                      "lineHeight": "$lh-body",
+                      "fontFamily": "$font-admin",
+                      "fontSize": "$font-body",
+                      "fontWeight": "$weight-normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "LQk8A",
+                      "name": "Outlined input",
+                      "width": "fill_container",
+                      "height": 56,
+                      "fill": "$background",
+                      "cornerRadius": "$corner",
+                      "stroke": "$input-border",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "gap": 10,
+                      "padding": [
+                        0,
+                        14,
+                        0,
+                        0
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "vYPAV",
+                          "name": "Required type selector",
+                          "width": 52,
+                          "height": 24,
+                          "stroke": "$divider",
+                          "strokeWidth": {
+                            "right": 1
+                          },
+                          "strokeAlignment": "inner",
+                          "gap": 5,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "bY3xn",
+                              "name": "Accommodation type",
+                              "width": 16,
+                              "height": 16,
+                              "icon": "tent",
+                              "library": "lucide",
+                              "fill": "$text"
+                            },
+                            {
+                              "type": "icon",
+                              "id": "NJNBW",
+                              "name": "Choose accommodation type",
+                              "width": 14,
+                              "height": 14,
+                              "icon": "chevron-down",
+                              "library": "lucide",
+                              "fill": "$text"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "aYIq7",
+                          "name": "Input value",
+                          "fill": "$text",
+                          "content": "Trail shelter",
+                          "lineHeight": "$lh-field",
+                          "fontFamily": "$font-admin",
+                          "fontSize": "$font-body",
+                          "fontWeight": "$weight-normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "PZ9AV",
+                          "layoutPosition": "absolute",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Required left border",
+                          "width": 8,
+                          "height": 56,
+                          "cornerRadius": [
+                            "$corner",
+                            0,
+                            0,
+                            "$corner"
+                          ],
+                          "stroke": "$entity-hike",
+                          "strokeWidth": {
+                            "left": "$required-field-border"
+                          },
+                          "strokeAlignment": "inner",
+                          "layout": "none"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "uap4W",
+                  "name": "Persistence controls",
+                  "width": "fill_container",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "jPr26",
+                      "name": "Mark as reviewed · Disabled",
+                      "height": 44,
+                      "fill": "#ffffff1f",
+                      "cornerRadius": 4,
+                      "padding": [
+                        0,
+                        16
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "OXKBp",
+                          "name": "Save label",
+                          "fill": "#ffffff4d",
+                          "content": "Mark as reviewed",
+                          "lineHeight": "$lh-body",
+                          "fontFamily": "$font-admin",
+                          "fontSize": "$font-body",
+                          "fontWeight": "$weight-medium"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "xfYoQ",
+                      "name": "Persistence state",
+                      "fill": "$text-muted",
+                      "content": "Not yet saved",
+                      "lineHeight": "$lh-small",
+                      "fontFamily": "$font-admin",
+                      "fontSize": "$font-small",
+                      "fontWeight": "$weight-normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "XBZce",
+                  "name": "Reject overnight stay",
+                  "height": 44,
+                  "cornerRadius": 4,
+                  "stroke": "$error-outline",
+                  "strokeWidth": 1,
+                  "strokeAlignment": "inner",
+                  "padding": [
+                    0,
+                    15
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "HT4gR",
+                      "name": "Reject label",
+                      "fill": "$error",
+                      "content": "Reject overnight stay",
+                      "lineHeight": "$lh-body",
+                      "fontFamily": "$font-admin",
+                      "fontSize": "$font-body",
+                      "fontWeight": "$weight-medium"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "x6jo5",
+              "type": "ref",
+              "ref": "Hp2iL",
+              "name": "Live tracking",
+              "width": "fill_container"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Y9kpe",
+          "x": 3360,
+          "y": 3210,
+          "name": "Editorial queues · Status transitions at desktop and mobile widths",
+          "context": "Both human editorial queues use the same tracks. English source precedes Czech and Swedish. At mobile width both state labels wrap at their normal size while their flag and arrow tracks stay aligned.",
+          "width": 918,
+          "fill": "$paper",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": 24,
+          "children": [
+            {
+              "type": "text",
+              "id": "PC2vR",
+              "name": "Example heading",
+              "fill": "$text",
+              "content": "Editorial status transitions",
+              "lineHeight": "$lh-section",
+              "fontFamily": "$font-admin",
+              "fontSize": "$font-section",
+              "fontWeight": "$weight-medium"
+            },
+            {
+              "type": "frame",
+              "id": "SDOAL",
+              "name": "Desktop and mobile examples",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "eEs8K",
+                  "name": "Desktop status transitions",
+                  "width": 520,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "NX9Q2",
+                      "name": "Desktop example label",
+                      "fill": "$text-muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Desktop",
+                      "lineHeight": "$lh-small",
+                      "fontFamily": "$font-admin",
+                      "fontSize": "$font-small",
+                      "fontWeight": "$weight-normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "X0EeyI",
+                      "name": "Czech status transition",
+                      "reusable": true,
+                      "width": "fill_container",
+                      "gap": "$translation-track-gap",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "v5SFu",
+                          "name": "Saved state",
+                          "width": 200,
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "GWApC",
+                              "name": "Czech flag control",
+                              "width": 28,
+                              "height": 28,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "EppqU",
+                                  "name": "Status outline",
+                                  "width": 23,
+                                  "height": 23,
+                                  "cornerRadius": 11.5,
+                                  "stroke": "#ffa726",
+                                  "strokeWidth": 2,
+                                  "strokeAlignment": "outer",
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "QqeSl",
+                                      "name": "Czech flag",
+                                      "clip": true,
+                                      "width": 20,
+                                      "height": 20,
+                                      "fill": "#FFFFFF",
+                                      "cornerRadius": 10,
+                                      "layout": "none",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "id": "quqGu",
+                                          "x": 0,
+                                          "y": 10,
+                                          "name": "Red half",
+                                          "fill": "#D7141A",
+                                          "width": 20,
+                                          "height": 10
+                                        },
+                                        {
+                                          "type": "path",
+                                          "id": "A2auc",
+                                          "x": 0,
+                                          "y": 0,
+                                          "name": "Blue wedge",
+                                          "geometry": "M0 0l10 10-10 10z",
+                                          "viewBox": [
+                                            0,
+                                            0,
+                                            20,
+                                            20
+                                          ],
+                                          "fill": "#11457E",
+                                          "width": 20,
+                                          "height": 20
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "K6KUs",
+                              "name": "Saved text",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "dD3zS",
+                                  "name": "Saved label",
+                                  "fill": "$text-muted",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Saved",
+                                  "lineHeight": "$lh-small",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-small",
+                                  "fontWeight": "$weight-normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "ASAAR",
+                                  "name": "Saved status",
+                                  "fill": "$text",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Retranslation requested",
+                                  "lineHeight": "$lh-small",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-small",
+                                  "fontWeight": "$weight-normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "oQ934",
+                          "name": "Arrow track",
+                          "width": 16,
+                          "height": 28,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "Gp4jb",
+                              "name": "Transition arrow",
+                              "width": 16,
+                              "height": 16,
+                              "icon": "arrow-right",
+                              "library": "lucide",
+                              "fill": "$text-muted"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "T8mx5",
+                          "name": "After saving state",
+                          "width": "fill_container",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "O6mcHu",
+                              "name": "Czech flag control",
+                              "width": 28,
+                              "height": 28,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "F43wKZ",
+                                  "name": "Status outline",
+                                  "width": 23,
+                                  "height": 23,
+                                  "cornerRadius": 11.5,
+                                  "stroke": "#00000000",
+                                  "strokeWidth": 2,
+                                  "strokeAlignment": "outer",
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "zJKi0",
+                                      "name": "Czech flag",
+                                      "clip": true,
+                                      "width": 20,
+                                      "height": 20,
+                                      "fill": "#FFFFFF",
+                                      "cornerRadius": 10,
+                                      "layout": "none",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "id": "WwUvO",
+                                          "x": 0,
+                                          "y": 10,
+                                          "name": "Red half",
+                                          "fill": "#D7141A",
+                                          "width": 20,
+                                          "height": 10
+                                        },
+                                        {
+                                          "type": "path",
+                                          "id": "YiXh0",
+                                          "x": 0,
+                                          "y": 0,
+                                          "name": "Blue wedge",
+                                          "geometry": "M0 0l10 10-10 10z",
+                                          "viewBox": [
+                                            0,
+                                            0,
+                                            20,
+                                            20
+                                          ],
+                                          "fill": "#11457E",
+                                          "width": 20,
+                                          "height": 20
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "gwz2G",
+                              "name": "After saving text",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Qn1JH",
+                                  "name": "After saving label",
+                                  "fill": "$text-muted",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "After saving",
+                                  "lineHeight": "$lh-small",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-small",
+                                  "fontWeight": "$weight-normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "gqW2H",
+                                  "name": "After saving status",
+                                  "fill": "$text",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Current and approved",
+                                  "lineHeight": "$lh-small",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-small",
+                                  "fontWeight": "$weight-normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "AZd5D",
+                      "name": "Swedish status transition",
+                      "width": "fill_container",
+                      "gap": "$translation-track-gap",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "d7aX4Y",
+                          "name": "Saved state",
+                          "width": 200,
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "pb5tt",
+                              "name": "Swedish flag control",
+                              "width": 28,
+                              "height": 28,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "NP0Pe",
+                                  "name": "Status outline",
+                                  "width": 23,
+                                  "height": 23,
+                                  "cornerRadius": 11.5,
+                                  "stroke": "#ffa726",
+                                  "strokeWidth": 2,
+                                  "strokeAlignment": "outer",
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "QxDGY",
+                                      "name": "Swedish flag",
+                                      "clip": true,
+                                      "width": 20,
+                                      "height": 20,
+                                      "fill": "#006AA7",
+                                      "cornerRadius": 10,
+                                      "layout": "none",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "id": "Q7LAML",
+                                          "x": 0,
+                                          "y": 8.5,
+                                          "name": "Yellow horizontal cross",
+                                          "fill": "#FECC02",
+                                          "width": 20,
+                                          "height": 3
+                                        },
+                                        {
+                                          "type": "rectangle",
+                                          "id": "kXCqo",
+                                          "x": 6.5,
+                                          "y": 0,
+                                          "name": "Yellow vertical cross",
+                                          "fill": "#FECC02",
+                                          "width": 3,
+                                          "height": 20
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "XUi0i",
+                              "name": "Saved text",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "CbmmZ",
+                                  "name": "Saved label",
+                                  "fill": "$text-muted",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Saved",
+                                  "lineHeight": "$lh-small",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-small",
+                                  "fontWeight": "$weight-normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "zWOjv",
+                                  "name": "Saved status",
+                                  "fill": "$text",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Required for publication",
+                                  "lineHeight": "$lh-small",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-small",
+                                  "fontWeight": "$weight-normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "qQvNl",
+                          "name": "Arrow track",
+                          "width": 16,
+                          "height": 28,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "wqUh9",
+                              "name": "Transition arrow",
+                              "width": 16,
+                              "height": 16,
+                              "icon": "arrow-right",
+                              "library": "lucide",
+                              "fill": "$text-muted"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "o2tkK",
+                          "name": "After saving state",
+                          "width": "fill_container",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "drBVS",
+                              "name": "Swedish flag control",
+                              "width": 28,
+                              "height": 28,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "rRKN3",
+                                  "name": "Status outline",
+                                  "width": 23,
+                                  "height": 23,
+                                  "cornerRadius": 11.5,
+                                  "stroke": "#ffa726",
+                                  "strokeWidth": 2,
+                                  "strokeAlignment": "outer",
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "NYMNn",
+                                      "name": "Swedish flag",
+                                      "clip": true,
+                                      "width": 20,
+                                      "height": 20,
+                                      "fill": "#006AA7",
+                                      "cornerRadius": 10,
+                                      "layout": "none",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "id": "W2WymA",
+                                          "x": 0,
+                                          "y": 8.5,
+                                          "name": "Yellow horizontal cross",
+                                          "fill": "#FECC02",
+                                          "width": 20,
+                                          "height": 3
+                                        },
+                                        {
+                                          "type": "rectangle",
+                                          "id": "YQWNp",
+                                          "x": 6.5,
+                                          "y": 0,
+                                          "name": "Yellow vertical cross",
+                                          "fill": "#FECC02",
+                                          "width": 3,
+                                          "height": 20
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "maDVJ",
+                              "name": "After saving text",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "suPQr",
+                                  "name": "After saving label",
+                                  "fill": "$text-muted",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "After saving",
+                                  "lineHeight": "$lh-small",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-small",
+                                  "fontWeight": "$weight-normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "ijD3z",
+                                  "name": "After saving status",
+                                  "fill": "$text",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Required for publication",
+                                  "lineHeight": "$lh-small",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-small",
+                                  "fontWeight": "$weight-normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "xYZok",
+                  "name": "Mobile status transitions",
+                  "width": 316,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "n0x4T2",
+                      "name": "Mobile example label",
+                      "fill": "$text-muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Mobile",
+                      "lineHeight": "$lh-small",
+                      "fontFamily": "$font-admin",
+                      "fontSize": "$font-small",
+                      "fontWeight": "$weight-normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "j1cAeG",
+                      "name": "Czech status transition",
+                      "width": "fill_container",
+                      "gap": "$translation-track-gap",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "iHoj2",
+                          "name": "Saved state",
+                          "width": 144,
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "E783tD",
+                              "name": "Czech flag control",
+                              "width": 28,
+                              "height": 28,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "DMSDz",
+                                  "name": "Status outline",
+                                  "width": 23,
+                                  "height": 23,
+                                  "cornerRadius": 11.5,
+                                  "stroke": "#ffa726",
+                                  "strokeWidth": 2,
+                                  "strokeAlignment": "outer",
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "DtVgQ",
+                                      "name": "Czech flag",
+                                      "clip": true,
+                                      "width": 20,
+                                      "height": 20,
+                                      "fill": "#FFFFFF",
+                                      "cornerRadius": 10,
+                                      "layout": "none",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "id": "cDb7G",
+                                          "x": 0,
+                                          "y": 10,
+                                          "name": "Red half",
+                                          "fill": "#D7141A",
+                                          "width": 20,
+                                          "height": 10
+                                        },
+                                        {
+                                          "type": "path",
+                                          "id": "BHwpB",
+                                          "x": 0,
+                                          "y": 0,
+                                          "name": "Blue wedge",
+                                          "geometry": "M0 0l10 10-10 10z",
+                                          "viewBox": [
+                                            0,
+                                            0,
+                                            20,
+                                            20
+                                          ],
+                                          "fill": "#11457E",
+                                          "width": 20,
+                                          "height": 20
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "U2go97",
+                              "name": "Saved text",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "aSvdb",
+                                  "name": "Saved label",
+                                  "fill": "$text-muted",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Saved",
+                                  "lineHeight": "$lh-small",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-small",
+                                  "fontWeight": "$weight-normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "ZiZXA",
+                                  "name": "Saved status",
+                                  "fill": "$text",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Retranslation requested",
+                                  "lineHeight": "$lh-small",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-small",
+                                  "fontWeight": "$weight-normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "gxIm4",
+                          "name": "Arrow track",
+                          "width": 16,
+                          "height": 28,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "ADb9L",
+                              "name": "Transition arrow",
+                              "width": 16,
+                              "height": 16,
+                              "icon": "arrow-right",
+                              "library": "lucide",
+                              "fill": "$text-muted"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "h2Xtv",
+                          "name": "After saving state",
+                          "width": "fill_container",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "gNZjN",
+                              "name": "Czech flag control",
+                              "width": 28,
+                              "height": 28,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "Bczmr",
+                                  "name": "Status outline",
+                                  "width": 23,
+                                  "height": 23,
+                                  "cornerRadius": 11.5,
+                                  "stroke": "#00000000",
+                                  "strokeWidth": 2,
+                                  "strokeAlignment": "outer",
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "Yh4Vz",
+                                      "name": "Czech flag",
+                                      "clip": true,
+                                      "width": 20,
+                                      "height": 20,
+                                      "fill": "#FFFFFF",
+                                      "cornerRadius": 10,
+                                      "layout": "none",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "id": "NSVPd",
+                                          "x": 0,
+                                          "y": 10,
+                                          "name": "Red half",
+                                          "fill": "#D7141A",
+                                          "width": 20,
+                                          "height": 10
+                                        },
+                                        {
+                                          "type": "path",
+                                          "id": "zgKXV",
+                                          "x": 0,
+                                          "y": 0,
+                                          "name": "Blue wedge",
+                                          "geometry": "M0 0l10 10-10 10z",
+                                          "viewBox": [
+                                            0,
+                                            0,
+                                            20,
+                                            20
+                                          ],
+                                          "fill": "#11457E",
+                                          "width": 20,
+                                          "height": 20
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "CkfLD",
+                              "name": "After saving text",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "P4XtZI",
+                                  "name": "After saving label",
+                                  "fill": "$text-muted",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "After saving",
+                                  "lineHeight": "$lh-small",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-small",
+                                  "fontWeight": "$weight-normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "qwuJL",
+                                  "name": "After saving status",
+                                  "fill": "$text",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Current and approved",
+                                  "lineHeight": "$lh-small",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-small",
+                                  "fontWeight": "$weight-normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Bg4E7",
+                      "name": "Swedish status transition",
+                      "width": "fill_container",
+                      "gap": "$translation-track-gap",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "dFIjB",
+                          "name": "Saved state",
+                          "width": 144,
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "RHThF",
+                              "name": "Swedish flag control",
+                              "width": 28,
+                              "height": 28,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "e3tvh",
+                                  "name": "Status outline",
+                                  "width": 23,
+                                  "height": 23,
+                                  "cornerRadius": 11.5,
+                                  "stroke": "#ffa726",
+                                  "strokeWidth": 2,
+                                  "strokeAlignment": "outer",
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "U3Zmtd",
+                                      "name": "Swedish flag",
+                                      "clip": true,
+                                      "width": 20,
+                                      "height": 20,
+                                      "fill": "#006AA7",
+                                      "cornerRadius": 10,
+                                      "layout": "none",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "id": "G7WMlN",
+                                          "x": 0,
+                                          "y": 8.5,
+                                          "name": "Yellow horizontal cross",
+                                          "fill": "#FECC02",
+                                          "width": 20,
+                                          "height": 3
+                                        },
+                                        {
+                                          "type": "rectangle",
+                                          "id": "Y0kbzR",
+                                          "x": 6.5,
+                                          "y": 0,
+                                          "name": "Yellow vertical cross",
+                                          "fill": "#FECC02",
+                                          "width": 3,
+                                          "height": 20
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "JQqiv",
+                              "name": "Saved text",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "P3DcEm",
+                                  "name": "Saved label",
+                                  "fill": "$text-muted",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Saved",
+                                  "lineHeight": "$lh-small",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-small",
+                                  "fontWeight": "$weight-normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "DJvRZ",
+                                  "name": "Saved status",
+                                  "fill": "$text",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Required for publication",
+                                  "lineHeight": "$lh-small",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-small",
+                                  "fontWeight": "$weight-normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "gOpif",
+                          "name": "Arrow track",
+                          "width": 16,
+                          "height": 28,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "wuOte",
+                              "name": "Transition arrow",
+                              "width": 16,
+                              "height": 16,
+                              "icon": "arrow-right",
+                              "library": "lucide",
+                              "fill": "$text-muted"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "k6yC9",
+                          "name": "After saving state",
+                          "width": "fill_container",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "m65Mp",
+                              "name": "Swedish flag control",
+                              "width": 28,
+                              "height": 28,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "os5sU",
+                                  "name": "Status outline",
+                                  "width": 23,
+                                  "height": 23,
+                                  "cornerRadius": 11.5,
+                                  "stroke": "#ffa726",
+                                  "strokeWidth": 2,
+                                  "strokeAlignment": "outer",
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "J0kxyT",
+                                      "name": "Swedish flag",
+                                      "clip": true,
+                                      "width": 20,
+                                      "height": 20,
+                                      "fill": "#006AA7",
+                                      "cornerRadius": 10,
+                                      "layout": "none",
+                                      "children": [
+                                        {
+                                          "type": "rectangle",
+                                          "id": "p2DsC",
+                                          "x": 0,
+                                          "y": 8.5,
+                                          "name": "Yellow horizontal cross",
+                                          "fill": "#FECC02",
+                                          "width": 20,
+                                          "height": 3
+                                        },
+                                        {
+                                          "type": "rectangle",
+                                          "id": "a9yVbu",
+                                          "x": 6.5,
+                                          "y": 0,
+                                          "name": "Yellow vertical cross",
+                                          "fill": "#FECC02",
+                                          "width": 3,
+                                          "height": 20
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "u88yv1",
+                              "name": "After saving text",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "m8Ro7",
+                                  "name": "After saving label",
+                                  "fill": "$text-muted",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "After saving",
+                                  "lineHeight": "$lh-small",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-small",
+                                  "fontWeight": "$weight-normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "kfUuO",
+                                  "name": "After saving status",
+                                  "fill": "$text",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Required for publication",
+                                  "lineHeight": "$lh-small",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-small",
+                                  "fontWeight": "$weight-normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -3265,7 +5448,7 @@
           "id": "zm6kl",
           "x": 0,
           "y": 0,
-          "name": "KV-37 reference component sources",
+          "name": "Admin reference component sources",
           "width": 2800,
           "fill": "$background",
           "layout": "vertical",
@@ -3590,7 +5773,7 @@
                       "lineHeight": "$lh-small",
                       "fontFamily": "$font-admin",
                       "fontSize": "$font-small",
-                      "fontWeight": "$weight-bold",
+                      "fontWeight": "700",
                       "letterSpacing": 0.15
                     }
                   ]
@@ -3707,7 +5890,7 @@
                         {
                           "type": "frame",
                           "id": "un3Uf",
-                          "name": "Hiking",
+                          "name": "Content",
                           "width": "fill_container",
                           "layout": "vertical",
                           "children": [
@@ -3728,7 +5911,7 @@
                                   "id": "BYl6z",
                                   "name": "Label",
                                   "fill": "$text-muted",
-                                  "content": "Hiking",
+                                  "content": "Content",
                                   "lineHeight": "$lh-small",
                                   "fontFamily": "$font-admin",
                                   "fontSize": "$font-small",
@@ -3937,41 +6120,6 @@
                                   "fontWeight": "$weight-medium"
                                 }
                               ]
-                            }
-                          ]
-                        },
-                        {
-                          "type": "frame",
-                          "id": "w7DUS",
-                          "name": "Content",
-                          "width": "fill_container",
-                          "layout": "vertical",
-                          "children": [
-                            {
-                              "type": "frame",
-                              "id": "oo5Bh",
-                              "name": "Group label",
-                              "width": "fill_container",
-                              "padding": [
-                                0,
-                                "$space-6",
-                                "$space-2",
-                                "$space-6"
-                              ],
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "id": "cT7jf",
-                                  "name": "Label",
-                                  "fill": "$text-muted",
-                                  "content": "Content",
-                                  "lineHeight": "$lh-small",
-                                  "fontFamily": "$font-admin",
-                                  "fontSize": "$font-small",
-                                  "fontWeight": "$weight-normal",
-                                  "letterSpacing": 0.15
-                                }
-                              ]
                             },
                             {
                               "type": "frame",
@@ -4010,6 +6158,139 @@
                                   "name": "Destination label",
                                   "fill": "$text",
                                   "content": "Pages",
+                                  "lineHeight": "$lh-list",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-list",
+                                  "fontWeight": "$weight-medium"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "w7DUS",
+                          "name": "Translations",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "oo5Bh",
+                              "name": "Group label",
+                              "width": "fill_container",
+                              "padding": [
+                                0,
+                                "$space-6",
+                                "$space-2",
+                                "$space-6"
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "cT7jf",
+                                  "name": "Label",
+                                  "fill": "$text-muted",
+                                  "content": "Translations",
+                                  "lineHeight": "$lh-small",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-small",
+                                  "fontWeight": "$weight-normal",
+                                  "letterSpacing": 0.15
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "AyWTi",
+                              "name": "Navigation / Translate",
+                              "width": "fill_container",
+                              "height": 44,
+                              "cornerRadius": 4,
+                              "stroke": "#00000000",
+                              "strokeWidth": {
+                                "left": 2
+                              },
+                              "strokeAlignment": "inner",
+                              "gap": 8,
+                              "padding": 6,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "dl4qZ",
+                                  "name": "Icon lane",
+                                  "width": 32,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "icon",
+                                      "id": "wI3P9",
+                                      "name": "Translate icon",
+                                      "width": 18,
+                                      "height": 18,
+                                      "icon": "languages",
+                                      "library": "lucide",
+                                      "fill": "$text"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "l4T1DD",
+                                  "name": "Label",
+                                  "fill": "$text",
+                                  "content": "Translate",
+                                  "lineHeight": "$lh-list",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-list",
+                                  "fontWeight": "$weight-medium"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "MxwU7",
+                              "name": "Navigation / Configure",
+                              "width": "fill_container",
+                              "height": 44,
+                              "cornerRadius": 4,
+                              "stroke": "#00000000",
+                              "strokeWidth": {
+                                "left": 2
+                              },
+                              "strokeAlignment": "inner",
+                              "gap": 8,
+                              "padding": 6,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "LhoL5",
+                                  "name": "Icon lane",
+                                  "width": 32,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "icon",
+                                      "id": "D6lZGP",
+                                      "name": "Configure icon",
+                                      "width": 18,
+                                      "height": 18,
+                                      "icon": "settings-2",
+                                      "library": "lucide",
+                                      "fill": "$text"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "wjoBD",
+                                  "name": "Label",
+                                  "fill": "$text",
+                                  "content": "Configure",
                                   "lineHeight": "$lh-list",
                                   "fontFamily": "$font-admin",
                                   "fontSize": "$font-list",
@@ -4405,7 +6686,7 @@
                         {
                           "type": "frame",
                           "id": "qfaX4",
-                          "name": "Hiking",
+                          "name": "Content",
                           "width": "fill_container",
                           "layout": "vertical",
                           "children": [
@@ -4426,7 +6707,7 @@
                                   "id": "LG26y",
                                   "name": "Label",
                                   "fill": "$text-muted",
-                                  "content": "Hiking",
+                                  "content": "Content",
                                   "lineHeight": "$lh-small",
                                   "fontFamily": "$font-admin",
                                   "fontSize": "$font-small",
@@ -4635,41 +6916,6 @@
                                   "fontWeight": "$weight-medium"
                                 }
                               ]
-                            }
-                          ]
-                        },
-                        {
-                          "type": "frame",
-                          "id": "GgpZy",
-                          "name": "Content",
-                          "width": "fill_container",
-                          "layout": "vertical",
-                          "children": [
-                            {
-                              "type": "frame",
-                              "id": "BzpLU",
-                              "name": "Group label",
-                              "width": "fill_container",
-                              "padding": [
-                                0,
-                                "$space-6",
-                                "$space-2",
-                                "$space-6"
-                              ],
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "id": "c6WePj",
-                                  "name": "Label",
-                                  "fill": "$text-muted",
-                                  "content": "Content",
-                                  "lineHeight": "$lh-small",
-                                  "fontFamily": "$font-admin",
-                                  "fontSize": "$font-small",
-                                  "fontWeight": "$weight-normal",
-                                  "letterSpacing": 0.15
-                                }
-                              ]
                             },
                             {
                               "type": "frame",
@@ -4708,6 +6954,139 @@
                                   "name": "Destination label",
                                   "fill": "$text",
                                   "content": "Pages",
+                                  "lineHeight": "$lh-list",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-list",
+                                  "fontWeight": "$weight-medium"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "GgpZy",
+                          "name": "Translations",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "BzpLU",
+                              "name": "Group label",
+                              "width": "fill_container",
+                              "padding": [
+                                0,
+                                "$space-6",
+                                "$space-2",
+                                "$space-6"
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "c6WePj",
+                                  "name": "Label",
+                                  "fill": "$text-muted",
+                                  "content": "Translations",
+                                  "lineHeight": "$lh-small",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-small",
+                                  "fontWeight": "$weight-normal",
+                                  "letterSpacing": 0.15
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "d6BHo",
+                              "name": "Navigation / Translate",
+                              "width": "fill_container",
+                              "height": 44,
+                              "cornerRadius": 4,
+                              "stroke": "#00000000",
+                              "strokeWidth": {
+                                "left": 2
+                              },
+                              "strokeAlignment": "inner",
+                              "gap": 8,
+                              "padding": 6,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "pvpJr",
+                                  "name": "Icon lane",
+                                  "width": 32,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "icon",
+                                      "id": "MnEBO",
+                                      "name": "Translate icon",
+                                      "width": 18,
+                                      "height": 18,
+                                      "icon": "languages",
+                                      "library": "lucide",
+                                      "fill": "$text"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "TlGEb",
+                                  "name": "Label",
+                                  "fill": "$text",
+                                  "content": "Translate",
+                                  "lineHeight": "$lh-list",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-list",
+                                  "fontWeight": "$weight-medium"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "NydvD",
+                              "name": "Navigation / Configure",
+                              "width": "fill_container",
+                              "height": 44,
+                              "cornerRadius": 4,
+                              "stroke": "#00000000",
+                              "strokeWidth": {
+                                "left": 2
+                              },
+                              "strokeAlignment": "inner",
+                              "gap": 8,
+                              "padding": 6,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "giQpJ",
+                                  "name": "Icon lane",
+                                  "width": 32,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "icon",
+                                      "id": "VjAAH",
+                                      "name": "Configure icon",
+                                      "width": 18,
+                                      "height": 18,
+                                      "icon": "settings-2",
+                                      "library": "lucide",
+                                      "fill": "$text"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "S1x4S",
+                                  "name": "Label",
+                                  "fill": "$text",
+                                  "content": "Configure",
                                   "lineHeight": "$lh-list",
                                   "fontFamily": "$font-admin",
                                   "fontSize": "$font-list",
@@ -5332,7 +7711,7 @@
                       "lineHeight": "$lh-small",
                       "fontFamily": "$font-admin",
                       "fontSize": "$font-small",
-                      "fontWeight": "$weight-bold",
+                      "fontWeight": "700",
                       "letterSpacing": 0.15
                     }
                   ]
@@ -6572,7 +8951,7 @@
                           "name": "Input value",
                           "fill": "$text",
                           "content": "Kungsleden",
-                          "lineHeight": "$lh-body",
+                          "lineHeight": "$lh-field",
                           "fontFamily": "$font-admin",
                           "fontSize": "$font-body",
                           "fontWeight": "$weight-normal",
@@ -6615,7 +8994,7 @@
                           "name": "Input value",
                           "fill": "$text",
                           "content": "Trail",
-                          "lineHeight": "$lh-body",
+                          "lineHeight": "$lh-field",
                           "fontFamily": "$font-admin",
                           "fontSize": "$font-body",
                           "fontWeight": "$weight-normal",
@@ -7495,7 +9874,7 @@
                           "id": "nABq5",
                           "name": "Input value",
                           "fill": "$text",
-                          "lineHeight": "$lh-body",
+                          "lineHeight": "$lh-field",
                           "fontFamily": "$font-admin",
                           "fontSize": "$font-body",
                           "fontWeight": "$weight-normal",
@@ -7510,6 +9889,29 @@
                           "icon": "eye",
                           "library": "lucide",
                           "fill": "$text"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "VRjmx",
+                          "layoutPosition": "absolute",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Required left border",
+                          "enabled": false,
+                          "width": 8,
+                          "height": 40,
+                          "cornerRadius": [
+                            "$corner",
+                            0,
+                            0,
+                            "$corner"
+                          ],
+                          "stroke": "$neutral",
+                          "strokeWidth": {
+                            "left": "$required-field-border"
+                          },
+                          "strokeAlignment": "inner",
+                          "layout": "none"
                         }
                       ]
                     }
@@ -7566,11 +9968,11 @@
                               "id": "HT9pq",
                               "name": "Label",
                               "fill": "$text-muted",
-                              "content": "Password *",
+                              "content": "Password",
                               "lineHeight": "$lh-body",
                               "fontFamily": "$font-admin",
                               "fontSize": "$font-body",
-                              "fontWeight": "$weight-normal",
+                              "fontWeight": "700",
                               "letterSpacing": 0.15
                             },
                             {
@@ -7578,7 +9980,21 @@
                               "type": "ref",
                               "ref": "p2MOiy",
                               "name": "Input / Password",
-                              "width": "fill_container"
+                              "width": "fill_container",
+                              "descendants": {
+                                "kgaNx": {
+                                  "padding": [
+                                    0,
+                                    "$space-14",
+                                    0,
+                                    15
+                                  ]
+                                },
+                                "VRjmx": {
+                                  "enabled": true,
+                                  "stroke": "$neutral"
+                                }
+                              }
                             }
                           ]
                         },
@@ -7703,11 +10119,11 @@
                               "id": "R5V1m",
                               "name": "Label",
                               "fill": "$text-muted",
-                              "content": "Password *",
+                              "content": "Password",
                               "lineHeight": "$lh-body",
                               "fontFamily": "$font-admin",
                               "fontSize": "$font-body",
-                              "fontWeight": "$weight-normal",
+                              "fontWeight": "700",
                               "letterSpacing": 0.15
                             },
                             {
@@ -7715,7 +10131,21 @@
                               "type": "ref",
                               "ref": "p2MOiy",
                               "name": "Input / Password",
-                              "width": "fill_container"
+                              "width": "fill_container",
+                              "descendants": {
+                                "kgaNx": {
+                                  "padding": [
+                                    0,
+                                    "$space-14",
+                                    0,
+                                    15
+                                  ]
+                                },
+                                "VRjmx": {
+                                  "enabled": true,
+                                  "stroke": "$neutral"
+                                }
+                              }
                             }
                           ]
                         },
@@ -8152,11 +10582,34 @@
                           "name": "Input value",
                           "fill": "$text",
                           "content": "Kungsleden",
-                          "lineHeight": "$lh-body",
+                          "lineHeight": "$lh-field",
                           "fontFamily": "$font-admin",
                           "fontSize": "$font-body",
                           "fontWeight": "$weight-normal",
                           "letterSpacing": 0.15
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Lz5YA",
+                          "layoutPosition": "absolute",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Required left border",
+                          "enabled": false,
+                          "width": 8,
+                          "height": 40,
+                          "cornerRadius": [
+                            "$corner",
+                            0,
+                            0,
+                            "$corner"
+                          ],
+                          "stroke": "$neutral",
+                          "strokeWidth": {
+                            "left": "$required-field-border"
+                          },
+                          "strokeAlignment": "inner",
+                          "layout": "none"
                         }
                       ]
                     }
@@ -8380,10 +10833,10 @@
                                       "name": "Label",
                                       "fill": "$entity-hike",
                                       "content": "Hike identity",
-                                      "lineHeight": "$lh-body",
+                                      "lineHeight": "$lh-list",
                                       "fontFamily": "$font-admin",
-                                      "fontSize": "$font-body",
-                                      "fontWeight": "$weight-semibold",
+                                      "fontSize": "$font-list",
+                                      "fontWeight": "$weight-medium",
                                       "letterSpacing": 0.15
                                     }
                                   ]
@@ -8391,7 +10844,7 @@
                                 {
                                   "type": "frame",
                                   "id": "xzV9H",
-                                  "name": "Title (English) * field",
+                                  "name": "Title (English) field",
                                   "width": "fill_container",
                                   "gap": "$space-16",
                                   "children": [
@@ -8399,7 +10852,7 @@
                                       "type": "frame",
                                       "id": "DDrRy",
                                       "name": "Field label track",
-                                      "width": 132,
+                                      "width": 112,
                                       "height": 40,
                                       "alignItems": "center",
                                       "children": [
@@ -8408,11 +10861,11 @@
                                           "id": "HKw1a",
                                           "name": "Label",
                                           "fill": "$text-muted",
-                                          "content": "Title *",
+                                          "content": "Title",
                                           "lineHeight": "$lh-body",
                                           "fontFamily": "$font-admin",
                                           "fontSize": "$font-body",
-                                          "fontWeight": "$weight-normal",
+                                          "fontWeight": "700",
                                           "letterSpacing": 0.15
                                         }
                                       ]
@@ -8422,14 +10875,28 @@
                                       "type": "ref",
                                       "ref": "xUXla",
                                       "name": "Input / Default",
-                                      "width": "fill_container"
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "tsaZN": {
+                                          "padding": [
+                                            0,
+                                            14,
+                                            0,
+                                            15
+                                          ]
+                                        },
+                                        "Lz5YA": {
+                                          "enabled": true,
+                                          "stroke": "$entity-hike"
+                                        }
+                                      }
                                     }
                                   ]
                                 },
                                 {
                                   "type": "frame",
                                   "id": "z5zGT",
-                                  "name": "Status * field",
+                                  "name": "Status field",
                                   "width": "fill_container",
                                   "gap": "$space-16",
                                   "children": [
@@ -8437,7 +10904,7 @@
                                       "type": "frame",
                                       "id": "e4GKm",
                                       "name": "Field label track",
-                                      "width": 132,
+                                      "width": 112,
                                       "height": 40,
                                       "alignItems": "center",
                                       "children": [
@@ -8446,11 +10913,11 @@
                                           "id": "nbNmK",
                                           "name": "Label",
                                           "fill": "$text-muted",
-                                          "content": "Hike status *",
+                                          "content": "Hike status",
                                           "lineHeight": "$lh-body",
                                           "fontFamily": "$font-admin",
                                           "fontSize": "$font-body",
-                                          "fontWeight": "$weight-normal",
+                                          "fontWeight": "700",
                                           "letterSpacing": 0.15
                                         }
                                       ]
@@ -8468,7 +10935,9 @@
                                       "strokeAlignment": "inner",
                                       "padding": [
                                         0,
-                                        14
+                                        14,
+                                        0,
+                                        15
                                       ],
                                       "justifyContent": "space_between",
                                       "alignItems": "center",
@@ -8477,7 +10946,13 @@
                                           "id": "nCet0",
                                           "type": "ref",
                                           "ref": "ObcMR",
-                                          "name": "Lifecycle / Planned"
+                                          "name": "Lifecycle / Planned",
+                                          "descendants": {
+                                            "k2n9Mh": {
+                                              "fontSize": "$font-body",
+                                              "lineHeight": "$lh-body"
+                                            }
+                                          }
                                         },
                                         {
                                           "type": "path",
@@ -8493,6 +10968,28 @@
                                           "fill": "$text",
                                           "width": 24,
                                           "height": 24
+                                        },
+                                        {
+                                          "type": "frame",
+                                          "id": "hvFFk",
+                                          "layoutPosition": "absolute",
+                                          "x": 0,
+                                          "y": 0,
+                                          "name": "Required left border",
+                                          "width": 8,
+                                          "height": 40,
+                                          "cornerRadius": [
+                                            "$corner",
+                                            0,
+                                            0,
+                                            "$corner"
+                                          ],
+                                          "stroke": "$entity-hike",
+                                          "strokeWidth": {
+                                            "left": "$required-field-border"
+                                          },
+                                          "strokeAlignment": "inner",
+                                          "layout": "none"
                                         }
                                       ]
                                     }
@@ -8501,7 +10998,7 @@
                                 {
                                   "type": "frame",
                                   "id": "Cgayl",
-                                  "name": "Time zone * field",
+                                  "name": "Time zone field",
                                   "width": "fill_container",
                                   "gap": "$space-16",
                                   "children": [
@@ -8509,7 +11006,7 @@
                                       "type": "frame",
                                       "id": "TlUQ7",
                                       "name": "Field label track",
-                                      "width": 132,
+                                      "width": 112,
                                       "height": 40,
                                       "alignItems": "center",
                                       "children": [
@@ -8518,11 +11015,11 @@
                                           "id": "dQJAl",
                                           "name": "Label",
                                           "fill": "$text-muted",
-                                          "content": "Time zone *",
+                                          "content": "Time zone",
                                           "lineHeight": "$lh-body",
                                           "fontFamily": "$font-admin",
                                           "fontSize": "$font-body",
-                                          "fontWeight": "$weight-normal",
+                                          "fontWeight": "700",
                                           "letterSpacing": 0.15
                                         }
                                       ]
@@ -8534,8 +11031,20 @@
                                       "name": "Input / Default",
                                       "width": "fill_container",
                                       "descendants": {
+                                        "tsaZN": {
+                                          "padding": [
+                                            0,
+                                            14,
+                                            0,
+                                            15
+                                          ]
+                                        },
                                         "BmdXX": {
                                           "content": "Europe/Stockholm"
+                                        },
+                                        "Lz5YA": {
+                                          "enabled": true,
+                                          "stroke": "$entity-hike"
                                         }
                                       }
                                     }
@@ -8591,10 +11100,10 @@
                                       "name": "Label",
                                       "fill": "$entity-hike",
                                       "content": "Timeline",
-                                      "lineHeight": "$lh-body",
+                                      "lineHeight": "$lh-list",
                                       "fontFamily": "$font-admin",
-                                      "fontSize": "$font-body",
-                                      "fontWeight": "$weight-semibold",
+                                      "fontSize": "$font-list",
+                                      "fontWeight": "$weight-medium",
                                       "letterSpacing": 0.15
                                     }
                                   ]
@@ -8632,11 +11141,11 @@
                                           "id": "e3LmcC",
                                           "name": "Label",
                                           "fill": "$text-muted",
-                                          "content": "Start *",
+                                          "content": "Start",
                                           "lineHeight": "$lh-body",
                                           "fontFamily": "$font-admin",
                                           "fontSize": "$font-body",
-                                          "fontWeight": "$weight-normal",
+                                          "fontWeight": "700",
                                           "letterSpacing": 0.15
                                         },
                                         {
@@ -8652,7 +11161,9 @@
                                           "strokeAlignment": "inner",
                                           "padding": [
                                             0,
-                                            "$space-10"
+                                            "$space-10",
+                                            0,
+                                            11
                                           ],
                                           "justifyContent": "space_between",
                                           "alignItems": "center",
@@ -8678,6 +11189,28 @@
                                               "icon": "calendar-days",
                                               "library": "lucide",
                                               "fill": "$text-muted"
+                                            },
+                                            {
+                                              "type": "frame",
+                                              "id": "NL55M",
+                                              "layoutPosition": "absolute",
+                                              "x": 0,
+                                              "y": 0,
+                                              "name": "Required left border",
+                                              "width": 8,
+                                              "height": 40,
+                                              "cornerRadius": [
+                                                "$corner",
+                                                0,
+                                                0,
+                                                "$corner"
+                                              ],
+                                              "stroke": "$entity-hike",
+                                              "strokeWidth": {
+                                                "left": "$required-field-border"
+                                              },
+                                              "strokeAlignment": "inner",
+                                              "layout": "none"
                                             }
                                           ]
                                         }
@@ -8696,11 +11229,11 @@
                                           "id": "T3ffmY",
                                           "name": "Label",
                                           "fill": "$text-muted",
-                                          "content": "End *",
+                                          "content": "End",
                                           "lineHeight": "$lh-body",
                                           "fontFamily": "$font-admin",
                                           "fontSize": "$font-body",
-                                          "fontWeight": "$weight-normal",
+                                          "fontWeight": "700",
                                           "letterSpacing": 0.15
                                         },
                                         {
@@ -8716,7 +11249,9 @@
                                           "strokeAlignment": "inner",
                                           "padding": [
                                             0,
-                                            "$space-10"
+                                            "$space-10",
+                                            0,
+                                            11
                                           ],
                                           "justifyContent": "space_between",
                                           "alignItems": "center",
@@ -8742,6 +11277,28 @@
                                               "icon": "calendar-days",
                                               "library": "lucide",
                                               "fill": "$text-muted"
+                                            },
+                                            {
+                                              "type": "frame",
+                                              "id": "rEfTn",
+                                              "layoutPosition": "absolute",
+                                              "x": 0,
+                                              "y": 0,
+                                              "name": "Required left border",
+                                              "width": 8,
+                                              "height": 40,
+                                              "cornerRadius": [
+                                                "$corner",
+                                                0,
+                                                0,
+                                                "$corner"
+                                              ],
+                                              "stroke": "$entity-hike",
+                                              "strokeWidth": {
+                                                "left": "$required-field-border"
+                                              },
+                                              "strokeAlignment": "inner",
+                                              "layout": "none"
                                             }
                                           ]
                                         }
@@ -8782,7 +11339,7 @@
                                           "id": "B2t0e",
                                           "name": "Label",
                                           "fill": "$text-muted",
-                                          "content": "Start *",
+                                          "content": "Start",
                                           "lineHeight": "$lh-body",
                                           "fontFamily": "$font-admin",
                                           "fontSize": "$font-body",
@@ -8811,9 +11368,9 @@
                                               "name": "Label",
                                               "fill": "$text-muted",
                                               "content": "Awaiting hike start",
-                                              "lineHeight": "$lh-small",
+                                              "lineHeight": "$lh-body",
                                               "fontFamily": "$font-admin",
-                                              "fontSize": "$font-small",
+                                              "fontSize": "$font-body",
                                               "fontWeight": "$weight-normal",
                                               "letterSpacing": 0.15
                                             }
@@ -8834,7 +11391,7 @@
                                           "id": "hPSJJ",
                                           "name": "Label",
                                           "fill": "$text-muted",
-                                          "content": "End *",
+                                          "content": "End",
                                           "lineHeight": "$lh-body",
                                           "fontFamily": "$font-admin",
                                           "fontSize": "$font-body",
@@ -8863,9 +11420,9 @@
                                               "name": "Label",
                                               "fill": "$text-muted",
                                               "content": "Awaiting hike finish",
-                                              "lineHeight": "$lh-small",
+                                              "lineHeight": "$lh-body",
                                               "fontFamily": "$font-admin",
-                                              "fontSize": "$font-small",
+                                              "fontSize": "$font-body",
                                               "fontWeight": "$weight-normal",
                                               "letterSpacing": 0.15
                                             }
@@ -9064,10 +11621,10 @@
                                       "name": "Label",
                                       "fill": "$entity-hike",
                                       "content": "Hike identity",
-                                      "lineHeight": "$lh-body",
+                                      "lineHeight": "$lh-list",
                                       "fontFamily": "$font-admin",
-                                      "fontSize": "$font-body",
-                                      "fontWeight": "$weight-semibold",
+                                      "fontSize": "$font-list",
+                                      "fontWeight": "$weight-medium",
                                       "letterSpacing": 0.15
                                     }
                                   ]
@@ -9075,7 +11632,7 @@
                                 {
                                   "type": "frame",
                                   "id": "nQwgy",
-                                  "name": "Title (English) * field",
+                                  "name": "Title (English) field",
                                   "width": "fill_container",
                                   "layout": "vertical",
                                   "gap": "$space-4",
@@ -9092,11 +11649,11 @@
                                           "id": "YmYL8",
                                           "name": "Label",
                                           "fill": "$text-muted",
-                                          "content": "Title *",
+                                          "content": "Title",
                                           "lineHeight": "$lh-body",
                                           "fontFamily": "$font-admin",
                                           "fontSize": "$font-body",
-                                          "fontWeight": "$weight-normal",
+                                          "fontWeight": "700",
                                           "letterSpacing": 0.15
                                         }
                                       ]
@@ -9106,14 +11663,28 @@
                                       "type": "ref",
                                       "ref": "xUXla",
                                       "name": "Input / Default",
-                                      "width": "fill_container"
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "tsaZN": {
+                                          "padding": [
+                                            0,
+                                            14,
+                                            0,
+                                            15
+                                          ]
+                                        },
+                                        "Lz5YA": {
+                                          "enabled": true,
+                                          "stroke": "$entity-hike"
+                                        }
+                                      }
                                     }
                                   ]
                                 },
                                 {
                                   "type": "frame",
                                   "id": "ni7yv",
-                                  "name": "Status * field",
+                                  "name": "Status field",
                                   "width": "fill_container",
                                   "layout": "vertical",
                                   "gap": "$space-4",
@@ -9130,11 +11701,11 @@
                                           "id": "nomzb",
                                           "name": "Label",
                                           "fill": "$text-muted",
-                                          "content": "Hike status *",
+                                          "content": "Hike status",
                                           "lineHeight": "$lh-body",
                                           "fontFamily": "$font-admin",
                                           "fontSize": "$font-body",
-                                          "fontWeight": "$weight-normal",
+                                          "fontWeight": "700",
                                           "letterSpacing": 0.15
                                         }
                                       ]
@@ -9152,7 +11723,9 @@
                                       "strokeAlignment": "inner",
                                       "padding": [
                                         0,
-                                        14
+                                        14,
+                                        0,
+                                        15
                                       ],
                                       "justifyContent": "space_between",
                                       "alignItems": "center",
@@ -9161,7 +11734,13 @@
                                           "id": "v2mPc",
                                           "type": "ref",
                                           "ref": "ObcMR",
-                                          "name": "Lifecycle / Planned"
+                                          "name": "Lifecycle / Planned",
+                                          "descendants": {
+                                            "k2n9Mh": {
+                                              "fontSize": "$font-body",
+                                              "lineHeight": "$lh-body"
+                                            }
+                                          }
                                         },
                                         {
                                           "type": "path",
@@ -9177,6 +11756,28 @@
                                           "fill": "$text",
                                           "width": 24,
                                           "height": 24
+                                        },
+                                        {
+                                          "type": "frame",
+                                          "id": "Dxoa3",
+                                          "layoutPosition": "absolute",
+                                          "x": 0,
+                                          "y": 0,
+                                          "name": "Required left border",
+                                          "width": 8,
+                                          "height": 40,
+                                          "cornerRadius": [
+                                            "$corner",
+                                            0,
+                                            0,
+                                            "$corner"
+                                          ],
+                                          "stroke": "$entity-hike",
+                                          "strokeWidth": {
+                                            "left": "$required-field-border"
+                                          },
+                                          "strokeAlignment": "inner",
+                                          "layout": "none"
                                         }
                                       ]
                                     }
@@ -9185,7 +11786,7 @@
                                 {
                                   "type": "frame",
                                   "id": "CXust",
-                                  "name": "Time zone * field",
+                                  "name": "Time zone field",
                                   "width": "fill_container",
                                   "layout": "vertical",
                                   "gap": "$space-4",
@@ -9202,11 +11803,11 @@
                                           "id": "sju1Z",
                                           "name": "Label",
                                           "fill": "$text-muted",
-                                          "content": "Time zone *",
+                                          "content": "Time zone",
                                           "lineHeight": "$lh-body",
                                           "fontFamily": "$font-admin",
                                           "fontSize": "$font-body",
-                                          "fontWeight": "$weight-normal",
+                                          "fontWeight": "700",
                                           "letterSpacing": 0.15
                                         }
                                       ]
@@ -9218,8 +11819,20 @@
                                       "name": "Input / Default",
                                       "width": "fill_container",
                                       "descendants": {
+                                        "tsaZN": {
+                                          "padding": [
+                                            0,
+                                            14,
+                                            0,
+                                            15
+                                          ]
+                                        },
                                         "BmdXX": {
                                           "content": "Europe/Stockholm"
+                                        },
+                                        "Lz5YA": {
+                                          "enabled": true,
+                                          "stroke": "$entity-hike"
                                         }
                                       }
                                     }
@@ -9274,10 +11887,10 @@
                                       "name": "Label",
                                       "fill": "$entity-hike",
                                       "content": "Timeline",
-                                      "lineHeight": "$lh-body",
+                                      "lineHeight": "$lh-list",
                                       "fontFamily": "$font-admin",
-                                      "fontSize": "$font-body",
-                                      "fontWeight": "$weight-semibold",
+                                      "fontSize": "$font-list",
+                                      "fontWeight": "$weight-medium",
                                       "letterSpacing": 0.15
                                     }
                                   ]
@@ -9315,11 +11928,11 @@
                                           "id": "IZLlk",
                                           "name": "Label",
                                           "fill": "$text-muted",
-                                          "content": "Start *",
+                                          "content": "Start",
                                           "lineHeight": "$lh-body",
                                           "fontFamily": "$font-admin",
                                           "fontSize": "$font-body",
-                                          "fontWeight": "$weight-normal",
+                                          "fontWeight": "700",
                                           "letterSpacing": 0.15
                                         },
                                         {
@@ -9335,7 +11948,9 @@
                                           "strokeAlignment": "inner",
                                           "padding": [
                                             0,
-                                            "$space-10"
+                                            "$space-10",
+                                            0,
+                                            11
                                           ],
                                           "justifyContent": "space_between",
                                           "alignItems": "center",
@@ -9361,6 +11976,28 @@
                                               "icon": "calendar-days",
                                               "library": "lucide",
                                               "fill": "$text-muted"
+                                            },
+                                            {
+                                              "type": "frame",
+                                              "id": "t5hwn",
+                                              "layoutPosition": "absolute",
+                                              "x": 0,
+                                              "y": 0,
+                                              "name": "Required left border",
+                                              "width": 8,
+                                              "height": 40,
+                                              "cornerRadius": [
+                                                "$corner",
+                                                0,
+                                                0,
+                                                "$corner"
+                                              ],
+                                              "stroke": "$entity-hike",
+                                              "strokeWidth": {
+                                                "left": "$required-field-border"
+                                              },
+                                              "strokeAlignment": "inner",
+                                              "layout": "none"
                                             }
                                           ]
                                         }
@@ -9379,11 +12016,11 @@
                                           "id": "x6mmq",
                                           "name": "Label",
                                           "fill": "$text-muted",
-                                          "content": "End *",
+                                          "content": "End",
                                           "lineHeight": "$lh-body",
                                           "fontFamily": "$font-admin",
                                           "fontSize": "$font-body",
-                                          "fontWeight": "$weight-normal",
+                                          "fontWeight": "700",
                                           "letterSpacing": 0.15
                                         },
                                         {
@@ -9399,7 +12036,9 @@
                                           "strokeAlignment": "inner",
                                           "padding": [
                                             0,
-                                            "$space-10"
+                                            "$space-10",
+                                            0,
+                                            11
                                           ],
                                           "justifyContent": "space_between",
                                           "alignItems": "center",
@@ -9425,6 +12064,28 @@
                                               "icon": "calendar-days",
                                               "library": "lucide",
                                               "fill": "$text-muted"
+                                            },
+                                            {
+                                              "type": "frame",
+                                              "id": "fKlQZ",
+                                              "layoutPosition": "absolute",
+                                              "x": 0,
+                                              "y": 0,
+                                              "name": "Required left border",
+                                              "width": 8,
+                                              "height": 40,
+                                              "cornerRadius": [
+                                                "$corner",
+                                                0,
+                                                0,
+                                                "$corner"
+                                              ],
+                                              "stroke": "$entity-hike",
+                                              "strokeWidth": {
+                                                "left": "$required-field-border"
+                                              },
+                                              "strokeAlignment": "inner",
+                                              "layout": "none"
                                             }
                                           ]
                                         }
@@ -9465,7 +12126,7 @@
                                           "id": "tqfar",
                                           "name": "Label",
                                           "fill": "$text-muted",
-                                          "content": "Start *",
+                                          "content": "Start",
                                           "lineHeight": "$lh-body",
                                           "fontFamily": "$font-admin",
                                           "fontSize": "$font-body",
@@ -9494,9 +12155,9 @@
                                               "name": "Label",
                                               "fill": "$text-muted",
                                               "content": "Awaiting hike start",
-                                              "lineHeight": "$lh-small",
+                                              "lineHeight": "$lh-body",
                                               "fontFamily": "$font-admin",
-                                              "fontSize": "$font-small",
+                                              "fontSize": "$font-body",
                                               "fontWeight": "$weight-normal",
                                               "letterSpacing": 0.15
                                             }
@@ -9517,7 +12178,7 @@
                                           "id": "N6EEm",
                                           "name": "Label",
                                           "fill": "$text-muted",
-                                          "content": "End *",
+                                          "content": "End",
                                           "lineHeight": "$lh-body",
                                           "fontFamily": "$font-admin",
                                           "fontSize": "$font-body",
@@ -9546,9 +12207,9 @@
                                               "name": "Label",
                                               "fill": "$text-muted",
                                               "content": "Awaiting hike finish",
-                                              "lineHeight": "$lh-small",
+                                              "lineHeight": "$lh-body",
                                               "fontFamily": "$font-admin",
-                                              "fontSize": "$font-small",
+                                              "fontSize": "$font-body",
                                               "fontWeight": "$weight-normal",
                                               "letterSpacing": 0.15
                                             }
@@ -12266,7 +14927,7 @@
     },
     "row-height": {
       "type": "number",
-      "value": 64
+      "value": 66
     },
     "relation-mobile-height": {
       "type": "number",
@@ -12290,7 +14951,7 @@
     },
     "font-chip": {
       "type": "number",
-      "value": 13
+      "value": 14
     },
     "font-body": {
       "type": "number",
@@ -12302,11 +14963,11 @@
     },
     "font-caption": {
       "type": "number",
-      "value": 12
+      "value": 14
     },
     "font-meta": {
       "type": "number",
-      "value": 15
+      "value": 14
     },
     "font-list": {
       "type": "number",
@@ -12330,23 +14991,23 @@
     },
     "lh-title": {
       "type": "number",
-      "value": 1.334
+      "value": 1.35
     },
     "lh-section": {
       "type": "number",
-      "value": 1.6
+      "value": 1.4
     },
     "lh-button": {
       "type": "number",
-      "value": 1.75
+      "value": 1.5
     },
     "lh-small": {
       "type": "number",
-      "value": 1.43
+      "value": 1.4
     },
     "lh-caption": {
       "type": "number",
-      "value": 1.66
+      "value": 1.4
     },
     "label-compact": {
       "type": "number",
@@ -12428,10 +15089,6 @@
       "type": "string",
       "value": "600"
     },
-    "weight-bold": {
-      "type": "string",
-      "value": "700"
-    },
     "space-15": {
       "type": "number",
       "value": 15
@@ -12459,6 +15116,46 @@
     "button-ink": {
       "type": "color",
       "value": "#000000de"
+    },
+    "required-field-border": {
+      "type": "number",
+      "value": 2
+    },
+    "lh-field": {
+      "type": "number",
+      "value": 1.4375
+    },
+    "relationship-width": {
+      "type": "number",
+      "value": 288
+    },
+    "panel-gap": {
+      "type": "number",
+      "value": 12
+    },
+    "field-gap": {
+      "type": "number",
+      "value": 8
+    },
+    "field-row-gap": {
+      "type": "number",
+      "value": 16
+    },
+    "field-pad-inline": {
+      "type": "number",
+      "value": 14
+    },
+    "required-field-pad-inline": {
+      "type": "number",
+      "value": 15
+    },
+    "tab-height": {
+      "type": "number",
+      "value": 48
+    },
+    "translation-track-gap": {
+      "type": "number",
+      "value": 6
     }
   },
   "fileToken": "503276d1-6185-470b-ad34-ca7e7abc52af"
