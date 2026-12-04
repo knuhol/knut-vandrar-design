@@ -1,0 +1,41 @@
+# Working in knut-vandrar-design
+
+## Workflow
+
+- Keep work in this repository focused on design. Implement approved designs in the separate `knut-vandrar` application repository.
+- Read the relevant Linear issue before designing. Work through consolidated design instructions in batches and stay within the agreed scope. Obtain the owner's approval before introducing functionality.
+- Preserve existing approved designs unless instructed otherwise. Leave unrelated mockups alone. Report inconsistencies for review.
+- Focus the Pencil canvas on modified designs after each batch. Obtain explicit visual approval before treating a design as final.
+
+## Pencil files
+
+- Keep one feature file and one canvas per Linear issue. Use the lowercase issue identifier as the filename, such as `kv-48.pen`.
+- Place related screens and interaction states next to each other. Use clear group headings and enough space between mockups.
+- Update existing mockups. Add a mockup only when needed to show a distinct interaction state.
+- Reuse components and shared variables. Use portable, relative library and asset references where supported and verify them from the saved file.
+
+## Admin design
+
+Use the accepted KV-37 admin implementation and its [extracted component library](admin/design-system/README.md) as the visual baseline. The admin interface is English-only and uses a dark theme. Prioritize low cognitive load, accessibility, predictability and efficient scanning.
+
+- Use the established components directly. Keep typography, spacing, alignment, iconography and controls consistent.
+- Prefer compact, readable layouts and avoid unnecessary containers, nested panels, badges, labels and controls.
+- Use whitespace, alignment and typography for separation. Add a divider only where separation would otherwise be unclear. Avoid repeating information already visible elsewhere.
+- Use semantic colors purposefully and sparingly. Apply entity-specific colors to icons. Make entity names readable in the standard text color and convey important states through text, iconography or other cues alongside color.
+- Give primary actions clear visual priority over secondary actions. Prefer inline editing for configuration tables. Use switches for genuine binary settings and explicit buttons for editorial decisions.
+- Preserve predictable save behavior and clearly communicate unsaved changes.
+- Keep content visible by default. Use progressive disclosure where it genuinely reduces complexity.
+- Consider desktop, mobile, keyboard and touch interactions.
+- Apply new principles to approved designs only when those designs are in scope.
+
+## Linear and publication
+
+- Associate every feature design with a Linear issue. Linear governs functional requirements and approved product decisions. Approved Pencil mockups govern visual specifications.
+- Record functional decisions discovered during design refinement in Linear. Attach authorized Pencil cloud share links to the corresponding issues.
+- Treat shared Pencil snapshots as explicitly published design revisions. Obtain authorization before publishing unfinished or unapproved designs. Preserve existing share URLs when updating snapshots.
+
+## Git
+
+- Commit related changes at meaningful design milestones with the owner's authorization. Obtain authorization before committing or pushing design iterations.
+- Keep unrelated changes outside each commit. Preserve owner control over publication and versioning.
+- Add CI/CD, Git hooks or other automation only when explicitly requested.

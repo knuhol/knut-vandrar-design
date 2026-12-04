@@ -1,0 +1,41 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Temporary files and local logs
+*.swp
+*.swo
+*.tmp
+*.temp
+*.bak
+*~
+*.log
+/.tmp/
+/.logs/
+
+# Editor settings and caches
+/.cache/
+/.idea/
+/.vscode/
+/.pencil-cache/
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+!.env.*.example
+.credentials/
+credentials.json
+secrets.json
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Temporary preview exports
+/.previews/
+/.exports/
