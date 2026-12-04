@@ -1466,6 +1466,39 @@
                       "letterSpacing": 0.4
                     }
                   ]
+                },
+                {
+                  "type": "frame",
+                  "id": "mPCbF",
+                  "name": "Identity / Tag",
+                  "context": "KV-49 proposed Tags identity for owner review. Use the semantic color on the tag icon and the standard primary text color for the entity name.",
+                  "reusable": true,
+                  "gap": "$space-4",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "m6U7g",
+                      "name": "tags",
+                      "width": 17,
+                      "height": 17,
+                      "icon": "tags",
+                      "library": "lucide",
+                      "fill": "$entity-tag"
+                    },
+                    {
+                      "type": "text",
+                      "id": "oyQh1",
+                      "name": "Label",
+                      "fill": "$text",
+                      "content": "Tag",
+                      "lineHeight": "$lh-caption",
+                      "fontFamily": "$font-admin",
+                      "fontSize": "$font-caption",
+                      "fontWeight": "$weight-normal",
+                      "letterSpacing": 0.4
+                    }
+                  ]
                 }
               ]
             },
@@ -2900,6 +2933,7 @@
                   "type": "frame",
                   "id": "m34LEn",
                   "name": "Input / Error",
+                  "context": "Validation colors the full outline and required leading edge, including hover and focus. When the error clears, restore the original semantic accent. Keep the existing radii, border widths, padding and alignment for each state.",
                   "reusable": true,
                   "width": 224,
                   "layout": "vertical",
@@ -2950,7 +2984,7 @@
                             0,
                             "$corner"
                           ],
-                          "stroke": "$neutral",
+                          "stroke": "$validation-error",
                           "strokeWidth": {
                             "left": "$required-field-border"
                           },
@@ -2979,6 +3013,7 @@
                   "type": "frame",
                   "id": "wHUH8",
                   "name": "Input / Error focus",
+                  "context": "Validation colors the full outline and required leading edge, including hover and focus. When the error clears, restore the original semantic accent. Keep the existing radii, border widths, padding and alignment for each state.",
                   "reusable": true,
                   "width": 224,
                   "layout": "vertical",
@@ -3030,7 +3065,7 @@
                             0,
                             "$corner"
                           ],
-                          "stroke": "$neutral",
+                          "stroke": "$validation-error",
                           "strokeWidth": {
                             "left": "$required-field-border"
                           },
@@ -6609,6 +6644,7 @@
                       "type": "frame",
                       "id": "Kx0Ij",
                       "name": "Relationship / Hikes · expanded",
+                      "context": "Authoritative Locations expanded relationship disclosure. Keep its header, icon, chevron, surface and border. Put any additional results, search or paging in the existing result area.",
                       "reusable": true,
                       "width": 210,
                       "fill": "$tint-hike",
@@ -6694,6 +6730,8 @@
                           "type": "frame",
                           "id": "i2nzF",
                           "name": "Named relationship",
+                          "context": "Original Locations expanded relationship row. Reuse this row for additional results to preserve its 44 px height, typography, padding, background and chevron. Keep search and paging in separate slots.",
+                          "reusable": true,
                           "width": "fill_container",
                           "height": 44,
                           "fill": "$action-hover",
@@ -13092,6 +13130,8 @@
                       "type": "frame",
                       "id": "I9Nby",
                       "name": "Outlined control",
+                      "context": "Shared outlined search control. Reuse the same input geometry, icons and typography for linked collections and tag selection.",
+                      "reusable": true,
                       "width": "fill_container",
                       "height": 40,
                       "fill": "$background",
@@ -13323,6 +13363,7 @@
                   "type": "frame",
                   "id": "dmWdD",
                   "name": "Validation · Required",
+                  "context": "Validation colors the full outline and required leading edge, including hover and focus. When the error clears, restore the original semantic accent. Keep the existing radii, border widths, padding and alignment for each state.",
                   "width": 240,
                   "layout": "vertical",
                   "gap": 4,
@@ -13376,7 +13417,7 @@
                           "layoutPosition": "absolute",
                           "x": 0,
                           "y": 0,
-                          "name": "Semantic edge retained on validation",
+                          "name": "Validation edge on required control",
                           "width": 8,
                           "height": 40,
                           "cornerRadius": [
@@ -13385,7 +13426,7 @@
                             0,
                             4
                           ],
-                          "stroke": "$entity-hike",
+                          "stroke": "$validation-error",
                           "strokeWidth": {
                             "left": 2
                           },
@@ -16577,6 +16618,18 @@
     "translation-track-gap": {
       "type": "number",
       "value": 6
+    },
+    "entity-tag": {
+      "type": "color",
+      "value": "#C9DA73"
+    },
+    "tint-tag": {
+      "type": "color",
+      "value": "#C9DA730D"
+    },
+    "panel-tag": {
+      "type": "color",
+      "value": "#1B1C17"
     }
   },
   "fileToken": "f91e186c-bac7-4d63-b31f-c54bd6cb86d4"
