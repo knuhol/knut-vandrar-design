@@ -2715,8 +2715,8 @@
                   "height": 40,
                   "fill": "$background",
                   "cornerRadius": "$corner",
-                  "stroke": "$text",
-                  "strokeWidth": "$border",
+                  "stroke": "#ffffff",
+                  "strokeWidth": 1,
                   "strokeAlignment": "inner",
                   "padding": [
                     0,
@@ -2851,7 +2851,7 @@
                             0,
                             "$corner"
                           ],
-                          "stroke": "$neutral",
+                          "stroke": "$field-accent-populated",
                           "strokeWidth": {
                             "left": "$required-field-border"
                           },
@@ -2923,7 +2923,8 @@
                             "left": "$required-field-border"
                           },
                           "strokeAlignment": "inner",
-                          "layout": "none"
+                          "layout": "none",
+                          "enabled": false
                         }
                       ]
                     }
@@ -2948,7 +2949,7 @@
                       "fill": "$background",
                       "cornerRadius": "$corner",
                       "stroke": "$validation-error",
-                      "strokeWidth": "$border",
+                      "strokeWidth": 2,
                       "strokeAlignment": "inner",
                       "padding": [
                         0,
@@ -3028,7 +3029,7 @@
                       "fill": "$background",
                       "cornerRadius": "$corner",
                       "stroke": "$validation-error",
-                      "strokeWidth": "$focus-width",
+                      "strokeWidth": 2,
                       "strokeAlignment": "inner",
                       "padding": [
                         0,
@@ -3070,7 +3071,8 @@
                             "left": "$required-field-border"
                           },
                           "strokeAlignment": "inner",
-                          "layout": "none"
+                          "layout": "none",
+                          "enabled": false
                         }
                       ]
                     },
@@ -3233,7 +3235,7 @@
                             0,
                             "$corner"
                           ],
-                          "stroke": "$neutral",
+                          "stroke": "$primary",
                           "strokeWidth": {
                             "left": "$required-field-border"
                           },
@@ -3858,21 +3860,21 @@
                   "name": "Alert / info",
                   "reusable": true,
                   "width": 240,
-                  "fill": "$alert-info-bg",
+                  "fill": "$background",
                   "cornerRadius": "$corner",
-                  "gap": "$space-12",
+                  "gap": 10,
                   "padding": [
-                    "$space-6",
-                    "$space-16"
+                    8,
+                    12
                   ],
-                  "alignItems": "center",
+                  "alignItems": "start",
                   "children": [
                     {
                       "type": "icon",
                       "id": "PT4Pw",
                       "name": "info",
-                      "width": 22,
-                      "height": 22,
+                      "width": 20,
+                      "height": 20,
                       "icon": "info",
                       "library": "lucide",
                       "fill": "$alert-info-icon"
@@ -3887,8 +3889,8 @@
                       "content": "Import hike data",
                       "lineHeight": "$lh-body",
                       "fontFamily": "$font-admin",
-                      "fontSize": "$font-body",
-                      "fontWeight": "$weight-normal",
+                      "fontSize": 16,
+                      "fontWeight": "400",
                       "letterSpacing": 0.15
                     }
                   ]
@@ -3899,21 +3901,21 @@
                   "name": "Alert / success",
                   "reusable": true,
                   "width": 240,
-                  "fill": "$alert-success-bg",
+                  "fill": "$background",
                   "cornerRadius": "$corner",
-                  "gap": "$space-12",
+                  "gap": 10,
                   "padding": [
-                    "$space-6",
-                    "$space-16"
+                    8,
+                    12
                   ],
-                  "alignItems": "center",
+                  "alignItems": "start",
                   "children": [
                     {
                       "type": "icon",
                       "id": "L5dmEq",
                       "name": "circle-check",
-                      "width": 22,
-                      "height": 22,
+                      "width": 20,
+                      "height": 20,
                       "icon": "circle-check",
                       "library": "lucide",
                       "fill": "$alert-success-icon"
@@ -3928,8 +3930,8 @@
                       "content": "Saved",
                       "lineHeight": "$lh-body",
                       "fontFamily": "$font-admin",
-                      "fontSize": "$font-body",
-                      "fontWeight": "$weight-normal",
+                      "fontSize": 16,
+                      "fontWeight": "400",
                       "letterSpacing": 0.15
                     }
                   ]
@@ -3940,21 +3942,21 @@
                   "name": "Alert / warning",
                   "reusable": true,
                   "width": 240,
-                  "fill": "$alert-warning-bg",
+                  "fill": "$background",
                   "cornerRadius": "$corner",
-                  "gap": "$space-12",
+                  "gap": 10,
                   "padding": [
-                    "$space-6",
-                    "$space-16"
+                    8,
+                    12
                   ],
-                  "alignItems": "center",
+                  "alignItems": "start",
                   "children": [
                     {
                       "type": "icon",
                       "id": "iYIeH",
                       "name": "triangle-alert",
-                      "width": 22,
-                      "height": 22,
+                      "width": 20,
+                      "height": 20,
                       "icon": "triangle-alert",
                       "library": "lucide",
                       "fill": "$alert-warning-icon"
@@ -3969,8 +3971,8 @@
                       "content": "Check highlighted fields",
                       "lineHeight": "$lh-body",
                       "fontFamily": "$font-admin",
-                      "fontSize": "$font-body",
-                      "fontWeight": "$weight-normal",
+                      "fontSize": 16,
+                      "fontWeight": "400",
                       "letterSpacing": 0.15
                     }
                   ]
@@ -3981,21 +3983,21 @@
                   "name": "Alert / error",
                   "reusable": true,
                   "width": 240,
-                  "fill": "$alert-error-bg",
+                  "fill": "$background",
                   "cornerRadius": "$corner",
-                  "gap": "$space-12",
+                  "gap": 10,
                   "padding": [
-                    "$space-6",
-                    "$space-16"
+                    8,
+                    12
                   ],
-                  "alignItems": "center",
+                  "alignItems": "start",
                   "children": [
                     {
                       "type": "icon",
                       "id": "kIvBQ",
                       "name": "circle-alert",
-                      "width": 22,
-                      "height": 22,
+                      "width": 20,
+                      "height": 20,
                       "icon": "circle-alert",
                       "library": "lucide",
                       "fill": "$error"
@@ -4010,8 +4012,8 @@
                       "content": "Save failed",
                       "lineHeight": "$lh-body",
                       "fontFamily": "$font-admin",
-                      "fontSize": "$font-body",
-                      "fontWeight": "$weight-normal",
+                      "fontSize": 16,
+                      "fontWeight": "400",
                       "letterSpacing": 0.15
                     }
                   ]
@@ -4781,7 +4783,7 @@
                             {
                               "type": "frame",
                               "id": "BaEdF",
-                              "name": "Navigation / Regions",
+                              "name": "Navigation / Tags",
                               "width": "fill_container",
                               "height": 44,
                               "cornerRadius": "$corner",
@@ -4800,12 +4802,12 @@
                                     {
                                       "type": "icon",
                                       "id": "U8qw2O",
-                                      "name": "globe",
+                                      "name": "Tag",
                                       "width": 17,
                                       "height": 17,
-                                      "icon": "globe",
+                                      "icon": "tag",
                                       "library": "lucide",
-                                      "fill": "$entity-region"
+                                      "fill": "$entity-tag"
                                     }
                                   ]
                                 },
@@ -4814,7 +4816,7 @@
                                   "id": "t0OZb",
                                   "name": "Destination label",
                                   "fill": "$text",
-                                  "content": "Regions",
+                                  "content": "Tags",
                                   "lineHeight": "$lh-list",
                                   "fontFamily": "$font-admin",
                                   "fontSize": "$font-list",
@@ -5577,7 +5579,7 @@
                             {
                               "type": "frame",
                               "id": "pE8Ha",
-                              "name": "Navigation / Regions",
+                              "name": "Navigation / Tags",
                               "width": "fill_container",
                               "height": 44,
                               "cornerRadius": "$corner",
@@ -5596,12 +5598,12 @@
                                     {
                                       "type": "icon",
                                       "id": "NTYFo",
-                                      "name": "globe",
+                                      "name": "Tag",
                                       "width": 17,
                                       "height": 17,
-                                      "icon": "globe",
+                                      "icon": "tag",
                                       "library": "lucide",
-                                      "fill": "$entity-region"
+                                      "fill": "$entity-tag"
                                     }
                                   ]
                                 },
@@ -5610,7 +5612,7 @@
                                   "id": "ab2gz",
                                   "name": "Destination label",
                                   "fill": "$text",
-                                  "content": "Regions",
+                                  "content": "Tags",
                                   "lineHeight": "$lh-list",
                                   "fontFamily": "$font-admin",
                                   "fontSize": "$font-list",
@@ -6376,7 +6378,8 @@
                                 }
                               ]
                             }
-                          ]
+                          ],
+                          "context": "Linked-entity collections use independently sized, top-aligned cards. Five visible rows fit the compact collection. Search the complete collection when six or more entities are linked."
                         },
                         {
                           "type": "frame",
@@ -6644,7 +6647,7 @@
                       "type": "frame",
                       "id": "Kx0Ij",
                       "name": "Relationship / Hikes · expanded",
-                      "context": "Authoritative Locations expanded relationship disclosure. Keep its header, icon, chevron, surface and border. Put any additional results, search or paging in the existing result area.",
+                      "context": "Linked-entity collections use independently sized, top-aligned cards. Five visible rows fit the compact collection. Search the complete collection when six or more entities are linked.",
                       "reusable": true,
                       "width": 210,
                       "fill": "$tint-hike",
@@ -14000,7 +14003,7 @@
                 {
                   "type": "frame",
                   "id": "v87BFz",
-                  "name": "Operation status / Loading",
+                  "name": "Operation status / Save progress",
                   "reusable": true,
                   "width": 280,
                   "layout": "vertical",
@@ -14035,7 +14038,8 @@
                         }
                       ]
                     }
-                  ]
+                  ],
+                  "context": "The horizontal save progress is reserved for an active write. Section content remains mounted and its controls retain the established interaction lock."
                 },
                 {
                   "id": "zeXcd",
@@ -15910,6 +15914,827 @@
               ]
             }
           ]
+        },
+        {
+          "type": "frame",
+          "id": "kv49SharedEditor",
+          "name": "09 · Shared editor refinements",
+          "x": 6390,
+          "y": 0,
+          "width": 1120,
+          "padding": 24,
+          "gap": 20,
+          "layout": "vertical",
+          "fill": "$background",
+          "children": [
+            {
+              "type": "text",
+              "id": "kv49SharedHeading",
+              "name": "Section title",
+              "content": "Shared editor refinements",
+              "fontFamily": "Roboto",
+              "fontSize": 24,
+              "fontWeight": "500",
+              "fill": "$text"
+            },
+            {
+              "type": "frame",
+              "id": "kv49PageLoader",
+              "name": "Page boundary / Initial loading",
+              "width": 360,
+              "height": 200,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "ellipse",
+                  "id": "kv49PageLoaderfGqON",
+                  "name": "Shared neutral spinner",
+                  "innerRadius": 0.6785714285714286,
+                  "fill": {
+                    "type": "gradient",
+                    "gradientType": "angular",
+                    "enabled": true,
+                    "rotation": 0,
+                    "size": {
+                      "width": 1,
+                      "height": 1
+                    },
+                    "colors": [
+                      {
+                        "color": "#181818",
+                        "position": 0
+                      },
+                      {
+                        "color": "#1b1b1b",
+                        "position": 0.18
+                      },
+                      {
+                        "color": "#202020",
+                        "position": 0.43
+                      },
+                      {
+                        "color": "#292929",
+                        "position": 0.708
+                      },
+                      {
+                        "color": "#181818",
+                        "position": 0.709
+                      },
+                      {
+                        "color": "#181818",
+                        "position": 1
+                      }
+                    ]
+                  },
+                  "width": 112,
+                  "height": 112
+                }
+              ],
+              "reusable": true,
+              "context": "Keep the shell and navigation mounted. Reveal initial data together. Show the 112 px neutral ring after 150 ms. Its ring is 18 px and rotates clockwise every 2.4 s. Use a stationary ring for reduced motion."
+            },
+            {
+              "type": "frame",
+              "id": "kv49PageRetry",
+              "name": "Page boundary / Retry",
+              "reusable": true,
+              "width": 520,
+              "padding": [
+                8,
+                12
+              ],
+              "gap": 10,
+              "alignItems": "center",
+              "cornerRadius": 4,
+              "fill": "$background",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "kv49PageRetryIcon",
+                  "name": "Error",
+                  "icon": "circle-alert",
+                  "width": 20,
+                  "height": 20,
+                  "fill": "$error",
+                  "library": "lucide"
+                },
+                {
+                  "type": "text",
+                  "id": "kv49PageRetryText",
+                  "name": "Message",
+                  "content": "Could not load the data.",
+                  "fontFamily": "Roboto",
+                  "fontSize": 16,
+                  "fill": "$alert-error-fg",
+                  "width": "fill_container",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "kv49PageRetryAction",
+                  "name": "Retry",
+                  "height": 30,
+                  "alignItems": "center",
+                  "padding": [
+                    0,
+                    8
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "kv49PageRetryLabel",
+                      "name": "Button label",
+                      "content": "Retry",
+                      "fontFamily": "Roboto",
+                      "fontSize": 14,
+                      "fontWeight": "500",
+                      "fill": "$primary"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "kv49NestedEditorFooter",
+              "name": "Section footer / Nested editor actions",
+              "reusable": true,
+              "width": 630,
+              "gap": 12,
+              "padding": [
+                16,
+                0,
+                0,
+                0
+              ],
+              "alignItems": "center",
+              "context": "Shared 16 px section footer spacing for save and delete in nested editors such as photos and achievements.",
+              "children": [
+                {
+                  "type": "ref",
+                  "id": "kv49NestedSave",
+                  "name": "Save details",
+                  "ref": "Z4tInw"
+                },
+                {
+                  "type": "frame",
+                  "id": "kv49NestedSpace",
+                  "name": "Available footer space",
+                  "width": "fill_container",
+                  "height": 1
+                },
+                {
+                  "type": "frame",
+                  "id": "kv49NestedDelete",
+                  "name": "Delete",
+                  "height": 44,
+                  "alignItems": "center",
+                  "padding": [
+                    0,
+                    16
+                  ],
+                  "cornerRadius": 4,
+                  "stroke": "$error-outline",
+                  "strokeWidth": 1,
+                  "strokeAlignment": "inner",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "kv49NestedDeleteLabel",
+                      "name": "Button label",
+                      "content": "Delete",
+                      "fontFamily": "Roboto",
+                      "fontSize": 16,
+                      "fontWeight": "500",
+                      "fill": "$error"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "kv49Unavailable",
+              "name": "Panel / Unavailable",
+              "width": 640,
+              "fill": "$panel-hike",
+              "cornerRadius": "$corner",
+              "stroke": "$entity-hike",
+              "strokeWidth": {
+                "left": 3
+              },
+              "strokeAlignment": "inner",
+              "layout": "vertical",
+              "gap": 8,
+              "padding": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "kv49UnavailableeKdsR",
+                  "name": "Unavailable named route controls",
+                  "opacity": "$disabled-panel-opacity",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "kv49UnavailableudIb3",
+                      "name": "Panel heading",
+                      "width": "fill_container",
+                      "gap": 8,
+                      "padding": [
+                        0,
+                        0,
+                        6,
+                        0
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "kv49UnavailableV5AXju",
+                          "name": "signpost",
+                          "width": 19,
+                          "height": 19,
+                          "icon": "signpost",
+                          "library": "lucide",
+                          "fill": "$entity-hike"
+                        },
+                        {
+                          "type": "text",
+                          "id": "kv49UnavailableT3mE5Y",
+                          "name": "Label",
+                          "fill": "$entity-hike",
+                          "content": "Named route",
+                          "lineHeight": "$lh-list",
+                          "fontFamily": "$font-admin",
+                          "fontSize": "$font-list",
+                          "fontWeight": "$weight-semibold"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "kv49Unavailableg8cqC",
+                      "name": "Named route name",
+                      "width": "fill_container",
+                      "height": 40,
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "kv49UnavailableFsiaV",
+                          "name": "Field label",
+                          "fill": "$text-muted",
+                          "textGrowth": "fixed-width",
+                          "width": 160,
+                          "content": "Named route name",
+                          "lineHeight": "$lh-list",
+                          "fontFamily": "$font-admin",
+                          "fontSize": "$font-body",
+                          "fontWeight": "$weight-normal"
+                        },
+                        {
+                          "id": "kv49Unavailablepu7ym",
+                          "type": "ref",
+                          "ref": "VU5Iu",
+                          "name": "Named route name",
+                          "width": 420,
+                          "context": "Optional independently of the URL and all editorial tags.",
+                          "descendants": {
+                            "AxsGm": {
+                              "content": ""
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "kv49UnavailableNJFON",
+                      "name": "Named route URL",
+                      "width": "fill_container",
+                      "height": 40,
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "kv49UnavailableXyTU3",
+                          "name": "Field label",
+                          "fill": "$text-muted",
+                          "textGrowth": "fixed-width",
+                          "width": 160,
+                          "content": "Named route URL",
+                          "lineHeight": "$lh-list",
+                          "fontFamily": "$font-admin",
+                          "fontSize": "$font-body",
+                          "fontWeight": "$weight-normal"
+                        },
+                        {
+                          "id": "kv49UnavailablexGX3W",
+                          "type": "ref",
+                          "ref": "VU5Iu",
+                          "name": "Named route URL",
+                          "width": 420,
+                          "context": "Optional independently of the name and all editorial tags.",
+                          "descendants": {
+                            "AxsGm": {
+                              "content": ""
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "kv49UnavailableY5jmIt",
+                  "name": "Unavailable explanation",
+                  "fill": "$text-muted",
+                  "content": "Named routes are not applicable to hikes linked to a trail.",
+                  "fontFamily": "Roboto",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "width": "fill_container",
+                  "textGrowth": "fixed-width"
+                }
+              ],
+              "reusable": true,
+              "context": "Use 60% opacity for the heading and unavailable controls. Preserve dimensions, disabled semantics and the text contrast of the explanation."
+            },
+            {
+              "type": "frame",
+              "id": "kv49IconPicker",
+              "name": "Icon chooser / Tags and achievements",
+              "context": "The shared picker for Tags and Achievements loads on demand. Search uses regular monospace identifiers. Three columns of 76 px tiles on desktop, two on mobile. Show more has an 8 px gap and the footer remains stable.",
+              "width": 600,
+              "fill": "$dialog",
+              "cornerRadius": 4,
+              "layout": "vertical",
+              "gap": 12,
+              "padding": 24,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "kv49IconPickeriJmeR",
+                  "name": "Dialog heading",
+                  "fill": "$text",
+                  "content": "Choose an icon",
+                  "lineHeight": 1.4,
+                  "fontFamily": "$font-admin",
+                  "fontSize": 20,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "text",
+                  "id": "kv49IconPickerW8TPBd",
+                  "name": "Field label",
+                  "fill": "$primary",
+                  "content": "Search icons",
+                  "fontFamily": "Roboto",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "kv49IconPickerBIgXI",
+                  "name": "Search field",
+                  "width": "fill_container",
+                  "height": 40,
+                  "fill": "$background",
+                  "cornerRadius": 4,
+                  "stroke": "$primary",
+                  "strokeWidth": 2,
+                  "strokeAlignment": "inner",
+                  "gap": 10,
+                  "padding": [
+                    0,
+                    14
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "kv49IconPickert8KtY8",
+                      "name": "Search value",
+                      "fill": "$text",
+                      "lineHeight": 1.4,
+                      "fontFamily": "IBM Plex Mono",
+                      "fontSize": 14,
+                      "fontWeight": "400"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "kv49IconPickerTYeKm",
+                  "name": "Icon search results 1",
+                  "width": "fill_container",
+                  "gap": 6,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "kv49IconPickerYzt5Y",
+                      "name": "Sign right",
+                      "width": "fill_container",
+                      "height": 76,
+                      "fill": "$action-selected",
+                      "cornerRadius": 4,
+                      "stroke": "$primary",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "padding": 10,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "path",
+                          "id": "kv49IconPickerbbkKM",
+                          "name": "SignRight",
+                          "geometry": "M8 21h4m-2 0v-10m0-5v-3m-4 3h10l2 2.5-2 2.5h-10l0-5",
+                          "viewBox": [
+                            0,
+                            0,
+                            24,
+                            24
+                          ],
+                          "width": 26,
+                          "height": 26,
+                          "stroke": "$entity-tag",
+                          "strokeWidth": 2.1666666666666665,
+                          "strokeLinejoin": "round",
+                          "strokeLinecap": "round"
+                        },
+                        {
+                          "type": "text",
+                          "id": "kv49IconPickerxLYWB",
+                          "name": "Icon name",
+                          "fill": "$text",
+                          "content": "sign-right",
+                          "lineHeight": 1.4,
+                          "fontFamily": "IBM Plex Mono",
+                          "fontSize": 14,
+                          "fontWeight": "400"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "kv49IconPickerm6z4c",
+                      "name": "Sign left",
+                      "width": "fill_container",
+                      "height": 76,
+                      "fill": "$background",
+                      "cornerRadius": 4,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "padding": 10,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "path",
+                          "id": "kv49IconPickerht60f",
+                          "name": "SignLeft",
+                          "geometry": "M16 21h-4m2 0v-10m0-5v-3m4 3h-10l-2 2.5 2 2.5h10l0-5",
+                          "viewBox": [
+                            0,
+                            0,
+                            24,
+                            24
+                          ],
+                          "width": 26,
+                          "height": 26,
+                          "stroke": "$entity-tag",
+                          "strokeWidth": 2.1666666666666665,
+                          "strokeLinejoin": "round",
+                          "strokeLinecap": "round"
+                        },
+                        {
+                          "type": "text",
+                          "id": "kv49IconPickerj5Hpa3",
+                          "name": "Icon name",
+                          "fill": "$text",
+                          "content": "sign-left",
+                          "lineHeight": 1.4,
+                          "fontFamily": "IBM Plex Mono",
+                          "fontSize": 14,
+                          "fontWeight": "400"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "kv49IconPickerc6xDU",
+                      "name": "Map pin",
+                      "width": "fill_container",
+                      "height": 76,
+                      "fill": "$background",
+                      "cornerRadius": 4,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "padding": 10,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "path",
+                          "id": "kv49IconPickerNjg5g",
+                          "name": "MapPin",
+                          "geometry": "M9 11a3 3 0 1 0 6 0 3 3 0 0 0-6 0m8.657 5.657l-4.243 4.243a2 2 0 0 1-2.827 0l-4.244-4.243a8 8 0 1 1 11.314 0",
+                          "viewBox": [
+                            0,
+                            0,
+                            24,
+                            24
+                          ],
+                          "width": 26,
+                          "height": 26,
+                          "stroke": "$entity-tag",
+                          "strokeWidth": 2.1666666666666665,
+                          "strokeLinejoin": "round",
+                          "strokeLinecap": "round"
+                        },
+                        {
+                          "type": "text",
+                          "id": "kv49IconPickerSDW4d",
+                          "name": "Icon name",
+                          "fill": "$text",
+                          "content": "map-pin",
+                          "lineHeight": 1.4,
+                          "fontFamily": "IBM Plex Mono",
+                          "fontSize": 14,
+                          "fontWeight": "400"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "kv49IconPickerN0mxnL",
+                  "name": "Icon search results 2",
+                  "width": "fill_container",
+                  "gap": 6,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "kv49IconPickerSNBBi",
+                      "name": "Directions",
+                      "width": "fill_container",
+                      "height": 76,
+                      "fill": "$background",
+                      "cornerRadius": 4,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "padding": 10,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "path",
+                          "id": "kv49IconPickerd5vAWY",
+                          "name": "Directions",
+                          "geometry": "M12 21v-4m0-4v-4m0-4v-2m-2 18h4m-6-16v4h11l2-2-2-2-11 0m6 8v4h-8l-2-2 2-2 8 0",
+                          "viewBox": [
+                            0,
+                            0,
+                            24,
+                            24
+                          ],
+                          "width": 26,
+                          "height": 26,
+                          "stroke": "$entity-tag",
+                          "strokeWidth": 2.1666666666666665,
+                          "strokeLinejoin": "round",
+                          "strokeLinecap": "round"
+                        },
+                        {
+                          "type": "text",
+                          "id": "kv49IconPickerXbEMj",
+                          "name": "Icon name",
+                          "fill": "$text",
+                          "content": "directions",
+                          "lineHeight": 1.4,
+                          "fontFamily": "IBM Plex Mono",
+                          "fontSize": 14,
+                          "fontWeight": "400"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "kv49IconPickerCcahp",
+                      "name": "Flag",
+                      "width": "fill_container",
+                      "height": 76,
+                      "fill": "$background",
+                      "cornerRadius": 4,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "padding": 10,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "path",
+                          "id": "kv49IconPickerIvcxU",
+                          "name": "Flag",
+                          "geometry": "M5 5a5 5 0 0 1 7 0 5 5 0 0 0 7 0v9a5 5 0 0 1-7 0 5 5 0 0 0-7 0v-9m0 16v-7",
+                          "viewBox": [
+                            0,
+                            0,
+                            24,
+                            24
+                          ],
+                          "width": 26,
+                          "height": 26,
+                          "stroke": "$entity-tag",
+                          "strokeWidth": 2.1666666666666665,
+                          "strokeLinejoin": "round",
+                          "strokeLinecap": "round"
+                        },
+                        {
+                          "type": "text",
+                          "id": "kv49IconPickerXKDK1",
+                          "name": "Icon name",
+                          "fill": "$text",
+                          "content": "flag",
+                          "lineHeight": 1.4,
+                          "fontFamily": "IBM Plex Mono",
+                          "fontSize": 14,
+                          "fontWeight": "400"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "kv49IconPickern2Dlm2",
+                      "name": "Compass",
+                      "width": "fill_container",
+                      "height": 76,
+                      "fill": "$background",
+                      "cornerRadius": 4,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "padding": 10,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "path",
+                          "id": "kv49IconPickernVY9l",
+                          "name": "Compass",
+                          "geometry": "M8 16l2-6 6-2-2 6-6 2m-5-4a9 9 0 1 0 18 0 9 9 0 1 0-18 0m9-9l0 2m0 14l0 2m-9-9l2 0m14 0l2 0",
+                          "viewBox": [
+                            0,
+                            0,
+                            24,
+                            24
+                          ],
+                          "width": 26,
+                          "height": 26,
+                          "stroke": "$entity-tag",
+                          "strokeWidth": 2.1666666666666665,
+                          "strokeLinejoin": "round",
+                          "strokeLinecap": "round"
+                        },
+                        {
+                          "type": "text",
+                          "id": "kv49IconPickertEhU5",
+                          "name": "Icon name",
+                          "fill": "$text",
+                          "content": "compass",
+                          "lineHeight": 1.4,
+                          "fontFamily": "IBM Plex Mono",
+                          "fontSize": 14,
+                          "fontWeight": "400"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "kv49IconPickerr1lkkg",
+                  "name": "Grid pagination",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "padding": [
+                    8,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "id": "kv49IconPickerKO9S9",
+                      "type": "frame",
+                      "name": "Show more",
+                      "context": "Shown only while more supported icons match. By default the first 48 results are displayed.",
+                      "height": 44,
+                      "padding": [
+                        0,
+                        16
+                      ],
+                      "alignItems": "center",
+                      "cornerRadius": 4,
+                      "stroke": "$primary-outline",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "kv49IconPickerKO9S9Label",
+                          "name": "Button label",
+                          "content": "Show more",
+                          "fontFamily": "Roboto",
+                          "fontSize": 16,
+                          "fontWeight": "500",
+                          "fill": "$primary"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "kv49IconPickerVjAPo",
+                  "name": "Apply icon",
+                  "width": "fill_container",
+                  "gap": 8,
+                  "justifyContent": "end",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "id": "kv49IconPickerTdk0L",
+                      "type": "frame",
+                      "name": "Cancel",
+                      "context": "",
+                      "height": 44,
+                      "padding": [
+                        0,
+                        16
+                      ],
+                      "alignItems": "center",
+                      "cornerRadius": 4,
+                      "stroke": "$text",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "kv49IconPickerTdk0LLabel",
+                          "name": "Button label",
+                          "content": "Cancel",
+                          "fontFamily": "Roboto",
+                          "fontSize": 16,
+                          "fontWeight": "500",
+                          "fill": "$text"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "kv49IconPickerfG4Bu",
+                      "type": "frame",
+                      "name": "Use icon",
+                      "context": "",
+                      "height": 44,
+                      "padding": [
+                        0,
+                        16
+                      ],
+                      "alignItems": "center",
+                      "cornerRadius": 4,
+                      "fill": "$primary",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "kv49IconPickerfG4BuLabel",
+                          "name": "Button label",
+                          "content": "Use icon",
+                          "fontFamily": "Roboto",
+                          "fontSize": 16,
+                          "fontWeight": "500",
+                          "fill": "$button-ink"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "reusable": true
+            }
+          ]
         }
       ]
     }
@@ -16169,7 +16994,7 @@
     },
     "alert-error-bg": {
       "type": "color",
-      "value": "#160b0b"
+      "value": "#121212"
     },
     "alert-error-fg": {
       "type": "color",
@@ -16177,7 +17002,7 @@
     },
     "alert-warning-bg": {
       "type": "color",
-      "value": "#191207"
+      "value": "#121212"
     },
     "alert-warning-fg": {
       "type": "color",
@@ -16185,7 +17010,7 @@
     },
     "alert-info-bg": {
       "type": "color",
-      "value": "#071318"
+      "value": "#121212"
     },
     "alert-info-fg": {
       "type": "color",
@@ -16193,7 +17018,7 @@
     },
     "alert-success-bg": {
       "type": "color",
-      "value": "#0c130d"
+      "value": "#121212"
     },
     "alert-success-fg": {
       "type": "color",
@@ -16621,15 +17446,23 @@
     },
     "entity-tag": {
       "type": "color",
-      "value": "#C9DA73"
+      "value": "#c9da73"
     },
     "tint-tag": {
       "type": "color",
-      "value": "#C9DA730D"
+      "value": "#c9da730d"
     },
     "panel-tag": {
       "type": "color",
       "value": "#1B1C17"
+    },
+    "field-accent-populated": {
+      "type": "color",
+      "value": "#58758a"
+    },
+    "disabled-panel-opacity": {
+      "type": "number",
+      "value": 0.6
     }
   },
   "fileToken": "f91e186c-bac7-4d63-b31f-c54bd6cb86d4"
