@@ -6,12 +6,29 @@
 
 For each family record the chosen existing column or library component, any request for a new design, and the precise contexts where an exception should remain. Record the owner and date with each decision. No option is preselected. An exception in one dimension, such as a drag handle, does not decide the other dimensions, such as type size.
 
+**Canvas check.** The index and 36 comparison boards share one page. Layers should contain `00`, A1–A8, B1–B6, C1–C8, D1–D8 and E1–E6. A view ending at A6 and B5 omits 25 boards. Reopen the saved file in a fresh view before making decisions from a partial canvas.
+
+## Four translation examples to review
+
+Start with **A3.01–A3.03**. The owner flagged the current submission history as a problem in its own right. It should not be used as a model for Access log. Compare what opens, what stays visible and how the next entry is distinguished before returning to the earlier surface studies in A8.
+
+| Supplied view | What the earlier comparison covered | Where to inspect the additional evidence |
+| --- | --- | --- |
+| Processing → Submission history | A4.03 showed closed batches. D3.05 showed failure, retry and paging. Neither showed the cumulative effect of completed jobs. | **A3.02** places a completed batch, repeated links and the next closed batches beside the log. Compare row boundaries with A3.01, relationships with A3.05 and paging with A6.04. |
+| General content → Shared settings | B3.04 covered identity, C1.05 a model error and D7.01 the deletion restriction. The populated long form was missing. | **C3.07–C3.09** show shared and target instructions, the assignment link and the distance to Save. Compare the language tabs in B4.02, preview in C3.02 and feedback in E2.10. |
+| Field assignments | A2.02 and D2.04 showed a field and its selector. They did not show how separate groups work together. | **A3.03** shows Hikes and Locations open, with Photos, Achievements and Tags closed. Compare B5 and **E2.11** for expansion and the single save across groups. |
+| Configurations | A4.04 and E6.06 already covered the list row. | **A4.04** now includes Add configuration, both tabs and the General content row with nine assigned fields. **E6.06** compares the same link with Locations at the same scale. |
+
+**Follow a completed job across the comparisons.** Use B6.01 to find Processing on a phone. Compare the long relationship list in A7.04 and separate focus targets in B6.05 with the repeated links in A3.02. A job needs a route to its owner even when many jobs have the same owner. Review whether repeating the entire panel helps people distinguish the jobs. Compare the outcome chip in E1.05, progress and failure in E1.06, and the repeated green Completed labels in A3.02. A batch total can hide a single failure. Check mixed outcomes in D3.05 before deciding which status detail to retain.
+
+The supplied production views establish the states to examine. The editable examples use the accepted application with sample data at 1440 and 390 CSS pixels. Six jobs represent the longer completed batch, including English to Swedish and Czech, linked hikes and a hiking area. The long form uses shorter synthetic instructions. The production prompt and screenshots are excluded from the files. The phone states come from the application rendering.
+
 ## Questions to resolve together
 
 | Question | Existing differences to inspect | Review together |
 | --- | --- | --- |
 | What defines a table row? | Stage and tag rows emphasize a name. The log gives multiple facts equal weight. Glossary and field assignments edit cells. Order rows, joined events and independent directory links have different targets. | A1–A5, E6, then A8 |
-| What expands, and what remains reachable? | Independent event disclosures, numbered single-open sections, linked collections, editor side panels and nested job history place controls in different positions. | A2–A4, A7, B4–B6, C5, D3, D6 |
+| What expands, and what remains reachable? | The log shows one open event. Assignment groups and job batches can stay open together. Compare them with numbered sections, linked collections and editor side panels. | A2–A4, A7, B4–B6, C5, D3, D6 |
 | How do users find the rest of a set? | Page steps, append, load all, fixed limits, query-within-list and save-and-advance use different language and placement. | A6–A7, D1–D4, E4 |
 | Which value or action owns a change? | Some section saves are automatic. A child can be saved while a parent is dirty. A reorder, batch or review has its own commitment. | C3–C8, D3–D8, E1–E4 |
 | Can a user tell what is required? | Credential Name gates creation without the field treatment. Page indexing shows a boolean selector. A disabled prerequisite, an invalid value and a read-only fact can look alike. | C1–C2, C6, D7, E3 |
@@ -32,8 +49,8 @@ Paths below are relative to `/admin`. The [route parser](https://github.com/knuh
 | `track-collections`, `track-collections/new`, `track-collections/{id}` | Route template ownership, file preparation, direction and itinerary, Template details, stage selection and review, Stage management, movement, geometry, pagination, duplication and record actions. | A1–A2, A5–A6, A8, B2–B5, C1, C4, C6–C7, D1–D4, D6–D7, E2, E6 |
 | `tags`, `tags/new`, `tags/{id}`, `tags/groups/new`, `tags/groups/{id}`, `tags/reorder` | Registry, usage, single and group editors, applicability, existing and new members, order and position, search, deletion impact. Entity tag selection also appears on hikes and locations. | A1–A2, A6–A7, B2–B3, C5–C6, D1–D5, E2–E3, E6 |
 | `page-locales`, `page-locales/new`, `page-locales/{id}` | Logical page groups, flags and paths, Page identity, search visibility, unavailable and populated Content. Locale-specific introduction, body, portrait, aside and call to action. | A5, A7, B2–B5, C3, C6, C8, D1, D7, E2–E3 |
-| `translations` | Awaiting AI translation, Requires manual action, Awaiting review, Processing. Submission authorization and changed count, saved and anticipated statuses, navigation, current submissions, attention jobs, retry and nested history. | A4, A6, B2, B4, B6, C3, D3–D4, D8, E1, E4, E6 |
-| `translation-configurations` with `assignments`, `new` and `{id}` subpaths | Linked configurations and usage, field assignments grouped by owner, shared settings, model and reasoning, English and Swedish target instructions and glossary, duplicate and delete restrictions. | A2, A4, B2–B4, C1, D2, D7, E6 |
+| `translations` | Awaiting AI translation, Requires manual action, Awaiting review, Processing. Submission authorization and changed count, saved and anticipated statuses, navigation, current submissions, attention jobs, retry, completed batches, repeated owner links and nested history. | A3–A4, A6, A8, B2, B4, B6, C3, D3–D4, D8, E1, E4, E6 |
+| `translation-configurations` with `assignments`, `new` and `{id}` subpaths | Linked configurations and usage, multiple open field groups, cross-group save, populated shared settings, model and reasoning, English and Swedish instructions and glossary, duplicate and delete restrictions. | A2–A4, A8, B2–B5, C1, C3, D2, D7, E2, E6 |
 | `garmin-inreach`, also `settings` | Tracking status and automatic discovery, MapShare configuration and connection test, tracking settings and device interval. Shared controls also occur in Field. | B2, B4–B5, C1–C2, D4, D8, E5–E6 |
 | `api-access` | Credentials, grant dependencies, one-time reveal, active and revoked disclosures, permission and scope key, revoke, activity shortcut, chronological Access log, filters, date range, expansion, retention and pagination. | A1, A3, A6, A8, B2, B4–B5, C2, C6, D1, D5, D7, E1, E3–E6 |
 | `dev-tools` in LOCAL | Replay creation, completed-hike selector and unavailable action. Running simulation controls belong to Field. | B1–B2, C1, D4 |
@@ -66,7 +83,7 @@ The implementation baseline is accepted `origin/dev` at `de538c14414b1eb0304f0bb
 
 ## Comparison register
 
-The 36 boards contain 213 labelled columns. These hold 407 application excerpts and 121 reference or study instances. Counts include repeated views of the same control in different comparisons. Each code in the tables below matches the beginning of a Pencil layer name.
+The 36 boards contain 221 labelled columns. These hold 421 application excerpts and 121 reference or study instances. Counts include repeated views of the same control in different comparisons. Each code in the tables below matches the beginning of a Pencil layer name.
 
 ### A · Lists & tables
 
@@ -104,7 +121,7 @@ Compare what replaces column headings on a phone. An input may keep an accessibl
 | Column and node | Application location or reference | Difference visible in Pencil |
 | --- | --- | --- |
 | A2.01 · `x94bQO` | Configuration · Language glossary | Three headings over inputs. A checkbox sits beside the target and a remove action ends the row. The compact view loses the heading line. |
-| A2.02 · `ZIp5s` | Field assignments · All owner groups | An entity heading wraps field and configuration columns. At phone width the field becomes the select label. |
+| A2.02 · `ZIp5s` | Field assignments · All owner groups | Each group repeats Field and AI configuration. On phones the field becomes the select label. See A3.03 for two open groups and E2.11 for Save. |
 | A2.03 · `nf2GF` | Library · Glossary | Compare input widths and the meaning of the checkbox. Also compare the independent row actions in A1. |
 | A2.04 · `JO6jK` | Tag groups · Edit in group | Selected member opens an adjacent form on wide screens and a form below on phones. Edits belong to the group. |
 | A2.05 · `lrFbK` | Stage management · Move to position | A companion panel reduces available column space. On phones the same panel follows the order list. |
@@ -119,21 +136,34 @@ Editable cells avoid a context switch. A complex member needs multiple fields, w
 
 **Pending owner decision** · Pencil board `YJ9mf`
 
-Inspect detail without leaving a list. A1 contains the closed log, B5 the corresponding editor and Field disclosures.
+Inspect a record, a batch or a field group in place. Compare the closed log in A1, closed history in A4.03, failed jobs in D3.05 and editor sections in B5.
 
-One disclosure can reveal values, commands or separate links. Compare the boundaries of the hit area, the open surface and the next row.
+Compare the last open item with the next closed one. Where does a group end? Submission history and Access log both need review.
 
 | Column and node | Application location or reference | Difference visible in Pencil |
 | --- | --- | --- |
-| A3.01 · `AxOak` | API access · Events | Joined, ruled summaries. Detail pairs start below the summary. Only the expanded record gets a full detail area. |
-| A3.02 · `EYC5g` | API access · Credentials | Separate editor sections with an outlined state chip. Grants and dates precede View activity and Revoke. |
-| A3.03 · `D4o373` | Locations · Linked hikes | Disclosure stays inside the relationship track. Neighboring route link and primary row keep independent targets. |
+| A3.01 · `AxOak` | API access · Events | One event opens at a time. Ruled summaries share five columns. Each detail is a series of label and value pairs. |
+| A3.02 · `R5VUw` | Processing · Completed submissions | Each batch opens independently. Rules divide jobs, then stop before the next batch. Repeated owner links truncate beside empty action space. |
+| A3.03 · `dJ75W` | Field assignments · Independent groups | Two groups stay open. Each panel repeats the column headings. On phones the headings disappear and each field sits above its selector. |
+| A3.04 · `EYC5g` | API access · Credentials | Separate editor sections with an outlined state chip. Grants and dates precede View activity and Revoke. |
+| A3.05 · `D4o373` | Locations · Linked hikes | Disclosure stays inside the relationship track. Neighboring route link and primary row keep independent targets. |
 
-Links must remain separately reachable. A permission list leads to actions, while an audit event is evidence. Neither distinction dictates joined versus separated backgrounds, chevron alignment or the gap before detail. Reopen the provisional surface choice.
+The log opens one event. Jobs have separate destinations and occasional retries. Field groups can stay open for cross-group editing. These differences explain the contents and targets. They leave the boundary between groups, emphasis, spacing, chevron and surface treatment open. The owner flagged submission history itself as inconsistent. Do not copy it into Access log.
 
-**Design basis** · Expanded Location row, separate relationship targets and A8. Library nodes by column · A3.03 `hdN7T`.
+**How does an open entry end?**
 
-**Implementation** · [ApiAccess/AccessLog][src-apiaccess-accesslog] · [ApiAccess/ApiAccess][src-apiaccess-apiaccess] · [EditorSection][src-editorsection] · [Locations/LocationRow][src-locations-locationrow] · [EntityList/Relations][src-entitylist-relations]
+| Behaviour | Access log · A3.01 | Submission history · A3.02 | Field assignments · A3.03 |
+| --- | --- | --- | --- |
+| What opens | One event ID. The next selection closes the previous one. | Independent batches load jobs when opened. Each has its own page within the history page. | Hikes starts open. The other four groups can open alongside it without changing the draft. |
+| Visible hierarchy | Five column headings, a 16 px chevron, an outcome chip and a ruled boundary between events. | A 16 px chevron beside model, date and totals. Rules separate sibling jobs. No equivalent rule distinguishes the final job from the next summary. | Separate panels with 8 px gaps, a minimum 56 px summary, an 18 px chevron and a shaded heading strip per open group. |
+| Secondary content | Read-only pairs. The timestamp uses the browser time zone shown above the log. | Stockholm time. Each job repeats its flag, direction, status and linked owner. The link gets at most 218 px or 30% of the grid, whichever is smaller. At least 74 px remains for actions even on success. | A field name and a selector for Manual only or a configuration. One footer applies changes across groups. |
+| Narrow layout | The outcome remains with the time. The operation, hike and credential stack above the detail. | Below 600 px the owner link follows the job and a retry action can follow the link. Repeated links increase the distance back to the batch summary. | Below 600 px column headings disappear and each field sits above its control. The footer follows all groups. |
+
+Different actions justify different detail layouts. Review the weak transition between batches, truncation beside unused space, repeated relationship panels and the prominence of Completed independently of the need to retain access to each linked record. Compare the [log layout](https://github.com/knuhol/knut-vandrar/blob/de538c14414b1eb0304f0bb009ac345c7c1249bd/frontend/src/app/admin/ui/ApiAccess/ApiAccess.module.scss), [job grid](https://github.com/knuhol/knut-vandrar/blob/de538c14414b1eb0304f0bb009ac345c7c1249bd/frontend/src/app/admin/ui/TranslationProcessing/TranslationProcessing.module.scss) and [assignment grid](https://github.com/knuhol/knut-vandrar/blob/de538c14414b1eb0304f0bb009ac345c7c1249bd/frontend/src/app/admin/ui/TranslationConfigurations/TranslationConfigurations.module.scss).
+
+**Design basis** · Expanded Location row, separate relationship targets and A8. Library nodes by column · A3.05 `hdN7T`.
+
+**Implementation** · [ApiAccess/AccessLog][src-apiaccess-accesslog] · [ApiAccess/ApiAccess][src-apiaccess-apiaccess] · [EditorSection][src-editorsection] · [Locations/LocationRow][src-locations-locationrow] · [EntityList/Relations][src-entitylist-relations] · [TranslationProcessing][src-translationprocessing] · [TranslationWorkspaceParts][src-translationworkspaceparts] · [TranslationConfigurations][src-translationconfigurations]
 
 #### A4 · Work queues and secondary lists
 
@@ -147,11 +177,11 @@ Compare the same model across a request, a progress summary, a job and history. 
 | --- | --- | --- |
 | A4.01 · `rYCnc` | Translations · Awaiting AI | One model per request row. Eligibility sits between warning text and a submission action. The button drops below on phones. |
 | A4.02 · `kD4JZ` | Processing · Current and attention | Progress plus counts by state above a compact retry row. Retry moves below the failure at narrow widths. |
-| A4.03 · `cqD4P` | Processing · Submission history | An expandable date and totals line. A compact summary replaces the progress bar. Each expansion loads its own jobs. |
-| A4.04 · `Ihf4D` | Configuration directory | A linked setting and assignment count occupy a full row without a heading strip. Compare the Tags registry in A1. |
+| A4.03 · `cqD4P` | Processing · Submission history | Model, time and totals replace the progress bar. Each batch loads its own jobs. See A3.02 for completed jobs and D3.05 for Retry. |
+| A4.04 · `Ihf4D` | Configuration directory | Add sits above both tabs. A blue name, usage count and chevron open one editor. Compare the neutral directory names in A5 and the grid in A1. |
 | A4.05 · `RhDub` | Translations · Human queues | One field at a time with a linked owner and relative position. The counter moves below the owner. |
 
-Job recovery, expanding a submission and selecting a configuration are different operations. Their use of surfaces, counts, timestamp emphasis and mobile action alignment is independent. Manual and review queues share one editor.
+Job recovery, expanding a submission and selecting a configuration are different operations. Their use of surfaces, counts, timestamp emphasis and mobile action alignment is independent. Manual and review queues share one editor. Each directory link has a 65 px minimum height. Adjacent entries have a divider. The full row opens the editor. Its assignment count is supporting text, whereas the count in the editor is a separate link to assignments. Compare whether link colour, the repeated settings icon and the chevron each contribute.
 
 **Design basis** · Workspace tabs, operation progress and listing hierarchy.
 
@@ -231,7 +261,7 @@ Directories append records, whereas a single operation on a gallery may need all
 
 Isolate hierarchy from row separation using the existing Phase 1 comparisons.
 
-Earlier studies only. Read across each pair, then return to A1–A6. Neither the type hierarchy nor the expandable surface has been chosen.
+Earlier studies only. Inspect A3.01–03 together first. Both Access log and submission history need review. The type and surface decisions remain open.
 
 | Column and node | Application location or reference | Difference visible in Pencil |
 | --- | --- | --- |
@@ -240,11 +270,11 @@ Earlier studies only. Read across each pair, then return to A1–A6. Neither the
 | A8.03 · `XMg1Y` | Earlier study A · Access log | Joined dividers. Compare open content, the boundary between events and the narrow stack. |
 | A8.04 · `HHPqB` | Earlier study B · Access log | Gaps and rounded surfaces. Alternative from Phase 1, outside the accepted application. |
 
-Sorting, disclosure, compact editing and line wrapping are separate constraints. Compare the other table families before deciding whether either pair can serve them. These are historical studies, including their sample data and labels.
+Sorting, disclosure, compact editing and line wrapping are separate constraints. Compare the other table families before deciding whether either pair can serve them. These are historical studies, including their sample data and labels. The current history layout provides evidence of the grouping problem. It cannot settle the Access log decision.
 
 **Design basis** · Phase 1 reference J5hIqz and access comparisons UREvF and lZlAj. Study nodes by column · A8.01 `WtYPn`, `JZy9A` · A8.02 `h1JBx`, `DeyvA` · A8.03 `lnRlu`, `J7AFQw` · A8.04 `sCosZ`, `vGEm1`.
 
-**Implementation** · [StageManagement][src-stagemanagement] · [ApiAccess/AccessLog][src-apiaccess-accesslog] · [OrderedRows][src-orderedrows] · [Tags][src-tags] · [TranslationProcessing][src-translationprocessing]
+**Implementation** · [StageManagement][src-stagemanagement] · [ApiAccess/AccessLog][src-apiaccess-accesslog] · [OrderedRows][src-orderedrows] · [Tags][src-tags] · [TranslationProcessing][src-translationprocessing] · [TranslationConfigurations][src-translationconfigurations]
 
 ### B · Wayfinding & hierarchy
 
@@ -344,7 +374,7 @@ URL-backed navigation supports history and stable fragment links. A mode may aff
 
 Expose an editor, operational test or independent item. Include creation panels, the saved editor, template management, Garmin, Field and credentials.
 
-Compare numbered, unnumbered and state-bearing summaries with expandable data rows in A3 and submission history in A4.
+Compare single-open sections with one open event, independent submission batches and multiple open field groups in A3.
 
 | Column and node | Application location or reference | Difference visible in Pencil |
 | --- | --- | --- |
@@ -359,7 +389,7 @@ One-open navigation keeps an editing section aligned with its index. Independent
 
 **Design basis** · Accordion status variants and section indexes. Library nodes by column · B5.05 `OHNjF`, `pPvZO`, `VzYI8`.
 
-**Implementation** · [EditorSection][src-editorsection] · [EditorSections][src-editorsections] · [SectionIndex][src-sectionindex] · [ApiAccess/ApiAccess][src-apiaccess-apiaccess] · [GarminWorkspace][src-garminworkspace] · [field/FieldStart][src-field-fieldstart] · [ResourceEditor][src-resourceeditor]
+**Implementation** · [EditorSection][src-editorsection] · [EditorSections][src-editorsections] · [SectionIndex][src-sectionindex] · [ApiAccess/ApiAccess][src-apiaccess-apiaccess] · [GarminWorkspace][src-garminworkspace] · [field/FieldStart][src-field-fieldstart] · [ResourceEditor][src-resourceeditor] · [TranslationProcessing][src-translationprocessing] · [TranslationConfigurations][src-translationconfigurations]
 
 #### B6 · Overflow, input method and reach
 
@@ -400,7 +430,7 @@ Compare the space consumed by the label, the location of guidance and the leadin
 | C1.02 · `mQ2aQ` | Location creation · Identity and notes | Accent follows the panel. Storage guidance starts at the input, long optional text uses the full row. |
 | C1.03 · `BYKr0` | Template details · Shared tracks | Single-line name, controlling checkbox and dependent name. Guidance follows the control track. |
 | C1.04 · `CRw8M` | Garmin · Device settings | Compact number with suffix and helper. A long label wraps even on a wide screen. |
-| C1.05 · `FFFnG` | Configuration · Shared settings | A different editor combines full-width explanatory errors, outlined selects and long instructions. |
+| C1.05 · `FFFnG` | Configuration · Shared settings | A full-width error sits alongside the field layout. Compare outlined selects and long instructions in the populated form in C3.07–08. |
 | C1.06 · `sF6f1` | Dev tools · Replay and sign-in | Standalone label sits above the selection even with room alongside. Login uses the same stacked convention. |
 
 The available group selects 112, 128 and 160 px label tracks at 360, 480 and 640 px when controls fit. Compact, standard, medium and wide inputs use 160, 240, 320 and 480 px. Text length warrants full width. Standalone labels, parenthesized optional copy in credential creation and varying message placement still need review.
@@ -436,9 +466,9 @@ Telemetry benefits from comparable numbers. Descriptive text can wrap. Keep neve
 
 **Pending owner decision** · Pencil board `uWCX3`
 
-Write short or long multilingual content, inspect a source and anticipate a save. Also applies to location notes, geographic labels and supported card text.
+Write short or long multilingual content, inspect a source and anticipate a save. Also applies to location notes, geographic labels and supported card text. The third row compares shared instructions at both widths with per-language instructions and glossary editing.
 
-Compare how a user finds Czech, edits the two targets and sees the consequence of a change. Pages use an independent locale.
+Compare simultaneous fields, a single manuscript and instructions that grow with their content. How far is Save from the controls it affects?
 
 | Column and node | Application location or reference | Difference visible in Pencil |
 | --- | --- | --- |
@@ -448,12 +478,15 @@ Compare how a user finds Czech, edits the two targets and sees the consequence o
 | C3.04 · `Y8sbTH` | Gallery and achievements · Chosen field | The record editor selects a field before presenting its localized inputs. Icon and order sit between selection and title on achievements. |
 | C3.05 · `xqpk4` | Pages · Independent locale | Page and language identify the record. The content section depends on the chosen page. No Czech target comparison is implied. |
 | C3.06 · `c3fhkh` | Library · State and protection | Protection and approval answer different questions. Compare the older state vocabulary and forecast with the active editor. |
+| C3.07 · `lQLRC` | Configuration · Populated shared settings | The assignment count opens a separate destination. Compact controls give way to a full-width text area. As it grows, the only save action moves down. |
+| C3.08 · `MEUi9` | Configuration · Narrow settings | The actions wrap above the tabs. Stacked labels and reflowed instructions increase the distance to Save. |
+| C3.09 · `U18tE` | Configuration · Target language | Language instructions share the draft with the glossary. Compare the save position with the shared tab and the article preview above. |
 
-A single long editor saves space. Human review needs side-by-side context and protected fields require explicit decisions. Compare flag placement, label visibility, status repetition, source controls and when preview or metadata displaces an action. Source order is Czech, English, Swedish. Configuration uses targets only.
+A single long editor saves space. Human review needs side-by-side context and protected fields require explicit decisions. Compare flag placement, label visibility, status repetition, source controls and when preview or metadata displaces an action. Source order is Czech, English, Swedish. Configuration uses targets only. Shared and language instructions start at three lines and grow with the text. Full width follows the long-text convention. At production length the form separates Save and Saved from the model, reasoning level and tabs by several viewports. Review height and feedback independently of width. See C1.05 for an error and E2 for the footers.
 
 **Design basis** · Inline language inputs, status transition, protection and translation popover. Library nodes by column · C3.01 `u2Kydo` · C3.06 `jA4E1`, `VzAgo`, `mnKn8`.
 
-**Implementation** · [ManagedTranslationField][src-managedtranslationfield] · [EditingTextField][src-editingtextfield] · [AdminMarkdownPreview][src-adminmarkdownpreview] · [TranslationPopover][src-translationpopover] · [TranslationStatusTransition][src-translationstatustransition] · [Translations][src-translations] · [GalleryEditor][src-galleryeditor] · [AchievementsEditor][src-achievementseditor] · [PageLocaleIdentity][src-pagelocaleidentity]
+**Implementation** · [ManagedTranslationField][src-managedtranslationfield] · [EditingTextField][src-editingtextfield] · [AdminMarkdownPreview][src-adminmarkdownpreview] · [TranslationPopover][src-translationpopover] · [TranslationStatusTransition][src-translationstatustransition] · [Translations][src-translations] · [GalleryEditor][src-galleryeditor] · [AchievementsEditor][src-achievementseditor] · [PageLocaleIdentity][src-pagelocaleidentity] · [TranslationConfigurations][src-translationconfigurations]
 
 #### C4 · Comparing values and editing stages
 
@@ -630,7 +663,7 @@ Which action follows the whole row and which needs its own target? Compare how t
 | D3.02 · `P29Fi3` | Stage management · Menu and move | The trailing menu includes movement as well as file replacement and removal. A separate position button opens the A2 panel. |
 | D3.03 · `oniDJ` | Hikes · Card settings | A newly added card changes the list and the detail surface. Delete and URL validation stay close to the selection. |
 | D3.04 · `FPjmJ` | Search and directories · Link targets | The primary row link stretches. A relationship remains a separate destination. Hover and focus have separate reference states in A5. |
-| D3.05 · `LJbJc` | Translation history · Nested actions | The header expands, an individual failure has Retry and two pager pairs become visible. A6 shows the closed state. |
+| D3.05 · `LJbJc` | Translation history · Nested actions | A failed job offers Retry inside a batch. Two pager pairs control different lists. A4.03 shows closed batches and A3.02 shows completed jobs. |
 | D3.06 · `k4eyJ` | Field · Planned start | The record name and scheduling detail lead directly to an explicit start action. Replay controls stay in their own panel. |
 
 Moving, routing, selecting and disclosing require different semantics. The menu duplicates a direct move affordance. Tag order, group membership and record drafts signal changed items differently. Two visually identical pager pairs in expanded history have different scopes.
@@ -802,12 +835,15 @@ Compare the same edit before, during and after a save. Notice which action commi
 | E2.07 · `t0nko` | Photo operations · Pending | A staged cover is distinct from a saved one. Cancellation can wrap independently of the action. Direct state examples. |
 | E2.08 · `Wj8pF` | Editing conflicts · Two resolutions | A duplicate name blocks creation. A concurrent change offers a value choice. The second sample is a direct component state. |
 | E2.09 · `xSAls` | Pages · Published identity | Publication changes persistence. Compare the section footer with draft autosave, queue advancement in D4 and ordered saves in A6. |
+| E2.10 · `VIoHL` | Configuration · Shared draft | Save configuration follows the last line of instructions. Saved remains beside it. The phone label shortens to Save. |
+| E2.11 · `EF3i3` | Assignments · All field groups | Save changes follows the last group, even when it is closed. The phone shows the same Save label as the configuration editor. |
+| E2.12 · `crPBF` | Template · Section save | The section keeps its own persistence information. Compare what identifies the scope after the label shortens. |
 
-Creation, draft autosave, explicit publication-safe saves, batches and review-and-advance have different commitments. A save error may surface in a separate alert, a status line or a recovery choice. A spinner, a disabled button and an unsaved badge are not interchangeable.
+Creation, draft autosave, explicit publication-safe saves, batches and review-and-advance have different commitments. A save error may surface in a separate alert, a status line or a recovery choice. A spinner, a disabled button and an unsaved badge are not interchangeable. Configuration settings and all field assignments each have a separate manual save. Collapsing an assignment group does not narrow that save to the visible rows. Compare the scope conveyed by the surrounding content when mobile labels match.
 
 **Design basis** · Persistence variants, operation progress and nested editor footer. Library nodes by column · E2.01 `nm471`, `QJ4Wk`, `gAJ2O`, `Z4tInw`, `cKKfR`, `v87BFz` · E2.04 `kv49NestedEditorFooter`.
 
-**Implementation** · [PersistenceControls][src-persistencecontrols] · [SectionSave][src-sectionsave] · [EditorActions][src-editoractions] · [FieldConflicts][src-fieldconflicts] · [PendingImageOperation][src-pendingimageoperation] · [GalleryCover][src-gallerycover] · [GalleryEditor][src-galleryeditor] · [Locations][src-locations] · [Tags][src-tags] · [TrackCollections][src-trackcollections] · [ResourceEditor][src-resourceeditor] · [useEditableRecord][src-useeditablerecord]
+**Implementation** · [PersistenceControls][src-persistencecontrols] · [SectionSave][src-sectionsave] · [EditorActions][src-editoractions] · [FieldConflicts][src-fieldconflicts] · [PendingImageOperation][src-pendingimageoperation] · [GalleryCover][src-gallerycover] · [GalleryEditor][src-galleryeditor] · [Locations][src-locations] · [Tags][src-tags] · [TrackCollections][src-trackcollections] · [ResourceEditor][src-resourceeditor] · [useEditableRecord][src-useeditablerecord] · [TranslationConfigurations][src-translationconfigurations]
 
 #### E3 · Required, focused, disabled and invalid
 
@@ -895,7 +931,7 @@ Compare equivalent type roles at the same scale. The table header, panel title, 
 | E6.03 · `tvbfD` | Field · Compact hierarchy | 18/500 section and night titles. Tracking values use 16/600 against smaller labels. The workspace caps its own width. |
 | E6.04 · `JqHeV` | Ordered values and tag records | 14/400 header, 18/500 name and 14/400 supporting values. Stages use 4 px gaps. The tag registry has more breathing room. |
 | E6.05 · `efWh3` | Events and editable terms | Events use 16/500 headers and 16/400 values. Glossary headers are 14/500 over 16 px controls with a shaded band. |
-| E6.06 · `tb9Bq` | Directory and configuration list | Directory groups are 20 px above 18 px links. Nested relationships use 16 px values. Configurations divide the surface between entries. |
+| E6.06 · `tb9Bq` | Directory and configuration list | Directory groups use 20 px headings and neutral 18 px names. The configuration link uses a blue 18 px name over a 14 px count in a bordered list. |
 
 Prominence helps when a record has one identifying value. It is less obvious in an event with several equally important values. Tighter spacing can support scanning, while touch targets and text wrapping constrain data density. The theme’s generic table styles do not govern these custom grids.
 
@@ -906,8 +942,8 @@ Prominence helps when a record has one identifying value. It is less obvious in 
 ## Verification and limits
 
 - Reconciled the destinations with the route switch and nested editor definitions. Reviewed repeated implementations together, including CSS grids that function as tables. The local-only replay tool and the separate Field workspace are included. Public pages, public gallery, mail and deployment tooling are outside Administration.
-- Reopened the saved Pencil document, inspected all board overviews and checked selected details at readable scale. Matched the register to native board and column names, IDs and sample counts. Checked for overlapping boards, empty sample frames, clipped text at sample boundaries, unresolved local image paths and remaining work placeholders. Both referenced assets are tracked in this repository. The copy of the library fingerprint uses the available Lucide fingerprint glyph. The source documents were left intact.
-- This is a visual and source review. No authenticated preview, production records, external API, credential operations, paid requests, uploads to a server, GPS device or actual simultaneous writers were used. Fixture-driven success, conflict, retention, permission and recovery states show presentation only. They do not verify server behavior, data integrity, real latency, or state after a reload.
+- Reopened the saved project file in the embedded Pencil editor. Checked the index and all 36 boards in Layers and inspected every board overview plus selected details at reading scale. This includes A7–A8, B6, C1–C8, D1–D8 and E1–E6, which were missing from an earlier view. Matched the register to native board and column names, IDs and sample counts. Checked for overlapping boards, empty sample frames, clipped text at sample boundaries, unresolved local image paths and remaining work placeholders. Both referenced assets are tracked in this repository. The copy of the library fingerprint uses the available Lucide fingerprint glyph. The source documents were left intact.
+- This is a visual and source review. The owner supplied four production screenshots. No live production access, authenticated preview, external API, credential operations, paid requests, server uploads, GPS device or simultaneous writers were used. Fixture-driven success, conflict, retention, permission and recovery states show presentation only. They do not verify server behavior, data integrity, real latency, or state after a reload.
 - The sample set covers the distinct structures identified, with representative states. It does not enumerate every possible combination of data length, locale, page template, permission subset, expired credential, job outcome, automation source, file format or failure message. Shared renders are mapped to their callers. Conditional copy and availability outside the examples were checked in source where possible.
 - Static Pencil crops approximate browser font metrics, SVG strokes, shadows, pseudo-elements, native dates, overflow masks and portal placement. The page loader uses the matching library still. Timed transitions, focus restoration, animation, live polling, drag gestures, browser file and date pickers, actual soft keyboards, screen readers, forced colours and behavior on physical touch devices or other browser engines remain unverified. Review these in the application when evaluating a selected pattern.
 
