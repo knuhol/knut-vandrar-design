@@ -6,6 +6,43 @@ The synchronization baseline is application revision `ec99a2d6eca14db69c29eb0fbe
 - [Reference screens](reference.pen) holds desktop and mobile examples for standard admin and Field. Its component source and variable snapshots travel with the document. The original KV-37 browser captures are kept in a separate page and use relative paths into [captures](captures).
 - [KV-48](../features/kv-48.pen) holds translation queues, configuration and assignment workflows, processing, permissions and contextual editors on a single canvas. The feature keeps editable local component sources so its instances resolve independently.
 
+## Admin component contract
+
+Apply this section **only to Admin UI**. Field, public, preview and other interfaces retain
+their existing conventions, including when sharing a file or component. Treat the inventory
+as a starting point. Only owner-approved references define canonical designs.
+
+Reuse an approved component unchanged first. If insufficient, propose an exact extension
+before justifying a new component. Show the identity and class visibly on the design.
+Prefer composition to a large collection of props. Preserve distinct interactions and
+entity information. Document variants, sizes, states and supported children.
+
+| Class | Composition and styling |
+| --- | --- |
+| A · atomic | Theme and supported variants, sizes and states only. No custom CSS. |
+| B · reusable composition | List supported A/B children. Internal CSS Modules only for the wrapper’s own layout. |
+| C · feature layout | Compose approved pieces for this feature. CSS only on the layout itself. |
+
+A/B expose no consumer styling through `className`, `style`, `sx` or equivalents.
+Never restyle A/B children directly or indirectly, including through descendant selectors.
+For every new or revised design consider whether a C should become A or B. Mark proposed
+promotions explicitly and obtain owner approval before promoting.
+
+Unchanged approved A/B reuse in an established arrangement and restoration of approved
+appearance or behavior need no new design. New or modified A/B, new or intentionally
+redesigned C, and new kinds of MUI composition require an owner-approved Pencil design
+before implementation. Follow the [handover procedure](../../.agents/skills/knut-vandrar-design/SKILL.md#admin-ui-handover-to-codex).
+
+## Admin design principles
+
+Keep the interface English-only, dark, accessible, predictable and easy to scan. Apply new
+principles only to in-scope designs. Prefer compact layouts, whitespace and alignment to
+nested panels, badges, repeated information or unnecessary dividers. Keep content visible
+unless progressive disclosure genuinely reduces effort. Convey important states beyond colour.
+Give primary actions clear priority. Prefer inline editing for configuration tables, switches
+for genuine binary settings and explicit buttons for editorial decisions. Preserve predictable
+save behavior and clearly indicate unsaved changes.
+
 ## Component inventory
 
 | Pencil components | Accepted source |
@@ -41,9 +78,9 @@ The geometry variables include `relationship-width` (288 px), `required-field-bo
 
 ## Form and interaction conventions
 
-Required fields use medium primary labels and the containing panel’s semantic border colour. Outside a semantic panel, use the neutral accent. Optional fields use the standard outline and regular secondary labels at the same size. Omit asterisks. Use sentence case and derive required status from the implementation, including the translation policy. The Field accommodation control has an optional name label and a required type selector. Its integrated outline carries the hike accent, and its 56 px combined control keeps the icon and text aligned.
+Required fields use medium primary labels and the containing panel’s semantic border colour. Outside a semantic panel, use the neutral accent. Optional fields use the standard outline and regular secondary labels at the same size. Omit asterisks. Use sentence case, preserve proper nouns and abbreviations, and derive required status from the implementation, including the translation policy. The Field accommodation control has an optional name label and a required type selector. Its integrated outline carries the hike accent, and its 56 px combined control keeps the icon and text aligned.
 
-Hover highlights the full contour and restores the semantic edge when the pointer leaves. Keyboard focus thickens the enclosing outline to 2 px and uses the admin focus colour. The required leading edge retains its semantic colour in the verified focus example. Error uses the validation colour and a visible message. The Field validation example retains the semantic leading edge. Keep the disabled palette and the original control dimensions. Read-only form values use the same value size at the adjacent label and control tracks.
+Use a rounded 2 px leading border for required controls and measure padding from its inner edge. Hover highlights the full contour and restores the semantic edge when the pointer leaves. Keyboard focus thickens the enclosing outline to 2 px and uses the admin focus colour. The required leading edge retains its semantic colour in the verified focus example. Error uses the validation colour and a visible message. The Field validation example retains the semantic leading edge. Keep the disabled palette and the original control dimensions. Read-only form values use the same value size at the adjacent label and control tracks.
 
 Use 160, 240, 320 and 480 px tracks for compact through wide inputs. Use the full available width for long-form text and keep Preview Markdown adjacent to its editor. Available group widths of at least 640, 480 and 360 px use label tracks of 160, 128 and 112 px respectively. Stack labels when there is insufficient room for a usable control. Maintain 16 px between tracks, 8 px between rows and 12 px between panels.
 
