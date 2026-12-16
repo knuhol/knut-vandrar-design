@@ -20,6 +20,18 @@ Design system, UI/UX mockups, interaction specifications and visual assets for t
 | `branding/` | Brand source files and guidelines |
 | `assets/icons/` and `assets/illustrations/` | Shared source assets |
 
+## Start a Pencil task
+
+Open this checkout as the Pencil workspace. **Select `/knut-vandrar-design` in the composer
+at the start of every design task**, including in an existing chat. Supply the Linear issue
+and the target surface. A previous conversation or the built-in pen.dev skill is insufficient.
+
+If the skill is missing or stale, use **Add SKILL.md file…** with the
+[workspace skill](.agents/skills/knut-vandrar-design/SKILL.md) from this checkout and
+select it again. Before any canvas edits, check the agent’s reply against the current files.
+If it cannot identify the applicable rules and design source, stop and resolve the missing context.
+For external agents using Pencil tools, explicitly invoke the same repository skill.
+
 ## Open designs in Pencil
 
 Open the `.pen` file from your local checkout using **File → Open** in Pencil. Start with [`admin.lib.pen`](admin/design-system/admin.lib.pen) for the reusable admin components and shared variables. Open [`reference.pen`](admin/design-system/reference.pen) for editable examples and verification captures. Keep its `captures/` directory beside it so the relative image paths resolve.
@@ -27,15 +39,6 @@ Open the `.pen` file from your local checkout using **File → Open** in Pencil.
 For public work, open [`public.lib.pen`](public/design-system/public.lib.pen) for reusable components and [`reference.pen`](public/design-system/reference.pen) for the public website examples. Keep the Pencil files and the repository’s shared asset directories in the checkout so relative references resolve. See the [public design-system guide](public/design-system/README.md) for the source baseline, component inventory and responsive conventions.
 
 The admin reference contains the original library snapshot, and KV-48 contains its own component definitions. Use a relative library path where Pencil supports it and verify the link from the saved feature file.
-
-## Workflow
-
-1. Read the corresponding Linear issue before designing. Record functional decisions in Linear as they are made.
-2. Keep one feature file and one canvas per issue. Use the lowercase issue ID as the filename, such as `kv-48.pen`. Group related screens and states together and reuse established components and variables.
-3. Review the mockups in Pencil and obtain explicit visual approval. With authorization, publish a versioned Pencil snapshot and attach its share link to the Linear issue. When updating a published snapshot, preserve its existing share URL.
-4. Commit related design changes at meaningful, owner-authorized milestones. Keep source files and required assets together, use portable relative paths, and keep temporary exports out of Git.
-
-See [AGENTS.md](AGENTS.md) for the design and review conventions.
 
 ## License
 
