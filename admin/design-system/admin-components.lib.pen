@@ -79046,7 +79046,7 @@
           "id": "kqwgq",
           "x": 13024,
           "y": 0,
-          "name": "B4 · Relationship panels · Desktop [Batch 4 · pending]",
+          "name": "B4 · Relationship panels · Desktop [Batch 4 · accepted showcase]",
           "width": 1360,
           "fill": "$surface",
           "layout": "vertical",
@@ -79058,14 +79058,14 @@
               "id": "jNiDh",
               "type": "ref",
               "ref": "AazWk",
-              "name": "KV-74 / Phase B / Level 1 / Batch 4 / Owner review",
+              "name": "KV-74 / Phase B / Level 1 / Batch 4 / Owner accepted",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "KV-74 / Phase B / Level 1 / Batch 4 / Owner review"
+                  "content": "KV-74 / Phase B / Level 1 / Batch 4 / Owner accepted"
                 }
               }
             },
@@ -79121,14 +79121,14 @@
                   "id": "Fysjq",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "REVIEW ONLY  /  BOUNDARY, OWNERSHIP AND GATE",
+                  "name": "COMPONENT CONTRACT / SHOWCASE CONTEXT",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "REVIEW ONLY  /  BOUNDARY, OWNERSHIP AND GATE"
+                      "content": "COMPONENT CONTRACT / SHOWCASE CONTEXT"
                     }
                   }
                 },
@@ -79136,14 +79136,14 @@
                   "id": "SCFfx",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Boundary · Dashed outlines enclose complete relationship panels under review, from their tinted edge to their last visible result. Location identity and row layout are context.",
+                  "name": "Boundary · The relationship panel contains its heading, disclosure and linked records. Location identity and sibling arrangement belong to the parent.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Boundary · Dashed outlines enclose complete relationship panels under review, from their tinted edge to their last visible result. Location identity and row layout are context."
+                      "content": "Boundary · The relationship panel contains its heading, disclosure and linked records. Location identity and sibling arrangement belong to the parent."
                     }
                   }
                 },
@@ -79166,14 +79166,14 @@
                   "id": "G2IhxE",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Review gate · Single and collapsed panels rest at 86 px. Every linked row is 36 px with or without metadata. Expanded panels retain the disclosure header height and grow with their records.",
+                  "name": "Accepted · Single and collapsed panels rest at 86 px. Every linked row is 36 px with 6 px visible horizontal padding. Expanded panels grow with their records.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Review gate · Single and collapsed panels rest at 86 px. Every linked row is 36 px with or without metadata. Expanded panels retain the disclosure header height and grow with their records."
+                      "content": "Accepted · Single and collapsed panels rest at 86 px. Every linked row is 36 px with 6 px visible horizontal padding. Expanded panels grow with their records."
                     }
                   }
                 }
@@ -79391,9 +79391,17 @@
                                     "meaning": "Open relation",
                                     "size": "detail"
                                   },
+                                  "width": 6.8,
                                   "descendants": {
                                     "G7F1t": {
-                                      "stroke": "$ink-secondary"
+                                      "stroke": "$ink-secondary",
+                                      "width": 6.8,
+                                      "viewBox": [
+                                        7.92,
+                                        0,
+                                        8.16,
+                                        24
+                                      ]
                                     }
                                   }
                                 }
@@ -79558,9 +79566,17 @@
                                     "meaning": "Open relation",
                                     "size": "detail"
                                   },
+                                  "width": 6.8,
                                   "descendants": {
                                     "G7F1t": {
-                                      "stroke": "$ink-secondary"
+                                      "stroke": "$ink-secondary",
+                                      "width": 6.8,
+                                      "viewBox": [
+                                        7.92,
+                                        0,
+                                        8.16,
+                                        24
+                                      ]
                                     }
                                   }
                                 }
@@ -79930,9 +79946,17 @@
                                     "meaning": "Open relation",
                                     "size": "detail"
                                   },
+                                  "width": 6.8,
                                   "descendants": {
                                     "G7F1t": {
-                                      "stroke": "$ink-secondary"
+                                      "stroke": "$ink-secondary",
+                                      "width": 6.8,
+                                      "viewBox": [
+                                        7.92,
+                                        0,
+                                        8.16,
+                                        24
+                                      ]
                                     }
                                   }
                                 }
@@ -80221,9 +80245,17 @@
                                     "meaning": "Open relation",
                                     "size": "detail"
                                   },
+                                  "width": 6.8,
                                   "descendants": {
                                     "G7F1t": {
-                                      "stroke": "$ink-secondary"
+                                      "stroke": "$ink-secondary",
+                                      "width": 6.8,
+                                      "viewBox": [
+                                        7.92,
+                                        0,
+                                        8.16,
+                                        24
+                                      ]
                                     }
                                   }
                                 }
@@ -80287,9 +80319,17 @@
                                     "meaning": "Open relation",
                                     "size": "detail"
                                   },
+                                  "width": 6.8,
                                   "descendants": {
                                     "G7F1t": {
-                                      "stroke": "$ink-secondary"
+                                      "stroke": "$ink-secondary",
+                                      "width": 6.8,
+                                      "viewBox": [
+                                        7.92,
+                                        0,
+                                        8.16,
+                                        24
+                                      ]
                                     }
                                   }
                                 }
@@ -80454,9 +80494,17 @@
                                     "meaning": "Open relation",
                                     "size": "detail"
                                   },
+                                  "width": 6.8,
                                   "descendants": {
                                     "G7F1t": {
-                                      "stroke": "$ink-secondary"
+                                      "stroke": "$ink-secondary",
+                                      "width": 6.8,
+                                      "viewBox": [
+                                        7.92,
+                                        0,
+                                        8.16,
+                                        24
+                                      ]
                                     }
                                   }
                                 }
@@ -80468,150 +80516,6 @@
                     }
                   ]
                 }
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "TlpuQ",
-              "x": 432,
-              "y": 440,
-              "name": "Review outline · Relationship panel · Linked hike",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete panel reconciliation",
-                "targets": [
-                  "vcf0k"
-                ],
-                "padding": 8
-              },
-              "width": 336,
-              "height": 102,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "hXYnD",
-              "x": 772,
-              "y": 440,
-              "name": "Review outline · Relationship panel · Linked route template",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete panel reconciliation",
-                "targets": [
-                  "S6nyl"
-                ],
-                "padding": 8
-              },
-              "width": 336,
-              "height": 102,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "kpDgP",
-              "x": 432,
-              "y": 594,
-              "name": "Review outline · Relationship panel · Linked hikes",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete panel reconciliation",
-                "targets": [
-                  "i2b2C"
-                ],
-                "padding": 8
-              },
-              "width": 336,
-              "height": 102,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "DMQcI",
-              "x": 772,
-              "y": 594,
-              "name": "Review outline · Relationship panel · Linked route template",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete panel reconciliation",
-                "targets": [
-                  "ty3Eu"
-                ],
-                "padding": 8
-              },
-              "width": 336,
-              "height": 102,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "yvlHX",
-              "x": 432,
-              "y": 748,
-              "name": "Review outline · Relationship panel · Linked hikes",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete panel reconciliation",
-                "targets": [
-                  "dYLaY"
-                ],
-                "padding": 8
-              },
-              "width": 336,
-              "height": 190,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "VjTIl",
-              "x": 772,
-              "y": 748,
-              "name": "Review outline · Relationship panel · Linked route template",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete panel reconciliation",
-                "targets": [
-                  "URUbR"
-                ],
-                "padding": 8
-              },
-              "width": 336,
-              "height": 102,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
               ]
             },
             {
@@ -80867,9 +80771,17 @@
                                         "meaning": "Open relation",
                                         "size": "detail"
                                       },
+                                      "width": 6.8,
                                       "descendants": {
                                         "G7F1t": {
-                                          "stroke": "$ink-secondary"
+                                          "stroke": "$ink-secondary",
+                                          "width": 6.8,
+                                          "viewBox": [
+                                            7.92,
+                                            0,
+                                            8.16,
+                                            24
+                                          ]
                                         }
                                       }
                                     }
@@ -80933,9 +80845,17 @@
                                         "meaning": "Open relation",
                                         "size": "detail"
                                       },
+                                      "width": 6.8,
                                       "descendants": {
                                         "G7F1t": {
-                                          "stroke": "$ink-secondary"
+                                          "stroke": "$ink-secondary",
+                                          "width": 6.8,
+                                          "viewBox": [
+                                            7.92,
+                                            0,
+                                            8.16,
+                                            24
+                                          ]
                                         }
                                       }
                                     }
@@ -81338,9 +81258,17 @@
                                         "meaning": "Open relation",
                                         "size": "detail"
                                       },
+                                      "width": 6.8,
                                       "descendants": {
                                         "G7F1t": {
-                                          "stroke": "$ink-secondary"
+                                          "stroke": "$ink-secondary",
+                                          "width": 6.8,
+                                          "viewBox": [
+                                            7.92,
+                                            0,
+                                            8.16,
+                                            24
+                                          ]
                                         }
                                       }
                                     }
@@ -81404,9 +81332,17 @@
                                         "meaning": "Open relation",
                                         "size": "detail"
                                       },
+                                      "width": 6.8,
                                       "descendants": {
                                         "G7F1t": {
-                                          "stroke": "$ink-secondary"
+                                          "stroke": "$ink-secondary",
+                                          "width": 6.8,
+                                          "viewBox": [
+                                            7.92,
+                                            0,
+                                            8.16,
+                                            24
+                                          ]
                                         }
                                       }
                                     }
@@ -81604,9 +81540,17 @@
                                         "meaning": "Open relation",
                                         "size": "detail"
                                       },
+                                      "width": 6.8,
                                       "descendants": {
                                         "G7F1t": {
-                                          "stroke": "$ink-secondary"
+                                          "stroke": "$ink-secondary",
+                                          "width": 6.8,
+                                          "viewBox": [
+                                            7.92,
+                                            0,
+                                            8.16,
+                                            24
+                                          ]
                                         }
                                       }
                                     }
@@ -81670,9 +81614,17 @@
                                         "meaning": "Open relation",
                                         "size": "detail"
                                       },
+                                      "width": 6.8,
                                       "descendants": {
                                         "G7F1t": {
-                                          "stroke": "$ink-secondary"
+                                          "stroke": "$ink-secondary",
+                                          "width": 6.8,
+                                          "viewBox": [
+                                            7.92,
+                                            0,
+                                            8.16,
+                                            24
+                                          ]
                                         }
                                       }
                                     }
@@ -81736,9 +81688,17 @@
                                         "meaning": "Open relation",
                                         "size": "detail"
                                       },
+                                      "width": 6.8,
                                       "descendants": {
                                         "G7F1t": {
-                                          "stroke": "$ink-secondary"
+                                          "stroke": "$ink-secondary",
+                                          "width": 6.8,
+                                          "viewBox": [
+                                            7.92,
+                                            0,
+                                            8.16,
+                                            24
+                                          ]
                                         }
                                       }
                                     }
@@ -81768,102 +81728,6 @@
                   "content": "Desktop · Siblings align at the top. Single and collapsed panels keep their 86 px resting height. Each expanded panel grows with its own results."
                 }
               }
-            },
-            {
-              "type": "rectangle",
-              "id": "VISLv",
-              "x": 432,
-              "y": 990,
-              "name": "Review outline · Relationship panel · Linked hikes",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete panel reconciliation",
-                "targets": [
-                  "yHLYu"
-                ],
-                "padding": 8
-              },
-              "width": 336,
-              "height": 190,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "WhKjX",
-              "x": 772,
-              "y": 990,
-              "name": "Review outline · Relationship panel · Linked route templates",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete panel reconciliation",
-                "targets": [
-                  "ERgTw"
-                ],
-                "padding": 8
-              },
-              "width": 336,
-              "height": 102,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "zZSqC",
-              "x": 432,
-              "y": 1232,
-              "name": "Review outline · Relationship panel · Linked hikes",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete panel reconciliation",
-                "targets": [
-                  "NfCh3"
-                ],
-                "padding": 8
-              },
-              "width": 336,
-              "height": 190,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "VkHU9",
-              "x": 772,
-              "y": 1232,
-              "name": "Review outline · Relationship panel · Linked route templates",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete panel reconciliation",
-                "targets": [
-                  "m1ofn"
-                ],
-                "padding": 8
-              },
-              "width": 336,
-              "height": 234,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
             }
           ]
         },
@@ -81872,7 +81736,7 @@
           "id": "gzq3z",
           "x": 14512,
           "y": 0,
-          "name": "B4.01 · Relationship panels · Narrow and metadata [Batch 4 · pending]",
+          "name": "B4.01 · Relationship panels · Narrow and metadata [Batch 4 · accepted showcase]",
           "width": 1360,
           "fill": "$surface",
           "layout": "vertical",
@@ -81884,14 +81748,14 @@
               "id": "OrcdL",
               "type": "ref",
               "ref": "AazWk",
-              "name": "KV-74 / Phase B / Level 1 / Batch 4 / Owner review",
+              "name": "KV-74 / Phase B / Level 1 / Batch 4 / Owner accepted",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "KV-74 / Phase B / Level 1 / Batch 4 / Owner review"
+                  "content": "KV-74 / Phase B / Level 1 / Batch 4 / Owner accepted"
                 }
               }
             },
@@ -81947,14 +81811,14 @@
                   "id": "JgF4r",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "REVIEW ONLY  /  BOUNDARY, OWNERSHIP AND GATE",
+                  "name": "COMPONENT CONTRACT / SHOWCASE CONTEXT",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "REVIEW ONLY  /  BOUNDARY, OWNERSHIP AND GATE"
+                      "content": "COMPONENT CONTRACT / SHOWCASE CONTEXT"
                     }
                   }
                 },
@@ -81962,14 +81826,14 @@
                   "id": "g5TN7t",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Boundary · Dashed outlines enclose complete panels. Directory identities, the specimen captions and the space between panels are context.",
+                  "name": "Boundary · Directory identities, specimen captions and space between panels belong to the showcase.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Boundary · Dashed outlines enclose complete panels. Directory identities, the specimen captions and the space between panels are context."
+                      "content": "Boundary · Directory identities, specimen captions and space between panels belong to the showcase."
                     }
                   }
                 },
@@ -81992,14 +81856,14 @@
                   "id": "eIFz1",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Review gate · Review narrow layout, metadata and link focus. Review the complete Level 1 panel here. Broader directory and collection questions remain in B5.",
+                  "name": "Accepted · Narrow panels keep their independent widths, inline metadata and link focus. Directory and collection review remains separate.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Review gate · Review narrow layout, metadata and link focus. Review the complete Level 1 panel here. Broader directory and collection questions remain in B5."
+                      "content": "Accepted · Narrow panels keep their independent widths, inline metadata and link focus. Directory and collection review remains separate."
                     }
                   }
                 }
@@ -82242,9 +82106,17 @@
                                     "meaning": "Open relation",
                                     "size": "detail"
                                   },
+                                  "width": 6.8,
                                   "descendants": {
                                     "G7F1t": {
-                                      "stroke": "$ink-secondary"
+                                      "stroke": "$ink-secondary",
+                                      "width": 6.8,
+                                      "viewBox": [
+                                        7.92,
+                                        0,
+                                        8.16,
+                                        24
+                                      ]
                                     }
                                   }
                                 }
@@ -82434,9 +82306,17 @@
                                     "meaning": "Open relation",
                                     "size": "detail"
                                   },
+                                  "width": 6.8,
                                   "descendants": {
                                     "G7F1t": {
-                                      "stroke": "$ink-secondary"
+                                      "stroke": "$ink-secondary",
+                                      "width": 6.8,
+                                      "viewBox": [
+                                        7.92,
+                                        0,
+                                        8.16,
+                                        24
+                                      ]
                                     }
                                   }
                                 }
@@ -82812,9 +82692,17 @@
                                     "meaning": "Open relation",
                                     "size": "detail"
                                   },
+                                  "width": 6.8,
                                   "descendants": {
                                     "G7F1t": {
-                                      "stroke": "$ink-secondary"
+                                      "stroke": "$ink-secondary",
+                                      "width": 6.8,
+                                      "viewBox": [
+                                        7.92,
+                                        0,
+                                        8.16,
+                                        24
+                                      ]
                                     }
                                   }
                                 }
@@ -83080,9 +82968,17 @@
                                     "meaning": "Open relation",
                                     "size": "detail"
                                   },
+                                  "width": 6.8,
                                   "descendants": {
                                     "G7F1t": {
-                                      "stroke": "$ink-secondary"
+                                      "stroke": "$ink-secondary",
+                                      "width": 6.8,
+                                      "viewBox": [
+                                        7.92,
+                                        0,
+                                        8.16,
+                                        24
+                                      ]
                                     }
                                   }
                                 }
@@ -83168,9 +83064,17 @@
                                     "meaning": "Open relation",
                                     "size": "detail"
                                   },
+                                  "width": 6.8,
                                   "descendants": {
                                     "G7F1t": {
-                                      "stroke": "$ink-secondary"
+                                      "stroke": "$ink-secondary",
+                                      "width": 6.8,
+                                      "viewBox": [
+                                        7.92,
+                                        0,
+                                        8.16,
+                                        24
+                                      ]
                                     }
                                   }
                                 }
@@ -83335,9 +83239,17 @@
                                     "meaning": "Open relation",
                                     "size": "detail"
                                   },
+                                  "width": 6.8,
                                   "descendants": {
                                     "G7F1t": {
-                                      "stroke": "$ink-secondary"
+                                      "stroke": "$ink-secondary",
+                                      "width": 6.8,
+                                      "viewBox": [
+                                        7.92,
+                                        0,
+                                        8.16,
+                                        24
+                                      ]
                                     }
                                   }
                                 }
@@ -83570,9 +83482,17 @@
                                     "meaning": "Open relation",
                                     "size": "detail"
                                   },
+                                  "width": 6.8,
                                   "descendants": {
                                     "G7F1t": {
-                                      "stroke": "$ink-secondary"
+                                      "stroke": "$ink-secondary",
+                                      "width": 6.8,
+                                      "viewBox": [
+                                        7.92,
+                                        0,
+                                        8.16,
+                                        24
+                                      ]
                                     }
                                   }
                                 }
@@ -83762,9 +83682,17 @@
                                     "meaning": "Open relation",
                                     "size": "detail"
                                   },
+                                  "width": 6.8,
                                   "descendants": {
                                     "G7F1t": {
-                                      "stroke": "$ink-secondary"
+                                      "stroke": "$ink-secondary",
+                                      "width": 6.8,
+                                      "viewBox": [
+                                        7.92,
+                                        0,
+                                        8.16,
+                                        24
+                                      ]
                                     }
                                   }
                                 }
@@ -83795,198 +83723,6 @@
             },
             {
               "type": "rectangle",
-              "id": "gSuy4",
-              "x": 432,
-              "y": 362,
-              "name": "Review outline · Relationship panel · Linked trail",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete panel reconciliation",
-                "targets": [
-                  "S8ly0v"
-                ],
-                "padding": 8
-              },
-              "width": 336,
-              "height": 102,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "ofrc3",
-              "x": 772,
-              "y": 362,
-              "name": "Review outline · Relationship panel · Linked hike",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete panel reconciliation",
-                "targets": [
-                  "ik67H"
-                ],
-                "padding": 8
-              },
-              "width": 336,
-              "height": 102,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "O2C5B",
-              "x": 48,
-              "y": 646,
-              "name": "Review outline · Relationship panel · Linked hikes",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete panel reconciliation",
-                "targets": [
-                  "ZafrI"
-                ],
-                "padding": 8
-              },
-              "width": 348,
-              "height": 102,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "e9A3h",
-              "x": 48,
-              "y": 748,
-              "name": "Review outline · Relationship panel · Linked route template",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete panel reconciliation",
-                "targets": [
-                  "LwEUx"
-                ],
-                "padding": 8
-              },
-              "width": 348,
-              "height": 102,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "I7k2l",
-              "x": 452,
-              "y": 646,
-              "name": "Review outline · Relationship panel · Linked hikes",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete panel reconciliation",
-                "targets": [
-                  "iL27i"
-                ],
-                "padding": 8
-              },
-              "width": 348,
-              "height": 190,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "L8MQkf",
-              "x": 452,
-              "y": 836,
-              "name": "Review outline · Relationship panel · Linked route template",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete panel reconciliation",
-                "targets": [
-                  "LXfx1"
-                ],
-                "padding": 8
-              },
-              "width": 348,
-              "height": 102,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "q5KLwk",
-              "x": 856,
-              "y": 604,
-              "name": "Review outline · Relationship panel · Linked trail",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete panel reconciliation",
-                "targets": [
-                  "ev43c"
-                ],
-                "padding": 8
-              },
-              "width": 348,
-              "height": 102,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "v9mE3b",
-              "x": 856,
-              "y": 706,
-              "name": "Review outline · Relationship panel · Linked hike",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete panel reconciliation",
-                "targets": [
-                  "xiri4"
-                ],
-                "padding": 8
-              },
-              "width": 348,
-              "height": 102,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
               "id": "bCcK8",
               "x": 870,
               "y": 754,
@@ -84011,7 +83747,7 @@
           "id": "tbl7y",
           "x": 15984,
           "y": 0,
-          "name": "B4 · RelationshipPanel · Level 1 [Batch 4 · pending]",
+          "name": "B4 · RelationshipPanel · Level 1 [Batch 4 · accepted showcase]",
           "width": 1184,
           "fill": "$surface",
           "layout": "vertical",
@@ -84023,14 +83759,14 @@
               "id": "XjoUN",
               "type": "ref",
               "ref": "AazWk",
-              "name": "KV-74 / Phase B / Level 1 / Batch 4 / Owner review",
+              "name": "KV-74 / Phase B / Level 1 / Batch 4 / Owner accepted",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "KV-74 / Phase B / Level 1 / Batch 4 / Owner review"
+                  "content": "KV-74 / Phase B / Level 1 / Batch 4 / Owner accepted"
                 }
               }
             },
@@ -84086,14 +83822,14 @@
                   "id": "CU3qA",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "REVIEW ONLY  /  BOUNDARY, OWNERSHIP AND GATE",
+                  "name": "COMPONENT CONTRACT / SHOWCASE CONTEXT",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "REVIEW ONLY  /  BOUNDARY, OWNERSHIP AND GATE"
+                      "content": "COMPONENT CONTRACT / SHOWCASE CONTEXT"
                     }
                   }
                 },
@@ -84101,14 +83837,14 @@
                   "id": "roXS9",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Boundary · Each outline encloses a complete panel with its heading, disclosure summary or record links, and any inline metadata.",
+                  "name": "Boundary · The panel contains its heading, disclosure summary or record links, and any inline metadata.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Boundary · Each outline encloses a complete panel with its heading, disclosure summary or record links, and any inline metadata."
+                      "content": "Boundary · The panel contains its heading, disclosure summary or record links, and any inline metadata."
                     }
                   }
                 },
@@ -84131,14 +83867,14 @@
                   "id": "b4R6z",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Review gate · Review the full Level 1 boundary and its fixed and fluid uses. Existing links, toggling, search, loading, scrolling, paging and recovery stay in their current consumers.",
+                  "name": "Accepted · The panel has 320 px fixed and fluid width modes. Existing links, toggling, search, loading, scrolling, paging and recovery stay in their current consumers.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Review gate · Review the full Level 1 boundary and its fixed and fluid uses. Existing links, toggling, search, loading, scrolling, paging and recovery stay in their current consumers."
+                      "content": "Accepted · The panel has 320 px fixed and fluid width modes. Existing links, toggling, search, loading, scrolling, paging and recovery stay in their current consumers."
                     }
                   }
                 }
@@ -84155,7 +83891,7 @@
                 {
                   "type": "variants",
                   "id": "AfBYx",
-                  "name": "RelationshipPanel [B · Level 1 · Batch 4 · proposed]",
+                  "name": "RelationshipPanel [B · Level 1 · Batch 4 · accepted]",
                   "metadata": {
                     "type": "design-system",
                     "classification": "B",
@@ -84331,9 +84067,17 @@
                                     "meaning": "Open relation",
                                     "size": "detail"
                                   },
+                                  "width": 6.8,
                                   "descendants": {
                                     "G7F1t": {
-                                      "stroke": "$ink-secondary"
+                                      "stroke": "$ink-secondary",
+                                      "width": 6.8,
+                                      "viewBox": [
+                                        7.92,
+                                        0,
+                                        8.16,
+                                        24
+                                      ]
                                     }
                                   }
                                 }
@@ -84685,9 +84429,17 @@
                                     "meaning": "Open relation",
                                     "size": "detail"
                                   },
+                                  "width": 6.8,
                                   "descendants": {
                                     "G7F1t": {
-                                      "stroke": "$ink-secondary"
+                                      "stroke": "$ink-secondary",
+                                      "width": 6.8,
+                                      "viewBox": [
+                                        7.92,
+                                        0,
+                                        8.16,
+                                        24
+                                      ]
                                     }
                                   }
                                 }
@@ -84751,9 +84503,17 @@
                                     "meaning": "Open relation",
                                     "size": "detail"
                                   },
+                                  "width": 6.8,
                                   "descendants": {
                                     "G7F1t": {
-                                      "stroke": "$ink-secondary"
+                                      "stroke": "$ink-secondary",
+                                      "width": 6.8,
+                                      "viewBox": [
+                                        7.92,
+                                        0,
+                                        8.16,
+                                        24
+                                      ]
                                     }
                                   }
                                 }
@@ -84945,9 +84705,17 @@
                                     "meaning": "Open relation",
                                     "size": "detail"
                                   },
+                                  "width": 6.8,
                                   "descendants": {
                                     "G7F1t": {
-                                      "stroke": "$ink-secondary"
+                                      "stroke": "$ink-secondary",
+                                      "width": 6.8,
+                                      "viewBox": [
+                                        7.92,
+                                        0,
+                                        8.16,
+                                        24
+                                      ]
                                     }
                                   }
                                 }
@@ -85011,9 +84779,17 @@
                                     "meaning": "Open relation",
                                     "size": "detail"
                                   },
+                                  "width": 6.8,
                                   "descendants": {
                                     "G7F1t": {
-                                      "stroke": "$ink-secondary"
+                                      "stroke": "$ink-secondary",
+                                      "width": 6.8,
+                                      "viewBox": [
+                                        7.92,
+                                        0,
+                                        8.16,
+                                        24
+                                      ]
                                     }
                                   }
                                 }
@@ -85289,150 +85065,6 @@
                   ]
                 }
               ]
-            },
-            {
-              "type": "rectangle",
-              "id": "e5xHF",
-              "x": 36,
-              "y": 402,
-              "name": "Review outline · single",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete Level 1 review unit",
-                "targets": [
-                  "BJIHV"
-                ],
-                "padding": 8
-              },
-              "width": 336,
-              "height": 102,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "qV81U",
-              "x": 380,
-              "y": 402,
-              "name": "Review outline · collapsed",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete Level 1 review unit",
-                "targets": [
-                  "E1rzSW"
-                ],
-                "padding": 8
-              },
-              "width": 336,
-              "height": 102,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "tuPbT",
-              "x": 724,
-              "y": 402,
-              "name": "Review outline · expanded",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete Level 1 review unit",
-                "targets": [
-                  "U0115"
-                ],
-                "padding": 8
-              },
-              "width": 336,
-              "height": 190,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "a7iiry",
-              "x": 36,
-              "y": 608,
-              "name": "Review outline · collection",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete Level 1 review unit",
-                "targets": [
-                  "N0TQV"
-                ],
-                "padding": 8
-              },
-              "width": 336,
-              "height": 146,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "bxmNb",
-              "x": 48,
-              "y": 852,
-              "name": "Review outline · RelationshipPanel · fixed",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete Level 1 review unit",
-                "targets": [
-                  "lSOKs"
-                ],
-                "padding": 8
-              },
-              "width": 336,
-              "height": 102,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "kPPS8",
-              "x": 450,
-              "y": 852,
-              "name": "Review outline · RelationshipPanel · fluid",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete Level 1 review unit",
-                "targets": [
-                  "vjSiB"
-                ],
-                "padding": 8
-              },
-              "width": 686,
-              "height": 190,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
             }
           ]
         },
@@ -85441,7 +85073,7 @@
           "id": "XQRns",
           "x": 17300,
           "y": 0,
-          "name": "B4.02 · Breadcrumbs · Level 1 [Batch 4 · pending]",
+          "name": "B4.02 · Breadcrumbs · Level 1 [Batch 4 · accepted showcase]",
           "width": 1248,
           "fill": "$surface",
           "layout": "vertical",
@@ -85453,14 +85085,14 @@
               "id": "WD0t6",
               "type": "ref",
               "ref": "AazWk",
-              "name": "KV-74 / Phase B / Level 1 / Batch 4 / Owner review",
+              "name": "KV-74 / Phase B / Level 1 / Batch 4 / Owner accepted",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "KV-74 / Phase B / Level 1 / Batch 4 / Owner review"
+                  "content": "KV-74 / Phase B / Level 1 / Batch 4 / Owner accepted"
                 }
               }
             },
@@ -85516,14 +85148,14 @@
                   "id": "bhxPk",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "REVIEW ONLY  /  BOUNDARY, OWNERSHIP AND GATE",
+                  "name": "COMPONENT CONTRACT / SHOWCASE CONTEXT",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "REVIEW ONLY  /  BOUNDARY, OWNERSHIP AND GATE"
+                      "content": "COMPONENT CONTRACT / SHOWCASE CONTEXT"
                     }
                   }
                 },
@@ -85531,14 +85163,14 @@
                   "id": "o1Ckz",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Boundary · Dashed outlines enclose the complete trail only. Workspace headings and route captions are evidence.",
+                  "name": "Boundary · Breadcrumbs owns the trail. Workspace headings and route captions belong to the showcase.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Boundary · Dashed outlines enclose the complete trail only. Workspace headings and route captions are evidence."
+                      "content": "Boundary · Breadcrumbs owns the trail. Workspace headings and route captions belong to the showcase."
                     }
                   }
                 },
@@ -85561,14 +85193,14 @@
                   "id": "OGxk5",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Review gate · Compare the unchanged single-line trail with the proposed 4 px gap between wrapped rows. Review fallback names and current-page distinction. Header assembly remains Level 2.",
+                  "name": "Accepted · Use one 8 px gap on both sides of each visible chevron and 4 px between wrapped rows. Preserve fallback names and current-page distinction. Header assembly remains Level 2.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Review gate · Compare the unchanged single-line trail with the proposed 4 px gap between wrapped rows. Review fallback names and current-page distinction. Header assembly remains Level 2."
+                      "content": "Accepted · Use one 8 px gap on both sides of each visible chevron and 4 px between wrapped rows. Preserve fallback names and current-page distinction. Header assembly remains Level 2."
                     }
                   }
                 }
@@ -85585,7 +85217,7 @@
                 {
                   "type": "variants",
                   "id": "bfBul",
-                  "name": "Breadcrumbs [B · Level 1 · Batch 4 · proposed]",
+                  "name": "Breadcrumbs [B · Level 1 · Batch 4 · accepted]",
                   "metadata": {
                     "type": "design-system",
                     "classification": "B",
@@ -85608,91 +85240,108 @@
                       "id": "Q9ywX",
                       "name": "inline",
                       "width": 680,
+                      "height": 28,
                       "reusable": {
                         "presentation": "inline"
                       },
-                      "gap": 8,
+                      "gap": "$space-8",
+                      "alignItems": "center",
                       "children": [
                         {
                           "type": "frame",
-                          "id": "Xqu5v",
-                          "name": "Ancestor links",
-                          "gap": 8,
+                          "id": "tcGFp",
+                          "name": "Ancestor 1",
+                          "height": 28,
                           "alignItems": "center",
                           "children": [
                             {
-                              "type": "frame",
-                              "id": "tcGFp",
-                              "name": "Ancestor 1",
-                              "height": 28,
-                              "gap": 8,
-                              "alignItems": "center",
-                              "children": [
-                                {
-                                  "id": "K7fb1",
-                                  "type": "ref",
-                                  "ref": "AazWk",
-                                  "name": "Tags",
-                                  "variant": {
-                                    "role": "meta"
-                                  },
-                                  "width": 42,
-                                  "descendants": {
-                                    "W8BkX5": {
-                                      "content": "Tags",
-                                      "fill": "$interactive"
-                                    }
-                                  }
-                                },
-                                {
-                                  "id": "o4myBb",
-                                  "type": "ref",
-                                  "ref": "Imx1x",
-                                  "name": "Decorative separator",
-                                  "variant": {
-                                    "meaning": "Open relation",
-                                    "size": "detail"
-                                  }
+                              "id": "K7fb1",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "Tags",
+                              "variant": {
+                                "role": "meta"
+                              },
+                              "width": 37,
+                              "descendants": {
+                                "W8BkX5": {
+                                  "content": "Tags",
+                                  "fill": "$interactive",
+                                  "textGrowth": "auto"
                                 }
-                              ]
-                            },
-                            {
-                              "type": "frame",
-                              "id": "D8U5pL",
-                              "name": "Ancestor 2",
-                              "height": 28,
-                              "gap": 8,
-                              "alignItems": "center",
-                              "children": [
-                                {
-                                  "id": "KNTxN",
-                                  "type": "ref",
-                                  "ref": "AazWk",
-                                  "name": "Group: Terrain",
-                                  "variant": {
-                                    "role": "meta"
-                                  },
-                                  "width": 128,
-                                  "descendants": {
-                                    "W8BkX5": {
-                                      "content": "Group: Terrain",
-                                      "fill": "$interactive"
-                                    }
-                                  }
-                                },
-                                {
-                                  "id": "ZiAKv",
-                                  "type": "ref",
-                                  "ref": "Imx1x",
-                                  "name": "Decorative separator",
-                                  "variant": {
-                                    "meaning": "Open relation",
-                                    "size": "detail"
-                                  }
-                                }
-                              ]
+                              }
                             }
                           ]
+                        },
+                        {
+                          "id": "o4myBb",
+                          "type": "ref",
+                          "ref": "Imx1x",
+                          "name": "Decorative separator",
+                          "variant": {
+                            "meaning": "Open relation",
+                            "size": "detail"
+                          },
+                          "width": 6.8,
+                          "descendants": {
+                            "G7F1t": {
+                              "width": 6.8,
+                              "viewBox": [
+                                7.92,
+                                0,
+                                8.16,
+                                24
+                              ]
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "D8U5pL",
+                          "name": "Ancestor 2",
+                          "height": 28,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "KNTxN",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "Group: Terrain",
+                              "variant": {
+                                "role": "meta"
+                              },
+                              "width": 112,
+                              "descendants": {
+                                "W8BkX5": {
+                                  "content": "Group: Terrain",
+                                  "fill": "$interactive",
+                                  "textGrowth": "auto"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "ZiAKv",
+                          "type": "ref",
+                          "ref": "Imx1x",
+                          "name": "Decorative separator",
+                          "variant": {
+                            "meaning": "Open relation",
+                            "size": "detail"
+                          },
+                          "width": 6.8,
+                          "descendants": {
+                            "G7F1t": {
+                              "width": 6.8,
+                              "viewBox": [
+                                7.92,
+                                0,
+                                8.16,
+                                24
+                              ]
+                            }
+                          }
                         },
                         {
                           "id": "FgDhG",
@@ -85726,7 +85375,8 @@
                           "type": "frame",
                           "id": "JQdOO",
                           "name": "Ancestor links",
-                          "gap": 8,
+                          "height": 44,
+                          "gap": "$space-8",
                           "alignItems": "center",
                           "children": [
                             {
@@ -85734,7 +85384,6 @@
                               "id": "KGkVR",
                               "name": "Ancestor 1",
                               "height": 44,
-                              "gap": 8,
                               "alignItems": "center",
                               "children": [
                                 {
@@ -85745,32 +85394,44 @@
                                   "variant": {
                                     "role": "meta"
                                   },
-                                  "width": 44,
+                                  "width": 37,
                                   "descendants": {
                                     "W8BkX5": {
                                       "content": "Tags",
-                                      "fill": "$interactive"
+                                      "fill": "$interactive",
+                                      "textGrowth": "auto"
                                     }
-                                  }
-                                },
-                                {
-                                  "id": "sgg4c",
-                                  "type": "ref",
-                                  "ref": "Imx1x",
-                                  "name": "Decorative separator",
-                                  "variant": {
-                                    "meaning": "Open relation",
-                                    "size": "detail"
                                   }
                                 }
                               ]
+                            },
+                            {
+                              "id": "sgg4c",
+                              "type": "ref",
+                              "ref": "Imx1x",
+                              "name": "Decorative separator",
+                              "variant": {
+                                "meaning": "Open relation",
+                                "size": "detail"
+                              },
+                              "width": 6.8,
+                              "descendants": {
+                                "G7F1t": {
+                                  "width": 6.8,
+                                  "viewBox": [
+                                    7.92,
+                                    0,
+                                    8.16,
+                                    24
+                                  ]
+                                }
+                              }
                             },
                             {
                               "type": "frame",
                               "id": "y4Kpy",
                               "name": "Ancestor 2",
                               "height": 44,
-                              "gap": 8,
                               "alignItems": "center",
                               "children": [
                                 {
@@ -85781,25 +85442,38 @@
                                   "variant": {
                                     "role": "meta"
                                   },
-                                  "width": 128,
+                                  "width": 112,
                                   "descendants": {
                                     "W8BkX5": {
                                       "content": "Group: Terrain",
-                                      "fill": "$interactive"
+                                      "fill": "$interactive",
+                                      "textGrowth": "auto"
                                     }
-                                  }
-                                },
-                                {
-                                  "id": "ULru5",
-                                  "type": "ref",
-                                  "ref": "Imx1x",
-                                  "name": "Decorative separator",
-                                  "variant": {
-                                    "meaning": "Open relation",
-                                    "size": "detail"
                                   }
                                 }
                               ]
+                            },
+                            {
+                              "id": "ULru5",
+                              "type": "ref",
+                              "ref": "Imx1x",
+                              "name": "Decorative separator",
+                              "variant": {
+                                "meaning": "Open relation",
+                                "size": "detail"
+                              },
+                              "width": 6.8,
+                              "descendants": {
+                                "G7F1t": {
+                                  "width": 6.8,
+                                  "viewBox": [
+                                    7.92,
+                                    0,
+                                    8.16,
+                                    24
+                                  ]
+                                }
+                              }
                             }
                           ]
                         },
@@ -85940,51 +85614,56 @@
                   "id": "pk9JS",
                   "name": "Existing route example",
                   "width": "fill_container",
-                  "gap": 8,
+                  "height": 28,
+                  "gap": "$space-8",
+                  "alignItems": "center",
                   "children": [
                     {
                       "type": "frame",
-                      "id": "G4CqdI",
-                      "name": "Ancestor links",
-                      "gap": 8,
+                      "id": "yf30f",
+                      "name": "Ancestor 1",
                       "alignItems": "center",
                       "children": [
                         {
-                          "type": "frame",
-                          "id": "yf30f",
-                          "name": "Ancestor 1",
-                          "gap": 8,
-                          "alignItems": "center",
-                          "children": [
-                            {
-                              "id": "fdd6o",
-                              "type": "ref",
-                              "ref": "AazWk",
-                              "name": "Hikes",
-                              "variant": {
-                                "role": "meta"
-                              },
-                              "width": 54,
-                              "descendants": {
-                                "W8BkX5": {
-                                  "content": "Hikes",
-                                  "fill": "$interactive"
-                                }
-                              }
-                            },
-                            {
-                              "id": "t6lzv",
-                              "type": "ref",
-                              "ref": "Imx1x",
-                              "name": "Decorative separator",
-                              "variant": {
-                                "meaning": "Open relation",
-                                "size": "detail"
-                              }
+                          "id": "fdd6o",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Hikes",
+                          "variant": {
+                            "role": "meta"
+                          },
+                          "width": 44,
+                          "descendants": {
+                            "W8BkX5": {
+                              "content": "Hikes",
+                              "fill": "$interactive",
+                              "textGrowth": "auto"
                             }
-                          ]
+                          }
                         }
                       ]
+                    },
+                    {
+                      "id": "t6lzv",
+                      "type": "ref",
+                      "ref": "Imx1x",
+                      "name": "Decorative separator",
+                      "variant": {
+                        "meaning": "Open relation",
+                        "size": "detail"
+                      },
+                      "width": 6.8,
+                      "descendants": {
+                        "G7F1t": {
+                          "width": 6.8,
+                          "viewBox": [
+                            7.92,
+                            0,
+                            8.16,
+                            24
+                          ]
+                        }
+                      }
                     },
                     {
                       "id": "IKkcM",
@@ -86008,51 +85687,56 @@
                   "id": "n8nxjy",
                   "name": "Existing route example",
                   "width": "fill_container",
-                  "gap": 8,
+                  "height": 28,
+                  "gap": "$space-8",
+                  "alignItems": "center",
                   "children": [
                     {
                       "type": "frame",
-                      "id": "fk5sh",
-                      "name": "Ancestor links",
-                      "gap": 8,
+                      "id": "PQG4c",
+                      "name": "Ancestor 1",
                       "alignItems": "center",
                       "children": [
                         {
-                          "type": "frame",
-                          "id": "PQG4c",
-                          "name": "Ancestor 1",
-                          "gap": 8,
-                          "alignItems": "center",
-                          "children": [
-                            {
-                              "id": "uy96s",
-                              "type": "ref",
-                              "ref": "AazWk",
-                              "name": "Translation configurations",
-                              "variant": {
-                                "role": "meta"
-                              },
-                              "width": 242,
-                              "descendants": {
-                                "W8BkX5": {
-                                  "content": "Translation configurations",
-                                  "fill": "$interactive"
-                                }
-                              }
-                            },
-                            {
-                              "id": "WxjHk",
-                              "type": "ref",
-                              "ref": "Imx1x",
-                              "name": "Decorative separator",
-                              "variant": {
-                                "meaning": "Open relation",
-                                "size": "detail"
-                              }
+                          "id": "uy96s",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Translation configurations",
+                          "variant": {
+                            "role": "meta"
+                          },
+                          "width": 206,
+                          "descendants": {
+                            "W8BkX5": {
+                              "content": "Translation configurations",
+                              "fill": "$interactive",
+                              "textGrowth": "auto"
                             }
-                          ]
+                          }
                         }
                       ]
+                    },
+                    {
+                      "id": "WxjHk",
+                      "type": "ref",
+                      "ref": "Imx1x",
+                      "name": "Decorative separator",
+                      "variant": {
+                        "meaning": "Open relation",
+                        "size": "detail"
+                      },
+                      "width": 6.8,
+                      "descendants": {
+                        "G7F1t": {
+                          "width": 6.8,
+                          "viewBox": [
+                            7.92,
+                            0,
+                            8.16,
+                            24
+                          ]
+                        }
+                      }
                     },
                     {
                       "id": "OxGkA",
@@ -86176,102 +85860,6 @@
                   ]
                 }
               ]
-            },
-            {
-              "type": "rectangle",
-              "id": "ReToG",
-              "x": 36,
-              "y": 402,
-              "name": "Review outline · inline",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete Level 1 review unit",
-                "targets": [
-                  "Q9ywX"
-                ],
-                "padding": 8
-              },
-              "width": 696,
-              "height": 44,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "iF8vH",
-              "x": 748,
-              "y": 402,
-              "name": "Review outline · wrapped",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete Level 1 review unit",
-                "targets": [
-                  "mtWfw"
-                ],
-                "padding": 8
-              },
-              "width": 336,
-              "height": 90,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "YY6iu",
-              "x": 48,
-              "y": 574,
-              "name": "Review outline · Breadcrumbs · inline",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete Level 1 review unit",
-                "targets": [
-                  "gevqg"
-                ],
-                "padding": 8
-              },
-              "width": 744,
-              "height": 44,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "OageV",
-              "x": 848,
-              "y": 574,
-              "name": "Review outline · Breadcrumbs · wrapped",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete Level 1 review unit",
-                "targets": [
-                  "OivcQ"
-                ],
-                "padding": 8
-              },
-              "width": 352,
-              "height": 90,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
             }
           ]
         },
@@ -86280,7 +85868,7 @@
           "id": "wjJct",
           "x": 18680,
           "y": 0,
-          "name": "B4.03 · TabStrip · Level 1 [Batch 4 · pending]",
+          "name": "B4.03 · TabStrip · Level 1 [Batch 4 · accepted showcase]",
           "width": 1328,
           "fill": "$surface",
           "layout": "vertical",
@@ -86292,14 +85880,14 @@
               "id": "DQY6N",
               "type": "ref",
               "ref": "AazWk",
-              "name": "KV-74 / Phase B / Level 1 / Batch 4 / Owner review",
+              "name": "KV-74 / Phase B / Level 1 / Batch 4 / Owner accepted",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "KV-74 / Phase B / Level 1 / Batch 4 / Owner review"
+                  "content": "KV-74 / Phase B / Level 1 / Batch 4 / Owner accepted"
                 }
               }
             },
@@ -86347,14 +85935,14 @@
                   "id": "AalHa",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Boundary · Each dashed outline encloses a complete TabStrip. Captions and the connected content surface belong to the showcase.",
+                  "name": "Boundary · TabStrip owns its internal tabs. Captions and the connected content surface belong to the parent showcase.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Boundary · Each dashed outline encloses a complete TabStrip. Captions and the connected content surface belong to the showcase."
+                      "content": "Boundary · TabStrip owns its internal tabs. Captions and the connected content surface belong to the parent showcase."
                     }
                   }
                 },
@@ -86377,14 +85965,14 @@
                   "id": "Sub2T",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Review · Check the flush connection, 48 px height, selected and hover indicators, keyboard focus, disabled presentation and horizontal scrolling.",
+                  "name": "Accepted · Tabs are 48 px high. The selected tab sits flush against the associated content. Preserve hover, focus, disabled presentation and horizontal scrolling.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Review · Check the flush connection, 48 px height, selected and hover indicators, keyboard focus, disabled presentation and horizontal scrolling."
+                      "content": "Accepted · Tabs are 48 px high. The selected tab sits flush against the associated content. Preserve hover, focus, disabled presentation and horizontal scrolling."
                     }
                   }
                 }
@@ -86393,7 +85981,7 @@
             {
               "type": "variants",
               "id": "Q4TyY",
-              "name": "TabStrip [B · Level 1 · Batch 4 · proposed]",
+              "name": "TabStrip [B · Level 1 · Batch 4 · accepted]",
               "metadata": {
                 "type": "design-system",
                 "classification": "B",
@@ -88759,222 +88347,6 @@
                   "content": "Pencil shows two positions in the same one-line strip. Admin retains horizontal scrolling, keyboard reachability and its existing overflow controls."
                 }
               }
-            },
-            {
-              "type": "rectangle",
-              "id": "LP2Q5",
-              "x": 24,
-              "y": 350,
-              "name": "Review outline · in-place",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete TabStrip",
-                "targets": [
-                  "wrJQg"
-                ],
-                "padding": 8
-              },
-              "width": 1280,
-              "height": 64,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "XUOBc",
-              "x": 24,
-              "y": 418,
-              "name": "Review outline · route-backed",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete TabStrip",
-                "targets": [
-                  "wfnW1"
-                ],
-                "padding": 8
-              },
-              "width": 1280,
-              "height": 64,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "phBJ1",
-              "x": 24,
-              "y": 524,
-              "name": "Review outline · TabStrip · API access",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete TabStrip",
-                "targets": [
-                  "j4nRW"
-                ],
-                "padding": 8
-              },
-              "width": 636,
-              "height": 64,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "XAFaC",
-              "x": 668,
-              "y": 524,
-              "name": "Review outline · TabStrip · Translation configuration routes",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete TabStrip",
-                "targets": [
-                  "rxZED"
-                ],
-                "padding": 8
-              },
-              "width": 636,
-              "height": 64,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "JQsE0",
-              "x": 24,
-              "y": 726,
-              "name": "Review outline · TabStrip · Translation queues",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete TabStrip",
-                "targets": [
-                  "ch4gu"
-                ],
-                "padding": 8
-              },
-              "width": 1280,
-              "height": 64,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "Iq3OE",
-              "x": 24,
-              "y": 928,
-              "name": "Review outline · TabStrip · Locale settings",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete TabStrip",
-                "targets": [
-                  "wBoLF"
-                ],
-                "padding": 8
-              },
-              "width": 1280,
-              "height": 64,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "B2DqqK",
-              "x": 24,
-              "y": 1130,
-              "name": "Review outline · TabStrip · Busy queues",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete TabStrip",
-                "targets": [
-                  "n2EEGL"
-                ],
-                "padding": 8
-              },
-              "width": 1280,
-              "height": 64,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "p80Xho",
-              "x": 24,
-              "y": 1332,
-              "name": "Review outline · TabStrip · Narrow at start",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete TabStrip",
-                "targets": [
-                  "awuym"
-                ],
-                "padding": 8
-              },
-              "width": 404,
-              "height": 64,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "F16ANk",
-              "x": 436,
-              "y": 1332,
-              "name": "Review outline · TabStrip · Narrow scrolled",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete TabStrip",
-                "targets": [
-                  "o0JqL"
-                ],
-                "padding": 8
-              },
-              "width": 404,
-              "height": 64,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
             }
           ]
         },
@@ -88983,7 +88355,7 @@
           "id": "jmIUh",
           "x": 20140,
           "y": 0,
-          "name": "B4.04 · Section index and workspace navigation [Batch 4 · pending]",
+          "name": "B4.04 · Section index and workspace navigation [Batch 4 · accepted showcase]",
           "width": 1280,
           "fill": "$surface",
           "layout": "vertical",
@@ -88995,14 +88367,14 @@
               "id": "r0FuJ4",
               "type": "ref",
               "ref": "AazWk",
-              "name": "KV-74 / Phase B / Level 1 / Batch 4 / Owner review",
+              "name": "KV-74 / Phase B / Level 1 / Batch 4 / Owner accepted",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "KV-74 / Phase B / Level 1 / Batch 4 / Owner review"
+                  "content": "KV-74 / Phase B / Level 1 / Batch 4 / Owner accepted"
                 }
               }
             },
@@ -89058,14 +88430,14 @@
                   "id": "Skbxe",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "REVIEW ONLY  /  BOUNDARY, OWNERSHIP AND GATE",
+                  "name": "COMPONENT CONTRACT / SHOWCASE CONTEXT",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "REVIEW ONLY  /  BOUNDARY, OWNERSHIP AND GATE"
+                      "content": "COMPONENT CONTRACT / SHOWCASE CONTEXT"
                     }
                   }
                 },
@@ -89073,14 +88445,14 @@
                   "id": "g7tWF",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Boundary · Dashed outlines mark the mobile index. Header and padded editor content are context. The desktop master is retained beside the mobile master.",
+                  "name": "Boundary · The index owns its toggle, rows and bottom rule. Header and padded editor content belong to the parent showcase.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Boundary · Dashed outlines mark the mobile index. Header and padded editor content are context. The desktop master is retained beside the mobile master."
+                      "content": "Boundary · The index owns its toggle, rows and bottom rule. Header and padded editor content belong to the parent showcase."
                     }
                   }
                 },
@@ -89103,14 +88475,14 @@
                   "id": "niZTU",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Review · Check the flush header join, full-width hover and selection, unavailable styling and the bottom rule in both states. Sticky placement and EditorSections coordination are Level 2.",
+                  "name": "Accepted · Mobile navigation is full width, with full-row hover and selection and one bottom rule. Sticky placement and EditorSections coordination are Level 2.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Review · Check the flush header join, full-width hover and selection, unavailable styling and the bottom rule in both states. Sticky placement and EditorSections coordination are Level 2."
+                      "content": "Accepted · Mobile navigation is full width, with full-row hover and selection and one bottom rule. Sticky placement and EditorSections coordination are Level 2."
                     }
                   }
                 }
@@ -89127,7 +88499,7 @@
                 {
                   "type": "variants",
                   "id": "DGxAf",
-                  "name": "EditorSectionIndex [B · Level 1 · Batch 4 · proposed]",
+                  "name": "EditorSectionIndex [B · Level 1 · Batch 4 · accepted]",
                   "metadata": {
                     "type": "design-system",
                     "classification": "B",
@@ -90561,102 +89933,6 @@
                   ]
                 }
               ]
-            },
-            {
-              "type": "rectangle",
-              "id": "MeprD",
-              "x": 416,
-              "y": 428,
-              "name": "Review outline · narrow open",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete mobile EditorSectionIndex",
-                "targets": [
-                  "hW13X"
-                ],
-                "padding": 8
-              },
-              "width": 380,
-              "height": 241,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "K6Be0",
-              "x": 48,
-              "y": 839,
-              "name": "Review outline · EditorSectionIndex · collapsed",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete mobile EditorSectionIndex",
-                "targets": [
-                  "s1KwBD"
-                ],
-                "padding": 8
-              },
-              "width": 389.3333333333333,
-              "height": 65,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "r96jA",
-              "x": 445.3333333333333,
-              "y": 839,
-              "name": "Review outline · EditorSectionIndex · collapsed · toggle hover",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete mobile EditorSectionIndex",
-                "targets": [
-                  "nbfBL"
-                ],
-                "padding": 8
-              },
-              "width": 389.3333333333333,
-              "height": 65,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "eySxM",
-              "x": 842.6666666666666,
-              "y": 839,
-              "name": "Review outline · EditorSectionIndex · expanded",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete mobile EditorSectionIndex",
-                "targets": [
-                  "YBaWN"
-                ],
-                "padding": 8
-              },
-              "width": 389.33333333333337,
-              "height": 241,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
             }
           ]
         },
@@ -90665,7 +89941,7 @@
           "id": "B9mtek",
           "x": 13024,
           "y": 2550,
-          "name": "B4.05 · Concatenated relationship metadata [Batch 4 · pending]",
+          "name": "B4.05 · Concatenated relationship metadata [Batch 4 · accepted showcase]",
           "width": 1360,
           "fill": "$surface",
           "layout": "vertical",
@@ -90677,14 +89953,14 @@
               "id": "JMb1P",
               "type": "ref",
               "ref": "AazWk",
-              "name": "KV-74 / Phase B / Level 1 / Batch 4 / Owner review",
+              "name": "KV-74 / Phase B / Level 1 / Batch 4 / Owner accepted",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "KV-74 / Phase B / Level 1 / Batch 4 / Owner review"
+                  "content": "KV-74 / Phase B / Level 1 / Batch 4 / Owner accepted"
                 }
               }
             },
@@ -90740,14 +90016,14 @@
                   "id": "U8NTz",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "REVIEW ONLY  /  BOUNDARY, OWNERSHIP AND GATE",
+                  "name": "COMPONENT CONTRACT / SHOWCASE CONTEXT",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "REVIEW ONLY  /  BOUNDARY, OWNERSHIP AND GATE"
+                      "content": "COMPONENT CONTRACT / SHOWCASE CONTEXT"
                     }
                   }
                 },
@@ -90755,14 +90031,14 @@
                   "id": "iKOq6",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Boundary · Dashed outlines enclose the complete panels. Notes about the source context identify the callers outside each outline.",
+                  "name": "Boundary · Each panel owns the link and its metadata. Source context identifies the callers.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Boundary · Dashed outlines enclose the complete panels. Notes about the source context identify the callers outside each outline."
+                      "content": "Boundary · Each panel owns the link and its metadata. Source context identifies the callers."
                     }
                   }
                 },
@@ -90785,14 +90061,14 @@
                   "id": "q0mW6",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Review gate · Verify inline text and row height on the remaining relationship links. Owner and Current selection retain their existing meaning.",
+                  "name": "Accepted · Owner and Current selection retain their existing meaning. Inline metadata shares the compact link height.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Review gate · Verify inline text and row height on the remaining relationship links. Owner and Current selection retain their existing meaning."
+                      "content": "Accepted · Owner and Current selection retain their existing meaning. Inline metadata shares the compact link height."
                     }
                   }
                 }
@@ -91003,9 +90279,17 @@
                                     "meaning": "Open relation",
                                     "size": "detail"
                                   },
+                                  "width": 6.8,
                                   "descendants": {
                                     "G7F1t": {
-                                      "stroke": "$ink-secondary"
+                                      "stroke": "$ink-secondary",
+                                      "width": 6.8,
+                                      "viewBox": [
+                                        7.92,
+                                        0,
+                                        8.16,
+                                        24
+                                      ]
                                     }
                                   }
                                 }
@@ -91197,9 +90481,17 @@
                                     "meaning": "Open relation",
                                     "size": "detail"
                                   },
+                                  "width": 6.8,
                                   "descendants": {
                                     "G7F1t": {
-                                      "stroke": "$ink-secondary"
+                                      "stroke": "$ink-secondary",
+                                      "width": 6.8,
+                                      "viewBox": [
+                                        7.92,
+                                        0,
+                                        8.16,
+                                        24
+                                      ]
                                     }
                                   }
                                 }
@@ -91436,9 +90728,17 @@
                                 "meaning": "Open relation",
                                 "size": "detail"
                               },
+                              "width": 6.8,
                               "descendants": {
                                 "G7F1t": {
-                                  "stroke": "$ink-secondary"
+                                  "stroke": "$ink-secondary",
+                                  "width": 6.8,
+                                  "viewBox": [
+                                    7.92,
+                                    0,
+                                    8.16,
+                                    24
+                                  ]
                                 }
                               }
                             }
@@ -91449,78 +90749,6 @@
                   ]
                 }
               ]
-            },
-            {
-              "type": "rectangle",
-              "id": "iWxus",
-              "x": 48,
-              "y": 450,
-              "name": "Review outline · Relationship panel · Linked trail",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete panel reconciliation",
-                "targets": [
-                  "E0lDB"
-                ],
-                "padding": 8
-              },
-              "width": 628,
-              "height": 102,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "sk2eD",
-              "x": 684,
-              "y": 450,
-              "name": "Review outline · Relationship panel · Linked hike",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete panel reconciliation",
-                "targets": [
-                  "iNs59"
-                ],
-                "padding": 8
-              },
-              "width": 628,
-              "height": 102,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "g3MM8m",
-              "x": 48,
-              "y": 692,
-              "name": "Review outline · Relationship panel · Linked hike",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete panel reconciliation",
-                "targets": [
-                  "VYTLc"
-                ],
-                "padding": 8
-              },
-              "width": 1264,
-              "height": 102,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
             }
           ]
         },
@@ -91529,7 +90757,7 @@
           "id": "zNIiP",
           "x": 14512,
           "y": 2550,
-          "name": "B4.06 · Relationship coverage across consumers [Batch 4 · pending]",
+          "name": "B4.06 · Relationship coverage across consumers [Batch 4 · accepted showcase]",
           "width": 1360,
           "fill": "$surface",
           "layout": "vertical",
@@ -91541,14 +90769,14 @@
               "id": "JuROT",
               "type": "ref",
               "ref": "AazWk",
-              "name": "KV-74 / Phase B / Level 1 / Batch 4 / Owner review",
+              "name": "KV-74 / Phase B / Level 1 / Batch 4 / Owner accepted",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "KV-74 / Phase B / Level 1 / Batch 4 / Owner review"
+                  "content": "KV-74 / Phase B / Level 1 / Batch 4 / Owner accepted"
                 }
               }
             },
@@ -91604,14 +90832,14 @@
                   "id": "JWmv3",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "REVIEW ONLY  /  BOUNDARY, OWNERSHIP AND GATE",
+                  "name": "COMPONENT CONTRACT / SHOWCASE CONTEXT",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "REVIEW ONLY  /  BOUNDARY, OWNERSHIP AND GATE"
+                      "content": "COMPONENT CONTRACT / SHOWCASE CONTEXT"
                     }
                   }
                 },
@@ -91619,14 +90847,14 @@
                   "id": "z3oCb1",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Boundary · Dashed outlines enclose complete panel specimens. Editor captions, context and the discovery record stay outside the panel boundary.",
+                  "name": "Boundary · Editor captions, surrounding controls and discovery notes belong to the showcase.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Boundary · Dashed outlines enclose complete panel specimens. Editor captions, context and the discovery record stay outside the panel boundary."
+                      "content": "Boundary · Editor captions, surrounding controls and discovery notes belong to the showcase."
                     }
                   }
                 },
@@ -91649,14 +90877,14 @@
                   "id": "z4b5QM",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Review gate · Verify sibling arrangements, existing count rules and natural expansion. Loading, no-match, pagination and retry behaviour remain owned by the existing collection and caller.",
+                  "name": "Accepted · Siblings align at the top and each panel grows independently. Collection loading, no-match, pagination and retry stay with the existing consumers.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Review gate · Verify sibling arrangements, existing count rules and natural expansion. Loading, no-match, pagination and retry behaviour remain owned by the existing collection and caller."
+                      "content": "Accepted · Siblings align at the top and each panel grows independently. Collection loading, no-match, pagination and retry stay with the existing consumers."
                     }
                   }
                 }
@@ -91867,9 +91095,17 @@
                                     "meaning": "Open relation",
                                     "size": "detail"
                                   },
+                                  "width": 6.8,
                                   "descendants": {
                                     "G7F1t": {
-                                      "stroke": "$ink-secondary"
+                                      "stroke": "$ink-secondary",
+                                      "width": 6.8,
+                                      "viewBox": [
+                                        7.92,
+                                        0,
+                                        8.16,
+                                        24
+                                      ]
                                     }
                                   }
                                 }
@@ -92061,9 +91297,17 @@
                                     "meaning": "Open relation",
                                     "size": "detail"
                                   },
+                                  "width": 6.8,
                                   "descendants": {
                                     "G7F1t": {
-                                      "stroke": "$ink-secondary"
+                                      "stroke": "$ink-secondary",
+                                      "width": 6.8,
+                                      "viewBox": [
+                                        7.92,
+                                        0,
+                                        8.16,
+                                        24
+                                      ]
                                     }
                                   }
                                 }
@@ -92127,9 +91371,17 @@
                                     "meaning": "Open relation",
                                     "size": "detail"
                                   },
+                                  "width": 6.8,
                                   "descendants": {
                                     "G7F1t": {
-                                      "stroke": "$ink-secondary"
+                                      "stroke": "$ink-secondary",
+                                      "width": 6.8,
+                                      "viewBox": [
+                                        7.92,
+                                        0,
+                                        8.16,
+                                        24
+                                      ]
                                     }
                                   }
                                 }
@@ -92339,9 +91591,17 @@
                                     "meaning": "Open relation",
                                     "size": "detail"
                                   },
+                                  "width": 6.8,
                                   "descendants": {
                                     "G7F1t": {
-                                      "stroke": "$ink-secondary"
+                                      "stroke": "$ink-secondary",
+                                      "width": 6.8,
+                                      "viewBox": [
+                                        7.92,
+                                        0,
+                                        8.16,
+                                        24
+                                      ]
                                     }
                                   }
                                 }
@@ -92624,9 +91884,17 @@
                                 "meaning": "Open relation",
                                 "size": "detail"
                               },
+                              "width": 6.8,
                               "descendants": {
                                 "G7F1t": {
-                                  "stroke": "$ink-secondary"
+                                  "stroke": "$ink-secondary",
+                                  "width": 6.8,
+                                  "viewBox": [
+                                    7.92,
+                                    0,
+                                    8.16,
+                                    24
+                                  ]
                                 }
                               }
                             }
@@ -92690,9 +91958,17 @@
                                 "meaning": "Open relation",
                                 "size": "detail"
                               },
+                              "width": 6.8,
                               "descendants": {
                                 "G7F1t": {
-                                  "stroke": "$ink-secondary"
+                                  "stroke": "$ink-secondary",
+                                  "width": 6.8,
+                                  "viewBox": [
+                                    7.92,
+                                    0,
+                                    8.16,
+                                    24
+                                  ]
                                 }
                               }
                             }
@@ -92756,9 +92032,17 @@
                                 "meaning": "Open relation",
                                 "size": "detail"
                               },
+                              "width": 6.8,
                               "descendants": {
                                 "G7F1t": {
-                                  "stroke": "$ink-secondary"
+                                  "stroke": "$ink-secondary",
+                                  "width": 6.8,
+                                  "viewBox": [
+                                    7.92,
+                                    0,
+                                    8.16,
+                                    24
+                                  ]
                                 }
                               }
                             }
@@ -92822,9 +92106,17 @@
                                 "meaning": "Open relation",
                                 "size": "detail"
                               },
+                              "width": 6.8,
                               "descendants": {
                                 "G7F1t": {
-                                  "stroke": "$ink-secondary"
+                                  "stroke": "$ink-secondary",
+                                  "width": 6.8,
+                                  "viewBox": [
+                                    7.92,
+                                    0,
+                                    8.16,
+                                    24
+                                  ]
                                 }
                               }
                             }
@@ -92888,9 +92180,17 @@
                                 "meaning": "Open relation",
                                 "size": "detail"
                               },
+                              "width": 6.8,
                               "descendants": {
                                 "G7F1t": {
-                                  "stroke": "$ink-secondary"
+                                  "stroke": "$ink-secondary",
+                                  "width": 6.8,
+                                  "viewBox": [
+                                    7.92,
+                                    0,
+                                    8.16,
+                                    24
+                                  ]
                                 }
                               }
                             }
@@ -93092,9 +92392,17 @@
                                     "meaning": "Open relation",
                                     "size": "detail"
                                   },
+                                  "width": 6.8,
                                   "descendants": {
                                     "G7F1t": {
-                                      "stroke": "$ink-secondary"
+                                      "stroke": "$ink-secondary",
+                                      "width": 6.8,
+                                      "viewBox": [
+                                        7.92,
+                                        0,
+                                        8.16,
+                                        24
+                                      ]
                                     }
                                   }
                                 }
@@ -93158,9 +92466,17 @@
                                     "meaning": "Open relation",
                                     "size": "detail"
                                   },
+                                  "width": 6.8,
                                   "descendants": {
                                     "G7F1t": {
-                                      "stroke": "$ink-secondary"
+                                      "stroke": "$ink-secondary",
+                                      "width": 6.8,
+                                      "viewBox": [
+                                        7.92,
+                                        0,
+                                        8.16,
+                                        24
+                                      ]
                                     }
                                   }
                                 }
@@ -93355,9 +92671,17 @@
                                     "meaning": "Open relation",
                                     "size": "detail"
                                   },
+                                  "width": 6.8,
                                   "descendants": {
                                     "G7F1t": {
-                                      "stroke": "$ink-secondary"
+                                      "stroke": "$ink-secondary",
+                                      "width": 6.8,
+                                      "viewBox": [
+                                        7.92,
+                                        0,
+                                        8.16,
+                                        24
+                                      ]
                                     }
                                   }
                                 }
@@ -93561,9 +92885,17 @@
                                     "meaning": "Open relation",
                                     "size": "detail"
                                   },
+                                  "width": 6.8,
                                   "descendants": {
                                     "G7F1t": {
-                                      "stroke": "$ink-secondary"
+                                      "stroke": "$ink-secondary",
+                                      "width": 6.8,
+                                      "viewBox": [
+                                        7.92,
+                                        0,
+                                        8.16,
+                                        24
+                                      ]
                                     }
                                   }
                                 }
@@ -93905,198 +93237,6 @@
                   ]
                 }
               ]
-            },
-            {
-              "type": "rectangle",
-              "id": "pFCBn",
-              "x": 48,
-              "y": 630,
-              "name": "Review outline · Relationship panel · Linked route templates",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete panel reconciliation",
-                "targets": [
-                  "UbCv8"
-                ],
-                "padding": 8
-              },
-              "width": 604,
-              "height": 146,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "n8tUj",
-              "x": 708,
-              "y": 502,
-              "name": "Review outline · Relationship panel · Linked photo",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete panel reconciliation",
-                "targets": [
-                  "bjhIw"
-                ],
-                "padding": 8
-              },
-              "width": 604,
-              "height": 102,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "bHz31",
-              "x": 48,
-              "y": 916,
-              "name": "Review outline · Relationship panel · Linked hikes",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete panel reconciliation",
-                "targets": [
-                  "m3SaY"
-                ],
-                "padding": 8
-              },
-              "width": 1264,
-              "height": 420,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "S8GN3u",
-              "x": 48,
-              "y": 1434,
-              "name": "Review outline · Relationship panel · Linked hiking areas",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete panel reconciliation",
-                "targets": [
-                  "k08aU"
-                ],
-                "padding": 8
-              },
-              "width": 604,
-              "height": 146,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "rP31V",
-              "x": 708,
-              "y": 1434,
-              "name": "Review outline · Relationship panel · Linked trail",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete panel reconciliation",
-                "targets": [
-                  "O9ftX"
-                ],
-                "padding": 8
-              },
-              "width": 604,
-              "height": 102,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "EFTmY",
-              "x": 48,
-              "y": 1678,
-              "name": "Review outline · Relationship panel · Linked hike",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete panel reconciliation",
-                "targets": [
-                  "K5tih"
-                ],
-                "padding": 8
-              },
-              "width": 604,
-              "height": 102,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "kP2nD",
-              "x": 708,
-              "y": 1678,
-              "name": "Review outline · Relationship panel · Linked hikes",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete panel reconciliation",
-                "targets": [
-                  "D8vZT"
-                ],
-                "padding": 8
-              },
-              "width": 604,
-              "height": 102,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "WPDy9",
-              "x": 48,
-              "y": 528,
-              "name": "Review outline · Linked trail in Hikes",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete panel reconciliation",
-                "targets": [
-                  "InjDh"
-                ],
-                "padding": 8
-              },
-              "width": 604,
-              "height": 102,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
             }
           ]
         },
@@ -94105,7 +93245,7 @@
           "id": "INfgE",
           "x": 15984,
           "y": 2550,
-          "name": "B4.07 · SurfaceLayout [Batch 4 · pending]",
+          "name": "B4.07 · SurfaceLayout [Batch 4 · accepted showcase]",
           "width": 1136,
           "fill": "$overlay",
           "layout": "vertical",
@@ -94116,14 +93256,14 @@
               "id": "USMhm",
               "type": "ref",
               "ref": "AazWk",
-              "name": "KV-74 / Phase B / Level 1 / Batch 4 / Owner review",
+              "name": "KV-74 / Phase B / Level 1 / Batch 4 / Owner accepted",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "KV-74 / Phase B / Level 1 / Batch 4 / Owner review"
+                  "content": "KV-74 / Phase B / Level 1 / Batch 4 / Owner accepted"
                 }
               }
             },
@@ -94171,14 +93311,14 @@
                   "id": "yuW2K",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Proposed Level 1 contract",
+                  "name": "Accepted Level 1 contract",
                   "variant": {
                     "role": "panel"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "e5V4aR": {
-                      "content": "Proposed Level 1 contract"
+                      "content": "Accepted Level 1 contract"
                     }
                   }
                 },
@@ -94216,14 +93356,14 @@
                   "id": "himwl",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Review · Verify the 16 px rhythm and surface hierarchy. Dashed outlines mark complete SurfaceLayout specimens. Captions and example content are review context.",
+                  "name": "Accepted · The zero-based surface levels share a 16 px inset and gap. The open layout and nested surfaces keep their own visual responsibilities.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Review · Verify the 16 px rhythm and surface hierarchy. Dashed outlines mark complete SurfaceLayout specimens. Captions and example content are review context."
+                      "content": "Accepted · The zero-based surface levels share a 16 px inset and gap. The open layout and nested surfaces keep their own visual responsibilities."
                     }
                   }
                 },
@@ -94316,7 +93456,7 @@
             {
               "type": "variants",
               "id": "mFlOG",
-              "name": "SurfaceLayout [B · Level 1 · Batch 4 · proposed]",
+              "name": "SurfaceLayout [B · Level 1 · Batch 4 · accepted]",
               "metadata": {
                 "type": "design-system",
                 "classification": "B",
@@ -95064,246 +94204,6 @@
                   }
                 }
               ]
-            },
-            {
-              "type": "rectangle",
-              "id": "jHRZc",
-              "x": 24,
-              "y": 540,
-              "name": "Review outline · Surface level 0",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete SurfaceLayout specimen",
-                "targets": [
-                  "H5JTZ"
-                ],
-                "padding": 8
-              },
-              "width": 266,
-              "height": 76,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "n0rps",
-              "x": 298,
-              "y": 540,
-              "name": "Review outline · Surface level 1",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete SurfaceLayout specimen",
-                "targets": [
-                  "WDGxY"
-                ],
-                "padding": 8
-              },
-              "width": 266,
-              "height": 76,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "z1igpJ",
-              "x": 572,
-              "y": 540,
-              "name": "Review outline · Surface level 2",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete SurfaceLayout specimen",
-                "targets": [
-                  "VnzIf"
-                ],
-                "padding": 8
-              },
-              "width": 266,
-              "height": 76,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "ePQNc",
-              "x": 24,
-              "y": 838,
-              "name": "Review outline · Multiple siblings · content",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete SurfaceLayout specimen",
-                "targets": [
-                  "f3nERG"
-                ],
-                "padding": 8
-              },
-              "width": 1088,
-              "height": 184,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "lT1UD",
-              "x": 24,
-              "y": 1068,
-              "name": "Review outline · Workspace surface",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete SurfaceLayout specimen",
-                "targets": [
-                  "nmQb1"
-                ],
-                "padding": 8
-              },
-              "width": 1088,
-              "height": 342,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "zd9xb",
-              "x": 24,
-              "y": 626,
-              "name": "Review outline · Surface level 0 · loading",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete SurfaceLayout specimen",
-                "targets": [
-                  "yxvlc"
-                ],
-                "padding": 8
-              },
-              "width": 266,
-              "height": 166,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "a5H1RD",
-              "x": 298,
-              "y": 626,
-              "name": "Review outline · Surface level 1 · loading",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete SurfaceLayout specimen",
-                "targets": [
-                  "sPRw2"
-                ],
-                "padding": 8
-              },
-              "width": 266,
-              "height": 166,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "O4OJMw",
-              "x": 572,
-              "y": 626,
-              "name": "Review outline · Surface level 2 · loading",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete SurfaceLayout specimen",
-                "targets": [
-                  "HRM1e"
-                ],
-                "padding": 8
-              },
-              "width": 266,
-              "height": 166,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "qSxaB",
-              "x": 846,
-              "y": 540,
-              "name": "Review outline · Surface level 3",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete SurfaceLayout specimen",
-                "targets": [
-                  "l2hqa"
-                ],
-                "padding": 8
-              },
-              "width": 266,
-              "height": 76,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "GTfKQ",
-              "x": 846,
-              "y": 626,
-              "name": "Review outline · Surface level 3 · loading",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete SurfaceLayout specimen",
-                "targets": [
-                  "U6oZ8S"
-                ],
-                "padding": 8
-              },
-              "width": 266,
-              "height": 166,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
             }
           ]
         },
@@ -95312,7 +94212,7 @@
           "id": "mW5Di",
           "x": 17248,
           "y": 2550,
-          "name": "B4.08 · SurfaceLayout loading [Batch 4 · pending]",
+          "name": "B4.08 · SurfaceLayout loading [Batch 4 · accepted showcase]",
           "width": 1136,
           "fill": "$overlay",
           "layout": "vertical",
@@ -95323,14 +94223,14 @@
               "id": "u8GbUC",
               "type": "ref",
               "ref": "AazWk",
-              "name": "KV-74 / Phase B / Level 1 / Batch 4 / Owner review",
+              "name": "KV-74 / Phase B / Level 1 / Batch 4 / Owner accepted",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "KV-74 / Phase B / Level 1 / Batch 4 / Owner review"
+                  "content": "KV-74 / Phase B / Level 1 / Batch 4 / Owner accepted"
                 }
               }
             },
@@ -95408,14 +94308,14 @@
                   "id": "r2Tvt",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Review · Check centring, stable dimensions and sibling independence. Dashed outlines mark the complete SurfaceLayout specimens. Captions and example content are context.",
+                  "name": "Accepted · Loading preserves the surface and allocated dimensions, centres the approved atom and leaves sibling surfaces independent.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Review · Check centring, stable dimensions and sibling independence. Dashed outlines mark the complete SurfaceLayout specimens. Captions and example content are context."
+                      "content": "Accepted · Loading preserves the surface and allocated dimensions, centres the approved atom and leaves sibling surfaces independent."
                     }
                   }
                 }
@@ -95810,102 +94710,6 @@
                   ]
                 }
               }
-            },
-            {
-              "type": "rectangle",
-              "id": "tdKeb",
-              "x": 24,
-              "y": 468,
-              "name": "Review outline · Loaded reference",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete SurfaceLayout specimen",
-                "targets": [
-                  "KN3Pv"
-                ],
-                "padding": 8
-              },
-              "width": 357.3333333333333,
-              "height": 192,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "PMShl",
-              "x": 389.3333333333333,
-              "y": 468,
-              "name": "Review outline · Loading without label",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete SurfaceLayout specimen",
-                "targets": [
-                  "t82ak9"
-                ],
-                "padding": 8
-              },
-              "width": 357.3333333333333,
-              "height": 192,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "n32mMW",
-              "x": 754.6666666666665,
-              "y": 468,
-              "name": "Review outline · Loading with label",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete SurfaceLayout specimen",
-                "targets": [
-                  "W8WaG"
-                ],
-                "padding": 8
-              },
-              "width": 357.33333333333326,
-              "height": 192,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "g8kzlQ",
-              "x": 24,
-              "y": 718,
-              "name": "Review outline · Workspace · independent loading",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete SurfaceLayout specimen",
-                "targets": [
-                  "irbh7"
-                ],
-                "padding": 8
-              },
-              "width": 1088,
-              "height": 290,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
             }
           ]
         },
@@ -95914,7 +94718,7 @@
           "id": "OnE0S",
           "x": 18680,
           "y": 2550,
-          "name": "B4.09 · RelationshipPanel fixed-width overflow [Batch 4 · pending]",
+          "name": "B4.09 · RelationshipPanel fixed-width overflow [Batch 4 · overflow evidence]",
           "width": 1416,
           "fill": "$surface",
           "layout": "vertical",
@@ -95926,14 +94730,14 @@
               "id": "mJ8x9",
               "type": "ref",
               "ref": "AazWk",
-              "name": "KV-74 / Phase B / Level 1 / Batch 4 / Owner review",
+              "name": "KV-74 / Phase B / Level 1 / Batch 4 / Overflow evidence",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "KV-74 / Phase B / Level 1 / Batch 4 / Owner review"
+                  "content": "KV-74 / Phase B / Level 1 / Batch 4 / Overflow evidence"
                 }
               }
             },
@@ -95989,14 +94793,14 @@
                   "id": "IBnyD",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "REVIEW ONLY  /  BOUNDARY, OWNERSHIP AND GATE",
+                  "name": "COMPONENT CONTRACT / SHOWCASE CONTEXT",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "REVIEW ONLY  /  BOUNDARY, OWNERSHIP AND GATE"
+                      "content": "COMPONENT CONTRACT / SHOWCASE CONTEXT"
                     }
                   }
                 },
@@ -96004,14 +94808,14 @@
                   "id": "Eh5vb",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Boundary · Each outline encloses one complete RelationshipPanel. Full source labels below are review notes.",
+                  "name": "Evidence · Each panel is a 320 px fixed-width specimen. The complete source labels appear below.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Boundary · Each outline encloses one complete RelationshipPanel. Full source labels below are review notes."
+                      "content": "Evidence · Each panel is a 320 px fixed-width specimen. The complete source labels appear below."
                     }
                   }
                 },
@@ -96034,14 +94838,14 @@
                   "id": "b07sVb",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Review gate · Choose which information should retain more visible space when both values are long. These specimens leave the 320 px and fluid component contract unchanged.",
+                  "name": "Deferred decision · The name-priority and metadata-priority specimens record the trade-off. Batch 4 closed with the width and geometry contract accepted and the overflow rule unspecified.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Review gate · Choose which information should retain more visible space when both values are long. These specimens leave the 320 px and fluid component contract unchanged."
+                      "content": "Deferred decision · The name-priority and metadata-priority specimens record the trade-off. Batch 4 closed with the width and geometry contract accepted and the overflow rule unspecified."
                     }
                   }
                 }
@@ -96312,9 +95116,17 @@
                                     "meaning": "Open relation",
                                     "size": "detail"
                                   },
+                                  "width": 6.8,
                                   "descendants": {
                                     "G7F1t": {
-                                      "stroke": "$ink-secondary"
+                                      "stroke": "$ink-secondary",
+                                      "width": 6.8,
+                                      "viewBox": [
+                                        7.92,
+                                        0,
+                                        8.16,
+                                        24
+                                      ]
                                     }
                                   }
                                 }
@@ -96322,30 +95134,6 @@
                             }
                           ]
                         }
-                      ]
-                    },
-                    {
-                      "type": "rectangle",
-                      "id": "I4r36",
-                      "x": -8,
-                      "y": -8,
-                      "name": "Review outline · RelationshipPanel · Long name",
-                      "layoutPosition": "absolute",
-                      "metadata": {
-                        "type": "review-annotation",
-                        "scope": "complete panel overflow specimen",
-                        "targets": [
-                          "tgUD9"
-                        ],
-                        "padding": 8
-                      },
-                      "width": 336,
-                      "height": 102,
-                      "stroke": "$selection-mark",
-                      "strokeWidth": 1,
-                      "strokeDash": [
-                        5,
-                        4
                       ]
                     }
                   ]
@@ -96535,9 +95323,17 @@
                                     "meaning": "Open relation",
                                     "size": "detail"
                                   },
+                                  "width": 6.8,
                                   "descendants": {
                                     "G7F1t": {
-                                      "stroke": "$ink-secondary"
+                                      "stroke": "$ink-secondary",
+                                      "width": 6.8,
+                                      "viewBox": [
+                                        7.92,
+                                        0,
+                                        8.16,
+                                        24
+                                      ]
                                     }
                                   }
                                 }
@@ -96545,30 +95341,6 @@
                             }
                           ]
                         }
-                      ]
-                    },
-                    {
-                      "type": "rectangle",
-                      "id": "QAO43",
-                      "x": -8,
-                      "y": -8,
-                      "name": "Review outline · RelationshipPanel · Short name, long metadata",
-                      "layoutPosition": "absolute",
-                      "metadata": {
-                        "type": "review-annotation",
-                        "scope": "complete panel overflow specimen",
-                        "targets": [
-                          "LzQZ7"
-                        ],
-                        "padding": 8
-                      },
-                      "width": 336,
-                      "height": 102,
-                      "stroke": "$selection-mark",
-                      "strokeWidth": 1,
-                      "strokeDash": [
-                        5,
-                        4
                       ]
                     }
                   ]
@@ -96758,9 +95530,17 @@
                                     "meaning": "Open relation",
                                     "size": "detail"
                                   },
+                                  "width": 6.8,
                                   "descendants": {
                                     "G7F1t": {
-                                      "stroke": "$ink-secondary"
+                                      "stroke": "$ink-secondary",
+                                      "width": 6.8,
+                                      "viewBox": [
+                                        7.92,
+                                        0,
+                                        8.16,
+                                        24
+                                      ]
                                     }
                                   }
                                 }
@@ -96768,30 +95548,6 @@
                             }
                           ]
                         }
-                      ]
-                    },
-                    {
-                      "type": "rectangle",
-                      "id": "fVvF8",
-                      "x": -8,
-                      "y": -8,
-                      "name": "Review outline · RelationshipPanel · Long name with joined metadata",
-                      "layoutPosition": "absolute",
-                      "metadata": {
-                        "type": "review-annotation",
-                        "scope": "complete panel overflow specimen",
-                        "targets": [
-                          "vnx5H"
-                        ],
-                        "padding": 8
-                      },
-                      "width": 336,
-                      "height": 102,
-                      "stroke": "$selection-mark",
-                      "strokeWidth": 1,
-                      "strokeDash": [
-                        5,
-                        4
                       ]
                     }
                   ]
@@ -96981,9 +95737,17 @@
                                     "meaning": "Open relation",
                                     "size": "detail"
                                   },
+                                  "width": 6.8,
                                   "descendants": {
                                     "G7F1t": {
-                                      "stroke": "$ink-secondary"
+                                      "stroke": "$ink-secondary",
+                                      "width": 6.8,
+                                      "viewBox": [
+                                        7.92,
+                                        0,
+                                        8.16,
+                                        24
+                                      ]
                                     }
                                   }
                                 }
@@ -96991,30 +95755,6 @@
                             }
                           ]
                         }
-                      ]
-                    },
-                    {
-                      "type": "rectangle",
-                      "id": "gl4dK",
-                      "x": -8,
-                      "y": -8,
-                      "name": "Review outline · RelationshipPanel · Joined metadata exceeds available width",
-                      "layoutPosition": "absolute",
-                      "metadata": {
-                        "type": "review-annotation",
-                        "scope": "complete panel overflow specimen",
-                        "targets": [
-                          "y1dd0"
-                        ],
-                        "padding": 8
-                      },
-                      "width": 336,
-                      "height": 102,
-                      "stroke": "$selection-mark",
-                      "strokeWidth": 1,
-                      "strokeDash": [
-                        5,
-                        4
                       ]
                     }
                   ]
@@ -97217,9 +95957,17 @@
                                     "meaning": "Open relation",
                                     "size": "detail"
                                   },
+                                  "width": 6.8,
                                   "descendants": {
                                     "G7F1t": {
-                                      "stroke": "$ink-secondary"
+                                      "stroke": "$ink-secondary",
+                                      "width": 6.8,
+                                      "viewBox": [
+                                        7.92,
+                                        0,
+                                        8.16,
+                                        24
+                                      ]
                                     }
                                   }
                                 }
@@ -97227,30 +95975,6 @@
                             }
                           ]
                         }
-                      ]
-                    },
-                    {
-                      "type": "rectangle",
-                      "id": "XhKrf",
-                      "x": -8,
-                      "y": -8,
-                      "name": "Review outline · RelationshipPanel · Long name",
-                      "layoutPosition": "absolute",
-                      "metadata": {
-                        "type": "review-annotation",
-                        "scope": "complete panel overflow specimen",
-                        "targets": [
-                          "p9Ic8"
-                        ],
-                        "padding": 8
-                      },
-                      "width": 336,
-                      "height": 102,
-                      "stroke": "$selection-mark",
-                      "strokeWidth": 1,
-                      "strokeDash": [
-                        5,
-                        4
                       ]
                     }
                   ]
@@ -97440,9 +96164,17 @@
                                     "meaning": "Open relation",
                                     "size": "detail"
                                   },
+                                  "width": 6.8,
                                   "descendants": {
                                     "G7F1t": {
-                                      "stroke": "$ink-secondary"
+                                      "stroke": "$ink-secondary",
+                                      "width": 6.8,
+                                      "viewBox": [
+                                        7.92,
+                                        0,
+                                        8.16,
+                                        24
+                                      ]
                                     }
                                   }
                                 }
@@ -97450,30 +96182,6 @@
                             }
                           ]
                         }
-                      ]
-                    },
-                    {
-                      "type": "rectangle",
-                      "id": "L6qT8O",
-                      "x": -8,
-                      "y": -8,
-                      "name": "Review outline · RelationshipPanel · Short name, long metadata",
-                      "layoutPosition": "absolute",
-                      "metadata": {
-                        "type": "review-annotation",
-                        "scope": "complete panel overflow specimen",
-                        "targets": [
-                          "tJZ2J"
-                        ],
-                        "padding": 8
-                      },
-                      "width": 336,
-                      "height": 102,
-                      "stroke": "$selection-mark",
-                      "strokeWidth": 1,
-                      "strokeDash": [
-                        5,
-                        4
                       ]
                     }
                   ]
@@ -97663,9 +96371,17 @@
                                     "meaning": "Open relation",
                                     "size": "detail"
                                   },
+                                  "width": 6.8,
                                   "descendants": {
                                     "G7F1t": {
-                                      "stroke": "$ink-secondary"
+                                      "stroke": "$ink-secondary",
+                                      "width": 6.8,
+                                      "viewBox": [
+                                        7.92,
+                                        0,
+                                        8.16,
+                                        24
+                                      ]
                                     }
                                   }
                                 }
@@ -97673,30 +96389,6 @@
                             }
                           ]
                         }
-                      ]
-                    },
-                    {
-                      "type": "rectangle",
-                      "id": "mVEK1",
-                      "x": -8,
-                      "y": -8,
-                      "name": "Review outline · RelationshipPanel · Long name with joined metadata",
-                      "layoutPosition": "absolute",
-                      "metadata": {
-                        "type": "review-annotation",
-                        "scope": "complete panel overflow specimen",
-                        "targets": [
-                          "T86Rn"
-                        ],
-                        "padding": 8
-                      },
-                      "width": 336,
-                      "height": 102,
-                      "stroke": "$selection-mark",
-                      "strokeWidth": 1,
-                      "strokeDash": [
-                        5,
-                        4
                       ]
                     }
                   ]
@@ -97886,9 +96578,17 @@
                                     "meaning": "Open relation",
                                     "size": "detail"
                                   },
+                                  "width": 6.8,
                                   "descendants": {
                                     "G7F1t": {
-                                      "stroke": "$ink-secondary"
+                                      "stroke": "$ink-secondary",
+                                      "width": 6.8,
+                                      "viewBox": [
+                                        7.92,
+                                        0,
+                                        8.16,
+                                        24
+                                      ]
                                     }
                                   }
                                 }
@@ -97896,30 +96596,6 @@
                             }
                           ]
                         }
-                      ]
-                    },
-                    {
-                      "type": "rectangle",
-                      "id": "w6ETC",
-                      "x": -8,
-                      "y": -8,
-                      "name": "Review outline · RelationshipPanel · Joined metadata exceeds available width",
-                      "layoutPosition": "absolute",
-                      "metadata": {
-                        "type": "review-annotation",
-                        "scope": "complete panel overflow specimen",
-                        "targets": [
-                          "R8Iwg"
-                        ],
-                        "padding": 8
-                      },
-                      "width": 336,
-                      "height": 102,
-                      "stroke": "$selection-mark",
-                      "strokeWidth": 1,
-                      "strokeDash": [
-                        5,
-                        4
                       ]
                     }
                   ]

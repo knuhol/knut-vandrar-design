@@ -1,6 +1,6 @@
 # KV-74 Phase B review plan
 
-**Status** · Plan approved on 17 December 2026. Level 1 is in Batch 4 review under the owner’s corrected dependency model. Present the current review in Pencil and obtain explicit owner approval before continuing.
+**Status** · Plan approved on 17 December 2026. Level 1 Batch 4 is accepted and closed after the final spacing corrections. Batch 5 requires separate owner authorisation.
 
 Phase B establishes reusable Standard Admin compositions. The approved **Foundations** and **A · Atomic components** pages in [the canonical library](admin-components.lib.pen) are binding. [Foundations notes](foundations.md) and [KV-74 owner decisions](https://linear.app/knutvandrar/issue/KV-74/reconcile-and-consolidate-the-pencil-design-system) supply the governing context. Reconcile the existing Admin visual structure with the approved rules and verify behaviour against the owning code. Structural changes and new abstractions require concrete justification and explicit owner approval. The inventory below was checked against application revision `9053e0603040`.
 
@@ -34,7 +34,7 @@ An investigation can close with zero new reusable components. Obtain manual owne
 
 **B4 · SurfaceLayout.** Review the Level 1 generic surface and grid with arbitrary children and recursive nesting. Verify the four zero-based Foundations surfaces and a shared 16 px inset and gap. Compare isolated, sibling and nested uses, including Breadcrumbs and main content on sibling surfaces. Verify that the approved loader centres with or without a label, preserves allocated dimensions and leaves siblings visible. The consumer retains control of loading and keeps displayed content visible during background refreshes.
 
-**B4 · Relationship overflow and Breadcrumbs.** Compare name-priority and metadata-priority truncation on the 320 px fixed relationship panel before selecting an overflow rule. In Breadcrumbs, compare the proposed 4 px gap between wrapped rows against the unchanged single-line specimen and verify that the review outline encloses the full trail.
+**B4 · Relationship spacing and Breadcrumbs.** The accepted relationship link has 6 px of visible padding on both edges. Breadcrumbs uses 8 px between labels and the visible chevron and 4 px between wrapped rows. B4.09 retains the name-priority and metadata-priority truncation specimens for a later overflow decision.
 
 **B4 · TabStrip.** Review the complete Level 1 strip for in-place tabs and routed links. Verify the 48 px height, intrinsic widths, interaction states, counts and icons, and narrow overflow against existing Admin behaviour. The parent places the strip flush against the associated content surface. Both the selected tab and the content use the same Foundations token. The internal tabs belong to TabStrip.
 
