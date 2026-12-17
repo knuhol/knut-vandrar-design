@@ -79151,14 +79151,14 @@
                   "id": "G2IhxE",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Review gate · Single and collapsed panels rest at 106 px. Every linked row is 56 px with or without a badge. Expanded panels retain the disclosure header height and grow with their records.",
+                  "name": "Review gate · Single and collapsed panels rest at 86 px. Every linked row is 36 px with or without metadata. Expanded panels retain the disclosure header height and grow with their records.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Review gate · Single and collapsed panels rest at 106 px. Every linked row is 56 px with or without a badge. Expanded panels retain the disclosure header height and grow with their records."
+                      "content": "Review gate · Single and collapsed panels rest at 86 px. Every linked row is 36 px with or without metadata. Expanded panels retain the disclosure header height and grow with their records."
                     }
                   }
                 }
@@ -79323,7 +79323,7 @@
                               "id": "vqe1t",
                               "name": "Independent record link · Bohusleden",
                               "width": "fill_container",
-                              "height": 56,
+                              "height": 36,
                               "fill": {
                                 "type": "gradient",
                                 "gradientType": "linear",
@@ -79347,7 +79347,7 @@
                               "cornerRadius": "$corner",
                               "gap": 8,
                               "padding": [
-                                10,
+                                4,
                                 6
                               ],
                               "alignItems": "center",
@@ -79365,15 +79365,6 @@
                                     "hcias": {
                                       "content": "Bohusleden"
                                     }
-                                  }
-                                },
-                                {
-                                  "id": "llhdM",
-                                  "type": "ref",
-                                  "ref": "VksmB",
-                                  "name": "Consumer-supplied Draft badge",
-                                  "variant": {
-                                    "published": "false"
                                   }
                                 },
                                 {
@@ -79499,7 +79490,7 @@
                               "id": "P4kV6v",
                               "name": "Independent record link · Bohusleden northbound",
                               "width": "fill_container",
-                              "height": 56,
+                              "height": 36,
                               "fill": {
                                 "type": "gradient",
                                 "gradientType": "linear",
@@ -79523,7 +79514,7 @@
                               "cornerRadius": "$corner",
                               "gap": 8,
                               "padding": [
-                                10,
+                                4,
                                 6
                               ],
                               "alignItems": "center",
@@ -79662,7 +79653,7 @@
                               "id": "eKg35",
                               "name": "Native disclosure summary",
                               "width": "fill_container",
-                              "height": 90,
+                              "height": 70,
                               "cornerRadius": "$corner",
                               "gap": 8,
                               "padding": [
@@ -79871,7 +79862,7 @@
                               "id": "imXgd",
                               "name": "Independent record link · Northbound",
                               "width": "fill_container",
-                              "height": 56,
+                              "height": 36,
                               "fill": {
                                 "type": "gradient",
                                 "gradientType": "linear",
@@ -79895,7 +79886,7 @@
                               "cornerRadius": "$corner",
                               "gap": 8,
                               "padding": [
-                                10,
+                                4,
                                 6
                               ],
                               "alignItems": "center",
@@ -80034,7 +80025,7 @@
                               "id": "To8cq",
                               "name": "Native disclosure summary",
                               "width": "fill_container",
-                              "height": 90,
+                              "height": 70,
                               "fill": {
                                 "type": "gradient",
                                 "gradientType": "linear",
@@ -80162,7 +80153,7 @@
                               "id": "qkuPT",
                               "name": "Independent record link · Spring walk",
                               "width": "fill_container",
-                              "height": 56,
+                              "height": 36,
                               "fill": {
                                 "type": "gradient",
                                 "gradientType": "linear",
@@ -80186,7 +80177,7 @@
                               "cornerRadius": "$corner",
                               "gap": 8,
                               "padding": [
-                                10,
+                                4,
                                 6
                               ],
                               "alignItems": "center",
@@ -80204,15 +80195,6 @@
                                     "hcias": {
                                       "content": "Spring walk"
                                     }
-                                  }
-                                },
-                                {
-                                  "id": "oFEep",
-                                  "type": "ref",
-                                  "ref": "VksmB",
-                                  "name": "Consumer-supplied Draft badge",
-                                  "variant": {
-                                    "published": "false"
                                   }
                                 },
                                 {
@@ -80237,7 +80219,7 @@
                               "id": "rfpuf",
                               "name": "Independent record link · Southbound",
                               "width": "fill_container",
-                              "height": 56,
+                              "height": 36,
                               "fill": {
                                 "type": "gradient",
                                 "gradientType": "linear",
@@ -80261,7 +80243,7 @@
                               "cornerRadius": "$corner",
                               "gap": 8,
                               "padding": [
-                                10,
+                                4,
                                 6
                               ],
                               "alignItems": "center",
@@ -80404,7 +80386,7 @@
                               "id": "WEIUk",
                               "name": "Independent record link · Northbound",
                               "width": "fill_container",
-                              "height": 56,
+                              "height": 36,
                               "fill": {
                                 "type": "gradient",
                                 "gradientType": "linear",
@@ -80428,7 +80410,7 @@
                               "cornerRadius": "$corner",
                               "gap": 8,
                               "padding": [
-                                10,
+                                4,
                                 6
                               ],
                               "alignItems": "center",
@@ -80477,14 +80459,14 @@
               "id": "B8Lw0y",
               "type": "ref",
               "ref": "AazWk",
-              "name": "Desktop · 320 px fixed panels. Compare the same resting height across a single link, a link with Draft, and a collapsed disclosure. The expanded summary shows hover.",
+              "name": "Desktop · Compare the single link, collapsed disclosure and expanded disclosure at 320 px fixed width. The expanded summary shows hover.",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "Desktop · 320 px fixed panels. Compare the same resting height across a single link, a link with Draft, and a collapsed disclosure. The expanded summary shows hover."
+                  "content": "Desktop · Compare the single link, collapsed disclosure and expanded disclosure at 320 px fixed width. The expanded summary shows hover."
                 }
               }
             },
@@ -80504,7 +80486,7 @@
                 "padding": 8
               },
               "width": 336,
-              "height": 122,
+              "height": 102,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -80528,7 +80510,7 @@
                 "padding": 8
               },
               "width": 336,
-              "height": 122,
+              "height": 102,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -80540,7 +80522,7 @@
               "type": "rectangle",
               "id": "kpDgP",
               "x": 432,
-              "y": 614,
+              "y": 594,
               "name": "Review outline · Relationship panel · Linked hikes",
               "layoutPosition": "absolute",
               "metadata": {
@@ -80552,7 +80534,7 @@
                 "padding": 8
               },
               "width": 336,
-              "height": 122,
+              "height": 102,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -80564,7 +80546,7 @@
               "type": "rectangle",
               "id": "DMQcI",
               "x": 772,
-              "y": 614,
+              "y": 594,
               "name": "Review outline · Relationship panel · Linked route template",
               "layoutPosition": "absolute",
               "metadata": {
@@ -80576,7 +80558,7 @@
                 "padding": 8
               },
               "width": 336,
-              "height": 122,
+              "height": 102,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -80588,7 +80570,7 @@
               "type": "rectangle",
               "id": "yvlHX",
               "x": 432,
-              "y": 788,
+              "y": 748,
               "name": "Review outline · Relationship panel · Linked hikes",
               "layoutPosition": "absolute",
               "metadata": {
@@ -80600,7 +80582,7 @@
                 "padding": 8
               },
               "width": 336,
-              "height": 250,
+              "height": 190,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -80612,7 +80594,7 @@
               "type": "rectangle",
               "id": "VjTIl",
               "x": 772,
-              "y": 788,
+              "y": 748,
               "name": "Review outline · Relationship panel · Linked route template",
               "layoutPosition": "absolute",
               "metadata": {
@@ -80624,7 +80606,7 @@
                 "padding": 8
               },
               "width": 336,
-              "height": 122,
+              "height": 102,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -80744,14 +80726,14 @@
                   "id": "ZGON4",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Ownership · Owner and Current selection are supporting text on the existing record links. They are distinct from status badges. At narrow widths the sibling panels stack in source order.",
+                  "name": "Ownership · Owner and Current selection appear as inline secondary text on existing record links. At narrow widths the sibling panels stack in source order.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Ownership · Owner and Current selection are supporting text on the existing record links. They are distinct from status badges. At narrow widths the sibling panels stack in source order."
+                      "content": "Ownership · Owner and Current selection appear as inline secondary text on existing record links. At narrow widths the sibling panels stack in source order."
                     }
                   }
                 },
@@ -80931,7 +80913,7 @@
                               "id": "lb0gG",
                               "name": "Independent record link · Bergslagsleden",
                               "width": "fill_container",
-                              "height": 56,
+                              "height": 36,
                               "fill": {
                                 "type": "gradient",
                                 "gradientType": "linear",
@@ -80955,7 +80937,7 @@
                               "cornerRadius": "$corner",
                               "gap": 8,
                               "padding": [
-                                10,
+                                4,
                                 6
                               ],
                               "alignItems": "center",
@@ -81123,7 +81105,7 @@
                               "id": "LUFwj",
                               "name": "Independent record link · Spring walk",
                               "width": "fill_container",
-                              "height": 56,
+                              "height": 36,
                               "fill": {
                                 "type": "gradient",
                                 "gradientType": "linear",
@@ -81147,7 +81129,7 @@
                               "cornerRadius": "$corner",
                               "gap": 8,
                               "padding": [
-                                10,
+                                4,
                                 6
                               ],
                               "alignItems": "center",
@@ -81317,7 +81299,7 @@
                               "id": "MjuCP",
                               "name": "Native disclosure summary",
                               "width": "fill_container",
-                              "height": 90,
+                              "height": 70,
                               "cornerRadius": "$corner",
                               "gap": 8,
                               "padding": [
@@ -81526,7 +81508,7 @@
                               "id": "Zn8p0",
                               "name": "Independent record link · Northbound",
                               "width": "fill_container",
-                              "height": 56,
+                              "height": 36,
                               "fill": {
                                 "type": "gradient",
                                 "gradientType": "linear",
@@ -81550,7 +81532,7 @@
                               "cornerRadius": "$corner",
                               "gap": 8,
                               "padding": [
-                                10,
+                                4,
                                 6
                               ],
                               "alignItems": "center",
@@ -81686,7 +81668,7 @@
                               "id": "ZJdLH",
                               "name": "Native disclosure summary",
                               "width": "fill_container",
-                              "height": 90,
+                              "height": 70,
                               "cornerRadius": "$corner",
                               "gap": 8,
                               "padding": [
@@ -81794,7 +81776,7 @@
                               "id": "jl3q2",
                               "name": "Independent record link · Spring walk",
                               "width": "fill_container",
-                              "height": 56,
+                              "height": 36,
                               "fill": {
                                 "type": "gradient",
                                 "gradientType": "linear",
@@ -81818,7 +81800,7 @@
                               "cornerRadius": "$corner",
                               "gap": 8,
                               "padding": [
-                                10,
+                                4,
                                 6
                               ],
                               "alignItems": "center",
@@ -81836,15 +81818,6 @@
                                     "hcias": {
                                       "content": "Spring walk"
                                     }
-                                  }
-                                },
-                                {
-                                  "id": "yPX9I",
-                                  "type": "ref",
-                                  "ref": "VksmB",
-                                  "name": "Consumer-supplied Draft badge",
-                                  "variant": {
-                                    "published": "false"
                                   }
                                 },
                                 {
@@ -81869,7 +81842,7 @@
                               "id": "M8OjP",
                               "name": "Independent record link · Southbound",
                               "width": "fill_container",
-                              "height": 56,
+                              "height": 36,
                               "fill": [
                                 {
                                   "type": "gradient",
@@ -81915,7 +81888,7 @@
                               "cornerRadius": "$corner",
                               "gap": 8,
                               "padding": [
-                                10,
+                                4,
                                 6
                               ],
                               "alignItems": "center",
@@ -82058,7 +82031,7 @@
                               "id": "dzkD8",
                               "name": "Independent record link · Northbound",
                               "width": "fill_container",
-                              "height": 56,
+                              "height": 36,
                               "fill": {
                                 "type": "gradient",
                                 "gradientType": "linear",
@@ -82082,7 +82055,7 @@
                               "cornerRadius": "$corner",
                               "gap": 8,
                               "padding": [
-                                10,
+                                4,
                                 6
                               ],
                               "alignItems": "center",
@@ -82268,7 +82241,7 @@
                               "id": "fpzBZ",
                               "name": "Independent record link · Bergslagsleden",
                               "width": "fill_container",
-                              "height": 56,
+                              "height": 36,
                               "fill": {
                                 "type": "gradient",
                                 "gradientType": "linear",
@@ -82292,7 +82265,7 @@
                               "cornerRadius": "$corner",
                               "gap": 8,
                               "padding": [
-                                10,
+                                4,
                                 6
                               ],
                               "alignItems": "center",
@@ -82460,7 +82433,7 @@
                               "id": "OQJiA",
                               "name": "Independent record link · Spring walk",
                               "width": "fill_container",
-                              "height": 56,
+                              "height": 36,
                               "fill": {
                                 "type": "gradient",
                                 "gradientType": "linear",
@@ -82484,7 +82457,7 @@
                               "cornerRadius": "$corner",
                               "gap": 8,
                               "padding": [
-                                10,
+                                4,
                                 6
                               ],
                               "alignItems": "center",
@@ -82573,7 +82546,7 @@
               "type": "rectangle",
               "id": "gSuy4",
               "x": 432,
-              "y": 388,
+              "y": 362,
               "name": "Review outline · Relationship panel · Linked trail",
               "layoutPosition": "absolute",
               "metadata": {
@@ -82585,7 +82558,7 @@
                 "padding": 8
               },
               "width": 336,
-              "height": 122,
+              "height": 102,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -82597,7 +82570,7 @@
               "type": "rectangle",
               "id": "ofrc3",
               "x": 772,
-              "y": 388,
+              "y": 362,
               "name": "Review outline · Relationship panel · Linked hike",
               "layoutPosition": "absolute",
               "metadata": {
@@ -82609,7 +82582,7 @@
                 "padding": 8
               },
               "width": 336,
-              "height": 122,
+              "height": 102,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -82621,7 +82594,7 @@
               "type": "rectangle",
               "id": "O2C5B",
               "x": 48,
-              "y": 692,
+              "y": 646,
               "name": "Review outline · Relationship panel · Linked hikes",
               "layoutPosition": "absolute",
               "metadata": {
@@ -82633,7 +82606,7 @@
                 "padding": 8
               },
               "width": 348,
-              "height": 122,
+              "height": 102,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -82645,7 +82618,7 @@
               "type": "rectangle",
               "id": "e9A3h",
               "x": 48,
-              "y": 814,
+              "y": 748,
               "name": "Review outline · Relationship panel · Linked route template",
               "layoutPosition": "absolute",
               "metadata": {
@@ -82657,7 +82630,7 @@
                 "padding": 8
               },
               "width": 348,
-              "height": 122,
+              "height": 102,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -82669,7 +82642,7 @@
               "type": "rectangle",
               "id": "I7k2l",
               "x": 452,
-              "y": 692,
+              "y": 646,
               "name": "Review outline · Relationship panel · Linked hikes",
               "layoutPosition": "absolute",
               "metadata": {
@@ -82681,7 +82654,7 @@
                 "padding": 8
               },
               "width": 348,
-              "height": 250,
+              "height": 190,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -82693,7 +82666,7 @@
               "type": "rectangle",
               "id": "L8MQkf",
               "x": 452,
-              "y": 942,
+              "y": 836,
               "name": "Review outline · Relationship panel · Linked route template",
               "layoutPosition": "absolute",
               "metadata": {
@@ -82705,7 +82678,7 @@
                 "padding": 8
               },
               "width": 348,
-              "height": 122,
+              "height": 102,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -82717,7 +82690,7 @@
               "type": "rectangle",
               "id": "q5KLwk",
               "x": 856,
-              "y": 650,
+              "y": 604,
               "name": "Review outline · Relationship panel · Linked trail",
               "layoutPosition": "absolute",
               "metadata": {
@@ -82729,7 +82702,7 @@
                 "padding": 8
               },
               "width": 348,
-              "height": 122,
+              "height": 102,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -82741,7 +82714,7 @@
               "type": "rectangle",
               "id": "v9mE3b",
               "x": 856,
-              "y": 772,
+              "y": 706,
               "name": "Review outline · Relationship panel · Linked hike",
               "layoutPosition": "absolute",
               "metadata": {
@@ -82753,7 +82726,7 @@
                 "padding": 8
               },
               "width": 348,
-              "height": 122,
+              "height": 102,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -82765,7 +82738,7 @@
               "type": "rectangle",
               "id": "bCcK8",
               "x": 870,
-              "y": 820,
+              "y": 754,
               "name": "Existing link keyboard focus",
               "layoutPosition": "absolute",
               "metadata": {
@@ -82774,7 +82747,7 @@
                 "focusTarget": "OQJiA"
               },
               "width": 320,
-              "height": 60,
+              "height": 40,
               "stroke": "$focus",
               "strokeWidth": "$focus-width",
               "strokeAlignment": "outer",
@@ -82877,14 +82850,14 @@
                   "id": "roXS9",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Boundary · Each outline encloses a complete panel. Its heading, disclosure summary, record links, supporting metadata and optional badge are internal.",
+                  "name": "Boundary · Each outline encloses a complete panel with its heading, disclosure summary or record links, and any inline metadata.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Boundary · Each outline encloses a complete panel. Its heading, disclosure summary, record links, supporting metadata and optional badge are internal."
+                      "content": "Boundary · Each outline encloses a complete panel with its heading, disclosure summary or record links, and any inline metadata."
                     }
                   }
                 },
@@ -82941,7 +82914,7 @@
                     "exportName": "RelationshipPanel"
                   },
                   "width": "fill_container",
-                  "height": 452,
+                  "height": 352,
                   "layout": "none",
                   "reusable": {
                     "presentation": [
@@ -83054,7 +83027,7 @@
                               "id": "aqPGE",
                               "name": "Independent record link · Bohusleden",
                               "width": "fill_container",
-                              "height": 56,
+                              "height": 36,
                               "fill": {
                                 "type": "gradient",
                                 "gradientType": "linear",
@@ -83078,7 +83051,7 @@
                               "cornerRadius": "$corner",
                               "gap": 8,
                               "padding": [
-                                10,
+                                4,
                                 6
                               ],
                               "alignItems": "center",
@@ -83097,16 +83070,6 @@
                                       "content": "Bohusleden"
                                     }
                                   }
-                                },
-                                {
-                                  "id": "MuRnc",
-                                  "type": "ref",
-                                  "ref": "VksmB",
-                                  "name": "Consumer-supplied Draft badge",
-                                  "variant": {
-                                    "published": "false"
-                                  },
-                                  "enabled": false
                                 },
                                 {
                                   "id": "uiaac",
@@ -83166,7 +83129,7 @@
                               "id": "V7wOK",
                               "name": "Native disclosure summary",
                               "width": "fill_container",
-                              "height": 90,
+                              "height": 70,
                               "cornerRadius": "$corner",
                               "gap": 8,
                               "padding": [
@@ -83310,7 +83273,7 @@
                               "id": "YVc0K",
                               "name": "Native disclosure summary",
                               "width": "fill_container",
-                              "height": 90,
+                              "height": 70,
                               "cornerRadius": "$corner",
                               "gap": 8,
                               "padding": [
@@ -83418,7 +83381,7 @@
                               "id": "e2AaY",
                               "name": "Independent record link · Spring walk",
                               "width": "fill_container",
-                              "height": 56,
+                              "height": 36,
                               "fill": {
                                 "type": "gradient",
                                 "gradientType": "linear",
@@ -83442,7 +83405,7 @@
                               "cornerRadius": "$corner",
                               "gap": 8,
                               "padding": [
-                                10,
+                                4,
                                 6
                               ],
                               "alignItems": "center",
@@ -83461,16 +83424,6 @@
                                       "content": "Spring walk"
                                     }
                                   }
-                                },
-                                {
-                                  "id": "kevTx",
-                                  "type": "ref",
-                                  "ref": "VksmB",
-                                  "name": "Consumer-supplied Draft badge",
-                                  "variant": {
-                                    "published": "false"
-                                  },
-                                  "enabled": false
                                 },
                                 {
                                   "id": "Xb2Zj",
@@ -83494,7 +83447,7 @@
                               "id": "ukpKN",
                               "name": "Independent record link · Southbound",
                               "width": "fill_container",
-                              "height": 56,
+                              "height": 36,
                               "fill": {
                                 "type": "gradient",
                                 "gradientType": "linear",
@@ -83518,7 +83471,7 @@
                               "cornerRadius": "$corner",
                               "gap": 8,
                               "padding": [
-                                10,
+                                4,
                                 6
                               ],
                               "alignItems": "center",
@@ -83563,7 +83516,7 @@
                       "type": "frame",
                       "id": "N0TQV",
                       "x": 0,
-                      "y": 266,
+                      "y": 206,
                       "name": "collection",
                       "width": 320,
                       "stroke": "$panel-outline-template",
@@ -83663,7 +83616,7 @@
                               "id": "ZQ3oS",
                               "name": "Independent record link · Northbound",
                               "width": "fill_container",
-                              "height": 56,
+                              "height": 36,
                               "fill": {
                                 "type": "gradient",
                                 "gradientType": "linear",
@@ -83687,7 +83640,7 @@
                               "cornerRadius": "$corner",
                               "gap": 8,
                               "padding": [
-                                10,
+                                4,
                                 6
                               ],
                               "alignItems": "center",
@@ -83754,7 +83707,7 @@
                               "id": "uMN9U",
                               "name": "Independent record link · Southbound",
                               "width": "fill_container",
-                              "height": 56,
+                              "height": 36,
                               "fill": {
                                 "type": "gradient",
                                 "gradientType": "linear",
@@ -83778,7 +83731,7 @@
                               "cornerRadius": "$corner",
                               "gap": 8,
                               "padding": [
-                                10,
+                                4,
                                 6
                               ],
                               "alignItems": "center",
@@ -83982,14 +83935,14 @@
                       "id": "oRySv",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "Each record can include contextual metadata and at most one approved standalone badge. The consumer supplies their content. The panel places them.",
+                      "name": "Consumers can supply one inline metadata string per record. The panel places it beside the name using secondary text.",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "Each record can include contextual metadata and at most one approved standalone badge. The consumer supplies their content. The panel places them."
+                          "content": "Consumers can supply one inline metadata string per record. The panel places it beside the name using secondary text."
                         }
                       }
                     }
@@ -84031,14 +83984,14 @@
                       "id": "l38Ei",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "The panel owns its tinted edge, aligned heading, count, 56 px record rows and separate hover targets. Single and collapsed panels rest at 106 px. Open disclosures and always-visible collections grow with the results.",
+                      "name": "The panel owns its edge, heading, count and hover targets. The record inset and gap are 8 px. Each 36 px link uses 4 px vertical and 6 px horizontal padding. Single and collapsed panels rest at 86 px.",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "The panel owns its edge, heading, count and hover targets. The record inset and gap are 8 px. Each 56 px link uses 10 px vertical and 6 px horizontal padding. Single and collapsed panels rest at 106 px. Open panels grow with their records."
+                          "content": "The panel owns its edge, heading, count and hover targets. The record inset and gap are 8 px. Each 36 px link uses 4 px vertical and 6 px horizontal padding. Single and collapsed panels rest at 86 px."
                         }
                       }
                     }
@@ -84090,7 +84043,7 @@
               "type": "rectangle",
               "id": "e5xHF",
               "x": 36,
-              "y": 428,
+              "y": 402,
               "name": "Review outline · single",
               "layoutPosition": "absolute",
               "metadata": {
@@ -84102,7 +84055,7 @@
                 "padding": 8
               },
               "width": 336,
-              "height": 122,
+              "height": 102,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -84114,7 +84067,7 @@
               "type": "rectangle",
               "id": "qV81U",
               "x": 380,
-              "y": 428,
+              "y": 402,
               "name": "Review outline · collapsed",
               "layoutPosition": "absolute",
               "metadata": {
@@ -84126,7 +84079,7 @@
                 "padding": 8
               },
               "width": 336,
-              "height": 122,
+              "height": 102,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -84138,7 +84091,7 @@
               "type": "rectangle",
               "id": "tuPbT",
               "x": 724,
-              "y": 428,
+              "y": 402,
               "name": "Review outline · expanded",
               "layoutPosition": "absolute",
               "metadata": {
@@ -84150,7 +84103,7 @@
                 "padding": 8
               },
               "width": 336,
-              "height": 250,
+              "height": 190,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -84162,7 +84115,7 @@
               "type": "rectangle",
               "id": "a7iiry",
               "x": 36,
-              "y": 694,
+              "y": 608,
               "name": "Review outline · collection",
               "layoutPosition": "absolute",
               "metadata": {
@@ -84174,7 +84127,7 @@
                 "padding": 8
               },
               "width": 336,
-              "height": 186,
+              "height": 146,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -84186,7 +84139,7 @@
               "type": "rectangle",
               "id": "bxmNb",
               "x": 48,
-              "y": 978,
+              "y": 852,
               "name": "Review outline · RelationshipPanel · fixed",
               "layoutPosition": "absolute",
               "metadata": {
@@ -84198,7 +84151,7 @@
                 "padding": 8
               },
               "width": 336,
-              "height": 122,
+              "height": 102,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -84210,7 +84163,7 @@
               "type": "rectangle",
               "id": "kPPS8",
               "x": 450,
-              "y": 978,
+              "y": 852,
               "name": "Review outline · RelationshipPanel · fluid",
               "layoutPosition": "absolute",
               "metadata": {
@@ -84222,7 +84175,7 @@
                 "padding": 8
               },
               "width": 686,
-              "height": 250,
+              "height": 190,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -87554,7 +87507,7 @@
                               "id": "xqjpg",
                               "name": "Independent record link · Bergslagsleden",
                               "width": "fill_container",
-                              "height": 56,
+                              "height": 36,
                               "fill": {
                                 "type": "gradient",
                                 "gradientType": "linear",
@@ -87578,7 +87531,7 @@
                               "cornerRadius": "$corner",
                               "gap": 8,
                               "padding": [
-                                10,
+                                4,
                                 6
                               ],
                               "alignItems": "center",
@@ -87723,7 +87676,7 @@
                               "id": "P04Oc0",
                               "name": "Independent record link · Spring walk",
                               "width": "fill_container",
-                              "height": 56,
+                              "height": 36,
                               "fill": {
                                 "type": "gradient",
                                 "gradientType": "linear",
@@ -87747,7 +87700,7 @@
                               "cornerRadius": "$corner",
                               "gap": 8,
                               "padding": [
-                                10,
+                                4,
                                 6
                               ],
                               "alignItems": "center",
@@ -87970,7 +87923,7 @@
                               "id": "OPfAt",
                               "name": "Independent record link · Mountain huts",
                               "width": "fill_container",
-                              "height": 56,
+                              "height": 36,
                               "fill": {
                                 "type": "gradient",
                                 "gradientType": "linear",
@@ -87994,7 +87947,7 @@
                               "cornerRadius": "$corner",
                               "gap": 8,
                               "padding": [
-                                10,
+                                4,
                                 6
                               ],
                               "alignItems": "center",
@@ -88090,7 +88043,7 @@
                               "id": "wYQfN",
                               "name": "Independent record link · Mountain shelters",
                               "width": "fill_container",
-                              "height": 56,
+                              "height": 36,
                               "fill": {
                                 "type": "gradient",
                                 "gradientType": "linear",
@@ -88114,7 +88067,7 @@
                               "cornerRadius": "$corner",
                               "gap": 8,
                               "padding": [
-                                10,
+                                4,
                                 6
                               ],
                               "alignItems": "center",
@@ -88348,7 +88301,7 @@
                           "id": "Vh5ga",
                           "name": "Independent record link · Southbound",
                           "width": "fill_container",
-                          "height": 56,
+                          "height": 36,
                           "fill": {
                             "type": "gradient",
                             "gradientType": "linear",
@@ -88372,7 +88325,7 @@
                           "cornerRadius": "$corner",
                           "gap": 8,
                           "padding": [
-                            10,
+                            4,
                             6
                           ],
                           "alignItems": "center",
@@ -88456,7 +88409,7 @@
                 "padding": 8
               },
               "width": 628,
-              "height": 122,
+              "height": 102,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -88480,7 +88433,7 @@
                 "padding": 8
               },
               "width": 628,
-              "height": 122,
+              "height": 102,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -88492,7 +88445,7 @@
               "type": "rectangle",
               "id": "zSebK",
               "x": 48,
-              "y": 764,
+              "y": 744,
               "name": "Review outline · Relationship panel · Linked tags",
               "layoutPosition": "absolute",
               "metadata": {
@@ -88504,7 +88457,7 @@
                 "padding": 8
               },
               "width": 1264,
-              "height": 186,
+              "height": 174,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -88516,7 +88469,7 @@
               "type": "rectangle",
               "id": "g3MM8m",
               "x": 48,
-              "y": 1090,
+              "y": 1058,
               "name": "Review outline · Relationship panel · Linked hike",
               "layoutPosition": "absolute",
               "metadata": {
@@ -88528,7 +88481,7 @@
                 "padding": 8
               },
               "width": 1264,
-              "height": 122,
+              "height": 102,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -88828,7 +88781,7 @@
                               "id": "jn4Xm",
                               "name": "Independent record link · Bergslagsleden",
                               "width": "fill_container",
-                              "height": 56,
+                              "height": 36,
                               "fill": {
                                 "type": "gradient",
                                 "gradientType": "linear",
@@ -88852,7 +88805,7 @@
                               "cornerRadius": "$corner",
                               "gap": 8,
                               "padding": [
-                                10,
+                                4,
                                 6
                               ],
                               "alignItems": "center",
@@ -88997,7 +88950,7 @@
                               "id": "bjnhy",
                               "name": "Independent record link · Northbound",
                               "width": "fill_container",
-                              "height": 56,
+                              "height": 36,
                               "fill": {
                                 "type": "gradient",
                                 "gradientType": "linear",
@@ -89021,7 +88974,7 @@
                               "cornerRadius": "$corner",
                               "gap": 8,
                               "padding": [
-                                10,
+                                4,
                                 6
                               ],
                               "alignItems": "center",
@@ -89088,7 +89041,7 @@
                               "id": "fEgPA",
                               "name": "Independent record link · Southbound",
                               "width": "fill_container",
-                              "height": 56,
+                              "height": 36,
                               "fill": {
                                 "type": "gradient",
                                 "gradientType": "linear",
@@ -89112,7 +89065,7 @@
                               "cornerRadius": "$corner",
                               "gap": 8,
                               "padding": [
-                                10,
+                                4,
                                 6
                               ],
                               "alignItems": "center",
@@ -89300,7 +89253,7 @@
                               "id": "A4yKx",
                               "name": "Independent record link · Karlstorp shelter",
                               "width": "fill_container",
-                              "height": 56,
+                              "height": 36,
                               "fill": {
                                 "type": "gradient",
                                 "gradientType": "linear",
@@ -89324,7 +89277,7 @@
                               "cornerRadius": "$corner",
                               "gap": 8,
                               "padding": [
-                                10,
+                                4,
                                 6
                               ],
                               "alignItems": "center",
@@ -89447,7 +89400,7 @@
                           "id": "a5v1A",
                           "name": "Native disclosure summary",
                           "width": "fill_container",
-                          "height": 90,
+                          "height": 70,
                           "gap": 8,
                           "padding": [
                             4,
@@ -89585,7 +89538,7 @@
                           "id": "W101uS",
                           "name": "Independent record link · Spring walk",
                           "width": "fill_container",
-                          "height": 56,
+                          "height": 36,
                           "fill": {
                             "type": "gradient",
                             "gradientType": "linear",
@@ -89609,7 +89562,7 @@
                           "cornerRadius": "$corner",
                           "gap": 8,
                           "padding": [
-                            10,
+                            4,
                             6
                           ],
                           "alignItems": "center",
@@ -89651,7 +89604,7 @@
                           "id": "J3TAsY",
                           "name": "Independent record link · Southbound",
                           "width": "fill_container",
-                          "height": 56,
+                          "height": 36,
                           "fill": {
                             "type": "gradient",
                             "gradientType": "linear",
@@ -89675,7 +89628,7 @@
                           "cornerRadius": "$corner",
                           "gap": 8,
                           "padding": [
-                            10,
+                            4,
                             6
                           ],
                           "alignItems": "center",
@@ -89717,7 +89670,7 @@
                           "id": "CjpBb",
                           "name": "Independent record link · Bergslagsleden in May",
                           "width": "fill_container",
-                          "height": 56,
+                          "height": 36,
                           "fill": {
                             "type": "gradient",
                             "gradientType": "linear",
@@ -89741,7 +89694,7 @@
                           "cornerRadius": "$corner",
                           "gap": 8,
                           "padding": [
-                            10,
+                            4,
                             6
                           ],
                           "alignItems": "center",
@@ -89783,7 +89736,7 @@
                           "id": "s61qj",
                           "name": "Independent record link · Hike to Stenkällegården",
                           "width": "fill_container",
-                          "height": 56,
+                          "height": 36,
                           "fill": {
                             "type": "gradient",
                             "gradientType": "linear",
@@ -89807,7 +89760,7 @@
                           "cornerRadius": "$corner",
                           "gap": 8,
                           "padding": [
-                            10,
+                            4,
                             6
                           ],
                           "alignItems": "center",
@@ -89849,7 +89802,7 @@
                           "id": "Jr9Yt",
                           "name": "Independent record link · Evening walk",
                           "width": "fill_container",
-                          "height": 56,
+                          "height": 36,
                           "fill": {
                             "type": "gradient",
                             "gradientType": "linear",
@@ -89873,7 +89826,7 @@
                           "cornerRadius": "$corner",
                           "gap": 8,
                           "padding": [
-                            10,
+                            4,
                             6
                           ],
                           "alignItems": "center",
@@ -90053,7 +90006,7 @@
                               "id": "a24V1Y",
                               "name": "Independent record link · Sarek",
                               "width": "fill_container",
-                              "height": 56,
+                              "height": 36,
                               "fill": {
                                 "type": "gradient",
                                 "gradientType": "linear",
@@ -90077,7 +90030,7 @@
                               "cornerRadius": "$corner",
                               "gap": 8,
                               "padding": [
-                                10,
+                                4,
                                 6
                               ],
                               "alignItems": "center",
@@ -90119,7 +90072,7 @@
                               "id": "QQqlP",
                               "name": "Independent record link · Tyresta",
                               "width": "fill_container",
-                              "height": 56,
+                              "height": 36,
                               "fill": {
                                 "type": "gradient",
                                 "gradientType": "linear",
@@ -90143,7 +90096,7 @@
                               "cornerRadius": "$corner",
                               "gap": 8,
                               "padding": [
-                                10,
+                                4,
                                 6
                               ],
                               "alignItems": "center",
@@ -90316,7 +90269,7 @@
                               "id": "pA2RJ",
                               "name": "Independent record link · Kungsleden",
                               "width": "fill_container",
-                              "height": 56,
+                              "height": 36,
                               "fill": {
                                 "type": "gradient",
                                 "gradientType": "linear",
@@ -90340,7 +90293,7 @@
                               "cornerRadius": "$corner",
                               "gap": 8,
                               "padding": [
-                                10,
+                                4,
                                 6
                               ],
                               "alignItems": "center",
@@ -90522,7 +90475,7 @@
                               "id": "aj7Sk",
                               "name": "Independent record link · Spring walk",
                               "width": "fill_container",
-                              "height": 56,
+                              "height": 36,
                               "fill": {
                                 "type": "gradient",
                                 "gradientType": "linear",
@@ -90546,7 +90499,7 @@
                               "cornerRadius": "$corner",
                               "gap": 8,
                               "padding": [
-                                10,
+                                4,
                                 6
                               ],
                               "alignItems": "center",
@@ -90700,7 +90653,7 @@
                               "id": "EYzz4",
                               "name": "Native disclosure summary",
                               "width": "fill_container",
-                              "height": 90,
+                              "height": 70,
                               "gap": 8,
                               "padding": [
                                 4,
@@ -90924,7 +90877,7 @@
               "type": "rectangle",
               "id": "pFCBn",
               "x": 48,
-              "y": 650,
+              "y": 630,
               "name": "Review outline · Relationship panel · Linked route templates",
               "layoutPosition": "absolute",
               "metadata": {
@@ -90936,7 +90889,7 @@
                 "padding": 8
               },
               "width": 604,
-              "height": 186,
+              "height": 146,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -90960,7 +90913,7 @@
                 "padding": 8
               },
               "width": 604,
-              "height": 122,
+              "height": 102,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -90972,7 +90925,7 @@
               "type": "rectangle",
               "id": "bHz31",
               "x": 48,
-              "y": 976,
+              "y": 916,
               "name": "Review outline · Relationship panel · Linked hikes",
               "layoutPosition": "absolute",
               "metadata": {
@@ -90984,7 +90937,7 @@
                 "padding": 8
               },
               "width": 1264,
-              "height": 540,
+              "height": 420,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -90996,7 +90949,7 @@
               "type": "rectangle",
               "id": "S8GN3u",
               "x": 48,
-              "y": 1614,
+              "y": 1434,
               "name": "Review outline · Relationship panel · Linked hiking areas",
               "layoutPosition": "absolute",
               "metadata": {
@@ -91008,7 +90961,7 @@
                 "padding": 8
               },
               "width": 604,
-              "height": 186,
+              "height": 146,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -91020,7 +90973,7 @@
               "type": "rectangle",
               "id": "rP31V",
               "x": 708,
-              "y": 1614,
+              "y": 1434,
               "name": "Review outline · Relationship panel · Linked trail",
               "layoutPosition": "absolute",
               "metadata": {
@@ -91032,7 +90985,7 @@
                 "padding": 8
               },
               "width": 604,
-              "height": 122,
+              "height": 102,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -91044,7 +90997,7 @@
               "type": "rectangle",
               "id": "EFTmY",
               "x": 48,
-              "y": 1898,
+              "y": 1678,
               "name": "Review outline · Relationship panel · Linked hike",
               "layoutPosition": "absolute",
               "metadata": {
@@ -91056,7 +91009,7 @@
                 "padding": 8
               },
               "width": 604,
-              "height": 122,
+              "height": 102,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -91068,7 +91021,7 @@
               "type": "rectangle",
               "id": "kP2nD",
               "x": 708,
-              "y": 1898,
+              "y": 1678,
               "name": "Review outline · Relationship panel · Linked hikes",
               "layoutPosition": "absolute",
               "metadata": {
@@ -91080,7 +91033,7 @@
                 "padding": 8
               },
               "width": 604,
-              "height": 122,
+              "height": 102,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -91104,7 +91057,7 @@
                 "padding": 8
               },
               "width": 604,
-              "height": 122,
+              "height": 102,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
