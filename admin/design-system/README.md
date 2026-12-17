@@ -26,7 +26,7 @@ The final Phase A Pencil file has SHA-256 `afaea90bf643a95baf5be1b41972b8fffda76
 
 ## Phase B · Level 1 · Batch 1
 
-The approved rules below are reflected in the **B · Level 1** component contracts and specimens. The refined batch awaits final owner review.
+The owner accepted Batch 1 at checkpoint `d2a0662` on `codex/kv-74-phase-1`. The **B · Level 1** page contains the accepted `EditorFieldRow` (`Acuqx`), `EditorChoiceGroup` (`vObnl`), and `EditorReadOnlyFields` (`I3QUe6`) masters and contracts. [Linear acceptance record](https://linear.app/knutvandrar/issue/KV-74/reconcile-and-consolidate-the-pencil-design-system#comment-78858c07-ec55-4282-89ba-66818a5a2cee)
 
 - **EditorFieldRow.** The parent selects a whole-field width of 128, 192, 256 or 384 px, or fluid full width. Prefer one family within a panel and vary it where content requires. The composition owns the tracks and the input fills its control track. Stack the label when horizontal placement leaves insufficient usable control space. The same master serves every width.
 - **Horizontal labels.** Use a fixed 160 px label track and a 16 px gap. Centre a single-line label vertically against the input and align a wrapping label to the input’s top edge. Apply the same rule to read-only labelled values. Wrap labels naturally.

@@ -62722,7 +62722,7 @@
           "id": "gqdk6",
           "x": 1184,
           "y": 0,
-          "name": "B1.01 · Label beside or above [showcase · pending]",
+          "name": "B1.01 · Label beside or above [accepted batch showcase]",
           "width": 960,
           "fill": "$surface",
           "layout": "vertical",
@@ -63355,7 +63355,7 @@
           "id": "qCR06",
           "x": 2400,
           "y": 0,
-          "name": "B1.02 · Whole-field widths [showcase · pending]",
+          "name": "B1.02 · Whole-field widths [accepted batch showcase]",
           "width": 1080,
           "fill": "$surface",
           "layout": "vertical",
@@ -64584,7 +64584,7 @@
           "id": "Yl9Tu",
           "x": 1184,
           "y": 1112,
-          "name": "B1.03 · A narrow field in recovery [showcase · pending]",
+          "name": "B1.03 · A narrow field in recovery [accepted batch showcase]",
           "width": 816,
           "fill": "$surface",
           "layout": "vertical",
@@ -65058,7 +65058,7 @@
           "id": "S0BoVC",
           "x": 2400,
           "y": 1720,
-          "name": "B1.04 · Language and long text [showcase · pending]",
+          "name": "B1.04 · Language and long text [accepted batch showcase]",
           "width": 1080,
           "fill": "$surface",
           "layout": "vertical",
@@ -65781,7 +65781,7 @@
           "id": "jabDM",
           "x": 1184,
           "y": 2140,
-          "name": "B1.05 · Grouping related choices [showcase · pending]",
+          "name": "B1.05 · Grouping related choices [accepted batch showcase]",
           "width": 1152,
           "fill": "$surface",
           "layout": "vertical",
@@ -66294,7 +66294,7 @@
           "id": "PRK9a",
           "x": 1184,
           "y": 3390,
-          "name": "B1.06 · Reading a saved value [showcase · pending]",
+          "name": "B1.06 · Reading a saved value [accepted batch showcase]",
           "width": 1080,
           "fill": "$surface",
           "layout": "vertical",
@@ -66749,7 +66749,7 @@
           "id": "B4nYcE",
           "x": 0,
           "y": 0,
-          "name": "EditorFieldRow [B · Level 1 · proposed master anatomy]",
+          "name": "EditorFieldRow [B · Level 1 · accepted master anatomy]",
           "width": 1080,
           "fill": "$surface",
           "layout": "vertical",
@@ -66761,14 +66761,14 @@
               "id": "X00yF",
               "type": "ref",
               "ref": "AazWk",
-              "name": "KV-74    /    B · Level 1    /    Batch 1    /    Proposed reusable master",
+              "name": "KV-74 / B · Level 1 / Batch 1 / Owner accepted",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "KV-74    /    B · Level 1    /    Batch 1    /    Proposed reusable master"
+                  "content": "KV-74 / B · Level 1 / Batch 1 / Owner accepted"
                 }
               }
             },
@@ -66879,7 +66879,7 @@
                     {
                       "type": "variants",
                       "id": "Acuqx",
-                      "name": "EditorFieldRow [B · Level 1 · proposed]",
+                      "name": "EditorFieldRow",
                       "metadata": {
                         "type": "design-system",
                         "classification": "B",
@@ -67743,7 +67743,7 @@
           "id": "Eae08",
           "x": 0,
           "y": 2140,
-          "name": "EditorChoiceGroup [B · Level 1 · proposed master anatomy]",
+          "name": "EditorChoiceGroup [B · Level 1 · accepted master anatomy]",
           "width": 1080,
           "fill": "$surface",
           "layout": "vertical",
@@ -67755,14 +67755,14 @@
               "id": "rHVJ2",
               "type": "ref",
               "ref": "AazWk",
-              "name": "KV-74    /    B · Level 1    /    Batch 1    /    Proposed reusable master",
+              "name": "KV-74 / B · Level 1 / Batch 1 / Owner accepted",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "KV-74    /    B · Level 1    /    Batch 1    /    Proposed reusable master"
+                  "content": "KV-74 / B · Level 1 / Batch 1 / Owner accepted"
                 }
               }
             },
@@ -67873,7 +67873,7 @@
                     {
                       "type": "variants",
                       "id": "vObnl",
-                      "name": "EditorChoiceGroup [B · Level 1 · proposed]",
+                      "name": "EditorChoiceGroup",
                       "metadata": {
                         "type": "design-system",
                         "classification": "B",
@@ -68659,7 +68659,7 @@
           "id": "c3bMR",
           "x": 0,
           "y": 3390,
-          "name": "EditorReadOnlyFields [B · Level 1 · proposed master anatomy]",
+          "name": "EditorReadOnlyFields [B · Level 1 · accepted master anatomy]",
           "width": 1080,
           "fill": "$surface",
           "layout": "vertical",
@@ -68671,14 +68671,14 @@
               "id": "emvkJ",
               "type": "ref",
               "ref": "AazWk",
-              "name": "KV-74    /    B · Level 1    /    Batch 1    /    Proposed reusable master",
+              "name": "KV-74 / B · Level 1 / Batch 1 / Owner accepted",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "KV-74    /    B · Level 1    /    Batch 1    /    Proposed reusable master"
+                  "content": "KV-74 / B · Level 1 / Batch 1 / Owner accepted"
                 }
               }
             },
@@ -68789,7 +68789,7 @@
                     {
                       "type": "variants",
                       "id": "I3QUe6",
-                      "name": "EditorReadOnlyFields [B · Level 1 · proposed]",
+                      "name": "EditorReadOnlyFields",
                       "metadata": {
                         "type": "design-system",
                         "classification": "B",
@@ -69791,7 +69791,7 @@
           "id": "epjTp",
           "x": 3584,
           "y": 0,
-          "name": "B1.07 · Two field pairs per desktop row [showcase · pending]",
+          "name": "B1.07 · Two field pairs per desktop row [accepted batch showcase]",
           "width": 1328,
           "fill": "$surface",
           "layout": "vertical",
