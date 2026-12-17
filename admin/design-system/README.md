@@ -39,6 +39,15 @@ The owner accepted Batch 1 at checkpoint `d2a0662` on `codex/kv-74-phase-1`. The
 - **Language indicator.** Place the circular indicator immediately before the label with an 8 px gap. Start the combined label at the leading edge of its track in either placement.
 - **EditorChoiceGroup.** Align group validation to the leading edge of the radio controls and leave 12 px after the final option. Option-specific explanations align with their own option labels and follow them by 4 px.
 
+## Phase B · Level 1 · Batch 2
+
+The refined **EditorActionGroup** contract is in Pencil and awaits final owner acceptance.
+
+- Use 12 px between visible edges for 48 px standard buttons and 8 px for 40 px small buttons. Apply the same gap across and down. Preserve the atoms’ focus clearance and interaction targets. Consumers have no spacing override.
+- Keep commands in one compact cluster. The parent positions the whole group. The group preserves command order and handles wrapping internally. Wide buttons retain intrinsic sizing and the 128 px standard minimum. Narrow rows give their buttons equal widths, and a lone button fills its narrow row.
+- Automatically use 32 px immediately before a trailing destructive action when the group has at least three buttons and fits on one row with that gap. Wrapped groups and two-button groups use their size-based gap throughout. The group exposes no switch or flexible spacer for this rule.
+- The 8 px clearance inside the dashed boundary belongs to the review annotation. Panel, dialog and operation feedback compositions remain outside this master.
+
 ## Earlier application and Field references
 
 The remaining inventory, measurements and screenshots document the earlier synchronization and the separate Field workspace. The synchronization baseline is application revision `ec99a2d6eca14db69c29eb0fbe142f6459a63884` from `knut/kv-48-translation-management-audit-and-workflow`. The owner-approved Locations directory remains the reference for listing density and relationship interactions. [Admin UI guidelines](https://github.com/knuhol/knut-vandrar/blob/ec99a2d6eca14db69c29eb0fbe142f6459a63884/docs/admin-ui.md)

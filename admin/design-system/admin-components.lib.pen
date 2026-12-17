@@ -71091,14 +71091,14 @@
                   "id": "KOufE",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Ownership · Group owns spacing between visible edges, focus-clearance compensation and how whole buttons reflow. Parent owns width, group placement, command order and roles. Existing atom styling and minimum width are binding.",
+                  "name": "Ownership · The group owns size-based visible spacing, focus clearance and internal wrapping. The parent supplies width and positions the entire compact cluster. Atom sizing, including the 128 px standard minimum, is binding.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Ownership · Group owns spacing between visible edges, focus-clearance compensation and how whole buttons reflow. Parent owns width, group placement, command order and roles. Existing atom styling and minimum width are binding."
+                      "content": "Ownership · The group owns size-based visible spacing, focus clearance and internal wrapping. The parent supplies width and positions the entire compact cluster. Atom sizing, including the 128 px standard minimum, is binding."
                     }
                   }
                 },
@@ -71106,14 +71106,14 @@
                   "id": "B8eo46",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Review gate · Review the slot boundary and reflow rules here. Compare gap options in B2.03, wrapping in B2.04, and parent placement in B2.05. Feedback, dialog and persistence compositions are outside this master and deferred.",
+                  "name": "Review gate · Verify the 12 px standard and 8 px small gaps, compact grouping, internal wrapping and the limited 32 px exception. Dialog, persistence and operation-feedback compositions remain deferred.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Review gate · Review the slot boundary and reflow rules here. Compare gap options in B2.03, wrapping in B2.04, and parent placement in B2.05. Feedback, dialog and persistence compositions are outside this master and deferred."
+                      "content": "Review gate · Verify the 12 px standard and 8 px small gaps, compact grouping, internal wrapping and the limited 32 px exception. Dialog, persistence and operation-feedback compositions remain deferred."
                     }
                   }
                 }
@@ -71463,14 +71463,14 @@
                       "id": "m2ZHj",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "Proposed 12 px between visible button edges. The group accounts for the atoms’ focus clearance. Buttons keep their 128 px standard minimum. Wrap whole buttons before labels break or padding shrinks. A lone button fills its narrow row.",
+                      "name": "The group owns visible gaps. Standard buttons (48 px) use 12 px and small buttons (40 px) use 8 px, across and down. The group accounts for focus clearance. Consumers have no spacing override.",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "Proposed 12 px between visible button edges. The group accounts for the atoms’ focus clearance. Buttons keep their 128 px standard minimum. Wrap whole buttons before labels break or padding shrinks. A lone button fills its narrow row."
+                          "content": "The group owns visible gaps. Standard buttons (48 px) use 12 px and small buttons (40 px) use 8 px, across and down. The group accounts for focus clearance. Consumers have no spacing override."
                         }
                       }
                     }
@@ -71503,14 +71503,14 @@
                       "id": "ewf6k",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "Action order, priority and availability, outer alignment, width and reflow trigger. The parent also owns focus policy, confirmation and operation state.",
+                      "name": "The parent supplies available width, commands in reading order, roles and availability. It positions the whole compact cluster. It also owns focus policy, confirmation and operation state.",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "Action order, priority and availability, outer alignment, width and reflow trigger. The parent also owns focus policy, confirmation and operation state."
+                          "content": "The parent supplies available width, commands in reading order, roles and availability. It positions the whole compact cluster. It also owns focus policy, confirmation and operation state."
                         }
                       }
                     }
@@ -71552,14 +71552,14 @@
                       "id": "fkcJT",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "Inline and stacked references show the endpoints. B2.04 uses explicit showcase rows to test intermediate wrapping, equal widths and a lone final button. These are review arrangements, not new masters.",
+                      "name": "One ordered group wraps internally. Wide buttons size to content. Narrow rows share equal widths, and a lone button fills its row. Pencil shows explicit reflow states in B2.04. Those states do not expose a consumer layout switch.",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "Inline and stacked references show the endpoints. B2.04 uses explicit showcase rows to test intermediate wrapping, equal widths and a lone final button. These are review arrangements, not new masters."
+                          "content": "One ordered group wraps internally. Wide buttons size to content. Narrow rows share equal widths, and a lone button fills its row. Pencil shows explicit reflow states in B2.04. Those states do not expose a consumer layout switch."
                         }
                       }
                     }
@@ -71577,14 +71577,14 @@
                       "id": "Dr0cA",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "Owner decision",
+                      "name": "Trailing destructive exception",
                       "variant": {
                         "role": "panel"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "e5V4aR": {
-                          "content": "Owner decision"
+                          "content": "Trailing destructive exception"
                         }
                       }
                     },
@@ -71592,14 +71592,14 @@
                       "id": "QMGvJ",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "Compare visible gaps in B2.03, partial wrapping in B2.04, parent placement and ordering in B2.05, and scoped feedback in B2.06. The group has no surface, stroke, shadow or elevation.",
+                      "name": "When a group of at least three buttons fits on one row with a trailing destructive action, the preceding gap is automatically 32 px. Fit includes that gap. Wrapped and two-button groups use the button family’s normal gap everywhere.",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "Compare visible gaps in B2.03, partial wrapping in B2.04, parent placement and ordering in B2.05, and scoped feedback in B2.06. The group has no surface, stroke, shadow or elevation."
+                          "content": "When a group of at least three buttons fits on one row with a trailing destructive action, the preceding gap is automatically 32 px. Fit includes that gap. Wrapped and two-button groups use the button family’s normal gap everywhere."
                         }
                       }
                     }
@@ -71704,14 +71704,14 @@
               "id": "T6r6y7",
               "type": "ref",
               "ref": "AazWk",
-              "name": "Compare placement with the same commands and the same reading and keyboard order. Dialog and save containers are context only.",
+              "name": "The same compact confirmation sits at the start or end of its parent. Command order and initial focus remain the same.",
               "variant": {
                 "role": "body"
               },
               "width": "fill_container",
               "descendants": {
                 "hcias": {
-                  "content": "Compare placement with the same commands and the same reading and keyboard order. Dialog and save containers are context only."
+                  "content": "The same compact confirmation sits at the start or end of its parent. Command order and initial focus remain the same."
                 }
               }
             },
@@ -71767,14 +71767,14 @@
                   "id": "LlReh",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Ownership · Internal visible button gaps and narrow row treatment are group candidates. Compact versus distributed placement, safe initial focus and command order belong to the parent.",
+                  "name": "Ownership · Both confirmations use 12 px between visible button edges. The parent positions the compact cluster and owns command order and initial focus.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Ownership · Internal visible button gaps and narrow row treatment are group candidates. Compact versus distributed placement, safe initial focus and command order belong to the parent."
+                      "content": "Ownership · Both confirmations use 12 px between visible button edges. The parent positions the compact cluster and owns command order and initial focus."
                     }
                   }
                 },
@@ -71782,14 +71782,14 @@
                   "id": "Udorl",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Review gate · Review compact versus distributed destructive confirmation and compare the linked narrow group with B2.04. Existing confirmation behaviour is binding. Reusable confirmation dialogs and persistence compositions are deferred to Level 2.",
+                  "name": "Review gate · Confirm the compact cluster in both placements and the narrow linked group. Reusable confirmation dialogs and persistence compositions are deferred to Level 2.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Review gate · Review compact versus distributed destructive confirmation and compare the linked narrow group with B2.04. Existing confirmation behaviour is binding. Reusable confirmation dialogs and persistence compositions are deferred to Level 2."
+                      "content": "Review gate · Confirm the compact cluster in both placements and the narrow linked group. Reusable confirmation dialogs and persistence compositions are deferred to Level 2."
                     }
                   }
                 }
@@ -71798,7 +71798,7 @@
             {
               "type": "frame",
               "id": "m0GzP",
-              "name": "Same destructive confirmation, two alignments",
+              "name": "Same compact confirmation, two parent placements",
               "width": "fill_container",
               "gap": 24,
               "children": [
@@ -71817,14 +71817,14 @@
                       "id": "yyUbq",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "A · Compact cluster",
+                      "name": "Compact cluster · start-aligned",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "A · Compact cluster"
+                          "content": "Compact cluster · start-aligned"
                         }
                       }
                     },
@@ -71913,7 +71913,7 @@
                 {
                   "type": "frame",
                   "id": "Dh4b8",
-                  "name": "B · Distributed across the dialog",
+                  "name": "Confirmation · compact cluster at end",
                   "width": "fill_container",
                   "fill": "$group-surface",
                   "cornerRadius": "$corner",
@@ -71925,14 +71925,14 @@
                       "id": "M1jGky",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "B · Distributed across the dialog",
+                      "name": "Compact cluster · end-aligned",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "B · Distributed across the dialog"
+                          "content": "Compact cluster · end-aligned"
                         }
                       }
                     },
@@ -71969,14 +71969,14 @@
                     {
                       "type": "frame",
                       "id": "cPg5q",
-                      "name": "Distributed local placement",
+                      "name": "Compact row aligned to the end",
                       "width": "fill_container",
-                      "gap": 24,
+                      "gap": 2,
                       "padding": [
                         0,
                         -5
                       ],
-                      "justifyContent": "space_between",
+                      "justifyContent": "end",
                       "children": [
                         {
                           "id": "NvBT9",
@@ -72072,83 +72072,17 @@
                           }
                         },
                         {
-                          "id": "PFDc9",
-                          "type": "ref",
-                          "ref": "AazWk",
-                          "name": "Comparable commands · 8 px between visible edges",
-                          "variant": {
-                            "role": "meta"
-                          },
-                          "width": "fill_container",
-                          "descendants": {
-                            "W8BkX5": {
-                              "content": "Comparable commands · 8 px between visible edges"
-                            }
-                          }
-                        },
-                        {
-                          "type": "frame",
-                          "id": "HAvNY",
-                          "name": "Local 8 px comparison",
-                          "width": "fill_container",
-                          "gap": -2,
-                          "padding": [
-                            0,
-                            -5
-                          ],
-                          "children": [
-                            {
-                              "id": "QGUap",
-                              "type": "ref",
-                              "ref": "RSydl",
-                              "name": "Move earlier",
-                              "variant": {
-                                "tone": "ordinary",
-                                "state": "rest",
-                                "size": "standard"
-                              },
-                              "descendants": {
-                                "udvcb": {
-                                  "enabled": false
-                                },
-                                "FT6SR": {
-                                  "content": "Move earlier"
-                                }
-                              }
-                            },
-                            {
-                              "id": "SOZfq",
-                              "type": "ref",
-                              "ref": "RSydl",
-                              "name": "Move later",
-                              "variant": {
-                                "tone": "ordinary",
-                                "state": "rest",
-                                "size": "standard"
-                              },
-                              "descendants": {
-                                "udvcb": {
-                                  "enabled": false
-                                },
-                                "FT6SR": {
-                                  "content": "Move later"
-                                }
-                              }
-                            }
-                          ]
-                        },
-                        {
                           "id": "GV6mo",
                           "type": "ref",
                           "ref": "AazWk",
-                          "name": "Same commands · 12 px between visible edges",
+                          "name": "Comparable commands · 12 px between visible edges",
                           "variant": {
                             "role": "meta"
                           },
                           "width": "fill_container",
                           "descendants": {
                             "W8BkX5": {
-                              "content": "Same commands · 12 px between visible edges"
+                              "content": "Comparable commands · 12 px between visible edges"
                             }
                           }
                         },
@@ -72424,14 +72358,14 @@
               "id": "cmJkT",
               "type": "ref",
               "ref": "AazWk",
-              "name": "Review · Choose a default gap and whether destructive confirmations benefit from separation. Keep initial focus on Cancel in both examples.",
+              "name": "These two standard buttons keep the 12 px gap. Initial focus stays on Cancel.",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "Review · Choose a default gap and whether destructive confirmations benefit from separation. Keep initial focus on Cancel in both examples."
+                  "content": "These two standard buttons keep the 12 px gap. Initial focus stays on Cancel."
                 }
               }
             },
@@ -72439,7 +72373,7 @@
               "type": "rectangle",
               "id": "fV532",
               "x": 48,
-              "y": 616,
+              "y": 588,
               "name": "Review outline · EditorActionGroup · Revoke credential / Cancel",
               "layoutPosition": "absolute",
               "metadata": {
@@ -72463,7 +72397,7 @@
               "type": "rectangle",
               "id": "IKJEX",
               "x": 48,
-              "y": 950,
+              "y": 806,
               "name": "Review outline · EditorActionGroup · Move earlier / Move later",
               "layoutPosition": "absolute",
               "metadata": {
@@ -72487,7 +72421,7 @@
               "type": "rectangle",
               "id": "D3UpaP",
               "x": 856,
-              "y": 860,
+              "y": 832,
               "name": "Review outline · EditorActionGroup · Download original / Set as cover",
               "layoutPosition": "absolute",
               "metadata": {
@@ -72511,7 +72445,7 @@
               "type": "rectangle",
               "id": "AqdUf",
               "x": 48,
-              "y": 1170,
+              "y": 1102,
               "name": "Review outline · EditorActionGroup · Create credential / Cancel",
               "layoutPosition": "absolute",
               "metadata": {
@@ -72534,8 +72468,8 @@
             {
               "type": "rectangle",
               "id": "K05xE",
-              "x": 628,
-              "y": 621,
+              "x": 787,
+              "y": 593,
               "name": "Review outline · Distributed local placement",
               "layoutPosition": "absolute",
               "metadata": {
@@ -72546,31 +72480,7 @@
                 ],
                 "padding": 8
               },
-              "width": 524,
-              "height": 64,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "Elrzs",
-              "x": 48,
-              "y": 839,
-              "name": "Review outline · Local 8 px comparison",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "action group study",
-                "targets": [
-                  "HAvNY"
-                ],
-                "padding": 8
-              },
-              "width": 329,
+              "width": 365,
               "height": 64,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
@@ -73466,14 +73376,14 @@
               "id": "F2V2X",
               "type": "ref",
               "ref": "AazWk",
-              "name": "Compare the same commands at 8 and 12 px between visible button edges. Each row is a contextual specimen.",
+              "name": "Standard buttons (48 px) use 12 px. Eligible single-row groups use 32 px before the trailing destructive action. Small buttons are shown in B2.04.",
               "variant": {
                 "role": "body"
               },
               "width": "fill_container",
               "descendants": {
                 "hcias": {
-                  "content": "Compare the same commands at 8 and 12 px between visible button edges. Each row is a contextual specimen."
+                  "content": "Standard buttons (48 px) use 12 px. Eligible single-row groups use 32 px before the trailing destructive action. Small buttons are shown in B2.04."
                 }
               }
             },
@@ -73529,14 +73439,14 @@
                   "id": "IW33z",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Ownership · Only 8 or 12 px between adjacent visible button edges is the group-spacing candidate. Focus clearance is already accounted for. The parent supplies commands and outer layout.",
+                  "name": "Ownership · The group uses 12 px for standard buttons and applies the mandatory trailing-destructive exception automatically. The parent supplies commands and outer layout.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Ownership · Only 8 or 12 px between adjacent visible button edges is the group-spacing candidate. Focus clearance is already accounted for. The parent supplies commands and outer layout."
+                      "content": "Ownership · The group uses 12 px for standard buttons and applies the mandatory trailing-destructive exception automatically. The parent supplies commands and outer layout."
                     }
                   }
                 },
@@ -73544,14 +73454,14 @@
                   "id": "ReaCX",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Review gate · Compare spacing across two, three and four buttons. The four-command row is a stress test with separate save and cover scopes. Composition of save controls is deferred to Level 2.",
+                  "name": "Review gate · Verify the standard gap across group sizes. B2.04 tests small groups. The four-command row is a stress test with separate save and cover scopes. Composition of save controls is deferred to Level 2.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Review gate · Compare spacing across two, three and four buttons. The four-command row is a stress test with separate save and cover scopes. Composition of save controls is deferred to Level 2."
+                      "content": "Review gate · Verify the standard gap across group sizes. B2.04 tests small groups. The four-command row is a stress test with separate save and cover scopes. Composition of save controls is deferred to Level 2."
                     }
                   }
                 }
@@ -73597,82 +73507,6 @@
                       "content": "Current order. The primary action and Cancel are text-only."
                     }
                   }
-                },
-                {
-                  "type": "frame",
-                  "id": "tq7kS",
-                  "name": "Spacing sample · 8",
-                  "width": "fill_container",
-                  "layout": "vertical",
-                  "gap": 4,
-                  "children": [
-                    {
-                      "id": "hRNuL",
-                      "type": "ref",
-                      "ref": "AazWk",
-                      "name": "8 px",
-                      "variant": {
-                        "role": "meta"
-                      },
-                      "width": "fill_container",
-                      "descendants": {
-                        "W8BkX5": {
-                          "content": "8 px"
-                        }
-                      }
-                    },
-                    {
-                      "type": "frame",
-                      "id": "IeNiH",
-                      "name": "Visible gap 8 px · start",
-                      "width": "fill_container",
-                      "gap": -2,
-                      "padding": [
-                        0,
-                        -5
-                      ],
-                      "children": [
-                        {
-                          "id": "K0JDWW",
-                          "type": "ref",
-                          "ref": "RSydl",
-                          "name": "Create credential",
-                          "variant": {
-                            "tone": "primary",
-                            "state": "rest",
-                            "size": "standard"
-                          },
-                          "descendants": {
-                            "FvrBC": {
-                              "enabled": false
-                            },
-                            "mhKpb": {
-                              "content": "Create credential"
-                            }
-                          }
-                        },
-                        {
-                          "id": "gbc6T",
-                          "type": "ref",
-                          "ref": "RSydl",
-                          "name": "Cancel",
-                          "variant": {
-                            "tone": "ordinary",
-                            "state": "rest",
-                            "size": "standard"
-                          },
-                          "descendants": {
-                            "udvcb": {
-                              "enabled": false
-                            },
-                            "FT6SR": {
-                              "content": "Cancel"
-                            }
-                          }
-                        }
-                      ]
-                    }
-                  ]
                 },
                 {
                   "type": "frame",
@@ -73795,101 +73629,6 @@
                 },
                 {
                   "type": "frame",
-                  "id": "NxeKA",
-                  "name": "Spacing sample · 8",
-                  "width": "fill_container",
-                  "layout": "vertical",
-                  "gap": 4,
-                  "children": [
-                    {
-                      "id": "LwBTr",
-                      "type": "ref",
-                      "ref": "AazWk",
-                      "name": "8 px",
-                      "variant": {
-                        "role": "meta"
-                      },
-                      "width": "fill_container",
-                      "descendants": {
-                        "W8BkX5": {
-                          "content": "8 px"
-                        }
-                      }
-                    },
-                    {
-                      "type": "frame",
-                      "id": "cDGkc",
-                      "name": "Visible gap 8 px · start",
-                      "width": "fill_container",
-                      "gap": -2,
-                      "padding": [
-                        0,
-                        -5
-                      ],
-                      "children": [
-                        {
-                          "id": "GRR2O",
-                          "type": "ref",
-                          "ref": "RSydl",
-                          "name": "Download original",
-                          "variant": {
-                            "tone": "ordinary",
-                            "state": "rest",
-                            "size": "standard"
-                          },
-                          "descendants": {
-                            "udvcb": {
-                              "enabled": true
-                            },
-                            "FT6SR": {
-                              "content": "Download original"
-                            }
-                          }
-                        },
-                        {
-                          "id": "l0lqWs",
-                          "type": "ref",
-                          "ref": "RSydl",
-                          "name": "Set as cover",
-                          "variant": {
-                            "tone": "meaningful",
-                            "state": "rest",
-                            "size": "standard"
-                          },
-                          "descendants": {
-                            "B3szK": {
-                              "enabled": false
-                            },
-                            "K98UC": {
-                              "content": "Set as cover"
-                            }
-                          }
-                        },
-                        {
-                          "id": "YmhlU",
-                          "type": "ref",
-                          "ref": "RSydl",
-                          "name": "Delete photo",
-                          "variant": {
-                            "tone": "destructive",
-                            "state": "rest",
-                            "size": "standard"
-                          },
-                          "descendants": {
-                            "ZDk1J": {
-                              "enabled": false
-                            },
-                            "Jrvz5": {
-                              "content": "Delete photo"
-                            }
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
                   "id": "odLhp",
                   "name": "Spacing sample · 12",
                   "width": "fill_container",
@@ -73900,65 +73639,73 @@
                       "id": "us9Sh",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "12 px",
+                      "name": "12 px standard spacing · 32 px before Delete",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "12 px"
+                          "content": "12 px standard spacing · 32 px before Delete"
                         }
                       }
                     },
                     {
                       "type": "frame",
                       "id": "Mne4D",
-                      "name": "Visible gap 12 px · start",
+                      "name": "Single row · mandatory 32 px before trailing destructive",
                       "width": "fill_container",
-                      "gap": 2,
+                      "gap": 22,
                       "padding": [
                         0,
                         -5
                       ],
                       "children": [
                         {
-                          "id": "kWF39",
-                          "type": "ref",
-                          "ref": "RSydl",
-                          "name": "Download original",
-                          "variant": {
-                            "tone": "ordinary",
-                            "state": "rest",
-                            "size": "standard"
-                          },
-                          "descendants": {
-                            "udvcb": {
-                              "enabled": true
+                          "type": "frame",
+                          "id": "igLDR",
+                          "name": "Preceding commands",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "id": "kWF39",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Download original",
+                              "variant": {
+                                "tone": "ordinary",
+                                "state": "rest",
+                                "size": "standard"
+                              },
+                              "descendants": {
+                                "udvcb": {
+                                  "enabled": true
+                                },
+                                "FT6SR": {
+                                  "content": "Download original"
+                                }
+                              }
                             },
-                            "FT6SR": {
-                              "content": "Download original"
+                            {
+                              "id": "rtPJ1",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Set as cover",
+                              "variant": {
+                                "tone": "meaningful",
+                                "state": "rest",
+                                "size": "standard"
+                              },
+                              "descendants": {
+                                "B3szK": {
+                                  "enabled": false
+                                },
+                                "K98UC": {
+                                  "content": "Set as cover"
+                                }
+                              }
                             }
-                          }
-                        },
-                        {
-                          "id": "rtPJ1",
-                          "type": "ref",
-                          "ref": "RSydl",
-                          "name": "Set as cover",
-                          "variant": {
-                            "tone": "meaningful",
-                            "state": "rest",
-                            "size": "standard"
-                          },
-                          "descendants": {
-                            "B3szK": {
-                              "enabled": false
-                            },
-                            "K98UC": {
-                              "content": "Set as cover"
-                            }
-                          }
+                          ]
                         },
                         {
                           "id": "kAae6",
@@ -74025,101 +73772,6 @@
                       "content": "A staged cover change and a failed featured change can expose both cancellation commands."
                     }
                   }
-                },
-                {
-                  "type": "frame",
-                  "id": "nPMvv",
-                  "name": "Spacing sample · 8",
-                  "width": "fill_container",
-                  "layout": "vertical",
-                  "gap": 4,
-                  "children": [
-                    {
-                      "id": "a40Biy",
-                      "type": "ref",
-                      "ref": "AazWk",
-                      "name": "8 px",
-                      "variant": {
-                        "role": "meta"
-                      },
-                      "width": "fill_container",
-                      "descendants": {
-                        "W8BkX5": {
-                          "content": "8 px"
-                        }
-                      }
-                    },
-                    {
-                      "type": "frame",
-                      "id": "M2R64",
-                      "name": "Visible gap 8 px · start",
-                      "width": "fill_container",
-                      "gap": -2,
-                      "padding": [
-                        0,
-                        -5
-                      ],
-                      "children": [
-                        {
-                          "id": "hs7uQ",
-                          "type": "ref",
-                          "ref": "RSydl",
-                          "name": "Save photos",
-                          "variant": {
-                            "tone": "primary",
-                            "state": "rest",
-                            "size": "standard"
-                          },
-                          "descendants": {
-                            "FvrBC": {
-                              "enabled": false
-                            },
-                            "mhKpb": {
-                              "content": "Save photos"
-                            }
-                          }
-                        },
-                        {
-                          "id": "FuVMq",
-                          "type": "ref",
-                          "ref": "RSydl",
-                          "name": "Cancel",
-                          "variant": {
-                            "tone": "ordinary",
-                            "state": "rest",
-                            "size": "standard"
-                          },
-                          "descendants": {
-                            "udvcb": {
-                              "enabled": false
-                            },
-                            "FT6SR": {
-                              "content": "Cancel"
-                            }
-                          }
-                        },
-                        {
-                          "id": "IzpDD",
-                          "type": "ref",
-                          "ref": "RSydl",
-                          "name": "Discard featured changes",
-                          "variant": {
-                            "tone": "ordinary",
-                            "state": "rest",
-                            "size": "standard"
-                          },
-                          "descendants": {
-                            "udvcb": {
-                              "enabled": false
-                            },
-                            "FT6SR": {
-                              "content": "Discard featured changes"
-                            }
-                          }
-                        }
-                      ]
-                    }
-                  ]
                 },
                 {
                   "type": "frame",
@@ -74261,120 +73913,6 @@
                 },
                 {
                   "type": "frame",
-                  "id": "qBZA1",
-                  "name": "Spacing sample · 8",
-                  "width": "fill_container",
-                  "layout": "vertical",
-                  "gap": 4,
-                  "children": [
-                    {
-                      "id": "dDw5p",
-                      "type": "ref",
-                      "ref": "AazWk",
-                      "name": "8 px",
-                      "variant": {
-                        "role": "meta"
-                      },
-                      "width": "fill_container",
-                      "descendants": {
-                        "W8BkX5": {
-                          "content": "8 px"
-                        }
-                      }
-                    },
-                    {
-                      "type": "frame",
-                      "id": "rXU0O",
-                      "name": "Visible gap 8 px · start",
-                      "width": "fill_container",
-                      "gap": -2,
-                      "padding": [
-                        0,
-                        -5
-                      ],
-                      "children": [
-                        {
-                          "id": "C1AQyv",
-                          "type": "ref",
-                          "ref": "RSydl",
-                          "name": "Save photo text",
-                          "variant": {
-                            "tone": "primary",
-                            "state": "rest",
-                            "size": "standard"
-                          },
-                          "descendants": {
-                            "FvrBC": {
-                              "enabled": false
-                            },
-                            "mhKpb": {
-                              "content": "Save photo text"
-                            }
-                          }
-                        },
-                        {
-                          "id": "eOrzL",
-                          "type": "ref",
-                          "ref": "RSydl",
-                          "name": "Download original",
-                          "variant": {
-                            "tone": "ordinary",
-                            "state": "rest",
-                            "size": "standard"
-                          },
-                          "descendants": {
-                            "udvcb": {
-                              "enabled": true
-                            },
-                            "FT6SR": {
-                              "content": "Download original"
-                            }
-                          }
-                        },
-                        {
-                          "id": "LD4xC",
-                          "type": "ref",
-                          "ref": "RSydl",
-                          "name": "Set as cover",
-                          "variant": {
-                            "tone": "meaningful",
-                            "state": "rest",
-                            "size": "standard"
-                          },
-                          "descendants": {
-                            "B3szK": {
-                              "enabled": false
-                            },
-                            "K98UC": {
-                              "content": "Set as cover"
-                            }
-                          }
-                        },
-                        {
-                          "id": "BIfcU",
-                          "type": "ref",
-                          "ref": "RSydl",
-                          "name": "Delete photo",
-                          "variant": {
-                            "tone": "destructive",
-                            "state": "rest",
-                            "size": "standard"
-                          },
-                          "descendants": {
-                            "ZDk1J": {
-                              "enabled": false
-                            },
-                            "Jrvz5": {
-                              "content": "Delete photo"
-                            }
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
                   "id": "LYFCH",
                   "name": "Spacing sample · 12",
                   "width": "fill_container",
@@ -74385,84 +73923,92 @@
                       "id": "aclp5",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "12 px",
+                      "name": "12 px standard spacing · 32 px before Delete",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "12 px"
+                          "content": "12 px standard spacing · 32 px before Delete"
                         }
                       }
                     },
                     {
                       "type": "frame",
                       "id": "hkDoV",
-                      "name": "Visible gap 12 px · start",
+                      "name": "Single row · mandatory 32 px before trailing destructive",
                       "width": "fill_container",
-                      "gap": 2,
+                      "gap": 22,
                       "padding": [
                         0,
                         -5
                       ],
                       "children": [
                         {
-                          "id": "kNGRT",
-                          "type": "ref",
-                          "ref": "RSydl",
-                          "name": "Save photo text",
-                          "variant": {
-                            "tone": "primary",
-                            "state": "rest",
-                            "size": "standard"
-                          },
-                          "descendants": {
-                            "FvrBC": {
-                              "enabled": false
+                          "type": "frame",
+                          "id": "uqfok",
+                          "name": "Preceding commands",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "id": "kNGRT",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Save photo text",
+                              "variant": {
+                                "tone": "primary",
+                                "state": "rest",
+                                "size": "standard"
+                              },
+                              "descendants": {
+                                "FvrBC": {
+                                  "enabled": false
+                                },
+                                "mhKpb": {
+                                  "content": "Save photo text"
+                                }
+                              }
                             },
-                            "mhKpb": {
-                              "content": "Save photo text"
-                            }
-                          }
-                        },
-                        {
-                          "id": "i15WR",
-                          "type": "ref",
-                          "ref": "RSydl",
-                          "name": "Download original",
-                          "variant": {
-                            "tone": "ordinary",
-                            "state": "rest",
-                            "size": "standard"
-                          },
-                          "descendants": {
-                            "udvcb": {
-                              "enabled": true
+                            {
+                              "id": "i15WR",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Download original",
+                              "variant": {
+                                "tone": "ordinary",
+                                "state": "rest",
+                                "size": "standard"
+                              },
+                              "descendants": {
+                                "udvcb": {
+                                  "enabled": true
+                                },
+                                "FT6SR": {
+                                  "content": "Download original"
+                                }
+                              }
                             },
-                            "FT6SR": {
-                              "content": "Download original"
+                            {
+                              "id": "xMvB4",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Set as cover",
+                              "variant": {
+                                "tone": "meaningful",
+                                "state": "rest",
+                                "size": "standard"
+                              },
+                              "descendants": {
+                                "B3szK": {
+                                  "enabled": false
+                                },
+                                "K98UC": {
+                                  "content": "Set as cover"
+                                }
+                              }
                             }
-                          }
-                        },
-                        {
-                          "id": "xMvB4",
-                          "type": "ref",
-                          "ref": "RSydl",
-                          "name": "Set as cover",
-                          "variant": {
-                            "tone": "meaningful",
-                            "state": "rest",
-                            "size": "standard"
-                          },
-                          "descendants": {
-                            "B3szK": {
-                              "enabled": false
-                            },
-                            "K98UC": {
-                              "content": "Set as cover"
-                            }
-                          }
+                          ]
                         },
                         {
                           "id": "tgYRR",
@@ -74491,33 +74037,9 @@
             },
             {
               "type": "rectangle",
-              "id": "KRTBL",
-              "x": 48,
-              "y": 579,
-              "name": "Review outline · Visible gap 8 px · start",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "action group study",
-                "targets": [
-                  "IeNiH"
-                ],
-                "padding": 8
-              },
-              "width": 355,
-              "height": 64,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
               "id": "KUtuX",
               "x": 48,
-              "y": 683,
+              "y": 607,
               "name": "Review outline · Visible gap 12 px · start",
               "layoutPosition": "absolute",
               "metadata": {
@@ -74539,33 +74061,9 @@
             },
             {
               "type": "rectangle",
-              "id": "E4yqTm",
-              "x": 48,
-              "y": 931,
-              "name": "Review outline · Visible gap 8 px · start",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "action group study",
-                "targets": [
-                  "cDGkc"
-                ],
-                "padding": 8
-              },
-              "width": 596,
-              "height": 64,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
               "id": "tMJa4",
               "x": 48,
-              "y": 1035,
+              "y": 855,
               "name": "Review outline · Visible gap 12 px · start",
               "layoutPosition": "absolute",
               "metadata": {
@@ -74576,31 +74074,7 @@
                 ],
                 "padding": 8
               },
-              "width": 604,
-              "height": 64,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "M9dhT3",
-              "x": 48,
-              "y": 1283,
-              "name": "Review outline · Visible gap 8 px · start",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "action group study",
-                "targets": [
-                  "M2R64"
-                ],
-                "padding": 8
-              },
-              "width": 597,
+              "width": 624,
               "height": 64,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
@@ -74613,7 +74087,7 @@
               "type": "rectangle",
               "id": "AWEFQ",
               "x": 48,
-              "y": 1387,
+              "y": 1103,
               "name": "Review outline · Visible gap 12 px · start",
               "layoutPosition": "absolute",
               "metadata": {
@@ -74635,33 +74109,9 @@
             },
             {
               "type": "rectangle",
-              "id": "mRDiU",
-              "x": 48,
-              "y": 1635,
-              "name": "Review outline · Visible gap 8 px · start",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "action group study",
-                "targets": [
-                  "rXU0O"
-                ],
-                "padding": 8
-              },
-              "width": 793,
-              "height": 64,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
               "id": "SHIbf",
               "x": 48,
-              "y": 1739,
+              "y": 1351,
               "name": "Review outline · Visible gap 12 px · start",
               "layoutPosition": "absolute",
               "metadata": {
@@ -74672,7 +74122,7 @@
                 ],
                 "padding": 8
               },
-              "width": 805,
+              "width": 825,
               "height": 64,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
@@ -74808,14 +74258,14 @@
                   "id": "P5D98o",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Review gate · Review all-fit, partial, equal-width and stacked behaviour. Sample widths are fit evidence, not breakpoints. Reusable parent, dialog and save compositions are deferred to Level 2.",
+                  "name": "Review gate · Verify both sizes across horizontal, partial and stacked layouts. Sample widths are fit evidence. Reusable parent, dialog and save compositions are deferred to Level 2.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Review gate · Review all-fit, partial, equal-width and stacked behaviour. Sample widths are fit evidence, not breakpoints. Reusable parent, dialog and save compositions are deferred to Level 2."
+                      "content": "Review gate · Verify both sizes across horizontal, partial and stacked layouts. Sample widths are fit evidence. Reusable parent, dialog and save compositions are deferred to Level 2."
                     }
                   }
                 }
@@ -74866,51 +74316,59 @@
                     {
                       "type": "frame",
                       "id": "OWdMx",
-                      "name": "Visible gap 12 px · start",
+                      "name": "Single row · mandatory 32 px before trailing destructive",
                       "width": "fill_container",
-                      "gap": 2,
+                      "gap": 22,
                       "padding": [
                         0,
                         -5
                       ],
                       "children": [
                         {
-                          "id": "TtaYY",
-                          "type": "ref",
-                          "ref": "RSydl",
-                          "name": "Download original",
-                          "variant": {
-                            "tone": "ordinary",
-                            "state": "rest",
-                            "size": "standard"
-                          },
-                          "descendants": {
-                            "udvcb": {
-                              "enabled": true
+                          "type": "frame",
+                          "id": "w1tTZ",
+                          "name": "Preceding commands",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "id": "TtaYY",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Download original",
+                              "variant": {
+                                "tone": "ordinary",
+                                "state": "rest",
+                                "size": "standard"
+                              },
+                              "descendants": {
+                                "udvcb": {
+                                  "enabled": true
+                                },
+                                "FT6SR": {
+                                  "content": "Download original"
+                                }
+                              }
                             },
-                            "FT6SR": {
-                              "content": "Download original"
+                            {
+                              "id": "etszO",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Set as cover",
+                              "variant": {
+                                "tone": "meaningful",
+                                "state": "rest",
+                                "size": "standard"
+                              },
+                              "descendants": {
+                                "B3szK": {
+                                  "enabled": false
+                                },
+                                "K98UC": {
+                                  "content": "Set as cover"
+                                }
+                              }
                             }
-                          }
-                        },
-                        {
-                          "id": "etszO",
-                          "type": "ref",
-                          "ref": "RSydl",
-                          "name": "Set as cover",
-                          "variant": {
-                            "tone": "meaningful",
-                            "state": "rest",
-                            "size": "standard"
-                          },
-                          "descendants": {
-                            "B3szK": {
-                              "enabled": false
-                            },
-                            "K98UC": {
-                              "content": "Set as cover"
-                            }
-                          }
+                          ]
                         },
                         {
                           "id": "ThOIA",
@@ -75766,21 +75224,6 @@
               ]
             },
             {
-              "id": "oggnu",
-              "type": "ref",
-              "ref": "AazWk",
-              "name": "The group spaces commands without reordering them. The parent supplies width and places the group within the panel. Widths here illustrate fit for these labels.",
-              "variant": {
-                "role": "meta"
-              },
-              "width": "fill_container",
-              "descendants": {
-                "W8BkX5": {
-                  "content": "The group spaces commands without reordering them. The parent supplies width and places the group within the panel. Widths here illustrate fit for these labels."
-                }
-              }
-            },
-            {
               "type": "rectangle",
               "id": "FDKdz",
               "x": 48,
@@ -75795,7 +75238,7 @@
                 ],
                 "padding": 8
               },
-              "width": 604,
+              "width": 624,
               "height": 64,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
@@ -75954,6 +75397,517 @@
                 5,
                 4
               ]
+            },
+            {
+              "type": "frame",
+              "id": "aH8E1",
+              "name": "Gallery photo · 40 px small buttons",
+              "width": "fill_container",
+              "stroke": "$panel-outline-hike",
+              "strokeWidth": "$hairline",
+              "strokeAlignment": "inner",
+              "fill": "$panel-hike",
+              "cornerRadius": "$corner",
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "RPkFj",
+                  "name": "Entity leading edge",
+                  "width": "fill_container",
+                  "stroke": "$entity-hike",
+                  "strokeWidth": {
+                    "left": 4
+                  },
+                  "strokeAlignment": "inner",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "gap": "$space-16",
+                  "padding": "$space-24",
+                  "children": [
+                    {
+                      "id": "I7X5iX",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Gallery photo · 40 px small buttons",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Gallery photo · 40 px small buttons"
+                        }
+                      }
+                    },
+                    {
+                      "id": "p6Sk8",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Small buttons normally use 8 px across and down. An eligible single row automatically uses 32 px before Delete. Wrapped rows return to 8 px.",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Small buttons normally use 8 px across and down. An eligible single row automatically uses 32 px before Delete. Wrapped rows return to 8 px."
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "QGXO9",
+                      "name": "Single row · mandatory 32 px before trailing destructive",
+                      "width": "fill_container",
+                      "gap": 22,
+                      "padding": [
+                        0,
+                        -5
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "l93a4T",
+                          "name": "Preceding commands",
+                          "gap": -2,
+                          "children": [
+                            {
+                              "id": "j7qMy",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Download original",
+                              "variant": {
+                                "tone": "ordinary",
+                                "state": "rest",
+                                "size": "inline"
+                              },
+                              "descendants": {
+                                "uljDu": {
+                                  "enabled": false
+                                },
+                                "LlkTl": {
+                                  "content": "Download original"
+                                }
+                              }
+                            },
+                            {
+                              "id": "z0YF9",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Set as cover",
+                              "variant": {
+                                "tone": "meaningful",
+                                "state": "rest",
+                                "size": "inline"
+                              },
+                              "descendants": {
+                                "i7NESS": {
+                                  "enabled": false
+                                },
+                                "CIPGA": {
+                                  "content": "Set as cover"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "hFGtV",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Delete photo",
+                          "variant": {
+                            "tone": "destructive",
+                            "state": "rest",
+                            "size": "inline"
+                          },
+                          "descendants": {
+                            "dZR87": {
+                              "enabled": false
+                            },
+                            "y37SZ": {
+                              "content": "Delete photo"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "L4dAl",
+                      "name": "Narrow small-button specimens",
+                      "width": "fill_container",
+                      "gap": 32,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "z3uWG",
+                          "name": "400 px · two plus one",
+                          "width": 400,
+                          "layout": "vertical",
+                          "gap": 12,
+                          "children": [
+                            {
+                              "id": "z4Uy4s",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "400 px · two plus one",
+                              "variant": {
+                                "role": "meta"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "W8BkX5": {
+                                  "content": "400 px · two plus one"
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "mXz7X",
+                              "name": "Complete small action group",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": -2,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "YR7Yb",
+                                  "name": "Small buttons · 8 px visible gap",
+                                  "width": "fill_container",
+                                  "gap": -2,
+                                  "padding": [
+                                    0,
+                                    -5
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "fy4zY",
+                                      "type": "ref",
+                                      "ref": "RSydl",
+                                      "name": "Download original",
+                                      "variant": {
+                                        "tone": "ordinary",
+                                        "state": "rest",
+                                        "size": "inline"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "nwDh1": {
+                                          "width": "fill_container"
+                                        },
+                                        "uljDu": {
+                                          "enabled": false
+                                        },
+                                        "LlkTl": {
+                                          "content": "Download original"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "KmTW3",
+                                      "type": "ref",
+                                      "ref": "RSydl",
+                                      "name": "Set as cover",
+                                      "variant": {
+                                        "tone": "meaningful",
+                                        "state": "rest",
+                                        "size": "inline"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "NZxj6": {
+                                          "width": "fill_container"
+                                        },
+                                        "i7NESS": {
+                                          "enabled": false
+                                        },
+                                        "CIPGA": {
+                                          "content": "Set as cover"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "TBwB0",
+                                  "name": "Small buttons · 8 px visible gap",
+                                  "width": "fill_container",
+                                  "gap": -2,
+                                  "padding": [
+                                    0,
+                                    -5
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "Jvmse",
+                                      "type": "ref",
+                                      "ref": "RSydl",
+                                      "name": "Delete photo",
+                                      "variant": {
+                                        "tone": "destructive",
+                                        "state": "rest",
+                                        "size": "inline"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "W0263k": {
+                                          "width": "fill_container"
+                                        },
+                                        "dZR87": {
+                                          "enabled": false
+                                        },
+                                        "y37SZ": {
+                                          "content": "Delete photo"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "AKoGI",
+                          "name": "208 px · fully stacked",
+                          "width": 208,
+                          "layout": "vertical",
+                          "gap": 12,
+                          "children": [
+                            {
+                              "id": "Cdp9L",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "208 px · fully stacked",
+                              "variant": {
+                                "role": "meta"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "W8BkX5": {
+                                  "content": "208 px · fully stacked"
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "a629Y",
+                              "name": "Complete small action group",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": -2,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "FamfN",
+                                  "name": "Small buttons · 8 px visible gap",
+                                  "width": "fill_container",
+                                  "gap": -2,
+                                  "padding": [
+                                    0,
+                                    -5
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "kkXlK",
+                                      "type": "ref",
+                                      "ref": "RSydl",
+                                      "name": "Download original",
+                                      "variant": {
+                                        "tone": "ordinary",
+                                        "state": "rest",
+                                        "size": "inline"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "nwDh1": {
+                                          "width": "fill_container"
+                                        },
+                                        "uljDu": {
+                                          "enabled": false
+                                        },
+                                        "LlkTl": {
+                                          "content": "Download original"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "QXZFH",
+                                  "name": "Small buttons · 8 px visible gap",
+                                  "width": "fill_container",
+                                  "gap": -2,
+                                  "padding": [
+                                    0,
+                                    -5
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "e6Qsdp",
+                                      "type": "ref",
+                                      "ref": "RSydl",
+                                      "name": "Set as cover",
+                                      "variant": {
+                                        "tone": "meaningful",
+                                        "state": "rest",
+                                        "size": "inline"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "NZxj6": {
+                                          "width": "fill_container"
+                                        },
+                                        "i7NESS": {
+                                          "enabled": false
+                                        },
+                                        "CIPGA": {
+                                          "content": "Set as cover"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "llKqk",
+                                  "name": "Small buttons · 8 px visible gap",
+                                  "width": "fill_container",
+                                  "gap": -2,
+                                  "padding": [
+                                    0,
+                                    -5
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "q0JWX",
+                                      "type": "ref",
+                                      "ref": "RSydl",
+                                      "name": "Delete photo",
+                                      "variant": {
+                                        "tone": "destructive",
+                                        "state": "rest",
+                                        "size": "inline"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "W0263k": {
+                                          "width": "fill_container"
+                                        },
+                                        "dZR87": {
+                                          "enabled": false
+                                        },
+                                        "y37SZ": {
+                                          "content": "Delete photo"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "oggnu",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "The group spaces commands without reordering them. The parent supplies width and places the group within the panel. Widths here illustrate fit for these labels.",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "The group spaces commands without reordering them. The parent supplies width and places the group within the panel. Widths here illustrate fit for these labels."
+                }
+              }
+            },
+            {
+              "type": "rectangle",
+              "id": "QW7eG",
+              "x": 48,
+              "y": 1517,
+              "name": "Review outline · EditorActionGroup · complete small specimen",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "action group study",
+                "targets": [
+                  "QGXO9"
+                ],
+                "padding": 8
+              },
+              "width": 480,
+              "height": 56,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "SY7yS",
+              "x": 48,
+              "y": 1621,
+              "name": "Review outline · EditorActionGroup · complete small specimen",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "action group study",
+                "targets": [
+                  "YR7Yb",
+                  "TBwB0"
+                ],
+                "padding": 8
+              },
+              "width": 416,
+              "height": 104,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "Z4rQ12",
+              "x": 480,
+              "y": 1621,
+              "name": "Review outline · EditorActionGroup · complete small specimen",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "action group study",
+                "targets": [
+                  "FamfN",
+                  "QXZFH",
+                  "llKqk"
+                ],
+                "padding": 8
+              },
+              "width": 224,
+              "height": 152,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
             }
           ]
         },
@@ -75961,7 +75915,7 @@
           "type": "frame",
           "id": "uvofJ",
           "x": 7456,
-          "y": 1570,
+          "y": 1980,
           "name": "B2.05 · Parent alignment and command order [Batch 2 · pending]",
           "width": 1376,
           "fill": "$surface",
@@ -76067,14 +76021,14 @@
                   "id": "rbMQA",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Ownership · Group spacing stays fixed for comparison. Start/end/distributed placement, the 176 px offset to reach the input track, and primary/secondary reading order belong to the parent.",
+                  "name": "Ownership · The parent positions the compact cluster. The 176 px offset belongs to the form. The group automatically applies 32 px before a trailing destructive action in an eligible single row.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Ownership · Group spacing stays fixed for comparison. Start/end/distributed placement, the 176 px offset to reach the input track, and primary/secondary reading order belong to the parent."
+                      "content": "Ownership · The parent positions the compact cluster. The 176 px offset belongs to the form. The group automatically applies 32 px before a trailing destructive action in an eligible single row."
                     }
                   }
                 },
@@ -76082,14 +76036,14 @@
                   "id": "oHQkq",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Review gate · Review primary-first versus Cancel-first and adjacent versus separated Delete. Panel placement illustrates context. Reusable dialog and section compositions are deferred to Level 2.",
+                  "name": "Review gate · Verify the mandatory destructive gap in the single-row specimen and its removal after wrapping. Ordering alternatives illustrate parent context. Reusable dialog and section compositions are deferred to Level 2.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Review gate · Review primary-first versus Cancel-first and adjacent versus separated Delete. Panel placement illustrates context. Reusable dialog and section compositions are deferred to Level 2."
+                      "content": "Review gate · Verify the mandatory destructive gap in the single-row specimen and its removal after wrapping. Ordering alternatives illustrate parent context. Reusable dialog and section compositions are deferred to Level 2."
                     }
                   }
                 }
@@ -76673,127 +76627,14 @@
             {
               "type": "frame",
               "id": "y6HiN",
-              "name": "Selected photo destructive placement alternatives",
+              "name": "Eligible single-row destructive group",
               "width": "fill_container",
               "gap": 24,
               "children": [
                 {
                   "type": "frame",
-                  "id": "grGik",
-                  "name": "A · Delete follows photo actions",
-                  "width": "fill_container",
-                  "fill": "$group-surface",
-                  "cornerRadius": "$corner",
-                  "layout": "vertical",
-                  "gap": "$space-16",
-                  "padding": "$space-24",
-                  "children": [
-                    {
-                      "id": "AkKL5",
-                      "type": "ref",
-                      "ref": "AazWk",
-                      "name": "Gallery photo",
-                      "variant": {
-                        "role": "panel"
-                      },
-                      "width": "fill_container",
-                      "descendants": {
-                        "e5V4aR": {
-                          "content": "Gallery photo"
-                        }
-                      }
-                    },
-                    {
-                      "id": "LCAb8",
-                      "type": "ref",
-                      "ref": "AazWk",
-                      "name": "A · Delete follows photo actions",
-                      "variant": {
-                        "role": "meta"
-                      },
-                      "width": "fill_container",
-                      "descendants": {
-                        "W8BkX5": {
-                          "content": "A · Delete follows photo actions"
-                        }
-                      }
-                    },
-                    {
-                      "type": "frame",
-                      "id": "wt1nc",
-                      "name": "Visible gap 12 px · start",
-                      "width": "fill_container",
-                      "gap": 2,
-                      "padding": [
-                        0,
-                        -5
-                      ],
-                      "children": [
-                        {
-                          "id": "Tk9eF",
-                          "type": "ref",
-                          "ref": "RSydl",
-                          "name": "Download original",
-                          "variant": {
-                            "tone": "ordinary",
-                            "state": "rest",
-                            "size": "standard"
-                          },
-                          "descendants": {
-                            "udvcb": {
-                              "enabled": false
-                            },
-                            "FT6SR": {
-                              "content": "Download original"
-                            }
-                          }
-                        },
-                        {
-                          "id": "tGAJM",
-                          "type": "ref",
-                          "ref": "RSydl",
-                          "name": "Set as cover",
-                          "variant": {
-                            "tone": "meaningful",
-                            "state": "rest",
-                            "size": "standard"
-                          },
-                          "descendants": {
-                            "B3szK": {
-                              "enabled": false
-                            },
-                            "K98UC": {
-                              "content": "Set as cover"
-                            }
-                          }
-                        },
-                        {
-                          "id": "FBQrf",
-                          "type": "ref",
-                          "ref": "RSydl",
-                          "name": "Delete photo",
-                          "variant": {
-                            "tone": "destructive",
-                            "state": "rest",
-                            "size": "standard"
-                          },
-                          "descendants": {
-                            "ZDk1J": {
-                              "enabled": false
-                            },
-                            "Jrvz5": {
-                              "content": "Delete photo"
-                            }
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
                   "id": "Uvveb",
-                  "name": "B · Delete separated at the end",
+                  "name": "Single row · automatic 32 px trailing gap",
                   "width": "fill_container",
                   "fill": "$group-surface",
                   "cornerRadius": "$corner",
@@ -76820,28 +76661,27 @@
                       "id": "FJnrN",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "B · Delete separated at the end",
+                      "name": "Single row · automatic 32 px before Delete",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "B · Delete separated at the end"
+                          "content": "Single row · automatic 32 px before Delete"
                         }
                       }
                     },
                     {
                       "type": "frame",
                       "id": "qic1b",
-                      "name": "Distribute local clusters",
+                      "name": "Compact cluster with fixed destructive separation",
                       "width": "fill_container",
-                      "gap": 12,
+                      "gap": 22,
                       "padding": [
                         0,
                         -5
                       ],
-                      "justifyContent": "space_between",
                       "children": [
                         {
                           "type": "frame",
@@ -76869,21 +76709,21 @@
                               }
                             },
                             {
-                              "id": "qcLrH",
+                              "id": "ItB4z",
                               "type": "ref",
                               "ref": "RSydl",
-                              "name": "Set as cover",
+                              "name": "Move earlier",
                               "variant": {
-                                "tone": "meaningful",
+                                "tone": "ordinary",
                                 "state": "rest",
                                 "size": "standard"
                               },
                               "descendants": {
-                                "B3szK": {
+                                "udvcb": {
                                   "enabled": false
                                 },
-                                "K98UC": {
-                                  "content": "Set as cover"
+                                "FT6SR": {
+                                  "content": "Move earlier"
                                 }
                               }
                             }
@@ -76915,17 +76755,165 @@
               ]
             },
             {
+              "type": "frame",
+              "id": "v5cQn",
+              "name": "Same actions after wrapping",
+              "width": 496,
+              "fill": "$group-surface",
+              "cornerRadius": "$corner",
+              "layout": "vertical",
+              "gap": "$space-16",
+              "padding": "$space-24",
+              "children": [
+                {
+                  "id": "P5poJu",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Gallery photo · 448 px available",
+                  "variant": {
+                    "role": "panel"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "e5V4aR": {
+                      "content": "Gallery photo · 448 px available"
+                    }
+                  }
+                },
+                {
+                  "id": "CmCAc",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Wrapped · the trailing gap returns to 12 px",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Wrapped · the trailing gap returns to 12 px"
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "kZ7RE",
+                  "name": "One action group · two rows",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "mgT8w",
+                      "name": "Visible gap 12 px · start",
+                      "width": "fill_container",
+                      "gap": 2,
+                      "padding": [
+                        0,
+                        -5
+                      ],
+                      "children": [
+                        {
+                          "id": "B80oIg",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Download original",
+                          "variant": {
+                            "tone": "ordinary",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "l2sjq": {
+                              "width": "fill_container"
+                            },
+                            "udvcb": {
+                              "enabled": false
+                            },
+                            "FT6SR": {
+                              "content": "Download original"
+                            }
+                          }
+                        },
+                        {
+                          "id": "bNsis",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Move earlier",
+                          "variant": {
+                            "tone": "ordinary",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "l2sjq": {
+                              "width": "fill_container"
+                            },
+                            "udvcb": {
+                              "enabled": false
+                            },
+                            "FT6SR": {
+                              "content": "Move earlier"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "fZKsy",
+                      "name": "Visible gap 12 px · start",
+                      "width": "fill_container",
+                      "gap": 2,
+                      "padding": [
+                        0,
+                        -5
+                      ],
+                      "children": [
+                        {
+                          "id": "OKztP",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Delete photo",
+                          "variant": {
+                            "tone": "destructive",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "tfuCX": {
+                              "width": "fill_container"
+                            },
+                            "ZDk1J": {
+                              "enabled": false
+                            },
+                            "Jrvz5": {
+                              "content": "Delete photo"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
               "id": "fkxQH",
               "type": "ref",
               "ref": "AazWk",
-              "name": "Revoke confirmation stays in B2.01. Moving a destructive action never removes the confirmation or changes its scope.",
+              "name": "Illustrative gallery group using existing commands. Delete still requires confirmation. No destructive separation applies after wrapping.",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "Revoke confirmation stays in B2.01. Moving a destructive action never removes the confirmation or changes its scope."
+                  "content": "Illustrative gallery group using existing commands. Delete still requires confirmation. No destructive separation applies after wrapping."
                 }
               }
             },
@@ -77075,32 +77063,8 @@
             },
             {
               "type": "rectangle",
-              "id": "Y3qano",
-              "x": 48,
-              "y": 1373,
-              "name": "Review outline · Visible gap 12 px · start",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "action group study",
-                "targets": [
-                  "wt1nc"
-                ],
-                "padding": 8
-              },
-              "width": 576,
-              "height": 64,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
               "id": "JBzhy",
-              "x": 716,
+              "x": 48,
               "y": 1373,
               "name": "Review outline · Distribute local clusters",
               "layoutPosition": "absolute",
@@ -77112,8 +77076,33 @@
                 ],
                 "padding": 8
               },
-              "width": 612,
+              "width": 598,
               "height": 64,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "y5QzKW",
+              "x": 48,
+              "y": 1591,
+              "name": "Review outline · EditorActionGroup · complete wrapped specimen",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "action group study",
+                "targets": [
+                  "mgT8w",
+                  "fZKsy"
+                ],
+                "padding": 8
+              },
+              "width": 464,
+              "height": 124,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -77127,7 +77116,7 @@
           "type": "frame",
           "id": "ohdSO",
           "x": 7456,
-          "y": 3214,
+          "y": 3902,
           "name": "B2.06 · Operation feedback in context [Batch 2 · pending]",
           "width": 1232,
           "fill": "$surface",
