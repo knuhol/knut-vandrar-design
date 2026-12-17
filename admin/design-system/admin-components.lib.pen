@@ -62832,7 +62832,7 @@
                       "padding": "$space-24",
                       "children": [
                         {
-                          "id": "RZJem",
+                          "id": "x1qKuH",
                           "type": "ref",
                           "ref": "Acuqx",
                           "name": "EditorFieldRow · Credential name",
@@ -62842,21 +62842,15 @@
                           "width": "fill_container",
                           "descendants": {
                             "ox4SM": {
-                              "id": "bcUwz",
-                              "type": "ref",
-                              "ref": "tvnoy",
-                              "name": "Label",
                               "variant": {
                                 "state": "required"
-                              },
-                              "descendants": {
-                                "K5Nkdm": {
-                                  "content": "Credential name"
-                                }
                               }
                             },
+                            "ox4SM/K5Nkdm": {
+                              "content": "Credential name"
+                            },
                             "bye0C": {
-                              "id": "abNfn",
+                              "id": "rTSoY",
                               "type": "ref",
                               "ref": "JvpSE",
                               "name": "Input",
@@ -62880,7 +62874,7 @@
                           }
                         },
                         {
-                          "id": "aABFO",
+                          "id": "TCxyZ",
                           "type": "ref",
                           "ref": "Acuqx",
                           "name": "EditorFieldRow · Expiry date (optional)",
@@ -62890,21 +62884,15 @@
                           "width": "fill_container",
                           "descendants": {
                             "ox4SM": {
-                              "id": "rEa8x",
-                              "type": "ref",
-                              "ref": "tvnoy",
-                              "name": "Label",
                               "variant": {
                                 "state": "optional"
-                              },
-                              "descendants": {
-                                "XfhPi": {
-                                  "content": "Expiry date\n(optional)"
-                                }
                               }
                             },
+                            "ox4SM/XfhPi": {
+                              "content": "Expiry date (optional)"
+                            },
                             "bye0C": {
-                              "id": "va4F3",
+                              "id": "DIjeQ",
                               "type": "ref",
                               "ref": "JvpSE",
                               "name": "Input",
@@ -62996,7 +62984,7 @@
                       "padding": "$space-24",
                       "children": [
                         {
-                          "id": "AvYV1",
+                          "id": "E1t9K",
                           "type": "ref",
                           "ref": "Acuqx",
                           "name": "EditorFieldRow · Credential name",
@@ -63006,21 +62994,15 @@
                           "width": "fill_container",
                           "descendants": {
                             "G3roF": {
-                              "id": "e8eRIe",
-                              "type": "ref",
-                              "ref": "tvnoy",
-                              "name": "Label",
                               "variant": {
                                 "state": "required"
-                              },
-                              "descendants": {
-                                "K5Nkdm": {
-                                  "content": "Credential name"
-                                }
                               }
                             },
+                            "G3roF/K5Nkdm": {
+                              "content": "Credential name"
+                            },
                             "GV0US": {
-                              "id": "f1WHaO",
+                              "id": "h5C4WW",
                               "type": "ref",
                               "ref": "JvpSE",
                               "name": "Input",
@@ -63044,7 +63026,7 @@
                           }
                         },
                         {
-                          "id": "A48EOg",
+                          "id": "EMoqB",
                           "type": "ref",
                           "ref": "Acuqx",
                           "name": "EditorFieldRow · Expiry date (optional)",
@@ -63054,21 +63036,15 @@
                           "width": "fill_container",
                           "descendants": {
                             "G3roF": {
-                              "id": "lDLuX",
-                              "type": "ref",
-                              "ref": "tvnoy",
-                              "name": "Label",
                               "variant": {
                                 "state": "optional"
-                              },
-                              "descendants": {
-                                "XfhPi": {
-                                  "content": "Expiry date (optional)"
-                                }
                               }
                             },
+                            "G3roF/XfhPi": {
+                              "content": "Expiry date (optional)"
+                            },
                             "GV0US": {
-                              "id": "RgPe5",
+                              "id": "s0Ddq",
                               "type": "ref",
                               "ref": "JvpSE",
                               "name": "Input",
@@ -63132,7 +63108,7 @@
                   "padding": "$space-24",
                   "children": [
                     {
-                      "id": "VSVnG",
+                      "id": "kU9Hh",
                       "type": "ref",
                       "ref": "Acuqx",
                       "name": "EditorFieldRow · Credential name",
@@ -63142,21 +63118,15 @@
                       "width": "fill_container",
                       "descendants": {
                         "G3roF": {
-                          "id": "dwehY",
-                          "type": "ref",
-                          "ref": "tvnoy",
-                          "name": "Label",
                           "variant": {
                             "state": "required"
-                          },
-                          "descendants": {
-                            "K5Nkdm": {
-                              "content": "Credential name"
-                            }
                           }
                         },
+                        "G3roF/K5Nkdm": {
+                          "content": "Credential name"
+                        },
                         "GV0US": {
-                          "id": "tfRi6",
+                          "id": "sKLYS",
                           "type": "ref",
                           "ref": "JvpSE",
                           "name": "Input",
@@ -63180,7 +63150,7 @@
                       }
                     },
                     {
-                      "id": "OxfDG",
+                      "id": "F021k",
                       "type": "ref",
                       "ref": "Acuqx",
                       "name": "EditorFieldRow · Expiry date (optional)",
@@ -63190,21 +63160,15 @@
                       "width": "fill_container",
                       "descendants": {
                         "G3roF": {
-                          "id": "gM9gP",
-                          "type": "ref",
-                          "ref": "tvnoy",
-                          "name": "Label",
                           "variant": {
                             "state": "optional"
-                          },
-                          "descendants": {
-                            "XfhPi": {
-                              "content": "Expiry date (optional)"
-                            }
                           }
                         },
+                        "G3roF/XfhPi": {
+                          "content": "Expiry date (optional)"
+                        },
                         "GV0US": {
-                          "id": "Cb9sv",
+                          "id": "OvjGX",
                           "type": "ref",
                           "ref": "JvpSE",
                           "name": "Input",
@@ -63275,27 +63239,27 @@
               "id": "WBvQj",
               "type": "ref",
               "ref": "AazWk",
-              "name": "Review choice   ·   Keep aligned labels where the contents fit. Stack the whole group when a label or accessory would crowd a value.",
+              "name": "The aligned variant uses 160 px for every label and 16 px before the control. The parent can switch the whole row to stacked placement as space contracts.",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "Review choice   ·   Keep aligned labels where the contents fit. Stack the whole group when a label or accessory would crowd a value."
+                  "content": "The aligned variant uses 160 px for every label and 16 px before the control. The parent can switch the whole row to stacked placement as space contracts."
                 }
               }
             },
             {
               "type": "frame",
-              "id": "K9r3e",
+              "id": "seBNQ",
               "x": 52,
               "y": 326,
               "name": "Review overlay · component footprint",
               "layoutPosition": "absolute",
               "metadata": {
                 "type": "review-annotation",
-                "target": "RZJem",
+                "target": "x1qKuH",
                 "scope": "showcase only"
               },
               "width": 392,
@@ -63304,7 +63268,7 @@
               "children": [
                 {
                   "type": "rectangle",
-                  "id": "u4p4X",
+                  "id": "jT1wq",
                   "x": 0,
                   "y": 0,
                   "name": "Boundary corner",
@@ -63314,7 +63278,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "svipW",
+                  "id": "z1TvI",
                   "x": 0,
                   "y": 0,
                   "name": "Boundary corner",
@@ -63324,7 +63288,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "twgZf",
+                  "id": "Jprjk",
                   "x": 0,
                   "y": 64,
                   "name": "Boundary corner",
@@ -63334,7 +63298,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "Q8aSeZ",
+                  "id": "UM09l",
                   "x": 0,
                   "y": 54,
                   "name": "Boundary corner",
@@ -63344,7 +63308,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "z3zf2Z",
+                  "id": "OM1lp",
                   "x": 380,
                   "y": 0,
                   "name": "Boundary corner",
@@ -63354,7 +63318,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "EEATu",
+                  "id": "i23sk",
                   "x": 390,
                   "y": 0,
                   "name": "Boundary corner",
@@ -63364,7 +63328,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "Kz4KH",
+                  "id": "S9rsr",
                   "x": 380,
                   "y": 64,
                   "name": "Boundary corner",
@@ -63374,7 +63338,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "Yiual",
+                  "id": "a7QJJA",
                   "x": 390,
                   "y": 54,
                   "name": "Boundary corner",
@@ -63433,14 +63397,14 @@
               "id": "Nae3p",
               "type": "ref",
               "ref": "AazWk",
-              "name": "Each measurement includes the label, control, indicator and messages. The atom fills the space its wrapper gives it.",
+              "name": "Compare the same distance, date and credential at five whole-field widths. Labels wrap at the approved size. The input receives the space left by its composition.",
               "variant": {
                 "role": "body"
               },
               "width": "fill_container",
               "descendants": {
                 "hcias": {
-                  "content": "Each measurement includes the label, control, indicator and messages. The atom fills the space its wrapper gives it."
+                  "content": "Compare the same distance, date and credential at five whole-field widths. Labels wrap at the approved size. The input receives the space left by its composition."
                 }
               }
             },
@@ -63486,7 +63450,7 @@
                           }
                         },
                         {
-                          "id": "DCMCJ",
+                          "id": "Z55Etg",
                           "type": "ref",
                           "ref": "Acuqx",
                           "name": "EditorFieldRow · Distance (km)",
@@ -63496,21 +63460,15 @@
                           "width": "fill_container",
                           "descendants": {
                             "G3roF": {
-                              "id": "Gy67H",
-                              "type": "ref",
-                              "ref": "tvnoy",
-                              "name": "Label",
                               "variant": {
                                 "state": "optional"
-                              },
-                              "descendants": {
-                                "XfhPi": {
-                                  "content": "Distance (km)"
-                                }
                               }
                             },
+                            "G3roF/XfhPi": {
+                              "content": "Distance (km)"
+                            },
                             "GV0US": {
-                              "id": "W8ZN5a",
+                              "id": "r2MA0",
                               "type": "ref",
                               "ref": "JvpSE",
                               "name": "Input",
@@ -63530,6 +63488,105 @@
                             },
                             "h3O4H": {
                               "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "id": "NYYOv",
+                          "type": "ref",
+                          "ref": "Acuqx",
+                          "name": "EditorFieldRow · Expiry date (optional)",
+                          "variant": {
+                            "placement": "stacked"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "G3roF": {
+                              "variant": {
+                                "state": "optional"
+                              }
+                            },
+                            "G3roF/XfhPi": {
+                              "content": "Expiry date (optional)"
+                            },
+                            "GV0US": {
+                              "id": "U9dgFv",
+                              "type": "ref",
+                              "ref": "JvpSE",
+                              "name": "Input",
+                              "variant": {
+                                "kind": "date",
+                                "requirement": "optional",
+                                "state": "rest"
+                              },
+                              "descendants": {
+                                "WWkBv": {
+                                  "content": "2027-01-31"
+                                }
+                              }
+                            },
+                            "hAyJv": {
+                              "enabled": false
+                            },
+                            "h3O4H": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "id": "lH5tl",
+                          "type": "ref",
+                          "ref": "Acuqx",
+                          "name": "EditorFieldRow · Credential name",
+                          "variant": {
+                            "placement": "stacked"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "G3roF": {
+                              "variant": {
+                                "state": "required"
+                              }
+                            },
+                            "G3roF/K5Nkdm": {
+                              "content": "Credential name"
+                            },
+                            "GV0US": {
+                              "id": "Yn9hO",
+                              "type": "ref",
+                              "ref": "JvpSE",
+                              "name": "Input",
+                              "variant": {
+                                "kind": "text",
+                                "requirement": "required",
+                                "state": "rest"
+                              },
+                              "descendants": {
+                                "DPysw": {
+                                  "content": "Route import"
+                                }
+                              }
+                            },
+                            "hAyJv": {
+                              "enabled": false
+                            },
+                            "h3O4H": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "id": "Y2eL8D",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "The 160 px label alone exceeds this width.",
+                          "variant": {
+                            "role": "meta"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "W8BkX5": {
+                              "content": "The 160 px label alone exceeds this width."
                             }
                           }
                         }
@@ -63559,7 +63616,7 @@
                           }
                         },
                         {
-                          "id": "N49PNr",
+                          "id": "p98eFZ",
                           "type": "ref",
                           "ref": "Acuqx",
                           "name": "EditorFieldRow · Distance (km)",
@@ -63569,21 +63626,15 @@
                           "width": "fill_container",
                           "descendants": {
                             "G3roF": {
-                              "id": "z9TwUy",
-                              "type": "ref",
-                              "ref": "tvnoy",
-                              "name": "Label",
                               "variant": {
                                 "state": "optional"
-                              },
-                              "descendants": {
-                                "XfhPi": {
-                                  "content": "Distance (km)"
-                                }
                               }
                             },
+                            "G3roF/XfhPi": {
+                              "content": "Distance (km)"
+                            },
                             "GV0US": {
-                              "id": "FdWGx",
+                              "id": "TBWJY",
                               "type": "ref",
                               "ref": "JvpSE",
                               "name": "Input",
@@ -63607,7 +63658,7 @@
                           }
                         },
                         {
-                          "id": "S2D1NE",
+                          "id": "K6Q9P",
                           "type": "ref",
                           "ref": "Acuqx",
                           "name": "EditorFieldRow · Expiry date (optional)",
@@ -63617,21 +63668,15 @@
                           "width": "fill_container",
                           "descendants": {
                             "G3roF": {
-                              "id": "gLGNg",
-                              "type": "ref",
-                              "ref": "tvnoy",
-                              "name": "Label",
                               "variant": {
                                 "state": "optional"
-                              },
-                              "descendants": {
-                                "XfhPi": {
-                                  "content": "Expiry date (optional)"
-                                }
                               }
                             },
+                            "G3roF/XfhPi": {
+                              "content": "Expiry date (optional)"
+                            },
                             "GV0US": {
-                              "id": "Ug5q7",
+                              "id": "xEGE7",
                               "type": "ref",
                               "ref": "JvpSE",
                               "name": "Input",
@@ -63655,7 +63700,7 @@
                           }
                         },
                         {
-                          "id": "XluIr",
+                          "id": "g7rpq5",
                           "type": "ref",
                           "ref": "Acuqx",
                           "name": "EditorFieldRow · Credential name",
@@ -63665,21 +63710,15 @@
                           "width": "fill_container",
                           "descendants": {
                             "G3roF": {
-                              "id": "IY631",
-                              "type": "ref",
-                              "ref": "tvnoy",
-                              "name": "Label",
                               "variant": {
                                 "state": "required"
-                              },
-                              "descendants": {
-                                "K5Nkdm": {
-                                  "content": "Credential name"
-                                }
                               }
                             },
+                            "G3roF/K5Nkdm": {
+                              "content": "Credential name"
+                            },
                             "GV0US": {
-                              "id": "d0VbI1",
+                              "id": "h4lv4C",
                               "type": "ref",
                               "ref": "JvpSE",
                               "name": "Input",
@@ -63699,6 +63738,21 @@
                             },
                             "h3O4H": {
                               "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "id": "C7tYH",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "16 px left for an aligned control.",
+                          "variant": {
+                            "role": "meta"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "W8BkX5": {
+                              "content": "16 px left for an aligned control."
                             }
                           }
                         }
@@ -63728,7 +63782,7 @@
                           }
                         },
                         {
-                          "id": "vdvka",
+                          "id": "h6yEz",
                           "type": "ref",
                           "ref": "Acuqx",
                           "name": "EditorFieldRow · Distance (km)",
@@ -63738,21 +63792,15 @@
                           "width": "fill_container",
                           "descendants": {
                             "G3roF": {
-                              "id": "eOIMs",
-                              "type": "ref",
-                              "ref": "tvnoy",
-                              "name": "Label",
                               "variant": {
                                 "state": "optional"
-                              },
-                              "descendants": {
-                                "XfhPi": {
-                                  "content": "Distance (km)"
-                                }
                               }
                             },
+                            "G3roF/XfhPi": {
+                              "content": "Distance (km)"
+                            },
                             "GV0US": {
-                              "id": "HUpPZ",
+                              "id": "kogsu",
                               "type": "ref",
                               "ref": "JvpSE",
                               "name": "Input",
@@ -63776,7 +63824,7 @@
                           }
                         },
                         {
-                          "id": "W9m0o",
+                          "id": "h2B8GK",
                           "type": "ref",
                           "ref": "Acuqx",
                           "name": "EditorFieldRow · Expiry date (optional)",
@@ -63786,21 +63834,15 @@
                           "width": "fill_container",
                           "descendants": {
                             "G3roF": {
-                              "id": "TbgJU",
-                              "type": "ref",
-                              "ref": "tvnoy",
-                              "name": "Label",
                               "variant": {
                                 "state": "optional"
-                              },
-                              "descendants": {
-                                "XfhPi": {
-                                  "content": "Expiry date (optional)"
-                                }
                               }
                             },
+                            "G3roF/XfhPi": {
+                              "content": "Expiry date (optional)"
+                            },
                             "GV0US": {
-                              "id": "B3Wq7D",
+                              "id": "YaZhS",
                               "type": "ref",
                               "ref": "JvpSE",
                               "name": "Input",
@@ -63824,7 +63866,7 @@
                           }
                         },
                         {
-                          "id": "RQVA7",
+                          "id": "Qkblp",
                           "type": "ref",
                           "ref": "Acuqx",
                           "name": "EditorFieldRow · Credential name",
@@ -63834,21 +63876,15 @@
                           "width": "fill_container",
                           "descendants": {
                             "G3roF": {
-                              "id": "ZqDZJ",
-                              "type": "ref",
-                              "ref": "tvnoy",
-                              "name": "Label",
                               "variant": {
                                 "state": "required"
-                              },
-                              "descendants": {
-                                "K5Nkdm": {
-                                  "content": "Credential name"
-                                }
                               }
                             },
+                            "G3roF/K5Nkdm": {
+                              "content": "Credential name"
+                            },
                             "GV0US": {
-                              "id": "nDyrJ",
+                              "id": "tVbr2",
                               "type": "ref",
                               "ref": "JvpSE",
                               "name": "Input",
@@ -63870,6 +63906,21 @@
                               "enabled": false
                             }
                           }
+                        },
+                        {
+                          "id": "l8P6kr",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "80 px left for an aligned control.",
+                          "variant": {
+                            "role": "meta"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "W8BkX5": {
+                              "content": "80 px left for an aligned control."
+                            }
+                          }
                         }
                       ]
                     }
@@ -63879,14 +63930,14 @@
                   "id": "sjewS",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "128 px fits a short metric. At 192 px the date and calendar fit together. At 256 px the same values gain room, with no additional function.",
+                  "name": "At 128 px, the date with its calendar and the credential text exceed a single line. Compare those same values at every width.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "128 px fits a short metric. Both the date and credential name work at 192 and 256 px. The larger track also fits ordinary text, but a long select still needs more room."
+                      "content": "At 128 px, the date with its calendar and the credential text exceed a single line. Compare those same values at every width."
                     }
                   }
                 }
@@ -63894,8 +63945,355 @@
             },
             {
               "type": "frame",
+              "id": "iZnXY",
+              "name": "Wide whole-field comparison",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "U7K4D",
+                  "name": "Fixed whole-field parent",
+                  "width": 432,
+                  "fill": "$group-surface",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "gap": "$space-16",
+                  "padding": "$space-24",
+                  "children": [
+                    {
+                      "id": "nIdNe",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "384 px",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "384 px"
+                        }
+                      }
+                    },
+                    {
+                      "id": "B2IGcq",
+                      "type": "ref",
+                      "ref": "Acuqx",
+                      "name": "EditorFieldRow · Distance (km)",
+                      "variant": {
+                        "placement": "stacked"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "G3roF": {
+                          "variant": {
+                            "state": "optional"
+                          }
+                        },
+                        "G3roF/XfhPi": {
+                          "content": "Distance (km)"
+                        },
+                        "GV0US": {
+                          "id": "lTVtR",
+                          "type": "ref",
+                          "ref": "JvpSE",
+                          "name": "Input",
+                          "variant": {
+                            "kind": "number",
+                            "requirement": "optional",
+                            "state": "rest"
+                          },
+                          "descendants": {
+                            "uM5gj": {
+                              "content": "18.5"
+                            }
+                          }
+                        },
+                        "hAyJv": {
+                          "enabled": false
+                        },
+                        "h3O4H": {
+                          "enabled": false
+                        }
+                      }
+                    },
+                    {
+                      "id": "Z3kodZ",
+                      "type": "ref",
+                      "ref": "Acuqx",
+                      "name": "EditorFieldRow · Expiry date (optional)",
+                      "variant": {
+                        "placement": "stacked"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "G3roF": {
+                          "variant": {
+                            "state": "optional"
+                          }
+                        },
+                        "G3roF/XfhPi": {
+                          "content": "Expiry date (optional)"
+                        },
+                        "GV0US": {
+                          "id": "s1VVg",
+                          "type": "ref",
+                          "ref": "JvpSE",
+                          "name": "Input",
+                          "variant": {
+                            "kind": "date",
+                            "requirement": "optional",
+                            "state": "rest"
+                          },
+                          "descendants": {
+                            "WWkBv": {
+                              "content": "2027-01-31"
+                            }
+                          }
+                        },
+                        "hAyJv": {
+                          "enabled": false
+                        },
+                        "h3O4H": {
+                          "enabled": false
+                        }
+                      }
+                    },
+                    {
+                      "id": "x93oBB",
+                      "type": "ref",
+                      "ref": "Acuqx",
+                      "name": "EditorFieldRow · Credential name",
+                      "variant": {
+                        "placement": "stacked"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "G3roF": {
+                          "variant": {
+                            "state": "required"
+                          }
+                        },
+                        "G3roF/K5Nkdm": {
+                          "content": "Credential name"
+                        },
+                        "GV0US": {
+                          "id": "eSPfH",
+                          "type": "ref",
+                          "ref": "JvpSE",
+                          "name": "Input",
+                          "variant": {
+                            "kind": "text",
+                            "requirement": "required",
+                            "state": "rest"
+                          },
+                          "descendants": {
+                            "DPysw": {
+                              "content": "Route import"
+                            }
+                          }
+                        },
+                        "hAyJv": {
+                          "enabled": false
+                        },
+                        "h3O4H": {
+                          "enabled": false
+                        }
+                      }
+                    },
+                    {
+                      "id": "sw2BS",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "208 px left for an aligned control.",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "208 px left for an aligned control."
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "YC7yF",
+                  "name": "Fluid whole-field parent",
+                  "width": "fill_container",
+                  "fill": "$group-surface",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "gap": "$space-16",
+                  "padding": "$space-24",
+                  "children": [
+                    {
+                      "id": "u6sM0g",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Fluid full width · 512 px here",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Fluid full width · 512 px here"
+                        }
+                      }
+                    },
+                    {
+                      "id": "e5nhd",
+                      "type": "ref",
+                      "ref": "Acuqx",
+                      "name": "EditorFieldRow · Distance (km)",
+                      "variant": {
+                        "placement": "stacked"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "G3roF": {
+                          "variant": {
+                            "state": "optional"
+                          }
+                        },
+                        "G3roF/XfhPi": {
+                          "content": "Distance (km)"
+                        },
+                        "GV0US": {
+                          "id": "FI2T7",
+                          "type": "ref",
+                          "ref": "JvpSE",
+                          "name": "Input",
+                          "variant": {
+                            "kind": "number",
+                            "requirement": "optional",
+                            "state": "rest"
+                          },
+                          "descendants": {
+                            "uM5gj": {
+                              "content": "18.5"
+                            }
+                          }
+                        },
+                        "hAyJv": {
+                          "enabled": false
+                        },
+                        "h3O4H": {
+                          "enabled": false
+                        }
+                      }
+                    },
+                    {
+                      "id": "SyT1K",
+                      "type": "ref",
+                      "ref": "Acuqx",
+                      "name": "EditorFieldRow · Expiry date (optional)",
+                      "variant": {
+                        "placement": "stacked"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "G3roF": {
+                          "variant": {
+                            "state": "optional"
+                          }
+                        },
+                        "G3roF/XfhPi": {
+                          "content": "Expiry date (optional)"
+                        },
+                        "GV0US": {
+                          "id": "q8Sl8n",
+                          "type": "ref",
+                          "ref": "JvpSE",
+                          "name": "Input",
+                          "variant": {
+                            "kind": "date",
+                            "requirement": "optional",
+                            "state": "rest"
+                          },
+                          "descendants": {
+                            "WWkBv": {
+                              "content": "2027-01-31"
+                            }
+                          }
+                        },
+                        "hAyJv": {
+                          "enabled": false
+                        },
+                        "h3O4H": {
+                          "enabled": false
+                        }
+                      }
+                    },
+                    {
+                      "id": "PuLzv",
+                      "type": "ref",
+                      "ref": "Acuqx",
+                      "name": "EditorFieldRow · Credential name",
+                      "variant": {
+                        "placement": "stacked"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "G3roF": {
+                          "variant": {
+                            "state": "required"
+                          }
+                        },
+                        "G3roF/K5Nkdm": {
+                          "content": "Credential name"
+                        },
+                        "GV0US": {
+                          "id": "AhOM1",
+                          "type": "ref",
+                          "ref": "JvpSE",
+                          "name": "Input",
+                          "variant": {
+                            "kind": "text",
+                            "requirement": "required",
+                            "state": "rest"
+                          },
+                          "descendants": {
+                            "DPysw": {
+                              "content": "Route import"
+                            }
+                          }
+                        },
+                        "hAyJv": {
+                          "enabled": false
+                        },
+                        "h3O4H": {
+                          "enabled": false
+                        }
+                      }
+                    },
+                    {
+                      "id": "g9MspJ",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "336 px left for an aligned control.",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "336 px left for an aligned control."
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
               "id": "LeKqI",
-              "name": "Tag properties · select comparison",
+              "name": "Wide fields · 1,016 px panel with one fluid track",
               "width": "fill_container",
               "stroke": "$panel-outline-tag",
               "strokeWidth": "$hairline",
@@ -63950,7 +64348,7 @@
                               }
                             },
                             {
-                              "id": "N2JWRs",
+                              "id": "f6F9FX",
                               "type": "ref",
                               "ref": "Acuqx",
                               "name": "EditorFieldRow · Group",
@@ -63960,21 +64358,15 @@
                               "width": "fill_container",
                               "descendants": {
                                 "G3roF": {
-                                  "id": "cD1Or",
-                                  "type": "ref",
-                                  "ref": "tvnoy",
-                                  "name": "Label",
                                   "variant": {
                                     "state": "optional"
-                                  },
-                                  "descendants": {
-                                    "XfhPi": {
-                                      "content": "Group"
-                                    }
                                   }
                                 },
+                                "G3roF/XfhPi": {
+                                  "content": "Group"
+                                },
                                 "GV0US": {
-                                  "id": "Gr9u8",
+                                  "id": "MPcrj",
                                   "type": "ref",
                                   "ref": "CbgSU",
                                   "name": "Input",
@@ -64011,19 +64403,19 @@
                               "id": "EqmIH",
                               "type": "ref",
                               "ref": "AazWk",
-                              "name": "Fluid",
+                              "name": "Fluid · 552 px here",
                               "variant": {
                                 "role": "panel"
                               },
                               "width": "fill_container",
                               "descendants": {
                                 "e5V4aR": {
-                                  "content": "Fluid"
+                                  "content": "Fluid · 552 px here"
                                 }
                               }
                             },
                             {
-                              "id": "vj8Nk",
+                              "id": "X2IQ0",
                               "type": "ref",
                               "ref": "Acuqx",
                               "name": "EditorFieldRow · Group",
@@ -64033,21 +64425,15 @@
                               "width": "fill_container",
                               "descendants": {
                                 "G3roF": {
-                                  "id": "hnMtE",
-                                  "type": "ref",
-                                  "ref": "tvnoy",
-                                  "name": "Label",
                                   "variant": {
                                     "state": "optional"
-                                  },
-                                  "descendants": {
-                                    "XfhPi": {
-                                      "content": "Group"
-                                    }
                                   }
                                 },
+                                "G3roF/XfhPi": {
+                                  "content": "Group"
+                                },
                                 "GV0US": {
-                                  "id": "uGoHl",
+                                  "id": "LOb7t",
                                   "type": "ref",
                                   "ref": "CbgSU",
                                   "name": "Input",
@@ -64082,27 +64468,27 @@
               "id": "b8S16e",
               "type": "ref",
               "ref": "AazWk",
-              "name": "Candidate set   ·   384 px for ordinary fields, 192 px for short values in a compact panel, fluid for long content or less space. Treat 128 and 256 px as comparisons.",
+              "name": "The fluid field grows with its parent. All five candidates remain open for owner selection.",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "Candidate set   ·   384 px for ordinary fields, 192 px for short values in a compact panel, fluid for long content or less space. Treat 128 and 256 px as comparisons."
+                  "content": "The fluid field grows with its parent. All five candidates remain open for owner selection."
                 }
               }
             },
             {
               "type": "frame",
-              "id": "t588AT",
+              "id": "LTgN7",
               "x": 52,
-              "y": 748,
+              "y": 1414,
               "name": "Review overlay · component footprint",
               "layoutPosition": "absolute",
               "metadata": {
                 "type": "review-annotation",
-                "target": "N2JWRs",
+                "target": "f6F9FX",
                 "scope": "showcase only"
               },
               "width": 392,
@@ -64111,7 +64497,7 @@
               "children": [
                 {
                   "type": "rectangle",
-                  "id": "URL7h",
+                  "id": "ifFmv",
                   "x": 0,
                   "y": 0,
                   "name": "Boundary corner",
@@ -64121,7 +64507,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "aaezB",
+                  "id": "zThJk",
                   "x": 0,
                   "y": 0,
                   "name": "Boundary corner",
@@ -64131,7 +64517,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "bjY3e",
+                  "id": "Ox1Sc",
                   "x": 0,
                   "y": 96,
                   "name": "Boundary corner",
@@ -64141,7 +64527,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "aXDRD",
+                  "id": "mQI3g",
                   "x": 0,
                   "y": 86,
                   "name": "Boundary corner",
@@ -64151,7 +64537,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "yBe0o",
+                  "id": "OQ29X",
                   "x": 380,
                   "y": 0,
                   "name": "Boundary corner",
@@ -64161,7 +64547,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "PnXfY",
+                  "id": "mPOix",
                   "x": 390,
                   "y": 0,
                   "name": "Boundary corner",
@@ -64171,7 +64557,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "MefXA",
+                  "id": "twrzN",
                   "x": 380,
                   "y": 96,
                   "name": "Boundary corner",
@@ -64181,7 +64567,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "bL7Jx",
+                  "id": "vANgm",
                   "x": 390,
                   "y": 86,
                   "name": "Boundary corner",
@@ -64324,7 +64710,7 @@
                           "padding": "$space-24",
                           "children": [
                             {
-                              "id": "c0jsZ1",
+                              "id": "q7ILeE",
                               "type": "ref",
                               "ref": "Acuqx",
                               "name": "EditorFieldRow · Device tracking interval",
@@ -64334,21 +64720,15 @@
                               "width": "fill_container",
                               "descendants": {
                                 "G3roF": {
-                                  "id": "k5FAC",
-                                  "type": "ref",
-                                  "ref": "tvnoy",
-                                  "name": "Label",
                                   "variant": {
                                     "state": "required"
-                                  },
-                                  "descendants": {
-                                    "K5Nkdm": {
-                                      "content": "Device tracking interval"
-                                    }
                                   }
                                 },
+                                "G3roF/K5Nkdm": {
+                                  "content": "Device tracking interval"
+                                },
                                 "GV0US": {
-                                  "id": "y6KjzO",
+                                  "id": "KLLZI",
                                   "type": "ref",
                                   "ref": "JvpSE",
                                   "name": "Input",
@@ -64367,7 +64747,7 @@
                                   }
                                 },
                                 "Uh1Z6": {
-                                  "id": "wIhWg",
+                                  "id": "xMNoc",
                                   "type": "ref",
                                   "ref": "AazWk",
                                   "name": "Unit",
@@ -64385,7 +64765,7 @@
                                   "enabled": false
                                 },
                                 "dZ7os": {
-                                  "id": "O0q8b",
+                                  "id": "I0lAR5",
                                   "type": "ref",
                                   "ref": "bSEhk",
                                   "name": "Guidance",
@@ -64472,7 +64852,7 @@
                           "padding": "$space-24",
                           "children": [
                             {
-                              "id": "QcEfE",
+                              "id": "s9JGi",
                               "type": "ref",
                               "ref": "Acuqx",
                               "name": "EditorFieldRow · Device tracking interval",
@@ -64482,21 +64862,15 @@
                               "width": "fill_container",
                               "descendants": {
                                 "G3roF": {
-                                  "id": "ziaRQ",
-                                  "type": "ref",
-                                  "ref": "tvnoy",
-                                  "name": "Label",
                                   "variant": {
                                     "state": "required"
-                                  },
-                                  "descendants": {
-                                    "K5Nkdm": {
-                                      "content": "Device tracking interval"
-                                    }
                                   }
                                 },
+                                "G3roF/K5Nkdm": {
+                                  "content": "Device tracking interval"
+                                },
                                 "GV0US": {
-                                  "id": "vA4UW",
+                                  "id": "KreE9",
                                   "type": "ref",
                                   "ref": "JvpSE",
                                   "name": "Input",
@@ -64512,7 +64886,7 @@
                                   }
                                 },
                                 "Uh1Z6": {
-                                  "id": "d2OJr",
+                                  "id": "Dwkyb",
                                   "type": "ref",
                                   "ref": "AazWk",
                                   "name": "Unit",
@@ -64527,7 +64901,7 @@
                                   }
                                 },
                                 "mhLcw": {
-                                  "id": "WPmjT",
+                                  "id": "nDIZI",
                                   "type": "ref",
                                   "ref": "bSEhk",
                                   "name": "Error",
@@ -64541,7 +64915,7 @@
                                   }
                                 },
                                 "dZ7os": {
-                                  "id": "rfqIG",
+                                  "id": "k7s9R",
                                   "type": "ref",
                                   "ref": "bSEhk",
                                   "name": "Guidance",
@@ -64581,14 +64955,14 @@
             },
             {
               "type": "frame",
-              "id": "kkcyl",
+              "id": "syE2a",
               "x": 436,
               "y": 326,
               "name": "Review overlay · component footprint",
               "layoutPosition": "absolute",
               "metadata": {
                 "type": "review-annotation",
-                "target": "QcEfE",
+                "target": "s9JGi",
                 "scope": "showcase only"
               },
               "width": 296,
@@ -64597,7 +64971,7 @@
               "children": [
                 {
                   "type": "rectangle",
-                  "id": "s02dxW",
+                  "id": "s13mT9",
                   "x": 0,
                   "y": 0,
                   "name": "Boundary corner",
@@ -64607,7 +64981,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "w0IULk",
+                  "id": "FvxCF",
                   "x": 0,
                   "y": 0,
                   "name": "Boundary corner",
@@ -64617,7 +64991,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "LHMzx",
+                  "id": "JbqQQ",
                   "x": 0,
                   "y": 182,
                   "name": "Boundary corner",
@@ -64627,7 +65001,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "lKQoq",
+                  "id": "VCrzl",
                   "x": 0,
                   "y": 172,
                   "name": "Boundary corner",
@@ -64637,7 +65011,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "Q65hx",
+                  "id": "GVII5",
                   "x": 284,
                   "y": 0,
                   "name": "Boundary corner",
@@ -64647,7 +65021,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "pK2dc",
+                  "id": "cu4RE",
                   "x": 294,
                   "y": 0,
                   "name": "Boundary corner",
@@ -64657,7 +65031,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "J8jvZd",
+                  "id": "yRTe7",
                   "x": 284,
                   "y": 182,
                   "name": "Boundary corner",
@@ -64667,7 +65041,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "v6uW4",
+                  "id": "XqI8j",
                   "x": 294,
                   "y": 172,
                   "name": "Boundary corner",
@@ -64683,7 +65057,7 @@
           "type": "frame",
           "id": "S0BoVC",
           "x": 2400,
-          "y": 1112,
+          "y": 1720,
           "name": "B1.04 · Language and long text [showcase · pending]",
           "width": 1080,
           "fill": "$surface",
@@ -64810,7 +65184,7 @@
                           "padding": "$space-24",
                           "children": [
                             {
-                              "id": "L70SF",
+                              "id": "VyWE8",
                               "type": "ref",
                               "ref": "Acuqx",
                               "name": "EditorFieldRow · Name",
@@ -64819,8 +65193,16 @@
                               },
                               "width": 384,
                               "descendants": {
+                                "G3roF": {
+                                  "variant": {
+                                    "state": "required"
+                                  }
+                                },
+                                "G3roF/K5Nkdm": {
+                                  "content": "Name"
+                                },
                                 "XymVz": {
-                                  "id": "o2ow7h",
+                                  "id": "R8jkw",
                                   "type": "ref",
                                   "ref": "I2Hvz",
                                   "name": "Language indicator",
@@ -64828,22 +65210,8 @@
                                     "locale": "cs"
                                   }
                                 },
-                                "G3roF": {
-                                  "id": "B5kOiC",
-                                  "type": "ref",
-                                  "ref": "tvnoy",
-                                  "name": "Label",
-                                  "variant": {
-                                    "state": "required"
-                                  },
-                                  "descendants": {
-                                    "K5Nkdm": {
-                                      "content": "Name"
-                                    }
-                                  }
-                                },
                                 "GV0US": {
-                                  "id": "X8a1VW",
+                                  "id": "EP93n",
                                   "type": "ref",
                                   "ref": "JvpSE",
                                   "name": "Input",
@@ -64870,7 +65238,7 @@
                               }
                             },
                             {
-                              "id": "k7SIZ",
+                              "id": "g9XPen",
                               "type": "ref",
                               "ref": "Acuqx",
                               "name": "EditorFieldRow · Group",
@@ -64880,21 +65248,15 @@
                               "width": 384,
                               "descendants": {
                                 "G3roF": {
-                                  "id": "u7ckY",
-                                  "type": "ref",
-                                  "ref": "tvnoy",
-                                  "name": "Label",
                                   "variant": {
                                     "state": "optional"
-                                  },
-                                  "descendants": {
-                                    "XfhPi": {
-                                      "content": "Group"
-                                    }
                                   }
                                 },
+                                "G3roF/XfhPi": {
+                                  "content": "Group"
+                                },
                                 "GV0US": {
-                                  "id": "NnpcA",
+                                  "id": "N0pYw",
                                   "type": "ref",
                                   "ref": "CbgSU",
                                   "name": "Input",
@@ -64933,7 +65295,7 @@
                       "padding": "$space-24",
                       "children": [
                         {
-                          "id": "H5URVS",
+                          "id": "EjiS3",
                           "type": "ref",
                           "ref": "Acuqx",
                           "name": "EditorFieldRow · Shared instructions",
@@ -64943,21 +65305,15 @@
                           "width": "fill_container",
                           "descendants": {
                             "G3roF": {
-                              "id": "TQXky",
-                              "type": "ref",
-                              "ref": "tvnoy",
-                              "name": "Label",
                               "variant": {
                                 "state": "optional"
-                              },
-                              "descendants": {
-                                "XfhPi": {
-                                  "content": "Shared instructions"
-                                }
                               }
                             },
+                            "G3roF/XfhPi": {
+                              "content": "Shared instructions"
+                            },
                             "GV0US": {
-                              "id": "gntSX",
+                              "id": "ssiy5",
                               "type": "ref",
                               "ref": "JvpSE",
                               "name": "Input",
@@ -65050,7 +65406,7 @@
                           "padding": "$space-24",
                           "children": [
                             {
-                              "id": "mmXOC",
+                              "id": "uJa4z",
                               "type": "ref",
                               "ref": "Acuqx",
                               "name": "EditorFieldRow · Name",
@@ -65059,8 +65415,16 @@
                               },
                               "width": "fill_container",
                               "descendants": {
+                                "G3roF": {
+                                  "variant": {
+                                    "state": "required"
+                                  }
+                                },
+                                "G3roF/K5Nkdm": {
+                                  "content": "Name"
+                                },
                                 "XymVz": {
-                                  "id": "Mwh4L",
+                                  "id": "nTt4r",
                                   "type": "ref",
                                   "ref": "I2Hvz",
                                   "name": "Language indicator",
@@ -65068,22 +65432,8 @@
                                     "locale": "cs"
                                   }
                                 },
-                                "G3roF": {
-                                  "id": "c3lx8X",
-                                  "type": "ref",
-                                  "ref": "tvnoy",
-                                  "name": "Label",
-                                  "variant": {
-                                    "state": "required"
-                                  },
-                                  "descendants": {
-                                    "K5Nkdm": {
-                                      "content": "Name"
-                                    }
-                                  }
-                                },
                                 "GV0US": {
-                                  "id": "k6pjkK",
+                                  "id": "MEyql",
                                   "type": "ref",
                                   "ref": "JvpSE",
                                   "name": "Input",
@@ -65110,7 +65460,7 @@
                               }
                             },
                             {
-                              "id": "F4i5on",
+                              "id": "j3ocA",
                               "type": "ref",
                               "ref": "Acuqx",
                               "name": "EditorFieldRow · Group",
@@ -65120,21 +65470,15 @@
                               "width": "fill_container",
                               "descendants": {
                                 "G3roF": {
-                                  "id": "qg9ed",
-                                  "type": "ref",
-                                  "ref": "tvnoy",
-                                  "name": "Label",
                                   "variant": {
                                     "state": "optional"
-                                  },
-                                  "descendants": {
-                                    "XfhPi": {
-                                      "content": "Group"
-                                    }
                                   }
                                 },
+                                "G3roF/XfhPi": {
+                                  "content": "Group"
+                                },
                                 "GV0US": {
-                                  "id": "s4eJDf",
+                                  "id": "Hirqk",
                                   "type": "ref",
                                   "ref": "CbgSU",
                                   "name": "Input",
@@ -65173,7 +65517,7 @@
                       "padding": "$space-24",
                       "children": [
                         {
-                          "id": "u5l4KD",
+                          "id": "VRq68",
                           "type": "ref",
                           "ref": "Acuqx",
                           "name": "EditorFieldRow · Shared instructions",
@@ -65183,21 +65527,15 @@
                           "width": "fill_container",
                           "descendants": {
                             "G3roF": {
-                              "id": "iL5UO",
-                              "type": "ref",
-                              "ref": "tvnoy",
-                              "name": "Label",
                               "variant": {
                                 "state": "optional"
-                              },
-                              "descendants": {
-                                "XfhPi": {
-                                  "content": "Shared instructions"
-                                }
                               }
                             },
+                            "G3roF/XfhPi": {
+                              "content": "Shared instructions"
+                            },
                             "GV0US": {
-                              "id": "J5bhC",
+                              "id": "hzV33",
                               "type": "ref",
                               "ref": "JvpSE",
                               "name": "Input",
@@ -65230,27 +65568,27 @@
               "id": "VAaNn",
               "type": "ref",
               "ref": "AazWk",
-              "name": "Review choice   ·   Keep ordinary fields on one panel track. Give prose the remaining width. Review the managed translation controls separately in batch 6.",
+              "name": "The language indicator follows the label at both widths. The parent gives long text the available line length. Managed translation controls have their own later review.",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "Review choice   ·   Keep ordinary fields on one panel track. Give prose the remaining width. Review the managed translation controls separately in batch 6."
+                  "content": "The language indicator follows the label at both widths. The parent gives long text the available line length. Managed translation controls have their own later review."
                 }
               }
             },
             {
               "type": "frame",
-              "id": "RjWLy",
+              "id": "p9r8A",
               "x": 636,
               "y": 326,
               "name": "Review overlay · component footprint",
               "layoutPosition": "absolute",
               "metadata": {
                 "type": "review-annotation",
-                "target": "mmXOC",
+                "target": "uJa4z",
                 "scope": "showcase only"
               },
               "width": 312,
@@ -65259,7 +65597,7 @@
               "children": [
                 {
                   "type": "rectangle",
-                  "id": "zAjvd",
+                  "id": "Ith4c",
                   "x": 0,
                   "y": 0,
                   "name": "Boundary corner",
@@ -65269,7 +65607,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "AW5At",
+                  "id": "RwZ23",
                   "x": 0,
                   "y": 0,
                   "name": "Boundary corner",
@@ -65279,7 +65617,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "WRelX",
+                  "id": "NDkr8",
                   "x": 0,
                   "y": 96,
                   "name": "Boundary corner",
@@ -65289,7 +65627,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "PzAhj",
+                  "id": "GqIhF",
                   "x": 0,
                   "y": 86,
                   "name": "Boundary corner",
@@ -65299,7 +65637,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "vmUfM",
+                  "id": "m5y2S",
                   "x": 300,
                   "y": 0,
                   "name": "Boundary corner",
@@ -65309,7 +65647,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "YyWYH",
+                  "id": "ZBqbS",
                   "x": 310,
                   "y": 0,
                   "name": "Boundary corner",
@@ -65319,7 +65657,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "V8dMU",
+                  "id": "fd1AD",
                   "x": 300,
                   "y": 96,
                   "name": "Boundary corner",
@@ -65329,7 +65667,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "va7Et",
+                  "id": "SYngF",
                   "x": 310,
                   "y": 86,
                   "name": "Boundary corner",
@@ -65538,7 +65876,7 @@
                           "name": "Read permission with its prerequisite",
                           "width": "fill_container",
                           "layout": "vertical",
-                          "gap": "$space-4",
+                          "gap": -6,
                           "children": [
                             {
                               "id": "aQeoD",
@@ -65556,18 +65894,37 @@
                               }
                             },
                             {
-                              "id": "wIsXg",
-                              "type": "ref",
-                              "ref": "bSEhk",
-                              "name": "Required for write permissions.",
-                              "variant": {
-                                "tone": "help"
+                              "type": "frame",
+                              "id": "TqUVs",
+                              "name": "Checkbox explanation track",
+                              "metadata": {
+                                "type": "layout",
+                                "purpose": "Checkbox label begins at 44 px. Its 28 px line ends 10 px above the bottom of the 48 px target."
                               },
-                              "descendants": {
-                                "h258Du": {
-                                  "content": "Required for write permissions."
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "padding": [
+                                0,
+                                0,
+                                0,
+                                44
+                              ],
+                              "children": [
+                                {
+                                  "id": "wIsXg",
+                                  "type": "ref",
+                                  "ref": "bSEhk",
+                                  "name": "Required for write permissions.",
+                                  "variant": {
+                                    "tone": "disabled"
+                                  },
+                                  "descendants": {
+                                    "QYDaO": {
+                                      "content": "Required for write permissions."
+                                    }
+                                  }
                                 }
-                              }
+                              ]
                             }
                           ]
                         },
@@ -65675,6 +66032,14 @@
                             "state": "rest"
                           }
                         },
+                        "O1zNjS": {
+                          "variant": {
+                            "tone": "help"
+                          }
+                        },
+                        "O1zNjS/h258Du": {
+                          "content": "Required for write permissions."
+                        },
                         "hzaf4": {
                           "variant": {
                             "value": "off",
@@ -65729,7 +66094,7 @@
             },
             {
               "type": "frame",
-              "id": "UvxCp",
+              "id": "wbRce",
               "x": 52,
               "y": 298,
               "name": "Review overlay · component footprint",
@@ -65740,12 +66105,12 @@
                 "scope": "showcase only"
               },
               "width": 492,
-              "height": 258,
+              "height": 248,
               "layout": "none",
               "children": [
                 {
                   "type": "rectangle",
-                  "id": "gmKVQ",
+                  "id": "aVY5Q",
                   "x": 0,
                   "y": 0,
                   "name": "Boundary corner",
@@ -65755,7 +66120,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "rLy4j",
+                  "id": "XKaoi",
                   "x": 0,
                   "y": 0,
                   "name": "Boundary corner",
@@ -65765,27 +66130,27 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "ZaP5H",
-                  "x": 0,
-                  "y": 256,
-                  "name": "Boundary corner",
-                  "width": 12,
-                  "height": 2,
-                  "fill": "$selection-mark"
-                },
-                {
-                  "type": "rectangle",
-                  "id": "s6XKiF",
+                  "id": "ivfHg",
                   "x": 0,
                   "y": 246,
                   "name": "Boundary corner",
+                  "width": 12,
+                  "height": 2,
+                  "fill": "$selection-mark"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "MMq4n",
+                  "x": 0,
+                  "y": 236,
+                  "name": "Boundary corner",
                   "width": 2,
                   "height": 12,
                   "fill": "$selection-mark"
                 },
                 {
                   "type": "rectangle",
-                  "id": "WALuR",
+                  "id": "x7SsW",
                   "x": 480,
                   "y": 0,
                   "name": "Boundary corner",
@@ -65795,7 +66160,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "H8tGq",
+                  "id": "HGVkk",
                   "x": 490,
                   "y": 0,
                   "name": "Boundary corner",
@@ -65805,9 +66170,9 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "mzgRs",
+                  "id": "XJpen",
                   "x": 480,
-                  "y": 256,
+                  "y": 246,
                   "name": "Boundary corner",
                   "width": 12,
                   "height": 2,
@@ -65815,9 +66180,9 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "XIhWN",
+                  "id": "v07eFm",
                   "x": 490,
-                  "y": 246,
+                  "y": 236,
                   "name": "Boundary corner",
                   "width": 2,
                   "height": 12,
@@ -65874,14 +66239,14 @@
               "id": "s9xFC",
               "type": "ref",
               "ref": "AazWk",
-              "name": "Credential details use plain label–value pairs. A configuration that cannot currently be edited keeps its control and its existing value.",
+              "name": "Saved credential facts retain a readable value surface at both widths. A temporarily restricted configuration keeps its disabled input. B1.07 combines editable and saved fields in one panel.",
               "variant": {
                 "role": "body"
               },
               "width": "fill_container",
               "descendants": {
                 "hcias": {
-                  "content": "Credential details use plain label–value pairs. A configuration that cannot currently be edited keeps its control and its existing value."
+                  "content": "Saved credential facts retain a readable value surface at both widths. A temporarily restricted configuration keeps its disabled input. B1.07 combines editable and saved fields in one panel."
                 }
               }
             },
@@ -65965,7 +66330,7 @@
                       "padding": "$space-24",
                       "children": [
                         {
-                          "id": "p8ikr0",
+                          "id": "p8hwfl",
                           "type": "ref",
                           "ref": "I3QUe6",
                           "name": "EditorReadOnlyFields · request identifier",
@@ -65974,23 +66339,11 @@
                           },
                           "width": "fill_container",
                           "descendants": {
-                            "x08NFe": {
-                              "id": "rmJnI",
-                              "type": "ref",
-                              "ref": "AazWk",
-                              "name": "Request ID",
-                              "variant": {
-                                "role": "body"
-                              },
-                              "width": "fill_container",
-                              "descendants": {
-                                "hcias": {
-                                  "content": "Request ID"
-                                }
-                              }
+                            "x08NFe/hcias": {
+                              "content": "Request ID"
                             },
                             "s2Vbi": {
-                              "id": "C7Uad",
+                              "id": "vVQdG",
                               "type": "ref",
                               "ref": "AazWk",
                               "name": "675ad23a-c440-4e8d-ae23-31fd61e15406",
@@ -66086,7 +66439,7 @@
                       "padding": "$space-24",
                       "children": [
                         {
-                          "id": "NTLu5",
+                          "id": "kOY9T",
                           "type": "ref",
                           "ref": "I3QUe6",
                           "name": "EditorReadOnlyFields · request identifier",
@@ -66095,23 +66448,11 @@
                           },
                           "width": "fill_container",
                           "descendants": {
-                            "x08NFe": {
-                              "id": "AS4kb",
-                              "type": "ref",
-                              "ref": "AazWk",
-                              "name": "Request ID",
-                              "variant": {
-                                "role": "body"
-                              },
-                              "width": "fill_container",
-                              "descendants": {
-                                "hcias": {
-                                  "content": "Request ID"
-                                }
-                              }
+                            "x08NFe/hcias": {
+                              "content": "Request ID"
                             },
                             "s2Vbi": {
-                              "id": "kDfRe",
+                              "id": "FUtts",
                               "type": "ref",
                               "ref": "AazWk",
                               "name": "675ad23a-c440-4e8d-ae23-31fd61e15406",
@@ -66148,7 +66489,7 @@
               "padding": "$space-24",
               "children": [
                 {
-                  "id": "oOArl",
+                  "id": "EYqSM",
                   "type": "ref",
                   "ref": "Acuqx",
                   "name": "EditorFieldRow · Configuration name",
@@ -66158,21 +66499,15 @@
                   "width": 384,
                   "descendants": {
                     "G3roF": {
-                      "id": "UmECb",
-                      "type": "ref",
-                      "ref": "tvnoy",
-                      "name": "Label",
                       "variant": {
                         "state": "disabled"
-                      },
-                      "descendants": {
-                        "KL51y": {
-                          "content": "Configuration name"
-                        }
                       }
                     },
+                    "G3roF/KL51y": {
+                      "content": "Configuration name"
+                    },
                     "GV0US": {
-                      "id": "Obg4c",
+                      "id": "bPVXi",
                       "type": "ref",
                       "ref": "JvpSE",
                       "name": "Input",
@@ -66214,7 +66549,7 @@
             },
             {
               "type": "frame",
-              "id": "GrTRG",
+              "id": "jAf34",
               "x": 52,
               "y": 326,
               "name": "Review overlay · component footprint",
@@ -66225,12 +66560,12 @@
                 "scope": "showcase only"
               },
               "width": 512,
-              "height": 80,
+              "height": 140,
               "layout": "none",
               "children": [
                 {
                   "type": "rectangle",
-                  "id": "t0hD5",
+                  "id": "aHAVU",
                   "x": 0,
                   "y": 0,
                   "name": "Boundary corner",
@@ -66240,7 +66575,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "RUEUF",
+                  "id": "Vndgd",
                   "x": 0,
                   "y": 0,
                   "name": "Boundary corner",
@@ -66250,9 +66585,9 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "Jt7x5",
+                  "id": "gHkib",
                   "x": 0,
-                  "y": 78,
+                  "y": 138,
                   "name": "Boundary corner",
                   "width": 12,
                   "height": 2,
@@ -66260,9 +66595,9 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "TZUt5",
+                  "id": "teuiM",
                   "x": 0,
-                  "y": 68,
+                  "y": 128,
                   "name": "Boundary corner",
                   "width": 2,
                   "height": 12,
@@ -66270,7 +66605,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "St8QA",
+                  "id": "PgwSL",
                   "x": 500,
                   "y": 0,
                   "name": "Boundary corner",
@@ -66280,7 +66615,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "erHSL",
+                  "id": "Mwxtj",
                   "x": 510,
                   "y": 0,
                   "name": "Boundary corner",
@@ -66290,9 +66625,9 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "xISQC",
+                  "id": "J7ySgV",
                   "x": 500,
-                  "y": 78,
+                  "y": 138,
                   "name": "Boundary corner",
                   "width": 12,
                   "height": 2,
@@ -66300,9 +66635,9 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "q8M5U",
+                  "id": "PThG9",
                   "x": 510,
-                  "y": 68,
+                  "y": 128,
                   "name": "Boundary corner",
                   "width": 2,
                   "height": 12,
@@ -66485,6 +66820,23 @@
                               "alignItems": "center",
                               "children": [
                                 {
+                                  "id": "G3roF",
+                                  "type": "ref",
+                                  "ref": "tvnoy",
+                                  "name": "Label",
+                                  "variant": {
+                                    "state": "required"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "K5Nkdm": {
+                                      "content": "Device tracking interval",
+                                      "width": "fill_container",
+                                      "textGrowth": "fixed-width"
+                                    }
+                                  }
+                                },
+                                {
                                   "id": "XymVz",
                                   "type": "ref",
                                   "ref": "I2Hvz",
@@ -66493,20 +66845,6 @@
                                     "locale": "cs"
                                   },
                                   "enabled": false
-                                },
-                                {
-                                  "id": "G3roF",
-                                  "type": "ref",
-                                  "ref": "tvnoy",
-                                  "name": "Label",
-                                  "variant": {
-                                    "state": "required"
-                                  },
-                                  "descendants": {
-                                    "K5Nkdm": {
-                                      "content": "Device tracking interval"
-                                    }
-                                  }
                                 }
                               ]
                             },
@@ -66532,6 +66870,10 @@
                                       "name": "Input slot",
                                       "width": "fill_container",
                                       "layout": "vertical",
+                                      "padding": [
+                                        0,
+                                        -5
+                                      ],
                                       "slot": [
                                         "JvpSE",
                                         "CbgSU"
@@ -66601,7 +66943,7 @@
                                         "tone": "error"
                                       },
                                       "enabled": false,
-                                      "width": 160,
+                                      "width": "fill_container(0)",
                                       "descendants": {
                                         "sa51i": {
                                           "content": "Enter a value of 1 or more."
@@ -66637,22 +66979,39 @@
                           "reusable": {
                             "placement": "aligned"
                           },
-                          "gap": "$space-12",
+                          "gap": "$space-16",
                           "children": [
                             {
                               "type": "frame",
                               "id": "jcA02",
                               "name": "Label track",
-                              "width": 150,
+                              "width": 160,
                               "gap": "$space-8",
                               "padding": [
-                                12,
+                                15,
                                 0,
                                 0,
                                 0
                               ],
                               "alignItems": "center",
                               "children": [
+                                {
+                                  "id": "ox4SM",
+                                  "type": "ref",
+                                  "ref": "tvnoy",
+                                  "name": "Label",
+                                  "variant": {
+                                    "state": "required"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "K5Nkdm": {
+                                      "content": "Device tracking interval",
+                                      "width": "fill_container",
+                                      "textGrowth": "fixed-width"
+                                    }
+                                  }
+                                },
                                 {
                                   "id": "SG7V4",
                                   "type": "ref",
@@ -66662,20 +67021,6 @@
                                     "locale": "cs"
                                   },
                                   "enabled": false
-                                },
-                                {
-                                  "id": "ox4SM",
-                                  "type": "ref",
-                                  "ref": "tvnoy",
-                                  "name": "Label",
-                                  "variant": {
-                                    "state": "required"
-                                  },
-                                  "descendants": {
-                                    "K5Nkdm": {
-                                      "content": "Device tracking\ninterval"
-                                    }
-                                  }
                                 }
                               ]
                             },
@@ -66701,6 +67046,10 @@
                                       "name": "Input slot",
                                       "width": "fill_container",
                                       "layout": "vertical",
+                                      "padding": [
+                                        0,
+                                        -5
+                                      ],
                                       "slot": [
                                         "JvpSE",
                                         "CbgSU"
@@ -66770,7 +67119,7 @@
                                         "tone": "error"
                                       },
                                       "enabled": false,
-                                      "width": 160,
+                                      "width": "fill_container(0)",
                                       "descendants": {
                                         "sa51i": {
                                           "content": "Enter a value of 1 or more."
@@ -66802,7 +67151,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "l3ldf",
+                      "id": "cfLcF",
                       "x": 8,
                       "y": 8,
                       "name": "Review overlay · stacked",
@@ -66818,7 +67167,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "hSqYX",
+                          "id": "x7bQMc",
                           "x": 0,
                           "y": 0,
                           "name": "Boundary corner",
@@ -66828,7 +67177,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "xqfVc",
+                          "id": "dN46O",
                           "x": 0,
                           "y": 0,
                           "name": "Boundary corner",
@@ -66838,7 +67187,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "aMTaZ",
+                          "id": "dhZv4",
                           "x": 0,
                           "y": 126,
                           "name": "Boundary corner",
@@ -66848,7 +67197,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "WvSTY",
+                          "id": "jIJhm",
                           "x": 0,
                           "y": 116,
                           "name": "Boundary corner",
@@ -66858,7 +67207,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "Ys0uN",
+                          "id": "RFWd3",
                           "x": 476,
                           "y": 0,
                           "name": "Boundary corner",
@@ -66868,7 +67217,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "VMPcL",
+                          "id": "a5pmO",
                           "x": 486,
                           "y": 0,
                           "name": "Boundary corner",
@@ -66878,7 +67227,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "FJkBl",
+                          "id": "WbuGd",
                           "x": 476,
                           "y": 126,
                           "name": "Boundary corner",
@@ -66888,7 +67237,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "tTr5N",
+                          "id": "yqTOo",
                           "x": 486,
                           "y": 116,
                           "name": "Boundary corner",
@@ -66900,7 +67249,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "BzQLf",
+                      "id": "mijju",
                       "x": 520,
                       "y": 8,
                       "name": "Review overlay · aligned",
@@ -66916,7 +67265,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "oVe8A",
+                          "id": "kgl8G",
                           "x": 0,
                           "y": 0,
                           "name": "Boundary corner",
@@ -66926,7 +67275,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "Z8Ie14",
+                          "id": "m8OeBK",
                           "x": 0,
                           "y": 0,
                           "name": "Boundary corner",
@@ -66936,7 +67285,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "xs9s7",
+                          "id": "DeDbA",
                           "x": 0,
                           "y": 120,
                           "name": "Boundary corner",
@@ -66946,7 +67295,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "b0vQz",
+                          "id": "ewy9J",
                           "x": 0,
                           "y": 110,
                           "name": "Boundary corner",
@@ -66956,7 +67305,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "Jd1nW",
+                          "id": "pltdf",
                           "x": 476,
                           "y": 0,
                           "name": "Boundary corner",
@@ -66966,7 +67315,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "DngaQ",
+                          "id": "If8sb",
                           "x": 486,
                           "y": 0,
                           "name": "Boundary corner",
@@ -66976,7 +67325,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "ya8U5",
+                          "id": "zFK5v",
                           "x": 476,
                           "y": 120,
                           "name": "Boundary corner",
@@ -66986,7 +67335,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "cJGxv",
+                          "id": "KbJiu",
                           "x": 486,
                           "y": 110,
                           "name": "Boundary corner",
@@ -67074,14 +67423,14 @@
                       "id": "oY3nf",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "LanguageIndicator by the label, Typography for a unit, and FieldHelp for error or guidance. Error precedes guidance when both apply.",
+                      "name": "Optional language indicator follows the label. An optional unit follows the control. FieldHelp presents validation first, then guidance, on the same left edge as the control.",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "LanguageIndicator by the label, Typography for a unit, and FieldHelp for error or guidance. Error precedes guidance when both apply."
+                          "content": "Optional language indicator follows the label. An optional unit follows the control. FieldHelp presents validation first, then guidance, on the same left edge as the control."
                         }
                       }
                     }
@@ -67123,14 +67472,14 @@
                       "id": "h9rvq",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "Stacked gap 4 px. Aligned label-to-control gap 12 px. A flag or unit has 8 px clearance. Messages follow the input at 4 px.",
+                      "name": "Stacked labels, input contours and messages share one left edge. The slot absorbs the atom’s 5 px focus clearance. Aligned fields own a 160 px label track, a 16 px gap and a common first baseline.",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "Stacked gap 4 px. Aligned label-to-control gap 12 px. A flag or unit has 8 px clearance. Messages follow the input at 4 px."
+                          "content": "Stacked labels, input contours and messages share one left edge. The slot absorbs the atom’s 5 px focus clearance. Aligned fields own a 160 px label track, a 16 px gap and a common first baseline."
                         }
                       }
                     }
@@ -67163,14 +67512,14 @@
                       "id": "Evc8q",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "Supply label, input, field ID and optional content. Placement is stacked or aligned. Required, focus, invalid, disabled and read-only states come from the approved atoms.",
+                      "name": "Supply the input, label, field ID and optional content. Select stacked or aligned placement. Labels wrap naturally. Required, focus, invalid and temporarily disabled states use the approved atoms.",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "Supply label, input, field ID and optional content. Placement is stacked or aligned. Required, focus, invalid, disabled and read-only states come from the approved atoms."
+                          "content": "Supply the input, label, field ID and optional content. Select stacked or aligned placement. Labels wrap naturally. Required, focus, invalid and temporarily disabled states use the approved atoms."
                         }
                       }
                     }
@@ -67212,14 +67561,14 @@
                       "id": "nxqVD",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "The parent supplies whole-field width, shared label track, sibling spacing and panel. The form owns validation and persistence. A group that arranges these rows belongs to a later level.",
+                      "name": "The parent sets the whole-field width, sibling spacing, panel and point at which pairs reflow or stack. The field owns its internal tracks and alignment. The form supplies validation and persistence.",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "The parent supplies whole-field width, shared label track, sibling spacing and panel. The form owns validation and persistence. A group that arranges these rows belongs to a later level."
+                          "content": "The parent sets the whole-field width, sibling spacing, panel and point at which pairs reflow or stack. The field owns its internal tracks and alignment. The form supplies validation and persistence."
                         }
                       }
                     }
@@ -67252,14 +67601,14 @@
                       "id": "CVfqN",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "B1.01–02 compare label placement and five whole-field widths. B1.03 shows error with help. B1.04 adds a flag and long text. B1.06 includes a disabled field.",
+                      "name": "B1.01–04 show placement, five width candidates, validation and language. B1.06 distinguishes disabled editing. B1.07 tests two aligned pairs per row in wide panels.",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "B1.01–02 compare label placement and five whole-field widths. B1.03 shows error with help. B1.04 adds a flag and long text. B1.06 includes a disabled field."
+                          "content": "B1.01–04 show placement, five width candidates, validation and language. B1.06 distinguishes disabled editing. B1.07 tests two aligned pairs per row in wide panels."
                         }
                       }
                     }
@@ -67462,7 +67811,7 @@
                                   "name": "Option 1",
                                   "width": "fill_container",
                                   "layout": "vertical",
-                                  "gap": "$space-4",
+                                  "gap": -6,
                                   "children": [
                                     {
                                       "id": "C2rhHK",
@@ -67480,19 +67829,38 @@
                                       }
                                     },
                                     {
-                                      "id": "O1zNjS",
-                                      "type": "ref",
-                                      "ref": "bSEhk",
-                                      "name": "Option guidance",
-                                      "variant": {
-                                        "tone": "help"
+                                      "type": "frame",
+                                      "id": "c5HKR",
+                                      "name": "Checkbox explanation track",
+                                      "metadata": {
+                                        "type": "layout",
+                                        "purpose": "Checkbox label begins at 44 px. Its 28 px line ends 10 px above the bottom of the 48 px target."
                                       },
-                                      "enabled": true,
-                                      "descendants": {
-                                        "h258Du": {
-                                          "content": "Required for write permissions."
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "padding": [
+                                        0,
+                                        0,
+                                        0,
+                                        44
+                                      ],
+                                      "children": [
+                                        {
+                                          "id": "O1zNjS",
+                                          "type": "ref",
+                                          "ref": "bSEhk",
+                                          "name": "Option guidance",
+                                          "variant": {
+                                            "tone": "disabled"
+                                          },
+                                          "enabled": true,
+                                          "descendants": {
+                                            "QYDaO": {
+                                              "content": "Required for write permissions."
+                                            }
+                                          }
                                         }
-                                      }
+                                      ]
                                     }
                                   ]
                                 },
@@ -67683,7 +68051,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "rpqp0",
+                      "id": "A32eMa",
                       "x": 8,
                       "y": 8,
                       "name": "Review overlay · multiple",
@@ -67694,12 +68062,12 @@
                         "variant": "multiple"
                       },
                       "width": 488,
-                      "height": 258,
+                      "height": 248,
                       "layout": "none",
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "mVlGK",
+                          "id": "xhd5l",
                           "x": 0,
                           "y": 0,
                           "name": "Boundary corner",
@@ -67709,7 +68077,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "VI6pq",
+                          "id": "NmBeU",
                           "x": 0,
                           "y": 0,
                           "name": "Boundary corner",
@@ -67719,27 +68087,27 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "Omd9O",
-                          "x": 0,
-                          "y": 256,
-                          "name": "Boundary corner",
-                          "width": 12,
-                          "height": 2,
-                          "fill": "$selection-mark"
-                        },
-                        {
-                          "type": "rectangle",
-                          "id": "rORV8",
+                          "id": "O53xn",
                           "x": 0,
                           "y": 246,
                           "name": "Boundary corner",
+                          "width": 12,
+                          "height": 2,
+                          "fill": "$selection-mark"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "TRK9z",
+                          "x": 0,
+                          "y": 236,
+                          "name": "Boundary corner",
                           "width": 2,
                           "height": 12,
                           "fill": "$selection-mark"
                         },
                         {
                           "type": "rectangle",
-                          "id": "b10Syj",
+                          "id": "bQ9bd",
                           "x": 476,
                           "y": 0,
                           "name": "Boundary corner",
@@ -67749,7 +68117,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "AbqJm",
+                          "id": "CDSsc",
                           "x": 486,
                           "y": 0,
                           "name": "Boundary corner",
@@ -67759,9 +68127,9 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "J9AIP",
+                          "id": "im0IL",
                           "x": 476,
-                          "y": 256,
+                          "y": 246,
                           "name": "Boundary corner",
                           "width": 12,
                           "height": 2,
@@ -67769,9 +68137,9 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "B7nVTF",
+                          "id": "k71fhd",
                           "x": 486,
-                          "y": 246,
+                          "y": 236,
                           "name": "Boundary corner",
                           "width": 2,
                           "height": 12,
@@ -67781,7 +68149,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "cj9MM",
+                      "id": "YljUs",
                       "x": 520,
                       "y": 8,
                       "name": "Review overlay · single",
@@ -67797,7 +68165,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "n8oM9z",
+                          "id": "YfCON",
                           "x": 0,
                           "y": 0,
                           "name": "Boundary corner",
@@ -67807,7 +68175,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "MNawQ",
+                          "id": "Vua6v",
                           "x": 0,
                           "y": 0,
                           "name": "Boundary corner",
@@ -67817,7 +68185,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "iZ7VM",
+                          "id": "O289FY",
                           "x": 0,
                           "y": 204,
                           "name": "Boundary corner",
@@ -67827,7 +68195,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "Tvdhc",
+                          "id": "qJlix",
                           "x": 0,
                           "y": 194,
                           "name": "Boundary corner",
@@ -67837,7 +68205,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "qqVUu",
+                          "id": "o5xpw",
                           "x": 476,
                           "y": 0,
                           "name": "Boundary corner",
@@ -67847,7 +68215,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "NxcEb",
+                          "id": "m6hzXA",
                           "x": 486,
                           "y": 0,
                           "name": "Boundary corner",
@@ -67857,7 +68225,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "bRhlF",
+                          "id": "VUVBb",
                           "x": 476,
                           "y": 204,
                           "name": "Boundary corner",
@@ -67867,7 +68235,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "uk8a0",
+                          "id": "q22FN",
                           "x": 486,
                           "y": 194,
                           "name": "Boundary corner",
@@ -67955,14 +68323,14 @@
                       "id": "Iwaqa",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "FieldHelp can describe one option or report a group error. Associate it with the option or group that owns the message.",
+                      "name": "FieldHelp can explain one option or report a group error. A disabled option’s explanation uses disabled text. A group error remains associated with the whole group.",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "FieldHelp can describe one option or report a group error. Associate it with the option or group that owns the message."
+                          "content": "FieldHelp can explain one option or report a group error. A disabled option’s explanation uses disabled text. A group error remains associated with the whole group."
                         }
                       }
                     }
@@ -68004,14 +68372,14 @@
                       "id": "o5qOp",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "Stack legend and options. Leave 16 px between choices and 4 px between an option and its guidance. Each atom keeps its own target.",
+                      "name": "Leave 16 px between choices. Option help starts at the checkbox label’s left edge, 4 px below its last line. The checkbox retains its full interaction target.",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "Stack legend and options. Leave 16 px between choices and 4 px between an option and its guidance. Each atom keeps its own target."
+                          "content": "Leave 16 px between choices. Option help starts at the checkbox label’s left edge, 4 px below its last line. The checkbox retains its full interaction target."
                         }
                       }
                     }
@@ -68333,8 +68701,14 @@
                                       "type": "frame",
                                       "id": "PPDN4",
                                       "name": "Term track",
-                                      "width": 144,
+                                      "width": 160,
                                       "layout": "vertical",
+                                      "padding": [
+                                        15,
+                                        0,
+                                        0,
+                                        0
+                                      ],
                                       "children": [
                                         {
                                           "id": "u1BIGl",
@@ -68347,26 +68721,86 @@
                                           "width": "fill_container",
                                           "descendants": {
                                             "hcias": {
-                                              "content": "Last used"
+                                              "content": "Last used",
+                                              "fill": "$ink-secondary"
                                             }
                                           }
                                         }
                                       ]
                                     },
                                     {
-                                      "id": "E79Nl8",
-                                      "type": "ref",
-                                      "ref": "AazWk",
-                                      "name": "Value",
-                                      "variant": {
-                                        "role": "body"
-                                      },
+                                      "type": "frame",
+                                      "id": "higGm",
+                                      "name": "Value track",
                                       "width": "fill_container",
-                                      "descendants": {
-                                        "hcias": {
-                                          "content": "Never used"
+                                      "layout": "vertical",
+                                      "padding": [
+                                        5,
+                                        0
+                                      ],
+                                      "children": [
+                                        {
+                                          "type": "frame",
+                                          "id": "EAELy",
+                                          "name": "Saved value surface",
+                                          "metadata": {
+                                            "type": "surface",
+                                            "usage": "White at 2% over the actual parent. Value content retains full opacity."
+                                          },
+                                          "width": "fill_container",
+                                          "fill": {
+                                            "type": "gradient",
+                                            "gradientType": "linear",
+                                            "enabled": true,
+                                            "opacity": 0.02,
+                                            "rotation": 0,
+                                            "size": {
+                                              "height": 1
+                                            },
+                                            "colors": [
+                                              {
+                                                "color": "$overlay-white",
+                                                "position": 0
+                                              },
+                                              {
+                                                "color": "$overlay-white",
+                                                "position": 1
+                                              }
+                                            ]
+                                          },
+                                          "cornerRadius": "$corner",
+                                          "padding": [
+                                            10,
+                                            "$space-16"
+                                          ],
+                                          "alignItems": "center",
+                                          "children": [
+                                            {
+                                              "type": "frame",
+                                              "id": "xCZa8",
+                                              "name": "Minimum line height",
+                                              "width": 0,
+                                              "height": 28,
+                                              "layout": "vertical"
+                                            },
+                                            {
+                                              "id": "E79Nl8",
+                                              "type": "ref",
+                                              "ref": "AazWk",
+                                              "name": "Value",
+                                              "variant": {
+                                                "role": "body"
+                                              },
+                                              "width": "fill_container",
+                                              "descendants": {
+                                                "hcias": {
+                                                  "content": "Never used"
+                                                }
+                                              }
+                                            }
+                                          ]
                                         }
-                                      }
+                                      ]
                                     }
                                   ]
                                 },
@@ -68381,8 +68815,14 @@
                                       "type": "frame",
                                       "id": "eBo8T",
                                       "name": "Term track",
-                                      "width": 144,
+                                      "width": 160,
                                       "layout": "vertical",
+                                      "padding": [
+                                        15,
+                                        0,
+                                        0,
+                                        0
+                                      ],
                                       "children": [
                                         {
                                           "id": "D6AK4",
@@ -68395,26 +68835,86 @@
                                           "width": "fill_container",
                                           "descendants": {
                                             "hcias": {
-                                              "content": "Expires"
+                                              "content": "Expires",
+                                              "fill": "$ink-secondary"
                                             }
                                           }
                                         }
                                       ]
                                     },
                                     {
-                                      "id": "SNeL6",
-                                      "type": "ref",
-                                      "ref": "AazWk",
-                                      "name": "Value",
-                                      "variant": {
-                                        "role": "body"
-                                      },
+                                      "type": "frame",
+                                      "id": "H1Disl",
+                                      "name": "Value track",
                                       "width": "fill_container",
-                                      "descendants": {
-                                        "hcias": {
-                                          "content": "No expiry"
+                                      "layout": "vertical",
+                                      "padding": [
+                                        5,
+                                        0
+                                      ],
+                                      "children": [
+                                        {
+                                          "type": "frame",
+                                          "id": "QY48W",
+                                          "name": "Saved value surface",
+                                          "metadata": {
+                                            "type": "surface",
+                                            "usage": "White at 2% over the actual parent. Value content retains full opacity."
+                                          },
+                                          "width": "fill_container",
+                                          "fill": {
+                                            "type": "gradient",
+                                            "gradientType": "linear",
+                                            "enabled": true,
+                                            "opacity": 0.02,
+                                            "rotation": 0,
+                                            "size": {
+                                              "height": 1
+                                            },
+                                            "colors": [
+                                              {
+                                                "color": "$overlay-white",
+                                                "position": 0
+                                              },
+                                              {
+                                                "color": "$overlay-white",
+                                                "position": 1
+                                              }
+                                            ]
+                                          },
+                                          "cornerRadius": "$corner",
+                                          "padding": [
+                                            10,
+                                            "$space-16"
+                                          ],
+                                          "alignItems": "center",
+                                          "children": [
+                                            {
+                                              "type": "frame",
+                                              "id": "l2iKl",
+                                              "name": "Minimum line height",
+                                              "width": 0,
+                                              "height": 28,
+                                              "layout": "vertical"
+                                            },
+                                            {
+                                              "id": "SNeL6",
+                                              "type": "ref",
+                                              "ref": "AazWk",
+                                              "name": "Value",
+                                              "variant": {
+                                                "role": "body"
+                                              },
+                                              "width": "fill_container",
+                                              "descendants": {
+                                                "hcias": {
+                                                  "content": "No expiry"
+                                                }
+                                              }
+                                            }
+                                          ]
                                         }
-                                      }
+                                      ]
                                     }
                                   ]
                                 }
@@ -68467,26 +68967,86 @@
                                           "width": "fill_container",
                                           "descendants": {
                                             "hcias": {
-                                              "content": "Last used"
+                                              "content": "Last used",
+                                              "fill": "$ink-secondary"
                                             }
                                           }
                                         }
                                       ]
                                     },
                                     {
-                                      "id": "s2Vbi",
-                                      "type": "ref",
-                                      "ref": "AazWk",
-                                      "name": "Value",
-                                      "variant": {
-                                        "role": "body"
-                                      },
+                                      "type": "frame",
+                                      "id": "VL22X",
+                                      "name": "Value track",
                                       "width": "fill_container",
-                                      "descendants": {
-                                        "hcias": {
-                                          "content": "Never used"
+                                      "layout": "vertical",
+                                      "padding": [
+                                        5,
+                                        0
+                                      ],
+                                      "children": [
+                                        {
+                                          "type": "frame",
+                                          "id": "K59Yg",
+                                          "name": "Saved value surface",
+                                          "metadata": {
+                                            "type": "surface",
+                                            "usage": "White at 2% over the actual parent. Value content retains full opacity."
+                                          },
+                                          "width": "fill_container",
+                                          "fill": {
+                                            "type": "gradient",
+                                            "gradientType": "linear",
+                                            "enabled": true,
+                                            "opacity": 0.02,
+                                            "rotation": 0,
+                                            "size": {
+                                              "height": 1
+                                            },
+                                            "colors": [
+                                              {
+                                                "color": "$overlay-white",
+                                                "position": 0
+                                              },
+                                              {
+                                                "color": "$overlay-white",
+                                                "position": 1
+                                              }
+                                            ]
+                                          },
+                                          "cornerRadius": "$corner",
+                                          "padding": [
+                                            10,
+                                            "$space-16"
+                                          ],
+                                          "alignItems": "center",
+                                          "children": [
+                                            {
+                                              "type": "frame",
+                                              "id": "rxt2W",
+                                              "name": "Minimum line height",
+                                              "width": 0,
+                                              "height": 28,
+                                              "layout": "vertical"
+                                            },
+                                            {
+                                              "id": "s2Vbi",
+                                              "type": "ref",
+                                              "ref": "AazWk",
+                                              "name": "Value",
+                                              "variant": {
+                                                "role": "body"
+                                              },
+                                              "width": "fill_container",
+                                              "descendants": {
+                                                "hcias": {
+                                                  "content": "Never used"
+                                                }
+                                              }
+                                            }
+                                          ]
                                         }
-                                      }
+                                      ]
                                     }
                                   ]
                                 },
@@ -68516,26 +69076,86 @@
                                           "width": "fill_container",
                                           "descendants": {
                                             "hcias": {
-                                              "content": "Expires"
+                                              "content": "Expires",
+                                              "fill": "$ink-secondary"
                                             }
                                           }
                                         }
                                       ]
                                     },
                                     {
-                                      "id": "Q15G0",
-                                      "type": "ref",
-                                      "ref": "AazWk",
-                                      "name": "Value",
-                                      "variant": {
-                                        "role": "body"
-                                      },
+                                      "type": "frame",
+                                      "id": "N6WZl",
+                                      "name": "Value track",
                                       "width": "fill_container",
-                                      "descendants": {
-                                        "hcias": {
-                                          "content": "No expiry"
+                                      "layout": "vertical",
+                                      "padding": [
+                                        5,
+                                        0
+                                      ],
+                                      "children": [
+                                        {
+                                          "type": "frame",
+                                          "id": "G6PrgZ",
+                                          "name": "Saved value surface",
+                                          "metadata": {
+                                            "type": "surface",
+                                            "usage": "White at 2% over the actual parent. Value content retains full opacity."
+                                          },
+                                          "width": "fill_container",
+                                          "fill": {
+                                            "type": "gradient",
+                                            "gradientType": "linear",
+                                            "enabled": true,
+                                            "opacity": 0.02,
+                                            "rotation": 0,
+                                            "size": {
+                                              "height": 1
+                                            },
+                                            "colors": [
+                                              {
+                                                "color": "$overlay-white",
+                                                "position": 0
+                                              },
+                                              {
+                                                "color": "$overlay-white",
+                                                "position": 1
+                                              }
+                                            ]
+                                          },
+                                          "cornerRadius": "$corner",
+                                          "padding": [
+                                            10,
+                                            "$space-16"
+                                          ],
+                                          "alignItems": "center",
+                                          "children": [
+                                            {
+                                              "type": "frame",
+                                              "id": "F3DAt",
+                                              "name": "Minimum line height",
+                                              "width": 0,
+                                              "height": 28,
+                                              "layout": "vertical"
+                                            },
+                                            {
+                                              "id": "Q15G0",
+                                              "type": "ref",
+                                              "ref": "AazWk",
+                                              "name": "Value",
+                                              "variant": {
+                                                "role": "body"
+                                              },
+                                              "width": "fill_container",
+                                              "descendants": {
+                                                "hcias": {
+                                                  "content": "No expiry"
+                                                }
+                                              }
+                                            }
+                                          ]
                                         }
-                                      }
+                                      ]
                                     }
                                   ]
                                 }
@@ -68547,7 +69167,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "FtLrE",
+                      "id": "kcsOU",
                       "x": 8,
                       "y": 8,
                       "name": "Review overlay · aligned",
@@ -68558,12 +69178,12 @@
                         "variant": "aligned"
                       },
                       "width": 488,
-                      "height": 80,
+                      "height": 140,
                       "layout": "none",
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "ezDek",
+                          "id": "iyrs6",
                           "x": 0,
                           "y": 0,
                           "name": "Boundary corner",
@@ -68573,7 +69193,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "CsfDs",
+                          "id": "iQosz",
                           "x": 0,
                           "y": 0,
                           "name": "Boundary corner",
@@ -68583,9 +69203,9 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "q7rvfB",
+                          "id": "jch27",
                           "x": 0,
-                          "y": 78,
+                          "y": 138,
                           "name": "Boundary corner",
                           "width": 12,
                           "height": 2,
@@ -68593,9 +69213,9 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "xPnug",
+                          "id": "OgWWd",
                           "x": 0,
-                          "y": 68,
+                          "y": 128,
                           "name": "Boundary corner",
                           "width": 2,
                           "height": 12,
@@ -68603,7 +69223,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "vO1Dq",
+                          "id": "EPFc2",
                           "x": 476,
                           "y": 0,
                           "name": "Boundary corner",
@@ -68613,7 +69233,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "Q9yMlf",
+                          "id": "F1p1K3",
                           "x": 486,
                           "y": 0,
                           "name": "Boundary corner",
@@ -68623,9 +69243,9 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "wYvPn",
+                          "id": "f3HAn",
                           "x": 476,
-                          "y": 78,
+                          "y": 138,
                           "name": "Boundary corner",
                           "width": 12,
                           "height": 2,
@@ -68633,9 +69253,9 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "YzZtJ",
+                          "id": "VU0lb",
                           "x": 486,
-                          "y": 68,
+                          "y": 128,
                           "name": "Boundary corner",
                           "width": 2,
                           "height": 12,
@@ -68645,7 +69265,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "Jc471",
+                      "id": "wVRla",
                       "x": 520,
                       "y": 8,
                       "name": "Review overlay · stacked",
@@ -68656,12 +69276,12 @@
                         "variant": "stacked"
                       },
                       "width": 488,
-                      "height": 144,
+                      "height": 204,
                       "layout": "none",
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "iMAOu",
+                          "id": "MuipX",
                           "x": 0,
                           "y": 0,
                           "name": "Boundary corner",
@@ -68671,7 +69291,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "Xy6nl",
+                          "id": "RNHdt",
                           "x": 0,
                           "y": 0,
                           "name": "Boundary corner",
@@ -68681,9 +69301,9 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "T5nJk",
+                          "id": "y9z6Om",
                           "x": 0,
-                          "y": 142,
+                          "y": 202,
                           "name": "Boundary corner",
                           "width": 12,
                           "height": 2,
@@ -68691,9 +69311,9 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "sHuYF",
+                          "id": "sxfJw",
                           "x": 0,
-                          "y": 132,
+                          "y": 192,
                           "name": "Boundary corner",
                           "width": 2,
                           "height": 12,
@@ -68701,7 +69321,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "s3GiP",
+                          "id": "wIT6z",
                           "x": 476,
                           "y": 0,
                           "name": "Boundary corner",
@@ -68711,7 +69331,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "LiUC0",
+                          "id": "G4BxP4",
                           "x": 486,
                           "y": 0,
                           "name": "Boundary corner",
@@ -68721,9 +69341,9 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "IhyzQ",
+                          "id": "F77LN",
                           "x": 476,
-                          "y": 142,
+                          "y": 202,
                           "name": "Boundary corner",
                           "width": 12,
                           "height": 2,
@@ -68731,9 +69351,9 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "XUn4C",
+                          "id": "Z052zr",
                           "x": 486,
-                          "y": 132,
+                          "y": 192,
                           "name": "Boundary corner",
                           "width": 2,
                           "height": 12,
@@ -68819,14 +69439,14 @@
                       "id": "t9zzVA",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "A technical value uses the approved monospace Typography role. Ordinary facts and explicit absence use the body role.",
+                      "name": "Use the regular primary body or technical role for values. Terms use secondary text. The value surface is 2% white over its actual parent, with no stroke, shadow or elevation.",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "A technical value uses the approved monospace Typography role. Ordinary facts and explicit absence use the body role."
+                          "content": "Use the regular primary body or technical role for values. Terms use secondary text. The value surface is 2% white over its actual parent, with no stroke, shadow or elevation."
                         }
                       }
                     }
@@ -68868,14 +69488,14 @@
                       "id": "kBYpf",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "Aligned pairs share a term track with a 16 px gap. Stacked pairs have a 4 px gap. Separate successive pairs by 16 px and let values wrap.",
+                      "name": "Aligned terms own a 160 px track and a 16 px gap. Stacked terms precede their values. Match the input’s 48 px minimum, 4 px corners and 16 px side padding. Long values wrap and increase the surface height.",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "Aligned pairs share a term track with a 16 px gap. Stacked pairs have a 4 px gap. Separate successive pairs by 16 px and let values wrap."
+                          "content": "Aligned terms own a 160 px track and a 16 px gap. Stacked terms precede their values. Match the input’s 48 px minimum, 4 px corners and 16 px side padding. Long values wrap and increase the surface height."
                         }
                       }
                     }
@@ -68908,14 +69528,14 @@
                       "id": "vSLsc",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "Supply rows with a term, display value and body or technical role. Choose aligned or stacked placement according to the space available.",
+                      "name": "Supply ordered terms, formatted values and body or technical roles. Choose aligned or stacked placement. A saved value has no interaction state.",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "Supply rows with a term, display value and body or technical role. Choose aligned or stacked placement according to the space available."
+                          "content": "Supply ordered terms, formatted values and body or technical roles. Choose aligned or stacked placement. A saved value has no interaction state."
                         }
                       }
                     }
@@ -68997,18 +69617,463 @@
                       "id": "nIxbr",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "B1.06 compares saved facts at two widths and a wrapping request ID. This slice covers text and identifiers. Rich values, including permission lists, retain their existing content for later review.",
+                      "name": "B1.06 shows exclusively read-only panels, wrapping identifiers and a disabled edit control. B1.07 puts saved and editable fields on the same baseline in a stage detail panel.",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "B1.06 compares saved facts at two widths and a wrapping request ID. This slice covers text and identifiers. Rich values, including permission lists, retain their existing content for later review."
+                          "content": "B1.06 shows exclusively read-only panels, wrapping identifiers and a disabled edit control. B1.07 puts saved and editable fields on the same baseline in a stage detail panel."
                         }
                       }
                     }
                   ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "epjTp",
+          "x": 3584,
+          "y": 0,
+          "name": "B1.07 · Two field pairs per desktop row [showcase · pending]",
+          "width": 1328,
+          "fill": "$surface",
+          "layout": "vertical",
+          "gap": "$space-24",
+          "padding": "$space-32",
+          "clip": true,
+          "children": [
+            {
+              "id": "ReP5j",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Showcase B1.07    /    Corners mark EditorFieldRow · completion status",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "Showcase B1.07    /    Corners mark EditorFieldRow · completion status"
+                }
+              }
+            },
+            {
+              "id": "XWHS1",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Two field pairs per desktop row",
+              "variant": {
+                "role": "title"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "z2hPXI": {
+                  "content": "Two field pairs per desktop row"
+                }
+              }
+            },
+            {
+              "id": "xOLdE",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Each pair uses a 160 px label, a 16 px gap and the remaining control space. The same tracks serve editable and saved values.",
+              "variant": {
+                "role": "body"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "hcias": {
+                  "content": "Each pair uses a 160 px label, a 16 px gap and the remaining control space. The same tracks serve editable and saved values."
+                }
+              }
+            },
+            {
+              "type": "frame",
+              "id": "JQBWP",
+              "name": "Translation configuration · shared settings excerpt",
+              "width": "fill_container",
+              "fill": "$group-surface",
+              "cornerRadius": "$corner",
+              "layout": "vertical",
+              "gap": "$space-16",
+              "padding": "$space-24",
+              "children": [
+                {
+                  "id": "pZxcQ",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Shared settings",
+                  "variant": {
+                    "role": "panel"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "e5V4aR": {
+                      "content": "Shared settings"
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "p2d355",
+                  "name": "Two editable field pairs",
+                  "width": "fill_container",
+                  "gap": 32,
+                  "children": [
+                    {
+                      "id": "g8iRla",
+                      "type": "ref",
+                      "ref": "Acuqx",
+                      "name": "EditorFieldRow · Configuration name",
+                      "variant": {
+                        "placement": "aligned"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "ox4SM": {
+                          "variant": {
+                            "state": "required"
+                          }
+                        },
+                        "ox4SM/K5Nkdm": {
+                          "content": "Configuration name"
+                        },
+                        "bye0C": {
+                          "id": "FobH5",
+                          "type": "ref",
+                          "ref": "JvpSE",
+                          "name": "Input",
+                          "variant": {
+                            "kind": "text",
+                            "requirement": "required",
+                            "state": "rest"
+                          },
+                          "descendants": {
+                            "DPysw": {
+                              "content": "Nordic field notes"
+                            }
+                          }
+                        },
+                        "GEVqP": {
+                          "enabled": false
+                        },
+                        "UZtiD": {
+                          "enabled": false
+                        }
+                      }
+                    },
+                    {
+                      "id": "B7DIRi",
+                      "type": "ref",
+                      "ref": "Acuqx",
+                      "name": "EditorFieldRow · Model",
+                      "variant": {
+                        "placement": "aligned"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "ox4SM": {
+                          "variant": {
+                            "state": "required"
+                          }
+                        },
+                        "ox4SM/K5Nkdm": {
+                          "content": "Model"
+                        },
+                        "bye0C": {
+                          "id": "n35Rs",
+                          "type": "ref",
+                          "ref": "CbgSU",
+                          "name": "Input",
+                          "variant": {
+                            "kind": "select",
+                            "requirement": "required",
+                            "state": "rest"
+                          },
+                          "descendants": {
+                            "lum6O": {
+                              "content": "gpt-4.1"
+                            }
+                          }
+                        },
+                        "GEVqP": {
+                          "enabled": false
+                        },
+                        "UZtiD": {
+                          "enabled": false
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "rSfZv",
+              "name": "Stage detail · mixed saved and editable fields",
+              "width": "fill_container",
+              "fill": "$group-surface",
+              "cornerRadius": "$corner",
+              "layout": "vertical",
+              "gap": "$space-16",
+              "padding": "$space-24",
+              "children": [
+                {
+                  "id": "clWsb",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Stage detail",
+                  "variant": {
+                    "role": "panel"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "e5V4aR": {
+                      "content": "Stage detail"
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "X9Mec",
+                  "name": "Saved distance and ascent",
+                  "width": "fill_container",
+                  "gap": 32,
+                  "children": [
+                    {
+                      "id": "I5Uv3",
+                      "type": "ref",
+                      "ref": "I3QUe6",
+                      "name": "EditorReadOnlyFields · Distance (km)",
+                      "variant": {
+                        "placement": "aligned"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "u1BIGl/hcias": {
+                          "content": "Distance (km)"
+                        },
+                        "E79Nl8/hcias": {
+                          "content": "18.5"
+                        },
+                        "zLM8n": {
+                          "enabled": false
+                        }
+                      }
+                    },
+                    {
+                      "id": "DkkvV",
+                      "type": "ref",
+                      "ref": "I3QUe6",
+                      "name": "EditorReadOnlyFields · Ascent (m)",
+                      "variant": {
+                        "placement": "aligned"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "u1BIGl/hcias": {
+                          "content": "Ascent (m)"
+                        },
+                        "E79Nl8/hcias": {
+                          "content": "640"
+                        },
+                        "zLM8n": {
+                          "enabled": false
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ochsj",
+                  "name": "Recorded result and editable status",
+                  "width": "fill_container",
+                  "gap": 32,
+                  "children": [
+                    {
+                      "id": "lzc0f",
+                      "type": "ref",
+                      "ref": "I3QUe6",
+                      "name": "EditorReadOnlyFields · Recorded completion",
+                      "variant": {
+                        "placement": "aligned"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "u1BIGl/hcias": {
+                          "content": "Recorded completion"
+                        },
+                        "E79Nl8/hcias": {
+                          "content": "2026-09-18"
+                        },
+                        "zLM8n": {
+                          "enabled": false
+                        }
+                      }
+                    },
+                    {
+                      "id": "etVJq",
+                      "type": "ref",
+                      "ref": "Acuqx",
+                      "name": "EditorFieldRow · Completion status",
+                      "variant": {
+                        "placement": "aligned"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "ox4SM": {
+                          "variant": {
+                            "state": "optional"
+                          }
+                        },
+                        "ox4SM/XfhPi": {
+                          "content": "Completion status"
+                        },
+                        "bye0C": {
+                          "id": "PB7JP",
+                          "type": "ref",
+                          "ref": "CbgSU",
+                          "name": "Input",
+                          "variant": {
+                            "kind": "select",
+                            "requirement": "optional",
+                            "state": "rest"
+                          },
+                          "descendants": {
+                            "Q7BXaF": {
+                              "content": "Completed"
+                            }
+                          }
+                        },
+                        "GEVqP": {
+                          "enabled": false
+                        },
+                        "UZtiD": {
+                          "enabled": false
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "N6rCgW",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Label check · 43 existing English Admin labels at 160 px. 32 used one line, 11 used two, and none used three. Examples include Configuration name, Recorded completion and Device tracking interval.",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "Label check · 43 existing English Admin labels at 160 px. 32 used one line, 11 used two, and none used three. Examples include Configuration name, Recorded completion and Device tracking interval."
+                }
+              }
+            },
+            {
+              "type": "frame",
+              "id": "dVVmR",
+              "x": 676,
+              "y": 527,
+              "name": "Review overlay · component footprint",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "target": "etVJq",
+                "scope": "showcase only"
+              },
+              "width": 600,
+              "height": 79,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "Zkqav",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Boundary corner",
+                  "width": 12,
+                  "height": 2,
+                  "fill": "$selection-mark"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "ZY0Br",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Boundary corner",
+                  "width": 2,
+                  "height": 12,
+                  "fill": "$selection-mark"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "JcwtK",
+                  "x": 0,
+                  "y": 77,
+                  "name": "Boundary corner",
+                  "width": 12,
+                  "height": 2,
+                  "fill": "$selection-mark"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "XtjFo",
+                  "x": 0,
+                  "y": 67,
+                  "name": "Boundary corner",
+                  "width": 2,
+                  "height": 12,
+                  "fill": "$selection-mark"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "yI6Ww",
+                  "x": 588,
+                  "y": 0,
+                  "name": "Boundary corner",
+                  "width": 12,
+                  "height": 2,
+                  "fill": "$selection-mark"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "Up0ra",
+                  "x": 598,
+                  "y": 0,
+                  "name": "Boundary corner",
+                  "width": 2,
+                  "height": 12,
+                  "fill": "$selection-mark"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "NCKJg",
+                  "x": 588,
+                  "y": 77,
+                  "name": "Boundary corner",
+                  "width": 12,
+                  "height": 2,
+                  "fill": "$selection-mark"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "DJb9M",
+                  "x": 598,
+                  "y": 67,
+                  "name": "Boundary corner",
+                  "width": 2,
+                  "height": 12,
+                  "fill": "$selection-mark"
                 }
               ]
             }
