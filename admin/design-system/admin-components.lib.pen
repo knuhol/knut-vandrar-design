@@ -92404,14 +92404,14 @@
                   "id": "PgQ4Z",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "SurfaceLayout owns the background, grid and 16 px inset and gaps. The consumer supplies child content, order and available space. Children own their own appearance and behaviour.",
+                  "name": "SurfaceLayout owns the background, grid and 16 px inset and gaps. Nested surfaces use 4 px corners and the outer page is square. The consumer supplies child content, order and available space. Children own their appearance and behaviour.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "SurfaceLayout owns the background, grid and 16 px inset and gaps. The consumer supplies child content, order and available space. Children own their own appearance and behaviour."
+                      "content": "SurfaceLayout owns the background, grid and 16 px inset and gaps. Nested surfaces use 4 px corners and the outer page is square. The consumer supplies child content, order and available space. Children own their appearance and behaviour."
                     }
                   }
                 },
@@ -92579,6 +92579,7 @@
                   "name": "Surface level 2",
                   "width": 341.3333333333333,
                   "fill": "$shell",
+                  "cornerRadius": "$corner",
                   "reusable": {
                     "level": "2",
                     "loading": "false"
@@ -92622,6 +92623,7 @@
                   "name": "Surface level 3",
                   "width": 341.3333333333333,
                   "fill": "$surface",
+                  "cornerRadius": "$corner",
                   "reusable": {
                     "level": "3",
                     "loading": "false"
@@ -92701,6 +92703,7 @@
                   "width": 341.3333333333333,
                   "height": 150,
                   "fill": "$shell",
+                  "cornerRadius": "$corner",
                   "reusable": {
                     "level": "2",
                     "loading": "true"
@@ -92736,6 +92739,7 @@
                   "width": 341.3333333333333,
                   "height": 150,
                   "fill": "$surface",
+                  "cornerRadius": "$corner",
                   "reusable": {
                     "level": "3",
                     "loading": "true"
@@ -92989,14 +92993,14 @@
                   "id": "qWdGb",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Workspace · breadcrumbs and main content as siblings",
+                  "name": "Workspace · Breadcrumbs and main content inherit the corners of their sibling surfaces",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Workspace · breadcrumbs and main content as siblings"
+                      "content": "Workspace · Breadcrumbs and main content inherit the corners of their sibling surfaces"
                     }
                   }
                 },

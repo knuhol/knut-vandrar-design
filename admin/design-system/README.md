@@ -81,6 +81,7 @@ The complete relationship panel is Level 1. It keeps the existing single-record 
 
 - Use the proposed 16 px token for every internal inset and both grid gaps. Padding and gaps have no separate consumer overrides. SurfaceLayout owns the background and grid. The consumer supplies child content, order and available space. Children own their styling and behaviour.
 - In the workspace specimen, Breadcrumbs and main content sit on separate level 2 sibling surfaces inside level 1. Breadcrumbs inherits the content surface and uses its existing linked master.
+- The outer page background (Foundations level 0, workspace in SurfaceLayout) stays square. Nested surfaces use the existing `$corner` token (4 px), shared with entity links. Breadcrumbs and main content inherit the corners from their surface wrappers. The parent still places the selected tab flush against its associated content surface.
 - `loading` is an optional boolean and defaults to `false`, which renders the children in the grid. When true, hide the children and centre the approved AdminPageLoader on both axes within the padded area. Show the optional `loadingLabel` using the atom’s existing label treatment. Preserve the resolved background, 16 px inset and externally allocated dimensions.
 - Loading applies to the individual surface. The consumer controls when to show it. Background refreshes keep displayed content in place. Board B4.08 shows the labelled and unlabelled states at matching dimensions, and a nested loading surface with visible siblings.
 
