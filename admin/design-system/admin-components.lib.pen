@@ -95208,14 +95208,14 @@
               "id": "J4YjT",
               "type": "ref",
               "ref": "AazWk",
-              "name": "Compare two one-line treatments at the approved 320 px fixed width.",
+              "name": "Compare two one-line treatments at the approved 320 px fixed width. Ellipses follow the measured text width.",
               "variant": {
                 "role": "body"
               },
               "width": "fill_container",
               "descendants": {
                 "hcias": {
-                  "content": "Compare two one-line treatments at the approved 320 px fixed width."
+                  "content": "Compare two one-line treatments at the approved 320 px fixed width. Ellipses follow the measured text width."
                 }
               }
             },
@@ -95256,14 +95256,14 @@
                   "id": "Eh5vb",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Evidence · Each panel is a 320 px fixed-width specimen. The complete source labels appear below.",
+                  "name": "Evidence · The chevron is anchored at the right inset. The text lane fills the remaining width and shares unused space between name and metadata.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Evidence · Each panel is a 320 px fixed-width specimen. The complete source labels appear below."
+                      "content": "Evidence · The chevron is anchored at the right inset. The text lane fills the remaining width and shares unused space between name and metadata."
                     }
                   }
                 },
@@ -95286,14 +95286,14 @@
                   "id": "b07sVb",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Deferred decision · The name-priority and metadata-priority specimens record the trade-off. Batch 4 closed with the width and geometry contract accepted and the overflow rule unspecified.",
+                  "name": "Decision pending · Compare visible name and metadata when both are long. Both alternatives use the same geometry.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Deferred decision · The name-priority and metadata-priority specimens record the trade-off. Batch 4 closed with the width and geometry contract accepted and the overflow rule unspecified."
+                      "content": "Decision pending · Compare visible name and metadata when both are long. Both alternatives use the same geometry."
                     }
                   }
                 }
@@ -95565,7 +95565,7 @@
                                           "fontSize": "$font-body",
                                           "fontWeight": "$weight-normal",
                                           "lineHeight": "$leading-body",
-                                          "content": "Kungsleden from Abisko to…"
+                                          "content": "Kungsleden from Abisko to …"
                                         }
                                       ]
                                     },
@@ -95788,7 +95788,7 @@
                                           "fontSize": "$font-meta",
                                           "fontWeight": "$weight-normal",
                                           "lineHeight": "$leading-meta",
-                                          "content": "Current selection…"
+                                          "content": "Current selection …"
                                         }
                                       ]
                                     },
@@ -96000,7 +96000,7 @@
                                           "fontSize": "$font-body",
                                           "fontWeight": "$weight-normal",
                                           "lineHeight": "$leading-body",
-                                          "content": "Kungsleden via Ale…"
+                                          "content": "Kungsleden via Ales…"
                                         },
                                         {
                                           "type": "text",
@@ -96011,7 +96011,7 @@
                                           "fontSize": "$font-meta",
                                           "fontWeight": "$weight-normal",
                                           "lineHeight": "$leading-meta",
-                                          "content": "Owner…"
+                                          "content": "Owner …"
                                         }
                                       ]
                                     },
@@ -96234,7 +96234,7 @@
                                           "fontSize": "$font-meta",
                                           "fontWeight": "$weight-normal",
                                           "lineHeight": "$leading-meta",
-                                          "content": "Mountain huts…"
+                                          "content": "Mountain huts · …"
                                         }
                                       ]
                                     },
@@ -96470,7 +96470,7 @@
                                           "fontSize": "$font-body",
                                           "fontWeight": "$weight-normal",
                                           "lineHeight": "$leading-body",
-                                          "content": "Kungsleden from Abisko to…"
+                                          "content": "Kungsleden from Abisko to …"
                                         }
                                       ]
                                     },
@@ -96693,7 +96693,7 @@
                                           "fontSize": "$font-meta",
                                           "fontWeight": "$weight-normal",
                                           "lineHeight": "$leading-meta",
-                                          "content": "Current selection…"
+                                          "content": "Current selection …"
                                         }
                                       ]
                                     },
@@ -96905,7 +96905,7 @@
                                           "fontSize": "$font-body",
                                           "fontWeight": "$weight-normal",
                                           "lineHeight": "$leading-body",
-                                          "content": "Kungsleden…"
+                                          "content": "Kungsleden …"
                                         },
                                         {
                                           "type": "text",
@@ -97139,7 +97139,7 @@
                                           "fontSize": "$font-meta",
                                           "fontWeight": "$weight-normal",
                                           "lineHeight": "$leading-meta",
-                                          "content": "Mountain huts…"
+                                          "content": "Mountain huts · …"
                                         }
                                       ]
                                     },
