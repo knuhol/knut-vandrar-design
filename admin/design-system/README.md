@@ -24,6 +24,15 @@ Open page `siBxy` for the masters and specimens. The five master frames hold 26 
 
 The final Phase A Pencil file has SHA-256 `afaea90bf643a95baf5be1b41972b8fffda761f1fa5707d5e11f97cf3df378cd`. The [original Foundations snapshot](kv-74-foundations-approved.pen) and its [23-page PDF](kv-74-foundations-approved.pdf) preserve the earlier acceptance. The [24-page Foundations PDF](kv-74-foundations.pdf) records the later interaction and progress extensions. Export future PDFs only on explicit owner request.
 
+## Phase B · Level 1 · Batch 1
+
+The approved rules below are reflected in the **B · Level 1** component contracts and specimens. The refined batch awaits final owner review.
+
+- **EditorFieldRow.** The parent selects a whole-field width of 128, 192, 256 or 384 px, or fluid full width. Prefer one family within a panel and vary it where content requires. The composition owns the tracks and the input fills its control track. Stack the label when horizontal placement leaves insufficient usable control space. The same master serves every width.
+- **Horizontal labels.** Use a fixed 160 px label track and a 16 px gap. Centre a single-line label vertically against the input and align a wrapping label to the input’s top edge. Apply the same rule to read-only labelled values. Wrap labels naturally.
+- **Language indicator.** Place the circular indicator immediately before the label with an 8 px gap. Start the combined label at the leading edge of its track in either placement.
+- **EditorChoiceGroup.** Align group validation to the leading edge of the radio controls and leave 12 px after the final option. Option-specific explanations align with their own option labels and follow them by 4 px.
+
 ## Earlier application and Field references
 
 The remaining inventory, measurements and screenshots document the earlier synchronization and the separate Field workspace. The synchronization baseline is application revision `ec99a2d6eca14db69c29eb0fbe142f6459a63884` from `knut/kv-48-translation-management-audit-and-workflow`. The owner-approved Locations directory remains the reference for listing density and relationship interactions. [Admin UI guidelines](https://github.com/knuhol/knut-vandrar/blob/ec99a2d6eca14db69c29eb0fbe142f6459a63884/docs/admin-ui.md)

@@ -63252,7 +63252,7 @@
             },
             {
               "type": "frame",
-              "id": "seBNQ",
+              "id": "DIeuX",
               "x": 52,
               "y": 326,
               "name": "Review overlay · component footprint",
@@ -63268,7 +63268,7 @@
               "children": [
                 {
                   "type": "rectangle",
-                  "id": "jT1wq",
+                  "id": "sd2xM",
                   "x": 0,
                   "y": 0,
                   "name": "Boundary corner",
@@ -63278,7 +63278,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "z1TvI",
+                  "id": "w2F4AL",
                   "x": 0,
                   "y": 0,
                   "name": "Boundary corner",
@@ -63288,7 +63288,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "Jprjk",
+                  "id": "DBdLx",
                   "x": 0,
                   "y": 64,
                   "name": "Boundary corner",
@@ -63298,7 +63298,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "UM09l",
+                  "id": "LjPMO",
                   "x": 0,
                   "y": 54,
                   "name": "Boundary corner",
@@ -63308,7 +63308,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "OM1lp",
+                  "id": "TlBRY",
                   "x": 380,
                   "y": 0,
                   "name": "Boundary corner",
@@ -63318,7 +63318,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "i23sk",
+                  "id": "noJez",
                   "x": 390,
                   "y": 0,
                   "name": "Boundary corner",
@@ -63328,7 +63328,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "S9rsr",
+                  "id": "UpaUO",
                   "x": 380,
                   "y": 64,
                   "name": "Boundary corner",
@@ -63338,7 +63338,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "a7QJJA",
+                  "id": "P3a2tT",
                   "x": 390,
                   "y": 54,
                   "name": "Boundary corner",
@@ -64468,20 +64468,20 @@
               "id": "b8S16e",
               "type": "ref",
               "ref": "AazWk",
-              "name": "The fluid field grows with its parent. All five candidates remain open for owner selection.",
+              "name": "Approved whole-field widths · 128, 192, 256, 384 px and fluid full width. Use stacked placement when the control has insufficient room.",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "The fluid field grows with its parent. All five candidates remain open for owner selection."
+                  "content": "Approved whole-field widths · 128, 192, 256, 384 px and fluid full width. Use stacked placement when the control has insufficient room."
                 }
               }
             },
             {
               "type": "frame",
-              "id": "LTgN7",
+              "id": "kBnoi",
               "x": 52,
               "y": 1414,
               "name": "Review overlay · component footprint",
@@ -64497,7 +64497,7 @@
               "children": [
                 {
                   "type": "rectangle",
-                  "id": "ifFmv",
+                  "id": "P6NI9q",
                   "x": 0,
                   "y": 0,
                   "name": "Boundary corner",
@@ -64507,7 +64507,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "zThJk",
+                  "id": "he2b9",
                   "x": 0,
                   "y": 0,
                   "name": "Boundary corner",
@@ -64517,7 +64517,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "Ox1Sc",
+                  "id": "Y1zotg",
                   "x": 0,
                   "y": 96,
                   "name": "Boundary corner",
@@ -64527,7 +64527,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "mQI3g",
+                  "id": "XgyHP",
                   "x": 0,
                   "y": 86,
                   "name": "Boundary corner",
@@ -64537,7 +64537,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "OQ29X",
+                  "id": "TGODh",
                   "x": 380,
                   "y": 0,
                   "name": "Boundary corner",
@@ -64547,7 +64547,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "mPOix",
+                  "id": "spWl7",
                   "x": 390,
                   "y": 0,
                   "name": "Boundary corner",
@@ -64557,7 +64557,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "twrzN",
+                  "id": "I46X8",
                   "x": 380,
                   "y": 96,
                   "name": "Boundary corner",
@@ -64567,7 +64567,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "vANgm",
+                  "id": "aCYeC",
                   "x": 390,
                   "y": 86,
                   "name": "Boundary corner",
@@ -64955,7 +64955,7 @@
             },
             {
               "type": "frame",
-              "id": "syE2a",
+              "id": "F8oPZ",
               "x": 436,
               "y": 326,
               "name": "Review overlay · component footprint",
@@ -64971,7 +64971,7 @@
               "children": [
                 {
                   "type": "rectangle",
-                  "id": "s13mT9",
+                  "id": "d1o5eF",
                   "x": 0,
                   "y": 0,
                   "name": "Boundary corner",
@@ -64981,7 +64981,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "FvxCF",
+                  "id": "ogmzh",
                   "x": 0,
                   "y": 0,
                   "name": "Boundary corner",
@@ -64991,7 +64991,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "JbqQQ",
+                  "id": "tCKQ9",
                   "x": 0,
                   "y": 182,
                   "name": "Boundary corner",
@@ -65001,7 +65001,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "VCrzl",
+                  "id": "n19xoM",
                   "x": 0,
                   "y": 172,
                   "name": "Boundary corner",
@@ -65011,7 +65011,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "GVII5",
+                  "id": "we5sx",
                   "x": 284,
                   "y": 0,
                   "name": "Boundary corner",
@@ -65021,7 +65021,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "cu4RE",
+                  "id": "y7oYp9",
                   "x": 294,
                   "y": 0,
                   "name": "Boundary corner",
@@ -65031,7 +65031,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "yRTe7",
+                  "id": "ld2hQ",
                   "x": 284,
                   "y": 182,
                   "name": "Boundary corner",
@@ -65041,7 +65041,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "XqI8j",
+                  "id": "xk7PA",
                   "x": 294,
                   "y": 172,
                   "name": "Boundary corner",
@@ -65193,14 +65193,6 @@
                               },
                               "width": 384,
                               "descendants": {
-                                "G3roF": {
-                                  "variant": {
-                                    "state": "required"
-                                  }
-                                },
-                                "G3roF/K5Nkdm": {
-                                  "content": "Name"
-                                },
                                 "XymVz": {
                                   "id": "R8jkw",
                                   "type": "ref",
@@ -65209,6 +65201,14 @@
                                   "variant": {
                                     "locale": "cs"
                                   }
+                                },
+                                "G3roF": {
+                                  "variant": {
+                                    "state": "required"
+                                  }
+                                },
+                                "G3roF/K5Nkdm": {
+                                  "content": "Name"
                                 },
                                 "GV0US": {
                                   "id": "EP93n",
@@ -65415,14 +65415,6 @@
                               },
                               "width": "fill_container",
                               "descendants": {
-                                "G3roF": {
-                                  "variant": {
-                                    "state": "required"
-                                  }
-                                },
-                                "G3roF/K5Nkdm": {
-                                  "content": "Name"
-                                },
                                 "XymVz": {
                                   "id": "nTt4r",
                                   "type": "ref",
@@ -65431,6 +65423,14 @@
                                   "variant": {
                                     "locale": "cs"
                                   }
+                                },
+                                "G3roF": {
+                                  "variant": {
+                                    "state": "required"
+                                  }
+                                },
+                                "G3roF/K5Nkdm": {
+                                  "content": "Name"
                                 },
                                 "GV0US": {
                                   "id": "MEyql",
@@ -65565,23 +65565,8 @@
               ]
             },
             {
-              "id": "VAaNn",
-              "type": "ref",
-              "ref": "AazWk",
-              "name": "The language indicator follows the label at both widths. The parent gives long text the available line length. Managed translation controls have their own later review.",
-              "variant": {
-                "role": "meta"
-              },
-              "width": "fill_container",
-              "descendants": {
-                "W8BkX5": {
-                  "content": "The language indicator follows the label at both widths. The parent gives long text the available line length. Managed translation controls have their own later review."
-                }
-              }
-            },
-            {
               "type": "frame",
-              "id": "p9r8A",
+              "id": "SOflF",
               "x": 636,
               "y": 326,
               "name": "Review overlay · component footprint",
@@ -65597,7 +65582,7 @@
               "children": [
                 {
                   "type": "rectangle",
-                  "id": "Ith4c",
+                  "id": "ugWUW",
                   "x": 0,
                   "y": 0,
                   "name": "Boundary corner",
@@ -65607,7 +65592,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "RwZ23",
+                  "id": "pzSwt",
                   "x": 0,
                   "y": 0,
                   "name": "Boundary corner",
@@ -65617,7 +65602,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "NDkr8",
+                  "id": "M36dwA",
                   "x": 0,
                   "y": 96,
                   "name": "Boundary corner",
@@ -65627,7 +65612,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "GqIhF",
+                  "id": "AR844",
                   "x": 0,
                   "y": 86,
                   "name": "Boundary corner",
@@ -65637,7 +65622,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "m5y2S",
+                  "id": "wTiFR",
                   "x": 300,
                   "y": 0,
                   "name": "Boundary corner",
@@ -65647,7 +65632,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "ZBqbS",
+                  "id": "nc43Z",
                   "x": 310,
                   "y": 0,
                   "name": "Boundary corner",
@@ -65657,7 +65642,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "fd1AD",
+                  "id": "Y5HAP",
                   "x": 300,
                   "y": 96,
                   "name": "Boundary corner",
@@ -65667,7 +65652,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "SYngF",
+                  "id": "a7CVPv",
                   "x": 310,
                   "y": 86,
                   "name": "Boundary corner",
@@ -65676,6 +65661,118 @@
                   "fill": "$selection-mark"
                 }
               ]
+            },
+            {
+              "type": "frame",
+              "id": "pa1Cv",
+              "name": "Wide tag editor excerpt",
+              "width": "fill_container",
+              "stroke": "$panel-outline-tag",
+              "strokeWidth": "$hairline",
+              "strokeAlignment": "inner",
+              "fill": "$panel-tag",
+              "cornerRadius": "$corner",
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "T8xZP",
+                  "name": "Entity leading edge",
+                  "width": "fill_container",
+                  "stroke": "$entity-tag",
+                  "strokeWidth": {
+                    "left": 4
+                  },
+                  "strokeAlignment": "inner",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "gap": "$space-16",
+                  "padding": "$space-24",
+                  "children": [
+                    {
+                      "id": "Oy0J6",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Tag name · aligned",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Tag name · aligned"
+                        }
+                      }
+                    },
+                    {
+                      "id": "xgyef",
+                      "type": "ref",
+                      "ref": "Acuqx",
+                      "name": "EditorFieldRow · Name",
+                      "variant": {
+                        "placement": "aligned"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "erqOa": {
+                          "enabled": true
+                        },
+                        "SG7V4": {
+                          "enabled": true
+                        },
+                        "ox4SM": {
+                          "variant": {
+                            "state": "required"
+                          }
+                        },
+                        "ox4SM/K5Nkdm": {
+                          "content": "Name"
+                        },
+                        "bye0C": {
+                          "id": "QQvCR",
+                          "type": "ref",
+                          "ref": "JvpSE",
+                          "name": "Input",
+                          "variant": {
+                            "kind": "text",
+                            "requirement": "required",
+                            "state": "rest"
+                          },
+                          "descendants": {
+                            "EDZOc": {
+                              "stroke": "$required-tag"
+                            },
+                            "DPysw": {
+                              "content": "Dřevěné přístřešky"
+                            }
+                          }
+                        },
+                        "GEVqP": {
+                          "enabled": false
+                        },
+                        "UZtiD": {
+                          "enabled": false
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "VAaNn",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "The circular language indicator sits 8 px before the label at both widths. Long text gets the available line length.",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "The circular language indicator sits 8 px before the label at both widths. Long text gets the available line length."
+                }
+              }
             }
           ]
         },
@@ -66094,7 +66191,7 @@
             },
             {
               "type": "frame",
-              "id": "wbRce",
+              "id": "juwWS",
               "x": 52,
               "y": 298,
               "name": "Review overlay · component footprint",
@@ -66110,7 +66207,7 @@
               "children": [
                 {
                   "type": "rectangle",
-                  "id": "aVY5Q",
+                  "id": "r5jtrF",
                   "x": 0,
                   "y": 0,
                   "name": "Boundary corner",
@@ -66120,7 +66217,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "XKaoi",
+                  "id": "J8s19",
                   "x": 0,
                   "y": 0,
                   "name": "Boundary corner",
@@ -66130,7 +66227,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "ivfHg",
+                  "id": "C3cO6",
                   "x": 0,
                   "y": 246,
                   "name": "Boundary corner",
@@ -66140,7 +66237,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "MMq4n",
+                  "id": "RU9jf",
                   "x": 0,
                   "y": 236,
                   "name": "Boundary corner",
@@ -66150,7 +66247,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "x7SsW",
+                  "id": "GdNmP",
                   "x": 480,
                   "y": 0,
                   "name": "Boundary corner",
@@ -66160,7 +66257,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "HGVkk",
+                  "id": "nsU3z",
                   "x": 490,
                   "y": 0,
                   "name": "Boundary corner",
@@ -66170,7 +66267,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "XJpen",
+                  "id": "Vv6Dk",
                   "x": 480,
                   "y": 246,
                   "name": "Boundary corner",
@@ -66180,7 +66277,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "v07eFm",
+                  "id": "dk2vC",
                   "x": 490,
                   "y": 236,
                   "name": "Boundary corner",
@@ -66549,7 +66646,7 @@
             },
             {
               "type": "frame",
-              "id": "jAf34",
+              "id": "o2Sm6",
               "x": 52,
               "y": 326,
               "name": "Review overlay · component footprint",
@@ -66565,7 +66662,7 @@
               "children": [
                 {
                   "type": "rectangle",
-                  "id": "aHAVU",
+                  "id": "SwTsl",
                   "x": 0,
                   "y": 0,
                   "name": "Boundary corner",
@@ -66575,7 +66672,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "Vndgd",
+                  "id": "vczwF",
                   "x": 0,
                   "y": 0,
                   "name": "Boundary corner",
@@ -66585,7 +66682,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "gHkib",
+                  "id": "k8iOUU",
                   "x": 0,
                   "y": 138,
                   "name": "Boundary corner",
@@ -66595,7 +66692,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "teuiM",
+                  "id": "J5nE5A",
                   "x": 0,
                   "y": 128,
                   "name": "Boundary corner",
@@ -66605,7 +66702,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "PgwSL",
+                  "id": "C2NWrB",
                   "x": 500,
                   "y": 0,
                   "name": "Boundary corner",
@@ -66615,7 +66712,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "Mwxtj",
+                  "id": "SpGuS",
                   "x": 510,
                   "y": 0,
                   "name": "Boundary corner",
@@ -66625,7 +66722,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "J7ySgV",
+                  "id": "E6j1IR",
                   "x": 500,
                   "y": 138,
                   "name": "Boundary corner",
@@ -66635,7 +66732,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "PThG9",
+                  "id": "yImvG",
                   "x": 510,
                   "y": 128,
                   "name": "Boundary corner",
@@ -66820,6 +66917,16 @@
                               "alignItems": "center",
                               "children": [
                                 {
+                                  "id": "XymVz",
+                                  "type": "ref",
+                                  "ref": "I2Hvz",
+                                  "name": "Language indicator",
+                                  "variant": {
+                                    "locale": "cs"
+                                  },
+                                  "enabled": false
+                                },
+                                {
                                   "id": "G3roF",
                                   "type": "ref",
                                   "ref": "tvnoy",
@@ -66835,16 +66942,6 @@
                                       "textGrowth": "fixed-width"
                                     }
                                   }
-                                },
-                                {
-                                  "id": "XymVz",
-                                  "type": "ref",
-                                  "ref": "I2Hvz",
-                                  "name": "Language indicator",
-                                  "variant": {
-                                    "locale": "cs"
-                                  },
-                                  "enabled": false
                                 }
                               ]
                             },
@@ -66986,15 +67083,48 @@
                               "id": "jcA02",
                               "name": "Label track",
                               "width": 160,
-                              "gap": "$space-8",
                               "padding": [
-                                15,
+                                5,
                                 0,
                                 0,
                                 0
                               ],
                               "alignItems": "center",
                               "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "r04I6",
+                                  "name": "Input-height alignment spacer",
+                                  "width": 0,
+                                  "height": 48,
+                                  "layout": "none"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "erqOa",
+                                  "x": 0,
+                                  "y": 0,
+                                  "name": "Language indicator and gap",
+                                  "enabled": false,
+                                  "padding": [
+                                    0,
+                                    8,
+                                    0,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "SG7V4",
+                                      "type": "ref",
+                                      "ref": "I2Hvz",
+                                      "name": "Language indicator",
+                                      "variant": {
+                                        "locale": "cs"
+                                      },
+                                      "enabled": true
+                                    }
+                                  ]
+                                },
                                 {
                                   "id": "ox4SM",
                                   "type": "ref",
@@ -67011,16 +67141,6 @@
                                       "textGrowth": "fixed-width"
                                     }
                                   }
-                                },
-                                {
-                                  "id": "SG7V4",
-                                  "type": "ref",
-                                  "ref": "I2Hvz",
-                                  "name": "Language indicator",
-                                  "variant": {
-                                    "locale": "cs"
-                                  },
-                                  "enabled": false
                                 }
                               ]
                             },
@@ -67151,7 +67271,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "cfLcF",
+                      "id": "zQjNE",
                       "x": 8,
                       "y": 8,
                       "name": "Review overlay · stacked",
@@ -67167,7 +67287,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "x7bQMc",
+                          "id": "SBnTv",
                           "x": 0,
                           "y": 0,
                           "name": "Boundary corner",
@@ -67177,7 +67297,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "dN46O",
+                          "id": "u7dfG",
                           "x": 0,
                           "y": 0,
                           "name": "Boundary corner",
@@ -67187,7 +67307,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "dhZv4",
+                          "id": "lSYDx",
                           "x": 0,
                           "y": 126,
                           "name": "Boundary corner",
@@ -67197,7 +67317,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "jIJhm",
+                          "id": "K6o9C",
                           "x": 0,
                           "y": 116,
                           "name": "Boundary corner",
@@ -67207,7 +67327,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "RFWd3",
+                          "id": "D5KYsS",
                           "x": 476,
                           "y": 0,
                           "name": "Boundary corner",
@@ -67217,7 +67337,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "a5pmO",
+                          "id": "M8mJ4",
                           "x": 486,
                           "y": 0,
                           "name": "Boundary corner",
@@ -67227,7 +67347,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "WbuGd",
+                          "id": "dErxy",
                           "x": 476,
                           "y": 126,
                           "name": "Boundary corner",
@@ -67237,7 +67357,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "yqTOo",
+                          "id": "a3oA7j",
                           "x": 486,
                           "y": 116,
                           "name": "Boundary corner",
@@ -67249,7 +67369,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "mijju",
+                      "id": "K1MePr",
                       "x": 520,
                       "y": 8,
                       "name": "Review overlay · aligned",
@@ -67265,7 +67385,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "kgl8G",
+                          "id": "MzNKy",
                           "x": 0,
                           "y": 0,
                           "name": "Boundary corner",
@@ -67275,7 +67395,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "m8OeBK",
+                          "id": "ywXbc",
                           "x": 0,
                           "y": 0,
                           "name": "Boundary corner",
@@ -67285,7 +67405,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "DeDbA",
+                          "id": "MR5Vh",
                           "x": 0,
                           "y": 120,
                           "name": "Boundary corner",
@@ -67295,7 +67415,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "ewy9J",
+                          "id": "b9phc",
                           "x": 0,
                           "y": 110,
                           "name": "Boundary corner",
@@ -67305,7 +67425,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "pltdf",
+                          "id": "o8DFR",
                           "x": 476,
                           "y": 0,
                           "name": "Boundary corner",
@@ -67315,7 +67435,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "If8sb",
+                          "id": "CizIB",
                           "x": 486,
                           "y": 0,
                           "name": "Boundary corner",
@@ -67325,7 +67445,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "zFK5v",
+                          "id": "TIt1M",
                           "x": 476,
                           "y": 120,
                           "name": "Boundary corner",
@@ -67335,7 +67455,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "KbJiu",
+                          "id": "HpjB7",
                           "x": 486,
                           "y": 110,
                           "name": "Boundary corner",
@@ -67423,14 +67543,14 @@
                       "id": "oY3nf",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "Optional language indicator follows the label. An optional unit follows the control. FieldHelp presents validation first, then guidance, on the same left edge as the control.",
+                      "name": "The optional circular language indicator precedes the label by 8 px. An optional unit follows the control. Validation precedes guidance on the control’s left edge.",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "Optional language indicator follows the label. An optional unit follows the control. FieldHelp presents validation first, then guidance, on the same left edge as the control."
+                          "content": "The optional circular language indicator precedes the label by 8 px. An optional unit follows the control. Validation precedes guidance on the control’s left edge."
                         }
                       }
                     }
@@ -67472,14 +67592,14 @@
                       "id": "h9rvq",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "Stacked labels, input contours and messages share one left edge. The slot absorbs the atom’s 5 px focus clearance. Aligned fields own a 160 px label track, a 16 px gap and a common first baseline.",
+                      "name": "Stacked labels, input contours and messages share a left edge. Aligned fields use a fixed 160 px label track and 16 px gap. Centre a single-line label against the input and top-align a wrapping label.",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "Stacked labels, input contours and messages share one left edge. The slot absorbs the atom’s 5 px focus clearance. Aligned fields own a 160 px label track, a 16 px gap and a common first baseline."
+                          "content": "Stacked labels, input contours and messages share a left edge. Aligned fields use a fixed 160 px label track and 16 px gap. Centre a single-line label against the input and top-align a wrapping label."
                         }
                       }
                     }
@@ -67561,14 +67681,14 @@
                       "id": "nxqVD",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "The parent sets the whole-field width, sibling spacing, panel and point at which pairs reflow or stack. The field owns its internal tracks and alignment. The form supplies validation and persistence.",
+                      "name": "Parent chooses 128, 192, 256, 384 px or fluid full width for the whole field. Prefer one family per panel and vary only for content. Use stacked placement when the horizontal control would be too narrow. The input fills its track.",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "The parent sets the whole-field width, sibling spacing, panel and point at which pairs reflow or stack. The field owns its internal tracks and alignment. The form supplies validation and persistence."
+                          "content": "Parent chooses 128, 192, 256, 384 px or fluid full width for the whole field. Prefer one family per panel and vary only for content. Use stacked placement when the horizontal control would be too narrow. The input fills its track."
                         }
                       }
                     }
@@ -67601,14 +67721,14 @@
                       "id": "CVfqN",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "B1.01–04 show placement, five width candidates, validation and language. B1.06 distinguishes disabled editing. B1.07 tests two aligned pairs per row in wide panels.",
+                      "name": "B1.02 demonstrates all five approved width families and their fit limits. B1.03–07 cover recovery, language, disabled editing and two pairs per wide row.",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "B1.01–04 show placement, five width candidates, validation and language. B1.06 distinguishes disabled editing. B1.07 tests two aligned pairs per row in wide panels."
+                          "content": "B1.02 demonstrates all five approved width families and their fit limits. B1.03–07 cover recovery, language, disabled editing and two pairs per wide row."
                         }
                       }
                     }
@@ -67959,89 +68079,105 @@
                             },
                             {
                               "type": "frame",
-                              "id": "BFTn3",
-                              "name": "Options",
+                              "id": "Bnbd5",
+                              "name": "Radio options and group validation",
                               "width": "fill_container",
                               "layout": "vertical",
-                              "gap": "$space-16",
-                              "slot": [],
+                              "gap": 12,
                               "children": [
                                 {
                                   "type": "frame",
-                                  "id": "M4i0y",
-                                  "name": "Option 1",
+                                  "id": "BFTn3",
+                                  "name": "Options",
                                   "width": "fill_container",
                                   "layout": "vertical",
-                                  "gap": "$space-4",
+                                  "gap": "$space-16",
+                                  "slot": [],
                                   "children": [
                                     {
-                                      "id": "xfKgV",
-                                      "type": "ref",
-                                      "ref": "jfhWX",
-                                      "name": "Choice",
-                                      "variant": {
-                                        "value": "off",
-                                        "state": "rest"
-                                      },
-                                      "descendants": {
-                                        "qw3OY": {
-                                          "content": "Forward"
+                                      "type": "frame",
+                                      "id": "M4i0y",
+                                      "name": "Option 1",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": "$space-4",
+                                      "children": [
+                                        {
+                                          "id": "xfKgV",
+                                          "type": "ref",
+                                          "ref": "jfhWX",
+                                          "name": "Choice",
+                                          "variant": {
+                                            "value": "off",
+                                            "state": "rest"
+                                          },
+                                          "descendants": {
+                                            "qw3OY": {
+                                              "content": "Forward"
+                                            }
+                                          }
                                         }
-                                      }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "NYrSk",
+                                      "name": "Option 2",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": "$space-4",
+                                      "children": [
+                                        {
+                                          "id": "HiFll",
+                                          "type": "ref",
+                                          "ref": "jfhWX",
+                                          "name": "Choice",
+                                          "variant": {
+                                            "value": "off",
+                                            "state": "rest"
+                                          },
+                                          "descendants": {
+                                            "qw3OY": {
+                                              "content": "Backward"
+                                            }
+                                          }
+                                        }
+                                      ]
                                     }
                                   ]
                                 },
                                 {
                                   "type": "frame",
-                                  "id": "NYrSk",
-                                  "name": "Option 2",
+                                  "id": "XR8e7",
+                                  "name": "Group message slot",
                                   "width": "fill_container",
                                   "layout": "vertical",
-                                  "gap": "$space-4",
+                                  "padding": [
+                                    0,
+                                    0,
+                                    0,
+                                    8
+                                  ],
+                                  "slot": [
+                                    "bSEhk"
+                                  ],
                                   "children": [
                                     {
-                                      "id": "HiFll",
+                                      "id": "qRVYH",
                                       "type": "ref",
-                                      "ref": "jfhWX",
-                                      "name": "Choice",
+                                      "ref": "bSEhk",
+                                      "name": "Group error",
                                       "variant": {
-                                        "value": "off",
-                                        "state": "rest"
+                                        "tone": "error"
                                       },
+                                      "enabled": true,
                                       "descendants": {
-                                        "qw3OY": {
-                                          "content": "Backward"
+                                        "sa51i": {
+                                          "content": "Choose a direction relative to the template."
                                         }
                                       }
                                     }
                                   ]
-                                }
-                              ]
-                            },
-                            {
-                              "type": "frame",
-                              "id": "XR8e7",
-                              "name": "Group message slot",
-                              "width": "fill_container",
-                              "layout": "vertical",
-                              "slot": [
-                                "bSEhk"
-                              ],
-                              "children": [
-                                {
-                                  "id": "qRVYH",
-                                  "type": "ref",
-                                  "ref": "bSEhk",
-                                  "name": "Group error",
-                                  "variant": {
-                                    "tone": "error"
-                                  },
-                                  "enabled": true,
-                                  "descendants": {
-                                    "sa51i": {
-                                      "content": "Choose a direction relative to the template."
-                                    }
-                                  }
                                 }
                               ]
                             }
@@ -68051,7 +68187,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "A32eMa",
+                      "id": "HF5hY",
                       "x": 8,
                       "y": 8,
                       "name": "Review overlay · multiple",
@@ -68067,7 +68203,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "xhd5l",
+                          "id": "KEiCG",
                           "x": 0,
                           "y": 0,
                           "name": "Boundary corner",
@@ -68077,7 +68213,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "NmBeU",
+                          "id": "n0Gz9",
                           "x": 0,
                           "y": 0,
                           "name": "Boundary corner",
@@ -68087,7 +68223,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "O53xn",
+                          "id": "yezsF",
                           "x": 0,
                           "y": 246,
                           "name": "Boundary corner",
@@ -68097,7 +68233,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "TRK9z",
+                          "id": "jbcpX",
                           "x": 0,
                           "y": 236,
                           "name": "Boundary corner",
@@ -68107,7 +68243,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "bQ9bd",
+                          "id": "T8KwUW",
                           "x": 476,
                           "y": 0,
                           "name": "Boundary corner",
@@ -68117,7 +68253,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "CDSsc",
+                          "id": "CZ1Ge",
                           "x": 486,
                           "y": 0,
                           "name": "Boundary corner",
@@ -68127,7 +68263,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "im0IL",
+                          "id": "NgJKZ",
                           "x": 476,
                           "y": 246,
                           "name": "Boundary corner",
@@ -68137,7 +68273,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "k71fhd",
+                          "id": "nShqE",
                           "x": 486,
                           "y": 236,
                           "name": "Boundary corner",
@@ -68149,7 +68285,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "YljUs",
+                      "id": "YrIPl",
                       "x": 520,
                       "y": 8,
                       "name": "Review overlay · single",
@@ -68160,12 +68296,12 @@
                         "variant": "single"
                       },
                       "width": 488,
-                      "height": 206,
+                      "height": 202,
                       "layout": "none",
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "YfCON",
+                          "id": "L0ivt",
                           "x": 0,
                           "y": 0,
                           "name": "Boundary corner",
@@ -68175,7 +68311,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "Vua6v",
+                          "id": "v8wSgL",
                           "x": 0,
                           "y": 0,
                           "name": "Boundary corner",
@@ -68185,9 +68321,9 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "O289FY",
+                          "id": "uHP3x",
                           "x": 0,
-                          "y": 204,
+                          "y": 200,
                           "name": "Boundary corner",
                           "width": 12,
                           "height": 2,
@@ -68195,9 +68331,9 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "qJlix",
+                          "id": "Rcein",
                           "x": 0,
-                          "y": 194,
+                          "y": 190,
                           "name": "Boundary corner",
                           "width": 2,
                           "height": 12,
@@ -68205,7 +68341,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "o5xpw",
+                          "id": "myGtc",
                           "x": 476,
                           "y": 0,
                           "name": "Boundary corner",
@@ -68215,7 +68351,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "m6hzXA",
+                          "id": "M5xyzg",
                           "x": 486,
                           "y": 0,
                           "name": "Boundary corner",
@@ -68225,9 +68361,9 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "VUVBb",
+                          "id": "RAFqT",
                           "x": 476,
-                          "y": 204,
+                          "y": 200,
                           "name": "Boundary corner",
                           "width": 12,
                           "height": 2,
@@ -68235,9 +68371,9 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "q22FN",
+                          "id": "MXOra",
                           "x": 486,
-                          "y": 194,
+                          "y": 190,
                           "name": "Boundary corner",
                           "width": 2,
                           "height": 12,
@@ -68323,14 +68459,14 @@
                       "id": "Iwaqa",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "FieldHelp can explain one option or report a group error. A disabled option’s explanation uses disabled text. A group error remains associated with the whole group.",
+                      "name": "Option help starts 4 px below its label at the label’s left edge. Group validation starts 12 px after the final radio option and aligns with the leading edge of the radio controls.",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "FieldHelp can explain one option or report a group error. A disabled option’s explanation uses disabled text. A group error remains associated with the whole group."
+                          "content": "Option help starts 4 px below its label at the label’s left edge. Group validation starts 12 px after the final radio option and aligns with the leading edge of the radio controls."
                         }
                       }
                     }
@@ -68702,14 +68838,22 @@
                                       "id": "PPDN4",
                                       "name": "Term track",
                                       "width": 160,
-                                      "layout": "vertical",
                                       "padding": [
-                                        15,
+                                        5,
                                         0,
                                         0,
                                         0
                                       ],
+                                      "alignItems": "center",
                                       "children": [
+                                        {
+                                          "type": "frame",
+                                          "id": "DJ8y5",
+                                          "name": "Input-height alignment spacer",
+                                          "width": 0,
+                                          "height": 48,
+                                          "layout": "none"
+                                        },
                                         {
                                           "id": "u1BIGl",
                                           "type": "ref",
@@ -68816,14 +68960,22 @@
                                       "id": "eBo8T",
                                       "name": "Term track",
                                       "width": 160,
-                                      "layout": "vertical",
                                       "padding": [
-                                        15,
+                                        5,
                                         0,
                                         0,
                                         0
                                       ],
+                                      "alignItems": "center",
                                       "children": [
+                                        {
+                                          "type": "frame",
+                                          "id": "UBaks",
+                                          "name": "Input-height alignment spacer",
+                                          "width": 0,
+                                          "height": 48,
+                                          "layout": "none"
+                                        },
                                         {
                                           "id": "D6AK4",
                                           "type": "ref",
@@ -69167,7 +69319,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "kcsOU",
+                      "id": "nfwWl",
                       "x": 8,
                       "y": 8,
                       "name": "Review overlay · aligned",
@@ -69183,7 +69335,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "iyrs6",
+                          "id": "P6wwx",
                           "x": 0,
                           "y": 0,
                           "name": "Boundary corner",
@@ -69193,7 +69345,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "iQosz",
+                          "id": "kJBDa",
                           "x": 0,
                           "y": 0,
                           "name": "Boundary corner",
@@ -69203,7 +69355,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "jch27",
+                          "id": "mLitE",
                           "x": 0,
                           "y": 138,
                           "name": "Boundary corner",
@@ -69213,7 +69365,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "OgWWd",
+                          "id": "OKgAz",
                           "x": 0,
                           "y": 128,
                           "name": "Boundary corner",
@@ -69223,7 +69375,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "EPFc2",
+                          "id": "qatVv",
                           "x": 476,
                           "y": 0,
                           "name": "Boundary corner",
@@ -69233,7 +69385,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "F1p1K3",
+                          "id": "xQWkZ",
                           "x": 486,
                           "y": 0,
                           "name": "Boundary corner",
@@ -69243,7 +69395,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "f3HAn",
+                          "id": "UNq0C",
                           "x": 476,
                           "y": 138,
                           "name": "Boundary corner",
@@ -69253,7 +69405,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "VU0lb",
+                          "id": "F6nty9",
                           "x": 486,
                           "y": 128,
                           "name": "Boundary corner",
@@ -69265,7 +69417,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "wVRla",
+                      "id": "uoLq4",
                       "x": 520,
                       "y": 8,
                       "name": "Review overlay · stacked",
@@ -69281,7 +69433,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "MuipX",
+                          "id": "d9hCUh",
                           "x": 0,
                           "y": 0,
                           "name": "Boundary corner",
@@ -69291,7 +69443,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "RNHdt",
+                          "id": "B86INJ",
                           "x": 0,
                           "y": 0,
                           "name": "Boundary corner",
@@ -69301,7 +69453,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "y9z6Om",
+                          "id": "NYMdn",
                           "x": 0,
                           "y": 202,
                           "name": "Boundary corner",
@@ -69311,7 +69463,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "sxfJw",
+                          "id": "K9XZT",
                           "x": 0,
                           "y": 192,
                           "name": "Boundary corner",
@@ -69321,7 +69473,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "wIT6z",
+                          "id": "g2BUq",
                           "x": 476,
                           "y": 0,
                           "name": "Boundary corner",
@@ -69331,7 +69483,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "G4BxP4",
+                          "id": "Mf3d9",
                           "x": 486,
                           "y": 0,
                           "name": "Boundary corner",
@@ -69341,7 +69493,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "F77LN",
+                          "id": "E3vqI",
                           "x": 476,
                           "y": 202,
                           "name": "Boundary corner",
@@ -69351,7 +69503,7 @@
                         },
                         {
                           "type": "rectangle",
-                          "id": "Z052zr",
+                          "id": "HAyc0",
                           "x": 486,
                           "y": 192,
                           "name": "Boundary corner",
@@ -69488,14 +69640,14 @@
                       "id": "kBYpf",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "Aligned terms own a 160 px track and a 16 px gap. Stacked terms precede their values. Match the input’s 48 px minimum, 4 px corners and 16 px side padding. Long values wrap and increase the surface height.",
+                      "name": "Aligned terms use 160 px plus a 16 px gap. Centre a single line against the 48 px input-height area and top-align wrapping terms. Values have 4 px corners and 16 px side padding and grow for wrapping content.",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "Aligned terms own a 160 px track and a 16 px gap. Stacked terms precede their values. Match the input’s 48 px minimum, 4 px corners and 16 px side padding. Long values wrap and increase the surface height."
+                          "content": "Aligned terms use 160 px plus a 16 px gap. Centre a single line against the 48 px input-height area and top-align wrapping terms. Values have 4 px corners and 16 px side padding and grow for wrapping content."
                         }
                       }
                     }
@@ -69617,14 +69769,14 @@
                       "id": "nIxbr",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "B1.06 shows exclusively read-only panels, wrapping identifiers and a disabled edit control. B1.07 puts saved and editable fields on the same baseline in a stage detail panel.",
+                      "name": "B1.06 shows exclusively read-only panels, wrapping identifiers and a disabled edit control. B1.07 shows saved and editable fields on shared tracks.",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "B1.06 shows exclusively read-only panels, wrapping identifiers and a disabled edit control. B1.07 puts saved and editable fields on the same baseline in a stage detail panel."
+                          "content": "B1.06 shows exclusively read-only panels, wrapping identifiers and a disabled edit control. B1.07 shows saved and editable fields on shared tracks."
                         }
                       }
                     }
@@ -69681,14 +69833,14 @@
               "id": "xOLdE",
               "type": "ref",
               "ref": "AazWk",
-              "name": "Each pair uses a 160 px label, a 16 px gap and the remaining control space. The same tracks serve editable and saved values.",
+              "name": "Each pair uses a 160 px label track and a 16 px gap. Single-line labels are centred against their controls. Wrapping labels start at the top.",
               "variant": {
                 "role": "body"
               },
               "width": "fill_container",
               "descendants": {
                 "hcias": {
-                  "content": "Each pair uses a 160 px label, a 16 px gap and the remaining control space. The same tracks serve editable and saved values."
+                  "content": "Each pair uses a 160 px label track and a 16 px gap. Single-line labels are centred against their controls. Wrapping labels start at the top."
                 }
               }
             },
@@ -69981,9 +70133,9 @@
             },
             {
               "type": "frame",
-              "id": "dVVmR",
+              "id": "UPamj",
               "x": 676,
-              "y": 527,
+              "y": 517,
               "name": "Review overlay · component footprint",
               "layoutPosition": "absolute",
               "metadata": {
@@ -69992,12 +70144,12 @@
                 "scope": "showcase only"
               },
               "width": 600,
-              "height": 79,
+              "height": 69,
               "layout": "none",
               "children": [
                 {
                   "type": "rectangle",
-                  "id": "Zkqav",
+                  "id": "J8cuVd",
                   "x": 0,
                   "y": 0,
                   "name": "Boundary corner",
@@ -70007,7 +70159,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "ZY0Br",
+                  "id": "m6r2Ap",
                   "x": 0,
                   "y": 0,
                   "name": "Boundary corner",
@@ -70017,27 +70169,27 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "JcwtK",
-                  "x": 0,
-                  "y": 77,
-                  "name": "Boundary corner",
-                  "width": 12,
-                  "height": 2,
-                  "fill": "$selection-mark"
-                },
-                {
-                  "type": "rectangle",
-                  "id": "XtjFo",
+                  "id": "h8tGUe",
                   "x": 0,
                   "y": 67,
                   "name": "Boundary corner",
+                  "width": 12,
+                  "height": 2,
+                  "fill": "$selection-mark"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "BxD0s",
+                  "x": 0,
+                  "y": 57,
+                  "name": "Boundary corner",
                   "width": 2,
                   "height": 12,
                   "fill": "$selection-mark"
                 },
                 {
                   "type": "rectangle",
-                  "id": "yI6Ww",
+                  "id": "xJzET",
                   "x": 588,
                   "y": 0,
                   "name": "Boundary corner",
@@ -70047,7 +70199,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "Up0ra",
+                  "id": "sDP3u",
                   "x": 598,
                   "y": 0,
                   "name": "Boundary corner",
@@ -70057,9 +70209,9 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "NCKJg",
+                  "id": "VYV7U",
                   "x": 588,
-                  "y": 77,
+                  "y": 67,
                   "name": "Boundary corner",
                   "width": 12,
                   "height": 2,
@@ -70067,9 +70219,9 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "DJb9M",
+                  "id": "MgzSE",
                   "x": 598,
-                  "y": 67,
+                  "y": 57,
                   "name": "Boundary corner",
                   "width": 2,
                   "height": 12,
