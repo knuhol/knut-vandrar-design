@@ -79336,7 +79336,7 @@
                             {
                               "type": "frame",
                               "id": "whOXp",
-                              "name": "Linked records",
+                              "name": "Interactive content track",
                               "width": "fill_container",
                               "layout": "vertical",
                               "gap": "$space-8",
@@ -79527,7 +79527,7 @@
                             {
                               "type": "frame",
                               "id": "epJP1",
-                              "name": "Linked records",
+                              "name": "Interactive content track",
                               "width": "fill_container",
                               "layout": "vertical",
                               "gap": "$space-8",
@@ -79713,107 +79713,123 @@
                           "children": [
                             {
                               "type": "frame",
-                              "id": "eKg35",
-                              "name": "Native disclosure summary",
+                              "id": "VmL5O",
+                              "name": "Interactive content track",
                               "width": "fill_container",
-                              "height": 70,
-                              "cornerRadius": "$corner",
-                              "gap": 8,
+                              "layout": "vertical",
+                              "gap": "$space-8",
                               "padding": [
-                                4,
-                                6
+                                0,
+                                1,
+                                0,
+                                4
                               ],
-                              "alignItems": "center",
                               "children": [
                                 {
                                   "type": "frame",
-                                  "id": "p1TOS",
-                                  "name": "Icon aligned with heading line",
-                                  "width": 20,
-                                  "height": 56,
-                                  "layout": "vertical",
-                                  "padding": [
-                                    3,
-                                    0,
-                                    0,
-                                    0
-                                  ],
-                                  "children": [
-                                    {
-                                      "id": "Y44qn",
-                                      "type": "ref",
-                                      "ref": "Imx1x",
-                                      "name": "Entity icon",
-                                      "variant": {
-                                        "meaning": "Hike",
-                                        "size": "detail"
-                                      }
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "frame",
-                                  "id": "EDzbn",
-                                  "name": "Relationship heading and count",
+                                  "id": "eKg35",
+                                  "name": "Native disclosure summary",
                                   "width": "fill_container",
-                                  "layout": "vertical",
-                                  "gap": 2,
+                                  "height": 70,
+                                  "cornerRadius": "$corner",
+                                  "gap": 8,
+                                  "padding": [
+                                    4,
+                                    6
+                                  ],
+                                  "alignItems": "center",
                                   "children": [
                                     {
-                                      "id": "ue61g",
-                                      "type": "ref",
-                                      "ref": "AazWk",
-                                      "name": "Linked hikes",
-                                      "variant": {
-                                        "role": "meta"
-                                      },
-                                      "width": "fill_container",
-                                      "descendants": {
-                                        "W8BkX5": {
-                                          "content": "Linked hikes",
-                                          "fill": "$entity-hike"
+                                      "type": "frame",
+                                      "id": "p1TOS",
+                                      "name": "Icon aligned with heading line",
+                                      "width": 20,
+                                      "height": 56,
+                                      "layout": "vertical",
+                                      "padding": [
+                                        3,
+                                        0,
+                                        0,
+                                        0
+                                      ],
+                                      "children": [
+                                        {
+                                          "id": "Y44qn",
+                                          "type": "ref",
+                                          "ref": "Imx1x",
+                                          "name": "Entity icon",
+                                          "variant": {
+                                            "meaning": "Hike",
+                                            "size": "detail"
+                                          }
                                         }
-                                      }
+                                      ]
                                     },
                                     {
-                                      "id": "Q56Xy",
-                                      "type": "ref",
-                                      "ref": "AazWk",
-                                      "name": "2 hikes",
-                                      "variant": {
-                                        "role": "body"
-                                      },
+                                      "type": "frame",
+                                      "id": "EDzbn",
+                                      "name": "Relationship heading and count",
                                       "width": "fill_container",
-                                      "descendants": {
-                                        "hcias": {
-                                          "content": "2 hikes",
-                                          "fill": "$ink-secondary"
+                                      "layout": "vertical",
+                                      "gap": 2,
+                                      "children": [
+                                        {
+                                          "id": "ue61g",
+                                          "type": "ref",
+                                          "ref": "AazWk",
+                                          "name": "Linked hikes",
+                                          "variant": {
+                                            "role": "meta"
+                                          },
+                                          "width": "fill_container",
+                                          "descendants": {
+                                            "W8BkX5": {
+                                              "content": "Linked hikes",
+                                              "fill": "$entity-hike"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "id": "Q56Xy",
+                                          "type": "ref",
+                                          "ref": "AazWk",
+                                          "name": "2 hikes",
+                                          "variant": {
+                                            "role": "body"
+                                          },
+                                          "width": "fill_container",
+                                          "descendants": {
+                                            "hcias": {
+                                              "content": "2 hikes",
+                                              "fill": "$ink-secondary"
+                                            }
+                                          }
                                         }
-                                      }
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "frame",
-                                  "id": "qDCAY",
-                                  "name": "Disclosure cue alignment",
-                                  "width": 20,
-                                  "layout": "vertical",
-                                  "children": [
+                                      ]
+                                    },
                                     {
-                                      "id": "mnF8P",
-                                      "type": "ref",
-                                      "ref": "Imx1x",
-                                      "name": "Disclosure direction",
-                                      "variant": {
-                                        "meaning": "Open relation",
-                                        "size": "detail"
-                                      },
-                                      "descendants": {
-                                        "G7F1t": {
-                                          "stroke": "$ink-secondary"
+                                      "type": "frame",
+                                      "id": "qDCAY",
+                                      "name": "Disclosure cue alignment",
+                                      "width": 20,
+                                      "layout": "vertical",
+                                      "children": [
+                                        {
+                                          "id": "mnF8P",
+                                          "type": "ref",
+                                          "ref": "Imx1x",
+                                          "name": "Disclosure direction",
+                                          "variant": {
+                                            "meaning": "Open relation",
+                                            "size": "detail"
+                                          },
+                                          "descendants": {
+                                            "G7F1t": {
+                                              "stroke": "$ink-secondary"
+                                            }
+                                          }
                                         }
-                                      }
+                                      ]
                                     }
                                   ]
                                 }
@@ -79923,7 +79939,7 @@
                             {
                               "type": "frame",
                               "id": "UOQnI",
-                              "name": "Linked records",
+                              "name": "Interactive content track",
                               "width": "fill_container",
                               "layout": "vertical",
                               "gap": "$space-8",
@@ -80109,136 +80125,8 @@
                           "children": [
                             {
                               "type": "frame",
-                              "id": "To8cq",
-                              "name": "Native disclosure summary",
-                              "width": "fill_container",
-                              "height": 70,
-                              "fill": {
-                                "type": "gradient",
-                                "gradientType": "linear",
-                                "enabled": true,
-                                "opacity": 0.03,
-                                "rotation": 0,
-                                "size": {
-                                  "height": 1
-                                },
-                                "colors": [
-                                  {
-                                    "color": "$overlay-white",
-                                    "position": 0
-                                  },
-                                  {
-                                    "color": "$overlay-white",
-                                    "position": 1
-                                  }
-                                ]
-                              },
-                              "cornerRadius": "$corner",
-                              "gap": 8,
-                              "padding": [
-                                4,
-                                6
-                              ],
-                              "alignItems": "center",
-                              "children": [
-                                {
-                                  "type": "frame",
-                                  "id": "pEsgW",
-                                  "name": "Icon aligned with heading line",
-                                  "width": 20,
-                                  "height": 56,
-                                  "layout": "vertical",
-                                  "padding": [
-                                    3,
-                                    0,
-                                    0,
-                                    0
-                                  ],
-                                  "children": [
-                                    {
-                                      "id": "T8Wqh",
-                                      "type": "ref",
-                                      "ref": "Imx1x",
-                                      "name": "Entity icon",
-                                      "variant": {
-                                        "meaning": "Hike",
-                                        "size": "detail"
-                                      }
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "frame",
-                                  "id": "B39CN",
-                                  "name": "Relationship heading and count",
-                                  "width": "fill_container",
-                                  "layout": "vertical",
-                                  "gap": 2,
-                                  "children": [
-                                    {
-                                      "id": "p6Qd2",
-                                      "type": "ref",
-                                      "ref": "AazWk",
-                                      "name": "Linked hikes",
-                                      "variant": {
-                                        "role": "meta"
-                                      },
-                                      "width": "fill_container",
-                                      "descendants": {
-                                        "W8BkX5": {
-                                          "content": "Linked hikes",
-                                          "fill": "$entity-hike"
-                                        }
-                                      }
-                                    },
-                                    {
-                                      "id": "tBCse",
-                                      "type": "ref",
-                                      "ref": "AazWk",
-                                      "name": "2 hikes",
-                                      "variant": {
-                                        "role": "body"
-                                      },
-                                      "width": "fill_container",
-                                      "descendants": {
-                                        "hcias": {
-                                          "content": "2 hikes",
-                                          "fill": "$ink-secondary"
-                                        }
-                                      }
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "frame",
-                                  "id": "M9OFNQ",
-                                  "name": "Disclosure cue alignment",
-                                  "width": 20,
-                                  "layout": "vertical",
-                                  "children": [
-                                    {
-                                      "id": "ZeFoK",
-                                      "type": "ref",
-                                      "ref": "Imx1x",
-                                      "name": "Disclosure direction",
-                                      "variant": {
-                                        "meaning": "Open section",
-                                        "size": "detail"
-                                      },
-                                      "descendants": {
-                                        "MZY1Q": {
-                                          "stroke": "$ink-secondary"
-                                        }
-                                      }
-                                    }
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "type": "frame",
                               "id": "iOA9O",
-                              "name": "Linked records",
+                              "name": "Interactive content track",
                               "width": "fill_container",
                               "layout": "vertical",
                               "gap": "$space-8",
@@ -80249,6 +80137,134 @@
                                 4
                               ],
                               "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "To8cq",
+                                  "name": "Native disclosure summary",
+                                  "width": "fill_container",
+                                  "height": 70,
+                                  "fill": {
+                                    "type": "gradient",
+                                    "gradientType": "linear",
+                                    "enabled": true,
+                                    "opacity": 0.03,
+                                    "rotation": 0,
+                                    "size": {
+                                      "height": 1
+                                    },
+                                    "colors": [
+                                      {
+                                        "color": "$overlay-white",
+                                        "position": 0
+                                      },
+                                      {
+                                        "color": "$overlay-white",
+                                        "position": 1
+                                      }
+                                    ]
+                                  },
+                                  "cornerRadius": "$corner",
+                                  "gap": 8,
+                                  "padding": [
+                                    4,
+                                    6
+                                  ],
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "pEsgW",
+                                      "name": "Icon aligned with heading line",
+                                      "width": 20,
+                                      "height": 56,
+                                      "layout": "vertical",
+                                      "padding": [
+                                        3,
+                                        0,
+                                        0,
+                                        0
+                                      ],
+                                      "children": [
+                                        {
+                                          "id": "T8Wqh",
+                                          "type": "ref",
+                                          "ref": "Imx1x",
+                                          "name": "Entity icon",
+                                          "variant": {
+                                            "meaning": "Hike",
+                                            "size": "detail"
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "B39CN",
+                                      "name": "Relationship heading and count",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": 2,
+                                      "children": [
+                                        {
+                                          "id": "p6Qd2",
+                                          "type": "ref",
+                                          "ref": "AazWk",
+                                          "name": "Linked hikes",
+                                          "variant": {
+                                            "role": "meta"
+                                          },
+                                          "width": "fill_container",
+                                          "descendants": {
+                                            "W8BkX5": {
+                                              "content": "Linked hikes",
+                                              "fill": "$entity-hike"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "id": "tBCse",
+                                          "type": "ref",
+                                          "ref": "AazWk",
+                                          "name": "2 hikes",
+                                          "variant": {
+                                            "role": "body"
+                                          },
+                                          "width": "fill_container",
+                                          "descendants": {
+                                            "hcias": {
+                                              "content": "2 hikes",
+                                              "fill": "$ink-secondary"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "M9OFNQ",
+                                      "name": "Disclosure cue alignment",
+                                      "width": 20,
+                                      "layout": "vertical",
+                                      "children": [
+                                        {
+                                          "id": "ZeFoK",
+                                          "type": "ref",
+                                          "ref": "Imx1x",
+                                          "name": "Disclosure direction",
+                                          "variant": {
+                                            "meaning": "Open section",
+                                            "size": "detail"
+                                          },
+                                          "descendants": {
+                                            "MZY1Q": {
+                                              "stroke": "$ink-secondary"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
                                 {
                                   "type": "frame",
                                   "id": "qkuPT",
@@ -80503,7 +80519,7 @@
                             {
                               "type": "frame",
                               "id": "OG962",
-                              "name": "Linked records",
+                              "name": "Interactive content track",
                               "width": "fill_container",
                               "layout": "vertical",
                               "gap": "$space-8",
@@ -80697,106 +80713,8 @@
                               "children": [
                                 {
                                   "type": "frame",
-                                  "id": "H4uXt",
-                                  "name": "Native disclosure summary",
-                                  "width": "fill_container",
-                                  "height": 70,
-                                  "gap": 8,
-                                  "padding": [
-                                    4,
-                                    6
-                                  ],
-                                  "alignItems": "center",
-                                  "children": [
-                                    {
-                                      "type": "frame",
-                                      "id": "hVQdE",
-                                      "name": "Icon aligned with heading line",
-                                      "width": 20,
-                                      "height": 56,
-                                      "layout": "vertical",
-                                      "padding": [
-                                        3,
-                                        0,
-                                        0,
-                                        0
-                                      ],
-                                      "children": [
-                                        {
-                                          "id": "Zngpl",
-                                          "type": "ref",
-                                          "ref": "Imx1x",
-                                          "name": "Entity icon",
-                                          "variant": {
-                                            "meaning": "Hike",
-                                            "size": "detail"
-                                          }
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "frame",
-                                      "id": "iIpWk",
-                                      "name": "Relationship heading and count",
-                                      "width": "fill_container",
-                                      "layout": "vertical",
-                                      "gap": 2,
-                                      "children": [
-                                        {
-                                          "id": "cqjPz",
-                                          "type": "ref",
-                                          "ref": "AazWk",
-                                          "name": "Linked hikes",
-                                          "variant": {
-                                            "role": "meta"
-                                          },
-                                          "width": "fill_container",
-                                          "descendants": {
-                                            "W8BkX5": {
-                                              "content": "Linked hikes",
-                                              "fill": "$entity-hike"
-                                            }
-                                          }
-                                        },
-                                        {
-                                          "id": "ZFBPY",
-                                          "type": "ref",
-                                          "ref": "AazWk",
-                                          "name": "2 hikes",
-                                          "variant": {
-                                            "role": "body"
-                                          },
-                                          "width": "fill_container",
-                                          "descendants": {
-                                            "hcias": {
-                                              "content": "2 hikes",
-                                              "fill": "$ink-secondary"
-                                            }
-                                          }
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "id": "oFgmp",
-                                      "type": "ref",
-                                      "ref": "Imx1x",
-                                      "name": "Disclosure direction",
-                                      "variant": {
-                                        "meaning": "Open section",
-                                        "size": "detail"
-                                      },
-                                      "descendants": {
-                                        "MZY1Q": {
-                                          "stroke": "$ink-secondary"
-                                        }
-                                      }
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "frame",
                                   "id": "WKoBm",
-                                  "name": "Linked records",
+                                  "name": "Interactive content track",
                                   "width": "fill_container",
                                   "layout": "vertical",
                                   "gap": "$space-8",
@@ -80807,6 +80725,104 @@
                                     4
                                   ],
                                   "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "H4uXt",
+                                      "name": "Native disclosure summary",
+                                      "width": "fill_container",
+                                      "height": 70,
+                                      "gap": 8,
+                                      "padding": [
+                                        4,
+                                        6
+                                      ],
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "frame",
+                                          "id": "hVQdE",
+                                          "name": "Icon aligned with heading line",
+                                          "width": 20,
+                                          "height": 56,
+                                          "layout": "vertical",
+                                          "padding": [
+                                            3,
+                                            0,
+                                            0,
+                                            0
+                                          ],
+                                          "children": [
+                                            {
+                                              "id": "Zngpl",
+                                              "type": "ref",
+                                              "ref": "Imx1x",
+                                              "name": "Entity icon",
+                                              "variant": {
+                                                "meaning": "Hike",
+                                                "size": "detail"
+                                              }
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "frame",
+                                          "id": "iIpWk",
+                                          "name": "Relationship heading and count",
+                                          "width": "fill_container",
+                                          "layout": "vertical",
+                                          "gap": 2,
+                                          "children": [
+                                            {
+                                              "id": "cqjPz",
+                                              "type": "ref",
+                                              "ref": "AazWk",
+                                              "name": "Linked hikes",
+                                              "variant": {
+                                                "role": "meta"
+                                              },
+                                              "width": "fill_container",
+                                              "descendants": {
+                                                "W8BkX5": {
+                                                  "content": "Linked hikes",
+                                                  "fill": "$entity-hike"
+                                                }
+                                              }
+                                            },
+                                            {
+                                              "id": "ZFBPY",
+                                              "type": "ref",
+                                              "ref": "AazWk",
+                                              "name": "2 hikes",
+                                              "variant": {
+                                                "role": "body"
+                                              },
+                                              "width": "fill_container",
+                                              "descendants": {
+                                                "hcias": {
+                                                  "content": "2 hikes",
+                                                  "fill": "$ink-secondary"
+                                                }
+                                              }
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "id": "oFgmp",
+                                          "type": "ref",
+                                          "ref": "Imx1x",
+                                          "name": "Disclosure direction",
+                                          "variant": {
+                                            "meaning": "Open section",
+                                            "size": "detail"
+                                          },
+                                          "descendants": {
+                                            "MZY1Q": {
+                                              "stroke": "$ink-secondary"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    },
                                     {
                                       "type": "frame",
                                       "id": "sezn3",
@@ -80995,99 +81011,115 @@
                               "children": [
                                 {
                                   "type": "frame",
-                                  "id": "nFDcv",
-                                  "name": "Native disclosure summary",
+                                  "id": "nRk8Z",
+                                  "name": "Interactive content track",
                                   "width": "fill_container",
-                                  "height": 70,
-                                  "gap": 8,
+                                  "layout": "vertical",
+                                  "gap": "$space-8",
                                   "padding": [
-                                    4,
-                                    6
+                                    0,
+                                    1,
+                                    0,
+                                    4
                                   ],
-                                  "alignItems": "center",
                                   "children": [
                                     {
                                       "type": "frame",
-                                      "id": "ESoS2",
-                                      "name": "Icon aligned with heading line",
-                                      "width": 20,
-                                      "height": 56,
-                                      "layout": "vertical",
-                                      "padding": [
-                                        3,
-                                        0,
-                                        0,
-                                        0
-                                      ],
-                                      "children": [
-                                        {
-                                          "id": "QY7jP",
-                                          "type": "ref",
-                                          "ref": "Imx1x",
-                                          "name": "Entity icon",
-                                          "variant": {
-                                            "meaning": "Route template",
-                                            "size": "detail"
-                                          }
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "frame",
-                                      "id": "ZCrka",
-                                      "name": "Relationship heading and count",
+                                      "id": "nFDcv",
+                                      "name": "Native disclosure summary",
                                       "width": "fill_container",
-                                      "layout": "vertical",
-                                      "gap": 2,
+                                      "height": 70,
+                                      "gap": 8,
+                                      "padding": [
+                                        4,
+                                        6
+                                      ],
+                                      "alignItems": "center",
                                       "children": [
                                         {
-                                          "id": "b5HE2",
-                                          "type": "ref",
-                                          "ref": "AazWk",
-                                          "name": "Linked route templates",
-                                          "variant": {
-                                            "role": "meta"
-                                          },
-                                          "width": "fill_container",
-                                          "descendants": {
-                                            "W8BkX5": {
-                                              "content": "Linked route templates",
-                                              "fill": "$entity-template"
+                                          "type": "frame",
+                                          "id": "ESoS2",
+                                          "name": "Icon aligned with heading line",
+                                          "width": 20,
+                                          "height": 56,
+                                          "layout": "vertical",
+                                          "padding": [
+                                            3,
+                                            0,
+                                            0,
+                                            0
+                                          ],
+                                          "children": [
+                                            {
+                                              "id": "QY7jP",
+                                              "type": "ref",
+                                              "ref": "Imx1x",
+                                              "name": "Entity icon",
+                                              "variant": {
+                                                "meaning": "Route template",
+                                                "size": "detail"
+                                              }
                                             }
-                                          }
+                                          ]
                                         },
                                         {
-                                          "id": "TlUio",
-                                          "type": "ref",
-                                          "ref": "AazWk",
-                                          "name": "3 route templates",
-                                          "variant": {
-                                            "role": "body"
-                                          },
+                                          "type": "frame",
+                                          "id": "ZCrka",
+                                          "name": "Relationship heading and count",
                                           "width": "fill_container",
+                                          "layout": "vertical",
+                                          "gap": 2,
+                                          "children": [
+                                            {
+                                              "id": "b5HE2",
+                                              "type": "ref",
+                                              "ref": "AazWk",
+                                              "name": "Linked route templates",
+                                              "variant": {
+                                                "role": "meta"
+                                              },
+                                              "width": "fill_container",
+                                              "descendants": {
+                                                "W8BkX5": {
+                                                  "content": "Linked route templates",
+                                                  "fill": "$entity-template"
+                                                }
+                                              }
+                                            },
+                                            {
+                                              "id": "TlUio",
+                                              "type": "ref",
+                                              "ref": "AazWk",
+                                              "name": "3 route templates",
+                                              "variant": {
+                                                "role": "body"
+                                              },
+                                              "width": "fill_container",
+                                              "descendants": {
+                                                "hcias": {
+                                                  "content": "3 route templates",
+                                                  "fill": "$ink-secondary"
+                                                }
+                                              }
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "id": "E0s31i",
+                                          "type": "ref",
+                                          "ref": "Imx1x",
+                                          "name": "Disclosure direction",
+                                          "variant": {
+                                            "meaning": "Open relation",
+                                            "size": "detail"
+                                          },
                                           "descendants": {
-                                            "hcias": {
-                                              "content": "3 route templates",
-                                              "fill": "$ink-secondary"
+                                            "G7F1t": {
+                                              "stroke": "$ink-secondary"
                                             }
                                           }
                                         }
                                       ]
-                                    },
-                                    {
-                                      "id": "E0s31i",
-                                      "type": "ref",
-                                      "ref": "Imx1x",
-                                      "name": "Disclosure direction",
-                                      "variant": {
-                                        "meaning": "Open relation",
-                                        "size": "detail"
-                                      },
-                                      "descendants": {
-                                        "G7F1t": {
-                                          "stroke": "$ink-secondary"
-                                        }
-                                      }
                                     }
                                   ]
                                 }
@@ -81200,106 +81232,8 @@
                               "children": [
                                 {
                                   "type": "frame",
-                                  "id": "TBieL",
-                                  "name": "Native disclosure summary",
-                                  "width": "fill_container",
-                                  "height": 70,
-                                  "gap": 8,
-                                  "padding": [
-                                    4,
-                                    6
-                                  ],
-                                  "alignItems": "center",
-                                  "children": [
-                                    {
-                                      "type": "frame",
-                                      "id": "h1ZpZ",
-                                      "name": "Icon aligned with heading line",
-                                      "width": 20,
-                                      "height": 56,
-                                      "layout": "vertical",
-                                      "padding": [
-                                        3,
-                                        0,
-                                        0,
-                                        0
-                                      ],
-                                      "children": [
-                                        {
-                                          "id": "BfaSm",
-                                          "type": "ref",
-                                          "ref": "Imx1x",
-                                          "name": "Entity icon",
-                                          "variant": {
-                                            "meaning": "Hike",
-                                            "size": "detail"
-                                          }
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "frame",
-                                      "id": "ZTXUT",
-                                      "name": "Relationship heading and count",
-                                      "width": "fill_container",
-                                      "layout": "vertical",
-                                      "gap": 2,
-                                      "children": [
-                                        {
-                                          "id": "R5UG8c",
-                                          "type": "ref",
-                                          "ref": "AazWk",
-                                          "name": "Linked hikes",
-                                          "variant": {
-                                            "role": "meta"
-                                          },
-                                          "width": "fill_container",
-                                          "descendants": {
-                                            "W8BkX5": {
-                                              "content": "Linked hikes",
-                                              "fill": "$entity-hike"
-                                            }
-                                          }
-                                        },
-                                        {
-                                          "id": "VRM2u",
-                                          "type": "ref",
-                                          "ref": "AazWk",
-                                          "name": "2 hikes",
-                                          "variant": {
-                                            "role": "body"
-                                          },
-                                          "width": "fill_container",
-                                          "descendants": {
-                                            "hcias": {
-                                              "content": "2 hikes",
-                                              "fill": "$ink-secondary"
-                                            }
-                                          }
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "id": "doH16",
-                                      "type": "ref",
-                                      "ref": "Imx1x",
-                                      "name": "Disclosure direction",
-                                      "variant": {
-                                        "meaning": "Open section",
-                                        "size": "detail"
-                                      },
-                                      "descendants": {
-                                        "MZY1Q": {
-                                          "stroke": "$ink-secondary"
-                                        }
-                                      }
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "frame",
                                   "id": "l5NOV",
-                                  "name": "Linked records",
+                                  "name": "Interactive content track",
                                   "width": "fill_container",
                                   "layout": "vertical",
                                   "gap": "$space-8",
@@ -81310,6 +81244,104 @@
                                     4
                                   ],
                                   "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "TBieL",
+                                      "name": "Native disclosure summary",
+                                      "width": "fill_container",
+                                      "height": 70,
+                                      "gap": 8,
+                                      "padding": [
+                                        4,
+                                        6
+                                      ],
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "frame",
+                                          "id": "h1ZpZ",
+                                          "name": "Icon aligned with heading line",
+                                          "width": 20,
+                                          "height": 56,
+                                          "layout": "vertical",
+                                          "padding": [
+                                            3,
+                                            0,
+                                            0,
+                                            0
+                                          ],
+                                          "children": [
+                                            {
+                                              "id": "BfaSm",
+                                              "type": "ref",
+                                              "ref": "Imx1x",
+                                              "name": "Entity icon",
+                                              "variant": {
+                                                "meaning": "Hike",
+                                                "size": "detail"
+                                              }
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "frame",
+                                          "id": "ZTXUT",
+                                          "name": "Relationship heading and count",
+                                          "width": "fill_container",
+                                          "layout": "vertical",
+                                          "gap": 2,
+                                          "children": [
+                                            {
+                                              "id": "R5UG8c",
+                                              "type": "ref",
+                                              "ref": "AazWk",
+                                              "name": "Linked hikes",
+                                              "variant": {
+                                                "role": "meta"
+                                              },
+                                              "width": "fill_container",
+                                              "descendants": {
+                                                "W8BkX5": {
+                                                  "content": "Linked hikes",
+                                                  "fill": "$entity-hike"
+                                                }
+                                              }
+                                            },
+                                            {
+                                              "id": "VRM2u",
+                                              "type": "ref",
+                                              "ref": "AazWk",
+                                              "name": "2 hikes",
+                                              "variant": {
+                                                "role": "body"
+                                              },
+                                              "width": "fill_container",
+                                              "descendants": {
+                                                "hcias": {
+                                                  "content": "2 hikes",
+                                                  "fill": "$ink-secondary"
+                                                }
+                                              }
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "id": "doH16",
+                                          "type": "ref",
+                                          "ref": "Imx1x",
+                                          "name": "Disclosure direction",
+                                          "variant": {
+                                            "meaning": "Open section",
+                                            "size": "detail"
+                                          },
+                                          "descendants": {
+                                            "MZY1Q": {
+                                              "stroke": "$ink-secondary"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    },
                                     {
                                       "type": "frame",
                                       "id": "hrNmE",
@@ -81498,106 +81530,8 @@
                               "children": [
                                 {
                                   "type": "frame",
-                                  "id": "TnfDD",
-                                  "name": "Native disclosure summary",
-                                  "width": "fill_container",
-                                  "height": 70,
-                                  "gap": 8,
-                                  "padding": [
-                                    4,
-                                    6
-                                  ],
-                                  "alignItems": "center",
-                                  "children": [
-                                    {
-                                      "type": "frame",
-                                      "id": "mS1m2",
-                                      "name": "Icon aligned with heading line",
-                                      "width": 20,
-                                      "height": 56,
-                                      "layout": "vertical",
-                                      "padding": [
-                                        3,
-                                        0,
-                                        0,
-                                        0
-                                      ],
-                                      "children": [
-                                        {
-                                          "id": "O92br",
-                                          "type": "ref",
-                                          "ref": "Imx1x",
-                                          "name": "Entity icon",
-                                          "variant": {
-                                            "meaning": "Route template",
-                                            "size": "detail"
-                                          }
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "frame",
-                                      "id": "Ga2vS",
-                                      "name": "Relationship heading and count",
-                                      "width": "fill_container",
-                                      "layout": "vertical",
-                                      "gap": 2,
-                                      "children": [
-                                        {
-                                          "id": "W2Ey3j",
-                                          "type": "ref",
-                                          "ref": "AazWk",
-                                          "name": "Linked route templates",
-                                          "variant": {
-                                            "role": "meta"
-                                          },
-                                          "width": "fill_container",
-                                          "descendants": {
-                                            "W8BkX5": {
-                                              "content": "Linked route templates",
-                                              "fill": "$entity-template"
-                                            }
-                                          }
-                                        },
-                                        {
-                                          "id": "kgZOx",
-                                          "type": "ref",
-                                          "ref": "AazWk",
-                                          "name": "3 route templates",
-                                          "variant": {
-                                            "role": "body"
-                                          },
-                                          "width": "fill_container",
-                                          "descendants": {
-                                            "hcias": {
-                                              "content": "3 route templates",
-                                              "fill": "$ink-secondary"
-                                            }
-                                          }
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "id": "oSlX6",
-                                      "type": "ref",
-                                      "ref": "Imx1x",
-                                      "name": "Disclosure direction",
-                                      "variant": {
-                                        "meaning": "Open section",
-                                        "size": "detail"
-                                      },
-                                      "descendants": {
-                                        "MZY1Q": {
-                                          "stroke": "$ink-secondary"
-                                        }
-                                      }
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "frame",
                                   "id": "V37w84",
-                                  "name": "Linked records",
+                                  "name": "Interactive content track",
                                   "width": "fill_container",
                                   "layout": "vertical",
                                   "gap": "$space-8",
@@ -81608,6 +81542,104 @@
                                     4
                                   ],
                                   "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "TnfDD",
+                                      "name": "Native disclosure summary",
+                                      "width": "fill_container",
+                                      "height": 70,
+                                      "gap": 8,
+                                      "padding": [
+                                        4,
+                                        6
+                                      ],
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "frame",
+                                          "id": "mS1m2",
+                                          "name": "Icon aligned with heading line",
+                                          "width": 20,
+                                          "height": 56,
+                                          "layout": "vertical",
+                                          "padding": [
+                                            3,
+                                            0,
+                                            0,
+                                            0
+                                          ],
+                                          "children": [
+                                            {
+                                              "id": "O92br",
+                                              "type": "ref",
+                                              "ref": "Imx1x",
+                                              "name": "Entity icon",
+                                              "variant": {
+                                                "meaning": "Route template",
+                                                "size": "detail"
+                                              }
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "frame",
+                                          "id": "Ga2vS",
+                                          "name": "Relationship heading and count",
+                                          "width": "fill_container",
+                                          "layout": "vertical",
+                                          "gap": 2,
+                                          "children": [
+                                            {
+                                              "id": "W2Ey3j",
+                                              "type": "ref",
+                                              "ref": "AazWk",
+                                              "name": "Linked route templates",
+                                              "variant": {
+                                                "role": "meta"
+                                              },
+                                              "width": "fill_container",
+                                              "descendants": {
+                                                "W8BkX5": {
+                                                  "content": "Linked route templates",
+                                                  "fill": "$entity-template"
+                                                }
+                                              }
+                                            },
+                                            {
+                                              "id": "kgZOx",
+                                              "type": "ref",
+                                              "ref": "AazWk",
+                                              "name": "3 route templates",
+                                              "variant": {
+                                                "role": "body"
+                                              },
+                                              "width": "fill_container",
+                                              "descendants": {
+                                                "hcias": {
+                                                  "content": "3 route templates",
+                                                  "fill": "$ink-secondary"
+                                                }
+                                              }
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "id": "oSlX6",
+                                          "type": "ref",
+                                          "ref": "Imx1x",
+                                          "name": "Disclosure direction",
+                                          "variant": {
+                                            "meaning": "Open section",
+                                            "size": "detail"
+                                          },
+                                          "descendants": {
+                                            "MZY1Q": {
+                                              "stroke": "$ink-secondary"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    },
                                     {
                                       "type": "frame",
                                       "id": "bxKgN",
@@ -81846,14 +81878,14 @@
               "id": "B8Lw0y",
               "type": "ref",
               "ref": "AazWk",
-              "name": "Desktop · Siblings align at the top. Single and collapsed panels keep their 86 px resting height. Each expanded panel grows with its own results.",
+              "name": "Desktop · Disclosure headers and links share one content track. In the expanded Bergslagsleden example, hover fills the complete header.",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "Desktop · Siblings align at the top. Single and collapsed panels keep their 86 px resting height. Each expanded panel grows with its own results."
+                  "content": "Desktop · Disclosure headers and links share one content track. In the expanded Bergslagsleden example, hover fills the complete header."
                 }
               }
             }
@@ -82154,7 +82186,7 @@
                             {
                               "type": "frame",
                               "id": "A0xIll",
-                              "name": "Linked records",
+                              "name": "Interactive content track",
                               "width": "fill_container",
                               "layout": "vertical",
                               "gap": "$space-8",
@@ -82370,7 +82402,7 @@
                             {
                               "type": "frame",
                               "id": "j41cw",
-                              "name": "Linked records",
+                              "name": "Interactive content track",
                               "width": "fill_container",
                               "layout": "vertical",
                               "gap": "$space-8",
@@ -82587,107 +82619,123 @@
                           "children": [
                             {
                               "type": "frame",
-                              "id": "MjuCP",
-                              "name": "Native disclosure summary",
+                              "id": "wuk4l",
+                              "name": "Interactive content track",
                               "width": "fill_container",
-                              "height": 70,
-                              "cornerRadius": "$corner",
-                              "gap": 8,
+                              "layout": "vertical",
+                              "gap": "$space-8",
                               "padding": [
-                                4,
-                                6
+                                0,
+                                1,
+                                0,
+                                4
                               ],
-                              "alignItems": "center",
                               "children": [
                                 {
                                   "type": "frame",
-                                  "id": "XlXRh",
-                                  "name": "Icon aligned with heading line",
-                                  "width": 20,
-                                  "height": 56,
-                                  "layout": "vertical",
-                                  "padding": [
-                                    3,
-                                    0,
-                                    0,
-                                    0
-                                  ],
-                                  "children": [
-                                    {
-                                      "id": "BveVj",
-                                      "type": "ref",
-                                      "ref": "Imx1x",
-                                      "name": "Entity icon",
-                                      "variant": {
-                                        "meaning": "Hike",
-                                        "size": "detail"
-                                      }
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "frame",
-                                  "id": "fAld8",
-                                  "name": "Relationship heading and count",
+                                  "id": "MjuCP",
+                                  "name": "Native disclosure summary",
                                   "width": "fill_container",
-                                  "layout": "vertical",
-                                  "gap": 2,
+                                  "height": 70,
+                                  "cornerRadius": "$corner",
+                                  "gap": 8,
+                                  "padding": [
+                                    4,
+                                    6
+                                  ],
+                                  "alignItems": "center",
                                   "children": [
                                     {
-                                      "id": "bI0yL",
-                                      "type": "ref",
-                                      "ref": "AazWk",
-                                      "name": "Linked hikes",
-                                      "variant": {
-                                        "role": "meta"
-                                      },
-                                      "width": "fill_container",
-                                      "descendants": {
-                                        "W8BkX5": {
-                                          "content": "Linked hikes",
-                                          "fill": "$entity-hike"
+                                      "type": "frame",
+                                      "id": "XlXRh",
+                                      "name": "Icon aligned with heading line",
+                                      "width": 20,
+                                      "height": 56,
+                                      "layout": "vertical",
+                                      "padding": [
+                                        3,
+                                        0,
+                                        0,
+                                        0
+                                      ],
+                                      "children": [
+                                        {
+                                          "id": "BveVj",
+                                          "type": "ref",
+                                          "ref": "Imx1x",
+                                          "name": "Entity icon",
+                                          "variant": {
+                                            "meaning": "Hike",
+                                            "size": "detail"
+                                          }
                                         }
-                                      }
+                                      ]
                                     },
                                     {
-                                      "id": "UGQ95",
-                                      "type": "ref",
-                                      "ref": "AazWk",
-                                      "name": "2 hikes",
-                                      "variant": {
-                                        "role": "body"
-                                      },
+                                      "type": "frame",
+                                      "id": "fAld8",
+                                      "name": "Relationship heading and count",
                                       "width": "fill_container",
-                                      "descendants": {
-                                        "hcias": {
-                                          "content": "2 hikes",
-                                          "fill": "$ink-secondary"
+                                      "layout": "vertical",
+                                      "gap": 2,
+                                      "children": [
+                                        {
+                                          "id": "bI0yL",
+                                          "type": "ref",
+                                          "ref": "AazWk",
+                                          "name": "Linked hikes",
+                                          "variant": {
+                                            "role": "meta"
+                                          },
+                                          "width": "fill_container",
+                                          "descendants": {
+                                            "W8BkX5": {
+                                              "content": "Linked hikes",
+                                              "fill": "$entity-hike"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "id": "UGQ95",
+                                          "type": "ref",
+                                          "ref": "AazWk",
+                                          "name": "2 hikes",
+                                          "variant": {
+                                            "role": "body"
+                                          },
+                                          "width": "fill_container",
+                                          "descendants": {
+                                            "hcias": {
+                                              "content": "2 hikes",
+                                              "fill": "$ink-secondary"
+                                            }
+                                          }
                                         }
-                                      }
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "frame",
-                                  "id": "gWCie",
-                                  "name": "Disclosure cue alignment",
-                                  "width": 20,
-                                  "layout": "vertical",
-                                  "children": [
+                                      ]
+                                    },
                                     {
-                                      "id": "t1Bdn",
-                                      "type": "ref",
-                                      "ref": "Imx1x",
-                                      "name": "Disclosure direction",
-                                      "variant": {
-                                        "meaning": "Open relation",
-                                        "size": "detail"
-                                      },
-                                      "descendants": {
-                                        "G7F1t": {
-                                          "stroke": "$ink-secondary"
+                                      "type": "frame",
+                                      "id": "gWCie",
+                                      "name": "Disclosure cue alignment",
+                                      "width": 20,
+                                      "layout": "vertical",
+                                      "children": [
+                                        {
+                                          "id": "t1Bdn",
+                                          "type": "ref",
+                                          "ref": "Imx1x",
+                                          "name": "Disclosure direction",
+                                          "variant": {
+                                            "meaning": "Open relation",
+                                            "size": "detail"
+                                          },
+                                          "descendants": {
+                                            "G7F1t": {
+                                              "stroke": "$ink-secondary"
+                                            }
+                                          }
                                         }
-                                      }
+                                      ]
                                     }
                                   ]
                                 }
@@ -82797,7 +82845,7 @@
                             {
                               "type": "frame",
                               "id": "JI6Iy",
-                              "name": "Linked records",
+                              "name": "Interactive content track",
                               "width": "fill_container",
                               "layout": "vertical",
                               "gap": "$space-8",
@@ -82980,116 +83028,8 @@
                           "children": [
                             {
                               "type": "frame",
-                              "id": "ZJdLH",
-                              "name": "Native disclosure summary",
-                              "width": "fill_container",
-                              "height": 70,
-                              "cornerRadius": "$corner",
-                              "gap": 8,
-                              "padding": [
-                                4,
-                                6
-                              ],
-                              "alignItems": "center",
-                              "children": [
-                                {
-                                  "type": "frame",
-                                  "id": "erBpu",
-                                  "name": "Icon aligned with heading line",
-                                  "width": 20,
-                                  "height": 56,
-                                  "layout": "vertical",
-                                  "padding": [
-                                    3,
-                                    0,
-                                    0,
-                                    0
-                                  ],
-                                  "children": [
-                                    {
-                                      "id": "eVIUC",
-                                      "type": "ref",
-                                      "ref": "Imx1x",
-                                      "name": "Entity icon",
-                                      "variant": {
-                                        "meaning": "Hike",
-                                        "size": "detail"
-                                      }
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "frame",
-                                  "id": "b8fwOH",
-                                  "name": "Relationship heading and count",
-                                  "width": "fill_container",
-                                  "layout": "vertical",
-                                  "gap": 2,
-                                  "children": [
-                                    {
-                                      "id": "cfJHX",
-                                      "type": "ref",
-                                      "ref": "AazWk",
-                                      "name": "Linked hikes",
-                                      "variant": {
-                                        "role": "meta"
-                                      },
-                                      "width": "fill_container",
-                                      "descendants": {
-                                        "W8BkX5": {
-                                          "content": "Linked hikes",
-                                          "fill": "$entity-hike"
-                                        }
-                                      }
-                                    },
-                                    {
-                                      "id": "cXWlU",
-                                      "type": "ref",
-                                      "ref": "AazWk",
-                                      "name": "2 hikes",
-                                      "variant": {
-                                        "role": "body"
-                                      },
-                                      "width": "fill_container",
-                                      "descendants": {
-                                        "hcias": {
-                                          "content": "2 hikes",
-                                          "fill": "$ink-secondary"
-                                        }
-                                      }
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "frame",
-                                  "id": "GyPSJ",
-                                  "name": "Disclosure cue alignment",
-                                  "width": 20,
-                                  "layout": "vertical",
-                                  "children": [
-                                    {
-                                      "id": "B5H0it",
-                                      "type": "ref",
-                                      "ref": "Imx1x",
-                                      "name": "Disclosure direction",
-                                      "variant": {
-                                        "meaning": "Open section",
-                                        "size": "detail"
-                                      },
-                                      "descendants": {
-                                        "MZY1Q": {
-                                          "stroke": "$ink-secondary"
-                                        }
-                                      }
-                                    }
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "type": "frame",
                               "id": "ODm7S",
-                              "name": "Linked records",
+                              "name": "Interactive content track",
                               "width": "fill_container",
                               "layout": "vertical",
                               "gap": "$space-8",
@@ -83100,6 +83040,114 @@
                                 4
                               ],
                               "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "ZJdLH",
+                                  "name": "Native disclosure summary",
+                                  "width": "fill_container",
+                                  "height": 70,
+                                  "cornerRadius": "$corner",
+                                  "gap": 8,
+                                  "padding": [
+                                    4,
+                                    6
+                                  ],
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "erBpu",
+                                      "name": "Icon aligned with heading line",
+                                      "width": 20,
+                                      "height": 56,
+                                      "layout": "vertical",
+                                      "padding": [
+                                        3,
+                                        0,
+                                        0,
+                                        0
+                                      ],
+                                      "children": [
+                                        {
+                                          "id": "eVIUC",
+                                          "type": "ref",
+                                          "ref": "Imx1x",
+                                          "name": "Entity icon",
+                                          "variant": {
+                                            "meaning": "Hike",
+                                            "size": "detail"
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "b8fwOH",
+                                      "name": "Relationship heading and count",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": 2,
+                                      "children": [
+                                        {
+                                          "id": "cfJHX",
+                                          "type": "ref",
+                                          "ref": "AazWk",
+                                          "name": "Linked hikes",
+                                          "variant": {
+                                            "role": "meta"
+                                          },
+                                          "width": "fill_container",
+                                          "descendants": {
+                                            "W8BkX5": {
+                                              "content": "Linked hikes",
+                                              "fill": "$entity-hike"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "id": "cXWlU",
+                                          "type": "ref",
+                                          "ref": "AazWk",
+                                          "name": "2 hikes",
+                                          "variant": {
+                                            "role": "body"
+                                          },
+                                          "width": "fill_container",
+                                          "descendants": {
+                                            "hcias": {
+                                              "content": "2 hikes",
+                                              "fill": "$ink-secondary"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "GyPSJ",
+                                      "name": "Disclosure cue alignment",
+                                      "width": 20,
+                                      "layout": "vertical",
+                                      "children": [
+                                        {
+                                          "id": "B5H0it",
+                                          "type": "ref",
+                                          "ref": "Imx1x",
+                                          "name": "Disclosure direction",
+                                          "variant": {
+                                            "meaning": "Open section",
+                                            "size": "detail"
+                                          },
+                                          "descendants": {
+                                            "MZY1Q": {
+                                              "stroke": "$ink-secondary"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
                                 {
                                   "type": "frame",
                                   "id": "jl3q2",
@@ -83376,7 +83424,7 @@
                             {
                               "type": "frame",
                               "id": "FpVp1",
-                              "name": "Linked records",
+                              "name": "Interactive content track",
                               "width": "fill_container",
                               "layout": "vertical",
                               "gap": "$space-8",
@@ -83610,7 +83658,7 @@
                             {
                               "type": "frame",
                               "id": "ynUwk",
-                              "name": "Linked records",
+                              "name": "Interactive content track",
                               "width": "fill_container",
                               "layout": "vertical",
                               "gap": "$space-8",
@@ -83826,7 +83874,7 @@
                             {
                               "type": "frame",
                               "id": "bYL85",
-                              "name": "Linked records",
+                              "name": "Interactive content track",
                               "width": "fill_container",
                               "layout": "vertical",
                               "gap": "$space-8",
@@ -84252,7 +84300,7 @@
                             {
                               "type": "frame",
                               "id": "PxyxT",
-                              "name": "Linked records",
+                              "name": "Interactive content track",
                               "width": "fill_container",
                               "layout": "vertical",
                               "gap": "$space-8",
@@ -84377,107 +84425,123 @@
                           "children": [
                             {
                               "type": "frame",
-                              "id": "V7wOK",
-                              "name": "Native disclosure summary",
+                              "id": "yoBJc",
+                              "name": "Interactive content track",
                               "width": "fill_container",
-                              "height": 70,
-                              "cornerRadius": "$corner",
-                              "gap": 8,
+                              "layout": "vertical",
+                              "gap": "$space-8",
                               "padding": [
-                                4,
-                                6
+                                0,
+                                1,
+                                0,
+                                4
                               ],
-                              "alignItems": "center",
                               "children": [
                                 {
                                   "type": "frame",
-                                  "id": "DjCnp",
-                                  "name": "Icon aligned with heading line",
-                                  "width": 20,
-                                  "height": 56,
-                                  "layout": "vertical",
-                                  "padding": [
-                                    3,
-                                    0,
-                                    0,
-                                    0
-                                  ],
-                                  "children": [
-                                    {
-                                      "id": "QgjoY",
-                                      "type": "ref",
-                                      "ref": "Imx1x",
-                                      "name": "Entity icon",
-                                      "variant": {
-                                        "meaning": "Hike",
-                                        "size": "detail"
-                                      }
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "frame",
-                                  "id": "IBkVy",
-                                  "name": "Relationship heading and count",
+                                  "id": "V7wOK",
+                                  "name": "Native disclosure summary",
                                   "width": "fill_container",
-                                  "layout": "vertical",
-                                  "gap": 2,
+                                  "height": 70,
+                                  "cornerRadius": "$corner",
+                                  "gap": 8,
+                                  "padding": [
+                                    4,
+                                    6
+                                  ],
+                                  "alignItems": "center",
                                   "children": [
                                     {
-                                      "id": "eHgHu",
-                                      "type": "ref",
-                                      "ref": "AazWk",
-                                      "name": "Linked hikes",
-                                      "width": "fill_container",
-                                      "variant": {
-                                        "role": "meta"
-                                      },
-                                      "descendants": {
-                                        "W8BkX5": {
-                                          "fill": "$entity-hike",
-                                          "content": "Linked hikes"
+                                      "type": "frame",
+                                      "id": "DjCnp",
+                                      "name": "Icon aligned with heading line",
+                                      "width": 20,
+                                      "height": 56,
+                                      "layout": "vertical",
+                                      "padding": [
+                                        3,
+                                        0,
+                                        0,
+                                        0
+                                      ],
+                                      "children": [
+                                        {
+                                          "id": "QgjoY",
+                                          "type": "ref",
+                                          "ref": "Imx1x",
+                                          "name": "Entity icon",
+                                          "variant": {
+                                            "meaning": "Hike",
+                                            "size": "detail"
+                                          }
                                         }
-                                      }
+                                      ]
                                     },
                                     {
-                                      "id": "mwsY2",
-                                      "type": "ref",
-                                      "ref": "AazWk",
-                                      "name": "2 hikes",
+                                      "type": "frame",
+                                      "id": "IBkVy",
+                                      "name": "Relationship heading and count",
                                       "width": "fill_container",
-                                      "variant": {
-                                        "role": "body"
-                                      },
-                                      "descendants": {
-                                        "hcias": {
-                                          "fill": "$ink-secondary",
-                                          "content": "2 hikes"
+                                      "layout": "vertical",
+                                      "gap": 2,
+                                      "children": [
+                                        {
+                                          "id": "eHgHu",
+                                          "type": "ref",
+                                          "ref": "AazWk",
+                                          "name": "Linked hikes",
+                                          "width": "fill_container",
+                                          "variant": {
+                                            "role": "meta"
+                                          },
+                                          "descendants": {
+                                            "W8BkX5": {
+                                              "fill": "$entity-hike",
+                                              "content": "Linked hikes"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "id": "mwsY2",
+                                          "type": "ref",
+                                          "ref": "AazWk",
+                                          "name": "2 hikes",
+                                          "width": "fill_container",
+                                          "variant": {
+                                            "role": "body"
+                                          },
+                                          "descendants": {
+                                            "hcias": {
+                                              "fill": "$ink-secondary",
+                                              "content": "2 hikes"
+                                            }
+                                          }
                                         }
-                                      }
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "frame",
-                                  "id": "JRfXH",
-                                  "name": "Disclosure cue alignment",
-                                  "width": 20,
-                                  "layout": "vertical",
-                                  "children": [
+                                      ]
+                                    },
                                     {
-                                      "id": "YUjFz",
-                                      "type": "ref",
-                                      "ref": "Imx1x",
-                                      "name": "Disclosure direction",
-                                      "variant": {
-                                        "meaning": "Open relation",
-                                        "size": "detail"
-                                      },
-                                      "descendants": {
-                                        "G7F1t": {
-                                          "stroke": "$ink-secondary"
+                                      "type": "frame",
+                                      "id": "JRfXH",
+                                      "name": "Disclosure cue alignment",
+                                      "width": 20,
+                                      "layout": "vertical",
+                                      "children": [
+                                        {
+                                          "id": "YUjFz",
+                                          "type": "ref",
+                                          "ref": "Imx1x",
+                                          "name": "Disclosure direction",
+                                          "variant": {
+                                            "meaning": "Open relation",
+                                            "size": "detail"
+                                          },
+                                          "descendants": {
+                                            "G7F1t": {
+                                              "stroke": "$ink-secondary"
+                                            }
+                                          }
                                         }
-                                      }
+                                      ]
                                     }
                                   ]
                                 }
@@ -84521,116 +84585,8 @@
                           "children": [
                             {
                               "type": "frame",
-                              "id": "YVc0K",
-                              "name": "Native disclosure summary",
-                              "width": "fill_container",
-                              "height": 70,
-                              "cornerRadius": "$corner",
-                              "gap": 8,
-                              "padding": [
-                                4,
-                                6
-                              ],
-                              "alignItems": "center",
-                              "children": [
-                                {
-                                  "type": "frame",
-                                  "id": "B7z7E",
-                                  "name": "Icon aligned with heading line",
-                                  "width": 20,
-                                  "height": 56,
-                                  "layout": "vertical",
-                                  "padding": [
-                                    3,
-                                    0,
-                                    0,
-                                    0
-                                  ],
-                                  "children": [
-                                    {
-                                      "id": "gnrGU",
-                                      "type": "ref",
-                                      "ref": "Imx1x",
-                                      "name": "Entity icon",
-                                      "variant": {
-                                        "meaning": "Hike",
-                                        "size": "detail"
-                                      }
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "frame",
-                                  "id": "uIgN1",
-                                  "name": "Relationship heading and count",
-                                  "width": "fill_container",
-                                  "layout": "vertical",
-                                  "gap": 2,
-                                  "children": [
-                                    {
-                                      "id": "a8vYZS",
-                                      "type": "ref",
-                                      "ref": "AazWk",
-                                      "name": "Linked hikes",
-                                      "width": "fill_container",
-                                      "variant": {
-                                        "role": "meta"
-                                      },
-                                      "descendants": {
-                                        "W8BkX5": {
-                                          "fill": "$entity-hike",
-                                          "content": "Linked hikes"
-                                        }
-                                      }
-                                    },
-                                    {
-                                      "id": "HC7uK",
-                                      "type": "ref",
-                                      "ref": "AazWk",
-                                      "name": "2 hikes",
-                                      "width": "fill_container",
-                                      "variant": {
-                                        "role": "body"
-                                      },
-                                      "descendants": {
-                                        "hcias": {
-                                          "fill": "$ink-secondary",
-                                          "content": "2 hikes"
-                                        }
-                                      }
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "frame",
-                                  "id": "Kdju6",
-                                  "name": "Disclosure cue alignment",
-                                  "width": 20,
-                                  "layout": "vertical",
-                                  "children": [
-                                    {
-                                      "id": "e26ZDp",
-                                      "type": "ref",
-                                      "ref": "Imx1x",
-                                      "name": "Disclosure direction",
-                                      "variant": {
-                                        "meaning": "Open section",
-                                        "size": "detail"
-                                      },
-                                      "descendants": {
-                                        "MZY1Q": {
-                                          "stroke": "$ink-secondary"
-                                        }
-                                      }
-                                    }
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "type": "frame",
                               "id": "y7vjb",
-                              "name": "Linked records",
+                              "name": "Interactive content track",
                               "width": "fill_container",
                               "layout": "vertical",
                               "gap": "$space-8",
@@ -84641,6 +84597,114 @@
                                 4
                               ],
                               "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "YVc0K",
+                                  "name": "Native disclosure summary",
+                                  "width": "fill_container",
+                                  "height": 70,
+                                  "cornerRadius": "$corner",
+                                  "gap": 8,
+                                  "padding": [
+                                    4,
+                                    6
+                                  ],
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "B7z7E",
+                                      "name": "Icon aligned with heading line",
+                                      "width": 20,
+                                      "height": 56,
+                                      "layout": "vertical",
+                                      "padding": [
+                                        3,
+                                        0,
+                                        0,
+                                        0
+                                      ],
+                                      "children": [
+                                        {
+                                          "id": "gnrGU",
+                                          "type": "ref",
+                                          "ref": "Imx1x",
+                                          "name": "Entity icon",
+                                          "variant": {
+                                            "meaning": "Hike",
+                                            "size": "detail"
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "uIgN1",
+                                      "name": "Relationship heading and count",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": 2,
+                                      "children": [
+                                        {
+                                          "id": "a8vYZS",
+                                          "type": "ref",
+                                          "ref": "AazWk",
+                                          "name": "Linked hikes",
+                                          "width": "fill_container",
+                                          "variant": {
+                                            "role": "meta"
+                                          },
+                                          "descendants": {
+                                            "W8BkX5": {
+                                              "fill": "$entity-hike",
+                                              "content": "Linked hikes"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "id": "HC7uK",
+                                          "type": "ref",
+                                          "ref": "AazWk",
+                                          "name": "2 hikes",
+                                          "width": "fill_container",
+                                          "variant": {
+                                            "role": "body"
+                                          },
+                                          "descendants": {
+                                            "hcias": {
+                                              "fill": "$ink-secondary",
+                                              "content": "2 hikes"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "Kdju6",
+                                      "name": "Disclosure cue alignment",
+                                      "width": 20,
+                                      "layout": "vertical",
+                                      "children": [
+                                        {
+                                          "id": "e26ZDp",
+                                          "type": "ref",
+                                          "ref": "Imx1x",
+                                          "name": "Disclosure direction",
+                                          "variant": {
+                                            "meaning": "Open section",
+                                            "size": "detail"
+                                          },
+                                          "descendants": {
+                                            "MZY1Q": {
+                                              "stroke": "$ink-secondary"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
                                 {
                                   "type": "frame",
                                   "id": "e2AaY",
@@ -84897,7 +84961,7 @@
                             {
                               "type": "frame",
                               "id": "O4mwu8",
-                              "name": "Linked records",
+                              "name": "Interactive content track",
                               "width": "fill_container",
                               "layout": "vertical",
                               "gap": "$space-8",
@@ -85299,14 +85363,14 @@
                       "id": "l38Ei",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "The panel owns its edge, heading, count and hover targets. Links use 8 px inset from the inner accent edge and right outline, 8 px between rows and 8 px above the panel bottom. Link padding is 4 px vertical and 8 px horizontal.",
+                      "name": "The panel owns its edge, heading, count and hover targets. One content track aligns disclosure headers and links, 8 px from the inner accent and right outline. Surfaces are separated by 8 px. The final surface sits 8 px above the panel bottom.",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "The panel owns its edge, heading, count and hover targets. Links use 8 px inset from the inner accent edge and right outline, 8 px between rows and 8 px above the panel bottom. Link padding is 4 px vertical and 8 px horizontal."
+                          "content": "The panel owns its edge, heading, count and hover targets. One content track aligns disclosure headers and links, 8 px from the inner accent and right outline. Surfaces are separated by 8 px. The final surface sits 8 px above the panel bottom."
                         }
                       }
                     }
@@ -90512,7 +90576,7 @@
                             {
                               "type": "frame",
                               "id": "L9B4Ac",
-                              "name": "Linked records",
+                              "name": "Interactive content track",
                               "width": "fill_container",
                               "layout": "vertical",
                               "gap": "$space-8",
@@ -90705,7 +90769,7 @@
                             {
                               "type": "frame",
                               "id": "oSwJ7",
-                              "name": "Linked records",
+                              "name": "Interactive content track",
                               "width": "fill_container",
                               "layout": "vertical",
                               "gap": "$space-8",
@@ -90968,7 +91032,7 @@
                         {
                           "type": "frame",
                           "id": "Y9XPq5",
-                          "name": "Linked records",
+                          "name": "Interactive content track",
                           "width": "fill_container",
                           "layout": "vertical",
                           "gap": "$space-8",
@@ -91376,7 +91440,7 @@
                             {
                               "type": "frame",
                               "id": "ZNs5U",
-                              "name": "Linked records",
+                              "name": "Interactive content track",
                               "width": "fill_container",
                               "layout": "vertical",
                               "gap": "$space-8",
@@ -91569,7 +91633,7 @@
                             {
                               "type": "frame",
                               "id": "ramiu",
-                              "name": "Linked records",
+                              "name": "Interactive content track",
                               "width": "fill_container",
                               "layout": "vertical",
                               "gap": "$space-8",
@@ -91904,7 +91968,7 @@
                             {
                               "type": "frame",
                               "id": "zQM5f",
-                              "name": "Linked records",
+                              "name": "Interactive content track",
                               "width": "fill_container",
                               "layout": "vertical",
                               "gap": "$space-8",
@@ -92074,146 +92138,8 @@
                       "children": [
                         {
                           "type": "frame",
-                          "id": "a5v1A",
-                          "name": "Native disclosure summary",
-                          "width": "fill_container",
-                          "height": 70,
-                          "gap": 8,
-                          "padding": [
-                            4,
-                            6
-                          ],
-                          "alignItems": "center",
-                          "children": [
-                            {
-                              "type": "frame",
-                              "id": "KH6yY",
-                              "name": "Icon aligned with heading line",
-                              "width": 20,
-                              "height": 56,
-                              "layout": "vertical",
-                              "padding": [
-                                3,
-                                0,
-                                0,
-                                0
-                              ],
-                              "children": [
-                                {
-                                  "id": "fEMTb",
-                                  "type": "ref",
-                                  "ref": "Imx1x",
-                                  "name": "Entity icon",
-                                  "variant": {
-                                    "meaning": "Hike",
-                                    "size": "detail"
-                                  }
-                                }
-                              ]
-                            },
-                            {
-                              "type": "frame",
-                              "id": "pxGyp",
-                              "name": "Relationship heading and count",
-                              "width": "fill_container",
-                              "layout": "vertical",
-                              "gap": 2,
-                              "children": [
-                                {
-                                  "id": "OEGx5",
-                                  "type": "ref",
-                                  "ref": "AazWk",
-                                  "name": "Linked hikes",
-                                  "variant": {
-                                    "role": "meta"
-                                  },
-                                  "width": "fill_container",
-                                  "descendants": {
-                                    "W8BkX5": {
-                                      "content": "Linked hikes",
-                                      "fill": "$entity-hike"
-                                    }
-                                  }
-                                },
-                                {
-                                  "id": "sxrza",
-                                  "type": "ref",
-                                  "ref": "AazWk",
-                                  "name": "8 hikes",
-                                  "variant": {
-                                    "role": "body"
-                                  },
-                                  "width": "fill_container",
-                                  "descendants": {
-                                    "hcias": {
-                                      "content": "8 hikes",
-                                      "fill": "$ink-secondary"
-                                    }
-                                  }
-                                }
-                              ]
-                            },
-                            {
-                              "id": "X2EOs",
-                              "type": "ref",
-                              "ref": "Imx1x",
-                              "name": "Disclosure direction",
-                              "variant": {
-                                "meaning": "Open section",
-                                "size": "detail"
-                              },
-                              "descendants": {
-                                "MZY1Q": {
-                                  "stroke": "$ink-secondary"
-                                }
-                              }
-                            }
-                          ]
-                        },
-                        {
-                          "type": "frame",
-                          "id": "BLbF3",
-                          "name": "Existing collection search",
-                          "width": "fill_container",
-                          "layout": "vertical",
-                          "gap": 4,
-                          "children": [
-                            {
-                              "id": "iCjUR",
-                              "type": "ref",
-                              "ref": "tvnoy",
-                              "name": "Search linked entities",
-                              "variant": {
-                                "state": "optional"
-                              },
-                              "descendants": {
-                                "XfhPi": {
-                                  "content": "Search linked entities"
-                                }
-                              }
-                            },
-                            {
-                              "id": "u7sNQ",
-                              "type": "ref",
-                              "ref": "JvpSE",
-                              "name": "Search linked entities · rest",
-                              "variant": {
-                                "kind": "text",
-                                "state": "rest",
-                                "requirement": "optional"
-                              },
-                              "descendants": {
-                                "BPs2g": {
-                                  "content": ""
-                                }
-                              }
-                            }
-                          ]
-                        },
-                        {
-                          "type": "frame",
                           "id": "PJmm3",
-                          "name": "Linked records",
+                          "name": "Interactive content track",
                           "width": "fill_container",
                           "layout": "vertical",
                           "gap": "$space-8",
@@ -92224,6 +92150,144 @@
                             4
                           ],
                           "children": [
+                            {
+                              "type": "frame",
+                              "id": "a5v1A",
+                              "name": "Native disclosure summary",
+                              "width": "fill_container",
+                              "height": 70,
+                              "gap": 8,
+                              "padding": [
+                                4,
+                                6
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "KH6yY",
+                                  "name": "Icon aligned with heading line",
+                                  "width": 20,
+                                  "height": 56,
+                                  "layout": "vertical",
+                                  "padding": [
+                                    3,
+                                    0,
+                                    0,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "fEMTb",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Entity icon",
+                                      "variant": {
+                                        "meaning": "Hike",
+                                        "size": "detail"
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "pxGyp",
+                                  "name": "Relationship heading and count",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 2,
+                                  "children": [
+                                    {
+                                      "id": "OEGx5",
+                                      "type": "ref",
+                                      "ref": "AazWk",
+                                      "name": "Linked hikes",
+                                      "variant": {
+                                        "role": "meta"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "W8BkX5": {
+                                          "content": "Linked hikes",
+                                          "fill": "$entity-hike"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "sxrza",
+                                      "type": "ref",
+                                      "ref": "AazWk",
+                                      "name": "8 hikes",
+                                      "variant": {
+                                        "role": "body"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "hcias": {
+                                          "content": "8 hikes",
+                                          "fill": "$ink-secondary"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "X2EOs",
+                                  "type": "ref",
+                                  "ref": "Imx1x",
+                                  "name": "Disclosure direction",
+                                  "variant": {
+                                    "meaning": "Open section",
+                                    "size": "detail"
+                                  },
+                                  "descendants": {
+                                    "MZY1Q": {
+                                      "stroke": "$ink-secondary"
+                                    }
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "BLbF3",
+                              "name": "Existing collection search",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 4,
+                              "children": [
+                                {
+                                  "id": "iCjUR",
+                                  "type": "ref",
+                                  "ref": "tvnoy",
+                                  "name": "Search linked entities",
+                                  "variant": {
+                                    "state": "optional"
+                                  },
+                                  "descendants": {
+                                    "XfhPi": {
+                                      "content": "Search linked entities"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "u7sNQ",
+                                  "type": "ref",
+                                  "ref": "JvpSE",
+                                  "name": "Search linked entities · rest",
+                                  "variant": {
+                                    "kind": "text",
+                                    "state": "rest",
+                                    "requirement": "optional"
+                                  },
+                                  "descendants": {
+                                    "BPs2g": {
+                                      "content": ""
+                                    }
+                                  }
+                                }
+                              ]
+                            },
                             {
                               "type": "frame",
                               "id": "W101uS",
@@ -92737,7 +92801,7 @@
                             {
                               "type": "frame",
                               "id": "yhALq",
-                              "name": "Linked records",
+                              "name": "Interactive content track",
                               "width": "fill_container",
                               "layout": "vertical",
                               "gap": "$space-8",
@@ -93032,7 +93096,7 @@
                             {
                               "type": "frame",
                               "id": "PDBJ4",
-                              "name": "Linked records",
+                              "name": "Interactive content track",
                               "width": "fill_container",
                               "layout": "vertical",
                               "gap": "$space-8",
@@ -93262,7 +93326,7 @@
                             {
                               "type": "frame",
                               "id": "mxoF1",
-                              "name": "Linked records",
+                              "name": "Interactive content track",
                               "width": "fill_container",
                               "layout": "vertical",
                               "gap": "$space-8",
@@ -93463,99 +93527,115 @@
                           "children": [
                             {
                               "type": "frame",
-                              "id": "EYzz4",
-                              "name": "Native disclosure summary",
+                              "id": "CsrMi",
+                              "name": "Interactive content track",
                               "width": "fill_container",
-                              "height": 70,
-                              "gap": 8,
+                              "layout": "vertical",
+                              "gap": "$space-8",
                               "padding": [
-                                4,
-                                6
+                                0,
+                                1,
+                                0,
+                                4
                               ],
-                              "alignItems": "center",
                               "children": [
                                 {
                                   "type": "frame",
-                                  "id": "OTcco",
-                                  "name": "Icon aligned with heading line",
-                                  "width": 20,
-                                  "height": 56,
-                                  "layout": "vertical",
-                                  "padding": [
-                                    3,
-                                    0,
-                                    0,
-                                    0
-                                  ],
-                                  "children": [
-                                    {
-                                      "id": "HkPop",
-                                      "type": "ref",
-                                      "ref": "Imx1x",
-                                      "name": "Entity icon",
-                                      "variant": {
-                                        "meaning": "Hike",
-                                        "size": "detail"
-                                      }
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "frame",
-                                  "id": "Cw05b",
-                                  "name": "Relationship heading and count",
+                                  "id": "EYzz4",
+                                  "name": "Native disclosure summary",
                                   "width": "fill_container",
-                                  "layout": "vertical",
-                                  "gap": 2,
+                                  "height": 70,
+                                  "gap": 8,
+                                  "padding": [
+                                    4,
+                                    6
+                                  ],
+                                  "alignItems": "center",
                                   "children": [
                                     {
-                                      "id": "vehA2",
-                                      "type": "ref",
-                                      "ref": "AazWk",
-                                      "name": "Linked hikes",
-                                      "variant": {
-                                        "role": "meta"
-                                      },
-                                      "width": "fill_container",
-                                      "descendants": {
-                                        "W8BkX5": {
-                                          "content": "Linked hikes",
-                                          "fill": "$entity-hike"
+                                      "type": "frame",
+                                      "id": "OTcco",
+                                      "name": "Icon aligned with heading line",
+                                      "width": 20,
+                                      "height": 56,
+                                      "layout": "vertical",
+                                      "padding": [
+                                        3,
+                                        0,
+                                        0,
+                                        0
+                                      ],
+                                      "children": [
+                                        {
+                                          "id": "HkPop",
+                                          "type": "ref",
+                                          "ref": "Imx1x",
+                                          "name": "Entity icon",
+                                          "variant": {
+                                            "meaning": "Hike",
+                                            "size": "detail"
+                                          }
                                         }
-                                      }
+                                      ]
                                     },
                                     {
-                                      "id": "lX1MN",
-                                      "type": "ref",
-                                      "ref": "AazWk",
-                                      "name": "2 hikes",
-                                      "variant": {
-                                        "role": "body"
-                                      },
+                                      "type": "frame",
+                                      "id": "Cw05b",
+                                      "name": "Relationship heading and count",
                                       "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": 2,
+                                      "children": [
+                                        {
+                                          "id": "vehA2",
+                                          "type": "ref",
+                                          "ref": "AazWk",
+                                          "name": "Linked hikes",
+                                          "variant": {
+                                            "role": "meta"
+                                          },
+                                          "width": "fill_container",
+                                          "descendants": {
+                                            "W8BkX5": {
+                                              "content": "Linked hikes",
+                                              "fill": "$entity-hike"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "id": "lX1MN",
+                                          "type": "ref",
+                                          "ref": "AazWk",
+                                          "name": "2 hikes",
+                                          "variant": {
+                                            "role": "body"
+                                          },
+                                          "width": "fill_container",
+                                          "descendants": {
+                                            "hcias": {
+                                              "content": "2 hikes",
+                                              "fill": "$ink-secondary"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "yUKvW",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Disclosure direction",
+                                      "variant": {
+                                        "meaning": "Open relation",
+                                        "size": "detail"
+                                      },
                                       "descendants": {
-                                        "hcias": {
-                                          "content": "2 hikes",
-                                          "fill": "$ink-secondary"
+                                        "G7F1t": {
+                                          "stroke": "$ink-secondary"
                                         }
                                       }
                                     }
                                   ]
-                                },
-                                {
-                                  "id": "yUKvW",
-                                  "type": "ref",
-                                  "ref": "Imx1x",
-                                  "name": "Disclosure direction",
-                                  "variant": {
-                                    "meaning": "Open relation",
-                                    "size": "detail"
-                                  },
-                                  "descendants": {
-                                    "G7F1t": {
-                                      "stroke": "$ink-secondary"
-                                    }
-                                  }
                                 }
                               ]
                             }
@@ -95502,7 +95582,7 @@
                             {
                               "type": "frame",
                               "id": "G1Mj3",
-                              "name": "Linked records",
+                              "name": "Interactive content track",
                               "width": "fill_container",
                               "layout": "vertical",
                               "gap": "$space-8",
@@ -95714,7 +95794,7 @@
                             {
                               "type": "frame",
                               "id": "Y1TDRr",
-                              "name": "Linked records",
+                              "name": "Interactive content track",
                               "width": "fill_container",
                               "layout": "vertical",
                               "gap": "$space-8",
@@ -95937,7 +96017,7 @@
                             {
                               "type": "frame",
                               "id": "JHbba",
-                              "name": "Linked records",
+                              "name": "Interactive content track",
                               "width": "fill_container",
                               "layout": "vertical",
                               "gap": "$space-8",
@@ -96160,7 +96240,7 @@
                             {
                               "type": "frame",
                               "id": "k31hB",
-                              "name": "Linked records",
+                              "name": "Interactive content track",
                               "width": "fill_container",
                               "layout": "vertical",
                               "gap": "$space-8",
@@ -96407,7 +96487,7 @@
                             {
                               "type": "frame",
                               "id": "oVTMw",
-                              "name": "Linked records",
+                              "name": "Interactive content track",
                               "width": "fill_container",
                               "layout": "vertical",
                               "gap": "$space-8",
@@ -96619,7 +96699,7 @@
                             {
                               "type": "frame",
                               "id": "NdtEg",
-                              "name": "Linked records",
+                              "name": "Interactive content track",
                               "width": "fill_container",
                               "layout": "vertical",
                               "gap": "$space-8",
@@ -96842,7 +96922,7 @@
                             {
                               "type": "frame",
                               "id": "ijSsL",
-                              "name": "Linked records",
+                              "name": "Interactive content track",
                               "width": "fill_container",
                               "layout": "vertical",
                               "gap": "$space-8",
@@ -97065,7 +97145,7 @@
                             {
                               "type": "frame",
                               "id": "KTZDW",
-                              "name": "Linked records",
+                              "name": "Interactive content track",
                               "width": "fill_container",
                               "layout": "vertical",
                               "gap": "$space-8",
