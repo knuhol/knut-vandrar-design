@@ -46,6 +46,7 @@ The refined **EditorActionGroup** contract is in Pencil and awaits final owner a
 - Use 12 px between visible edges for 48 px standard buttons and 8 px for 40 px small buttons. Apply the same gap across and down. Preserve the atoms’ focus clearance and interaction targets. Consumers have no spacing override.
 - Keep commands in one compact cluster. The parent positions the whole group. The group preserves command order and handles wrapping internally. Wide buttons retain intrinsic sizing and the 128 px standard minimum. Narrow rows give their buttons equal widths, and a lone button fills its narrow row.
 - Automatically use 32 px immediately before a trailing destructive action when the group has at least three buttons and fits on one row with that gap. Wrapped groups and two-button groups use their size-based gap throughout. The group exposes no switch or flexible spacer for this rule.
+- When a trailing destructive action wraps alone below a row of multiple equal-width buttons, it automatically matches the width and rightmost alignment of that row. Keep the 12 px standard or 8 px small vertical gap. This rule takes precedence over lone-button fill. Fully stacked groups retain full-width buttons.
 - The 8 px clearance inside the dashed boundary belongs to the review annotation. Panel, dialog and operation feedback compositions remain outside this master.
 
 ## Earlier application and Field references

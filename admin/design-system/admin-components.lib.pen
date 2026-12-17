@@ -71106,14 +71106,14 @@
                   "id": "B8eo46",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Review gate · Verify the 12 px standard and 8 px small gaps, compact grouping, internal wrapping and the limited 32 px exception. Dialog, persistence and operation-feedback compositions remain deferred.",
+                  "name": "Review gate · Verify compact grouping, size-based gaps and the single-row and wrapped destructive rules. Dialog, persistence and operation-feedback compositions remain deferred.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Review gate · Verify the 12 px standard and 8 px small gaps, compact grouping, internal wrapping and the limited 32 px exception. Dialog, persistence and operation-feedback compositions remain deferred."
+                      "content": "Review gate · Verify compact grouping, size-based gaps and the single-row and wrapped destructive rules. Dialog, persistence and operation-feedback compositions remain deferred."
                     }
                   }
                 }
@@ -71552,14 +71552,14 @@
                       "id": "fkcJT",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "One ordered group wraps internally. Wide buttons size to content. Narrow rows share equal widths, and a lone button fills its row. Pencil shows explicit reflow states in B2.04. Those states do not expose a consumer layout switch.",
+                      "name": "One ordered group wraps internally. Wide buttons size to content. Narrow rows share equal widths. A lone button fills its row except when a trailing destructive button wraps below multiple equal-width buttons. In that case it matches and aligns to the rightmost button above.",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "One ordered group wraps internally. Wide buttons size to content. Narrow rows share equal widths, and a lone button fills its row. Pencil shows explicit reflow states in B2.04. Those states do not expose a consumer layout switch."
+                          "content": "One ordered group wraps internally. Wide buttons size to content. Narrow rows share equal widths. A lone button fills its row except when a trailing destructive button wraps below multiple equal-width buttons. In that case it matches and aligns to the rightmost button above."
                         }
                       }
                     }
@@ -71592,14 +71592,14 @@
                       "id": "QMGvJ",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "When a group of at least three buttons fits on one row with a trailing destructive action, the preceding gap is automatically 32 px. Fit includes that gap. Wrapped and two-button groups use the button family’s normal gap everywhere.",
+                      "name": "Automatically use 32 px before a trailing destructive action when at least three buttons fit on one row with that gap. After wrapping, use the size-based gap. A lone trailing destructive action below equal-width siblings takes the rightmost track above. Fully stacked buttons fill the width.",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "When a group of at least three buttons fits on one row with a trailing destructive action, the preceding gap is automatically 32 px. Fit includes that gap. Wrapped and two-button groups use the button family’s normal gap everywhere."
+                          "content": "Automatically use 32 px before a trailing destructive action when at least three buttons fit on one row with that gap. After wrapping, use the size-based gap. A lone trailing destructive action below equal-width siblings takes the rightmost track above. Fully stacked buttons fill the width."
                         }
                       }
                     }
@@ -74228,14 +74228,14 @@
                   "id": "NSwjH",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Boundary · One dashed outline surrounds all buttons in each action-group specimen, including every wrapped row. Captions, panels and comparison gutters are showcase context.",
+                  "name": "Boundary · One dashed outline surrounds all buttons in each action group under B2 review, across every wrapped row. Captions, panels and comparison gutters are showcase context.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Boundary · One dashed outline surrounds all buttons in each action-group specimen, including every wrapped row. Captions, panels and comparison gutters are showcase context."
+                      "content": "Boundary · One dashed outline surrounds all buttons in each action group under B2 review, across every wrapped row. Captions, panels and comparison gutters are showcase context."
                     }
                   }
                 },
@@ -74258,14 +74258,14 @@
                   "id": "P5D98o",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Review gate · Verify both sizes across horizontal, partial and stacked layouts. Sample widths are fit evidence. Reusable parent, dialog and save compositions are deferred to Level 2.",
+                  "name": "Review gate · Verify both sizes across inline, wrapped and stacked layouts. When Delete wraps alone below equal-width siblings, it matches and aligns with the rightmost button above. Fully stacked buttons still fill the available width.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Review gate · Verify both sizes across horizontal, partial and stacked layouts. Sample widths are fit evidence. Reusable parent, dialog and save compositions are deferred to Level 2."
+                      "content": "Review gate · Verify both sizes across inline, wrapped and stacked layouts. When Delete wraps alone below equal-width siblings, it matches and aligns with the rightmost button above. Fully stacked buttons still fill the available width."
                     }
                   }
                 }
@@ -74405,8 +74405,8 @@
                 {
                   "type": "frame",
                   "id": "yD8Rn",
-                  "name": "424 px · two plus one",
-                  "width": 472,
+                  "name": "512 px · two plus one",
+                  "width": 560,
                   "stroke": "$panel-outline-hike",
                   "strokeWidth": "$hairline",
                   "strokeAlignment": "inner",
@@ -74433,14 +74433,14 @@
                           "id": "IKBP7",
                           "type": "ref",
                           "ref": "AazWk",
-                          "name": "424 px · two plus one",
+                          "name": "512 px · two plus one",
                           "variant": {
                             "role": "panel"
                           },
                           "width": "fill_container",
                           "descendants": {
                             "e5V4aR": {
-                              "content": "424 px · two plus one"
+                              "content": "512 px · two plus one"
                             }
                           }
                         },
@@ -74473,7 +74473,11 @@
                                     "state": "rest",
                                     "size": "standard"
                                   },
+                                  "width": "fill_container",
                                   "descendants": {
+                                    "l2sjq": {
+                                      "width": "fill_container"
+                                    },
                                     "udvcb": {
                                       "enabled": true
                                     },
@@ -74492,7 +74496,11 @@
                                     "state": "rest",
                                     "size": "standard"
                                   },
+                                  "width": "fill_container",
                                   "descendants": {
+                                    "kAUvj": {
+                                      "width": "fill_container"
+                                    },
                                     "B3szK": {
                                       "enabled": false
                                     },
@@ -74506,7 +74514,7 @@
                             {
                               "type": "frame",
                               "id": "XJQmf",
-                              "name": "Visible gap 12 px · start",
+                              "name": "Trailing destructive action · rightmost track",
                               "width": "fill_container",
                               "gap": 2,
                               "padding": [
@@ -74514,6 +74522,14 @@
                                 -5
                               ],
                               "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "n9Ny2c",
+                                  "name": "Unoccupied leading button track",
+                                  "width": "fill_container",
+                                  "height": 0,
+                                  "layout": "vertical"
+                                },
                                 {
                                   "id": "pTaTq",
                                   "type": "ref",
@@ -75263,7 +75279,7 @@
                 ],
                 "padding": 8
               },
-              "width": 440,
+              "width": 528,
               "height": 124,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
@@ -75275,7 +75291,7 @@
             {
               "type": "rectangle",
               "id": "jDENQ",
-              "x": 544,
+              "x": 632,
               "y": 683,
               "name": "Review outline · EditorActionGroup · complete wrapped specimen",
               "layoutPosition": "absolute",
@@ -75444,14 +75460,14 @@
                       "id": "p6Sk8",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "Small buttons normally use 8 px across and down. An eligible single row automatically uses 32 px before Delete. Wrapped rows return to 8 px.",
+                      "name": "Small buttons normally use 8 px across and down. An eligible single row uses 32 px before Delete. When Delete wraps below an equal-width pair, it takes the rightmost track with an 8 px vertical gap.",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "Small buttons normally use 8 px across and down. An eligible single row automatically uses 32 px before Delete. Wrapped rows return to 8 px."
+                          "content": "Small buttons normally use 8 px across and down. An eligible single row uses 32 px before Delete. When Delete wraps below an equal-width pair, it takes the rightmost track with an 8 px vertical gap."
                         }
                       }
                     },
@@ -75552,14 +75568,14 @@
                               "id": "z4Uy4s",
                               "type": "ref",
                               "ref": "AazWk",
-                              "name": "400 px · two plus one",
+                              "name": "400 px · Delete matches the rightmost button above",
                               "variant": {
                                 "role": "meta"
                               },
                               "width": "fill_container",
                               "descendants": {
                                 "W8BkX5": {
-                                  "content": "400 px · two plus one"
+                                  "content": "400 px · Delete matches the rightmost button above"
                                 }
                               }
                             },
@@ -75633,7 +75649,7 @@
                                 {
                                   "type": "frame",
                                   "id": "TBwB0",
-                                  "name": "Small buttons · 8 px visible gap",
+                                  "name": "Trailing destructive action · rightmost track",
                                   "width": "fill_container",
                                   "gap": -2,
                                   "padding": [
@@ -75641,6 +75657,14 @@
                                     -5
                                   ],
                                   "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "Y8ARs",
+                                      "name": "Unoccupied leading button track",
+                                      "width": "fill_container",
+                                      "height": 0,
+                                      "layout": "vertical"
+                                    },
                                     {
                                       "id": "Jvmse",
                                       "type": "ref",
@@ -75862,7 +75886,7 @@
               "type": "rectangle",
               "id": "SY7yS",
               "x": 48,
-              "y": 1621,
+              "y": 1647,
               "name": "Review outline · EditorActionGroup · complete small specimen",
               "layoutPosition": "absolute",
               "metadata": {
@@ -76006,14 +76030,14 @@
                   "id": "eRsfh",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Boundary · Dashed outlines surround complete local action groups and the already accepted Description field. Panel headings, excerpts, surfaces, helper copy and padding are parent context.",
+                  "name": "Boundary · Dashed outlines mark only the action groups under B2 review. The Hike Article textarea, panel headings, surfaces, helper copy and padding are showcase context.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Boundary · Dashed outlines surround complete local action groups and the already accepted Description field. Panel headings, excerpts, surfaces, helper copy and padding are parent context."
+                      "content": "Boundary · Dashed outlines mark only the action groups under B2 review. The Hike Article textarea, panel headings, surfaces, helper copy and padding are showcase context."
                     }
                   }
                 },
@@ -76021,14 +76045,14 @@
                   "id": "rbMQA",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Ownership · The parent positions the compact cluster. The 176 px offset belongs to the form. The group automatically applies 32 px before a trailing destructive action in an eligible single row.",
+                  "name": "Ownership · The parent positions the compact cluster. The group owns fixed gaps and the trailing destructive button’s placement. The Hike action starts at the same visible edge as the contextual textarea.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Ownership · The parent positions the compact cluster. The 176 px offset belongs to the form. The group automatically applies 32 px before a trailing destructive action in an eligible single row."
+                      "content": "Ownership · The parent positions the compact cluster. The group owns fixed gaps and the trailing destructive button’s placement. The Hike action starts at the same visible edge as the contextual textarea."
                     }
                   }
                 },
@@ -76036,14 +76060,14 @@
                   "id": "oHQkq",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Review gate · Verify the mandatory destructive gap in the single-row specimen and its removal after wrapping. Ordering alternatives illustrate parent context. Reusable dialog and section compositions are deferred to Level 2.",
+                  "name": "Review gate · Verify 32 px in the eligible single row and the right-aligned, matched-width Delete after wrapping. The textarea follows accepted field rules. Markdown-specific design is deferred to B6.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Review gate · Verify the mandatory destructive gap in the single-row specimen and its removal after wrapping. Ordering alternatives illustrate parent context. Reusable dialog and section compositions are deferred to Level 2."
+                      "content": "Review gate · Verify 32 px in the eligible single row and the right-aligned, matched-width Delete after wrapping. The textarea follows accepted field rules. Markdown-specific design is deferred to B6."
                     }
                   }
                 }
@@ -76517,25 +76541,25 @@
                       }
                     },
                     {
-                      "id": "BRX3j",
+                      "id": "OUOPe",
                       "type": "ref",
                       "ref": "Acuqx",
-                      "name": "EditorFieldRow · Description",
+                      "name": "EditorFieldRow · Article",
                       "variant": {
-                        "placement": "aligned"
+                        "placement": "stacked"
                       },
                       "width": "fill_container",
                       "descendants": {
-                        "ox4SM": {
+                        "G3roF": {
                           "variant": {
                             "state": "optional"
                           }
                         },
-                        "ox4SM/XfhPi": {
-                          "content": "Description"
+                        "G3roF/XfhPi": {
+                          "content": "Article"
                         },
-                        "bye0C": {
-                          "id": "I2TWCh",
+                        "GV0US": {
+                          "id": "zbMzg",
                           "type": "ref",
                           "ref": "JvpSE",
                           "name": "Input",
@@ -76550,10 +76574,10 @@
                             }
                           }
                         },
-                        "GEVqP": {
+                        "hAyJv": {
                           "enabled": false
                         },
-                        "UZtiD": {
+                        "h3O4H": {
                           "enabled": false
                         }
                       }
@@ -76564,12 +76588,6 @@
                       "name": "Actions aligned with visible control edge",
                       "width": "fill_container",
                       "layout": "vertical",
-                      "padding": [
-                        0,
-                        0,
-                        0,
-                        176
-                      ],
                       "children": [
                         {
                           "type": "frame",
@@ -76609,14 +76627,14 @@
                       "id": "Z54Qe",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "Input-aligned · the parent shares the field’s control track.",
+                      "name": "The action starts at the textarea’s visible left edge. Markdown design is deferred to B6.",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "Input-aligned · the parent shares the field’s control track."
+                          "content": "The action starts at the textarea’s visible left edge. Markdown design is deferred to B6."
                         }
                       }
                     }
@@ -76784,14 +76802,14 @@
                   "id": "CmCAc",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Wrapped · the trailing gap returns to 12 px",
+                  "name": "Wrapped · Delete matches the rightmost button above, with a 12 px vertical gap.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Wrapped · the trailing gap returns to 12 px"
+                      "content": "Wrapped · Delete matches the rightmost button above, with a 12 px vertical gap."
                     }
                   }
                 },
@@ -76865,7 +76883,7 @@
                     {
                       "type": "frame",
                       "id": "fZKsy",
-                      "name": "Visible gap 12 px · start",
+                      "name": "Trailing destructive action · rightmost track",
                       "width": "fill_container",
                       "gap": 2,
                       "padding": [
@@ -76873,6 +76891,14 @@
                         -5
                       ],
                       "children": [
+                        {
+                          "type": "frame",
+                          "id": "e2Fpwc",
+                          "name": "Unoccupied leading button track",
+                          "width": "fill_container",
+                          "height": 0,
+                          "layout": "vertical"
+                        },
                         {
                           "id": "OKztP",
                           "type": "ref",
@@ -76916,30 +76942,6 @@
                   "content": "Illustrative gallery group using existing commands. Delete still requires confirmation. No destructive separation applies after wrapping."
                 }
               }
-            },
-            {
-              "type": "rectangle",
-              "id": "RpH8l",
-              "x": 48,
-              "y": 982,
-              "name": "Review outline · EditorFieldRow · Description",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "BRX3j"
-                ],
-                "padding": 8
-              },
-              "width": 1280,
-              "height": 126,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
             },
             {
               "type": "rectangle",
@@ -77040,8 +77042,8 @@
             {
               "type": "rectangle",
               "id": "zECOC",
-              "x": 224,
-              "y": 1113,
+              "x": 48,
+              "y": 1145,
               "name": "Review outline · Visible gap 12 px · start",
               "layoutPosition": "absolute",
               "metadata": {
@@ -77065,7 +77067,7 @@
               "type": "rectangle",
               "id": "JBzhy",
               "x": 48,
-              "y": 1373,
+              "y": 1405,
               "name": "Review outline · Distribute local clusters",
               "layoutPosition": "absolute",
               "metadata": {
@@ -77089,7 +77091,7 @@
               "type": "rectangle",
               "id": "y5QzKW",
               "x": 48,
-              "y": 1591,
+              "y": 1649,
               "name": "Review outline · EditorActionGroup · complete wrapped specimen",
               "layoutPosition": "absolute",
               "metadata": {
