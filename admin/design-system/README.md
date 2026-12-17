@@ -30,6 +30,8 @@ Every review frame has a **Review only** block identifying the component boundar
 
 Name which slots and spacing the component owns. Identify the surrounding headings, surfaces, messages, spacing and arrangements that the parent supplies. State which decisions are open, which rules are already approved, and which compositions belong to a later batch or level. Keep all review notes and markers outside the reusable definitions and their instances.
 
+Level 1 masters consume no B-level components. A master may contain ordinary layout, typography, icons and internal interactions such as links or disclosure controls. Level 2 consumes accepted Level 1 masters. Independently reusable atoms require a demonstrated use case and explicit owner approval.
+
 ## Phase B · Level 1 · Batch 1
 
 The owner accepted Batch 1 at checkpoint `d2a0662` on `codex/kv-74-phase-1`. The **B · Level 1** page contains the accepted `EditorFieldRow` (`Acuqx`), `EditorChoiceGroup` (`vObnl`), and `EditorReadOnlyFields` (`I3QUe6`) masters and contracts. [Linear acceptance record](https://linear.app/knutvandrar/issue/KV-74/reconcile-and-consolidate-the-pencil-design-system#comment-78858c07-ec55-4282-89ba-66818a5a2cee)
@@ -60,7 +62,7 @@ The owner closed Batch 3 after investigating readiness at checkpoint `e0ad8be`. 
 
 ## Phase B · Level 1 · Batch 4
 
-The relationship panel study keeps the existing single-record link and multiple-record disclosure. The complete reusable panel remains a Level 2 candidate pending review of the record link and expanded relationship collection.
+The complete relationship panel is Level 1. It keeps the existing single-record link and multiple-record disclosure. The link, summary and owned result presentation stay internal. B5 still owns independent directory and collection questions where meaningful reuse is demonstrated.
 
 - Use a 320 px fixed width or fluid full width. Align the entity icon with the heading and use secondary text for the record count.
 - Use an 8 px record inset measured from the panel boundary and an equal gap between record links. The 4 px leading accent sits inside the panel boundary. Record links now use 6 px horizontal padding. Preserve the existing vertical padding for each context.
@@ -69,13 +71,13 @@ The relationship panel study keeps the existing single-record link and multiple-
 
 **Deferred to Phase C.** Refine the Route templates directory while preserving its structure. Replace Owner metadata with a standalone Template owner badge using the Tabler crown. Badge colour is undecided. Investigate Current selection and remove it only where it is confirmed redundant. The generic relationship panel does not determine ownership or selection.
 
-**Coverage to carry forward.** Breadcrumbs need an approved inline link treatment that preserves link semantics, focus and wrapping. The Tab atom has a separately authorised Phase A review gate. Tab groups await approval of that atom. Headers and workspace navigation remain in scope for their consuming reviews. Audit coverage before final Phase B acceptance.
+**Orientation and navigation.** The active Pencil masters are `RelationshipPanel` (`AfBYx`), `Breadcrumbs` (`bfBul`), `WorkspaceTabs` (`Q4TyY`) and `SectionIndex` (`DGxAf`). They have no B-level children. Breadcrumbs owns its ancestor links, separators and current item. WorkspaceTabs retains ordinary tab controls, counts and flags. SectionIndex retains links, readiness indicators and its narrow toggle. The existing AdminNavigation also has no B-level dependency. Its shared sidebar and drawer destinations stay in their existing owner, with the shell outside this review. Assembled headers consuming Breadcrumbs or EditorActionGroup and reusable editor assemblies consuming SectionIndex are Level 2. Audit coverage before final Phase B acceptance.
 
 ## Phase A extension · Tab atom
 
 The proposed Tab atom (`V6Q3C4`) is on **A · Tab extension · Owner review**. It follows existing Admin tab usage with a 48 px surface, intrinsic label width and a bottom selection indicator. The Pencil review includes default, hover, selected, selected and hovered, keyboard focus, selected and focused, and disabled states. It shows locale flags, numeric counts including zero, and Processing signals from actual workspace usage.
 
-The existing tablist or routed workspace retains selection, keyboard and scroll behaviour, route or panel ownership, and busy and dirty guards. Only the Tab atom is reopened. Dependent tab-group compositions await explicit approval of the atom.
+The existing tablist or routed workspace retains selection, keyboard and scroll behaviour, route or panel ownership, and busy and dirty guards. The proposal remains pending as a separately authorised investigation of independent reuse. The Phase B review of existing workspace tabs uses their internal controls. Adoption of the proposed atom in any consumer requires explicit approval.
 
 ## Earlier application and Field references
 

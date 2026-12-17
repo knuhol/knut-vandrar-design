@@ -78685,8 +78685,8 @@
           "type": "frame",
           "id": "VrdFg",
           "x": 13024,
-          "y": 1610,
-          "name": "Reference · B4 headers and breadcrumbs [outside active review]",
+          "y": 1650,
+          "name": "Reference · B4 assembled headers [Level 2]",
           "width": 1080,
           "fill": "$surface",
           "layout": "vertical",
@@ -78713,14 +78713,14 @@
               "id": "FgkGz",
               "type": "ref",
               "ref": "AazWk",
-              "name": "Reference · B4 headers and breadcrumbs",
+              "name": "Reference · B4 assembled headers",
               "variant": {
                 "role": "title"
               },
               "width": "fill_container",
               "descendants": {
                 "z2hPXI": {
-                  "content": "Reference · B4 headers and breadcrumbs"
+                  "content": "Reference · B4 assembled headers"
                 }
               }
             },
@@ -78773,14 +78773,14 @@
               "id": "GHOrm",
               "type": "ref",
               "ref": "AazWk",
-              "name": "AdminBreadcrumbs · Ancestors are real links; the current item is plain text. Preserve saved-name fallback, optional tag-group ancestor and narrow wrapping.",
+              "name": "AdminBreadcrumbs · Level 1. Ancestor links and current-page text are internal. Assembled workspace and entity headers that consume Breadcrumbs or EditorActionGroup are Level 2.",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "AdminBreadcrumbs · Ancestors are real links; the current item is plain text. Preserve saved-name fallback, optional tag-group ancestor and narrow wrapping."
+                  "content": "AdminBreadcrumbs · Level 1. Ancestor links and current-page text are internal. Assembled workspace and entity headers that consume Breadcrumbs or EditorActionGroup are Level 2."
                 }
               }
             }
@@ -78789,9 +78789,9 @@
         {
           "type": "frame",
           "id": "r19hJ",
-          "x": 14168,
-          "y": 1610,
-          "name": "Reference · B4 tabs and workspace navigation [outside active review]",
+          "x": 14240,
+          "y": 1650,
+          "name": "Reference · B4 navigation classification",
           "width": 1080,
           "fill": "$surface",
           "layout": "vertical",
@@ -78818,14 +78818,14 @@
               "id": "MC0DC",
               "type": "ref",
               "ref": "AazWk",
-              "name": "Reference · B4 tabs and workspace navigation",
+              "name": "Reference · B4 navigation classification",
               "variant": {
                 "role": "title"
               },
               "width": "fill_container",
               "descendants": {
                 "z2hPXI": {
-                  "content": "Reference · B4 tabs and workspace navigation"
+                  "content": "Reference · B4 navigation classification"
                 }
               }
             },
@@ -78833,14 +78833,14 @@
               "id": "i245u",
               "type": "ref",
               "ref": "AazWk",
-              "name": "Evidence retained for a future review. There is no tab or navigation proposal in the current batch.",
+              "name": "Classification record · WorkspaceTabs and SectionIndex are back in Level 1 review. Shared AdminNavigation also has no B-level children in its current form. Preserve the existing shared navigation and shell boundaries.",
               "variant": {
                 "role": "body"
               },
               "width": "fill_container",
               "descendants": {
                 "hcias": {
-                  "content": "Evidence retained for a future review. There is no tab or navigation proposal in the current batch."
+                  "content": "Classification record · WorkspaceTabs and SectionIndex are back in Level 1 review. Shared AdminNavigation also has no B-level children in its current form. Preserve the existing shared navigation and shell boundaries."
                 }
               }
             },
@@ -78878,14 +78878,14 @@
               "id": "xn9cz",
               "type": "ref",
               "ref": "AazWk",
-              "name": "Concrete atom gap · The proposed Tab atom is on A · Tab extension · Owner review. Tab groups await its approval. Sidebar and drawer keep the existing AdminNavigation.",
+              "name": "Phase A · Tab atom remains a separately authorised pending proposal. WorkspaceTabs is reviewed with its actual internal controls. No primitive is required solely for hierarchy.",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "Concrete atom gap · The proposed Tab atom is on A · Tab extension · Owner review. Tab groups await its approval. Sidebar and drawer keep the existing AdminNavigation."
+                  "content": "Phase A · Tab atom remains a separately authorised pending proposal. WorkspaceTabs is reviewed with its actual internal controls. No primitive is required solely for hierarchy."
                 }
               }
             }
@@ -78894,9 +78894,9 @@
         {
           "type": "frame",
           "id": "ET83p",
-          "x": 15312,
-          "y": 1610,
-          "name": "Reference · B4 editor sections and collection dependencies [outside active review]",
+          "x": 15464,
+          "y": 1650,
+          "name": "Reference · B4 Level 2 consumers and Phase C",
           "width": 1080,
           "fill": "$surface",
           "layout": "vertical",
@@ -78923,14 +78923,14 @@
               "id": "NNsZl",
               "type": "ref",
               "ref": "AazWk",
-              "name": "Reference · B4 editor sections and collection dependencies",
+              "name": "Reference · B4 Level 2 consumers and Phase C",
               "variant": {
                 "role": "title"
               },
               "width": "fill_container",
               "descendants": {
                 "z2hPXI": {
-                  "content": "Reference · B4 editor sections and collection dependencies"
+                  "content": "Reference · B4 Level 2 consumers and Phase C"
                 }
               }
             },
@@ -78938,14 +78938,14 @@
               "id": "T2KQf",
               "type": "ref",
               "ref": "AazWk",
-              "name": "Evidence retained for consuming reviews. Local details and indexed editor accordions preserve their existing ownership.",
+              "name": "The standalone SectionIndex is in the active Level 1 review. Assembled editor sections and scoped consumers remain separate.",
               "variant": {
                 "role": "body"
               },
               "width": "fill_container",
               "descendants": {
                 "hcias": {
-                  "content": "Evidence retained for consuming reviews. Local details and indexed editor accordions preserve their existing ownership."
+                  "content": "The standalone SectionIndex is in the active Level 1 review. Assembled editor sections and scoped consumers remain separate."
                 }
               }
             },
@@ -78953,14 +78953,14 @@
               "id": "AhzdZ",
               "type": "ref",
               "ref": "AazWk",
-              "name": "EditorSections keeps navigation, expansion coordination and focus after scroll. SectionIndex keeps current, disabled and dirty semantics. Assembled headers and editor sections remain Level 2.",
+              "name": "SectionIndex is Level 1 with internal navigation links and indicators. EditorSections owns follow, expansion and focus. Reusable assembly consuming SectionIndex is Level 2.",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "EditorSections keeps navigation, expansion coordination and focus after scroll. SectionIndex keeps current, disabled and dirty semantics. Assembled headers and editor sections remain Level 2."
+                  "content": "SectionIndex is Level 1 with internal navigation links and indicators. EditorSections owns follow, expansion and focus. Reusable assembly consuming SectionIndex is Level 2."
                 }
               }
             },
@@ -78968,14 +78968,14 @@
               "id": "nXt99",
               "type": "ref",
               "ref": "AazWk",
-              "name": "RelationshipPanel and RelationshipDisclosure use independent DirectoryLink or RelationLink rows. Collection behaviour includes loading, search above five, scrolling, paging and recovery. Finalise the panel after the B5 link and collection dependencies are reviewed.",
+              "name": "RelationshipPanel and RelationshipDisclosure form a complete Level 1 panel. Links, counts and results may remain internal. Existing loading, search above five, scrolling, paging and recovery stay intact.",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "RelationshipPanel and RelationshipDisclosure use independent DirectoryLink or RelationLink rows. Collection behaviour includes loading, search above five, scrolling, paging and recovery. Finalise the panel after the B5 link and collection dependencies are reviewed."
+                  "content": "RelationshipPanel and RelationshipDisclosure form a complete Level 1 panel. Links, counts and results may remain internal. Existing loading, search above five, scrolling, paging and recovery stay intact."
                 }
               }
             },
@@ -78983,14 +78983,14 @@
               "id": "L8tDbM",
               "type": "ref",
               "ref": "AazWk",
-              "name": "Breadcrumb link styling also lacks a dedicated approved Pencil atom. Preserve the existing route and link behaviour. Any new link atom requires owner approval for Phase A.",
+              "name": "Breadcrumbs are Level 1 and have their own ancestor links. An independently reusable link atom would require its own justification and owner approval.",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "Breadcrumb link styling also lacks a dedicated approved Pencil atom. Preserve the existing route and link behaviour. Any new link atom requires owner approval for Phase A."
+                  "content": "Breadcrumbs are Level 1 and have their own ancestor links. An independently reusable link atom would require its own justification and owner approval."
                 }
               }
             },
@@ -79151,14 +79151,14 @@
                   "id": "G2IhxE",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Review gate · Verify heading alignment, 8 px record inset and gap, 320 px fixed width and one optional approved badge per record. The complete reusable panel remains a Level 2 candidate pending B5 link and collection contracts.",
+                  "name": "Review gate · Verify heading alignment, record inset and gap, sized panels and one optional approved badge per record. The complete panel is Level 1. Its links, disclosure and records are internal.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Review gate · Verify heading alignment, 8 px record inset and gap, 320 px fixed width and one optional approved badge per record. The complete reusable panel remains a Level 2 candidate pending B5 link and collection contracts."
+                      "content": "Review gate · Verify heading alignment, record inset and gap, sized panels and one optional approved badge per record. The complete panel is Level 1. Its links, disclosure and records are internal."
                     }
                   }
                 }
@@ -80750,14 +80750,14 @@
                   "id": "eIFz1",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Review gate · Review metadata alignment, stacked panels and keyboard focus against the existing relationship design. B5 still owns the reusable link and expanded relationship collection.",
+                  "name": "Review gate · Review narrow layout, metadata and link focus. Review the complete Level 1 panel here. Broader directory and collection questions remain in B5.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Review gate · Review metadata alignment, stacked panels and keyboard focus against the existing relationship design. B5 still owns the reusable link and expanded relationship collection."
+                      "content": "Review gate · Review narrow layout, metadata and link focus. Review the complete Level 1 panel here. Broader directory and collection questions remain in B5."
                     }
                   }
                 }
@@ -82553,7 +82553,7 @@
               "type": "rectangle",
               "id": "gSuy4",
               "x": 432,
-              "y": 414,
+              "y": 388,
               "name": "Review outline · Relationship panel · Linked trail",
               "layoutPosition": "absolute",
               "metadata": {
@@ -82577,7 +82577,7 @@
               "type": "rectangle",
               "id": "ofrc3",
               "x": 772,
-              "y": 414,
+              "y": 388,
               "name": "Review outline · Relationship panel · Linked hike",
               "layoutPosition": "absolute",
               "metadata": {
@@ -82601,7 +82601,7 @@
               "type": "rectangle",
               "id": "O2C5B",
               "x": 48,
-              "y": 698,
+              "y": 672,
               "name": "Review outline · Relationship panel · Linked hikes",
               "layoutPosition": "absolute",
               "metadata": {
@@ -82625,7 +82625,7 @@
               "type": "rectangle",
               "id": "e9A3h",
               "x": 48,
-              "y": 794,
+              "y": 768,
               "name": "Review outline · Relationship panel · Linked route template",
               "layoutPosition": "absolute",
               "metadata": {
@@ -82649,7 +82649,7 @@
               "type": "rectangle",
               "id": "I7k2l",
               "x": 452,
-              "y": 698,
+              "y": 672,
               "name": "Review outline · Relationship panel · Linked hikes",
               "layoutPosition": "absolute",
               "metadata": {
@@ -82673,7 +82673,7 @@
               "type": "rectangle",
               "id": "L8MQkf",
               "x": 452,
-              "y": 906,
+              "y": 880,
               "name": "Review outline · Relationship panel · Linked route template",
               "layoutPosition": "absolute",
               "metadata": {
@@ -82697,7 +82697,7 @@
               "type": "rectangle",
               "id": "q5KLwk",
               "x": 856,
-              "y": 656,
+              "y": 630,
               "name": "Review outline · Relationship panel · Linked trail",
               "layoutPosition": "absolute",
               "metadata": {
@@ -82721,7 +82721,7 @@
               "type": "rectangle",
               "id": "v9mE3b",
               "x": 856,
-              "y": 770,
+              "y": 744,
               "name": "Review outline · Relationship panel · Linked hike",
               "layoutPosition": "absolute",
               "metadata": {
@@ -82759,6 +82759,4189 @@
               "strokeWidth": "$focus-width",
               "strokeAlignment": "outer",
               "cornerRadius": "$corner"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "tbl7y",
+          "x": 15984,
+          "y": 0,
+          "name": "B4 · RelationshipPanel · Level 1 [Batch 4 · pending]",
+          "width": 1184,
+          "fill": "$surface",
+          "layout": "vertical",
+          "gap": 20,
+          "padding": 32,
+          "clip": true,
+          "children": [
+            {
+              "id": "XjoUN",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "KV-74 / Phase B / Level 1 / Batch 4 / Owner review",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "KV-74 / Phase B / Level 1 / Batch 4 / Owner review"
+                }
+              }
+            },
+            {
+              "id": "BXHaS",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "B4 · RelationshipPanel · Level 1",
+              "variant": {
+                "role": "title"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "z2hPXI": {
+                  "content": "B4 · RelationshipPanel · Level 1"
+                }
+              }
+            },
+            {
+              "id": "p6ETbc",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "The complete panel owns its heading, single link, or multiple-record disclosure and visible results.",
+              "variant": {
+                "role": "body"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "hcias": {
+                  "content": "The complete panel owns its heading, single link, or multiple-record disclosure and visible results."
+                }
+              }
+            },
+            {
+              "type": "frame",
+              "id": "TcZ4L",
+              "name": "Review only · scope and gate",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "review notes only"
+              },
+              "width": "fill_container",
+              "fill": "$group-surface",
+              "cornerRadius": "$corner",
+              "layout": "vertical",
+              "gap": 4,
+              "padding": [
+                12,
+                16
+              ],
+              "children": [
+                {
+                  "id": "CU3qA",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "REVIEW ONLY  /  BOUNDARY, OWNERSHIP AND GATE",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "REVIEW ONLY  /  BOUNDARY, OWNERSHIP AND GATE"
+                    }
+                  }
+                },
+                {
+                  "id": "roXS9",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Boundary · Each outline encloses a complete panel. Its heading, disclosure summary, record links, supporting metadata and optional badge are internal.",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Boundary · Each outline encloses a complete panel. Its heading, disclosure summary, record links, supporting metadata and optional badge are internal."
+                    }
+                  }
+                },
+                {
+                  "id": "ub86b",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Ownership · The panel consumes approved atoms and ordinary internal elements. The parent supplies entity, records, focus/accessibility context and either a 320 px fixed width or the fluid track.",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Ownership · The panel consumes approved atoms and ordinary internal elements. The parent supplies entity, records, focus/accessibility context and either a 320 px fixed width or the fluid track."
+                    }
+                  }
+                },
+                {
+                  "id": "b4R6z",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Review gate · Review the full Level 1 boundary and its fixed and fluid uses. Existing links, toggling, search, loading, scrolling, paging and recovery stay in their current consumers.",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Review gate · Review the full Level 1 boundary and its fixed and fluid uses. Existing links, toggling, search, loading, scrolling, paging and recovery stay in their current consumers."
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "aDPK9",
+              "name": "Complete panel master variants",
+              "width": "fill_container",
+              "layout": "vertical",
+              "padding": 12,
+              "children": [
+                {
+                  "type": "variants",
+                  "id": "AfBYx",
+                  "name": "RelationshipPanel [B · Level 1 · Batch 4 · proposed]",
+                  "metadata": {
+                    "type": "design-system",
+                    "classification": "B",
+                    "level": 1,
+                    "batch": 4,
+                    "approval": "pending",
+                    "exportName": "RelationshipPanel"
+                  },
+                  "width": "fill_container",
+                  "gap": 24,
+                  "reusable": {
+                    "presentation": [
+                      "single",
+                      "collapsed",
+                      "expanded"
+                    ]
+                  },
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "BJIHV",
+                      "name": "single",
+                      "width": 320,
+                      "stroke": "$panel-outline-hike",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "fill": "$panel-hike",
+                      "cornerRadius": "$corner",
+                      "reusable": {
+                        "presentation": "single"
+                      },
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "jb5GU",
+                          "name": "Approved entity leading edge",
+                          "width": "fill_container",
+                          "stroke": "$entity-hike",
+                          "strokeWidth": {
+                            "left": 4
+                          },
+                          "strokeAlignment": "inner",
+                          "cornerRadius": "$corner",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "padding": 8,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "X26Sa",
+                              "name": "Relationship heading",
+                              "width": "fill_container",
+                              "cornerRadius": "$corner",
+                              "gap": 8,
+                              "padding": [
+                                0,
+                                6
+                              ],
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "aeX5a",
+                                  "name": "Icon aligned with heading line",
+                                  "width": 20,
+                                  "layout": "vertical",
+                                  "padding": [
+                                    3,
+                                    0,
+                                    0,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "oSbso",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Entity icon",
+                                      "variant": {
+                                        "meaning": "Hike",
+                                        "size": "detail"
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "z6zwRF",
+                                  "name": "Relationship heading and count",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 2,
+                                  "children": [
+                                    {
+                                      "id": "U9Ahkg",
+                                      "type": "ref",
+                                      "ref": "AazWk",
+                                      "name": "Linked hike",
+                                      "width": "fill_container",
+                                      "variant": {
+                                        "role": "meta"
+                                      },
+                                      "descendants": {
+                                        "W8BkX5": {
+                                          "fill": "$entity-hike",
+                                          "content": "Linked hike"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "aqPGE",
+                              "name": "Independent record link · Bohusleden",
+                              "width": "fill_container",
+                              "fill": {
+                                "type": "gradient",
+                                "gradientType": "linear",
+                                "enabled": true,
+                                "opacity": 0.03,
+                                "rotation": 0,
+                                "size": {
+                                  "height": 1
+                                },
+                                "colors": [
+                                  {
+                                    "color": "$ink-primary",
+                                    "position": 0
+                                  },
+                                  {
+                                    "color": "$ink-primary",
+                                    "position": 1
+                                  }
+                                ]
+                              },
+                              "cornerRadius": "$corner",
+                              "gap": 8,
+                              "padding": [
+                                4,
+                                6
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "id": "D1ZFA2",
+                                  "type": "ref",
+                                  "ref": "AazWk",
+                                  "name": "Bohusleden",
+                                  "width": "fill_container",
+                                  "variant": {
+                                    "role": "body"
+                                  },
+                                  "descendants": {
+                                    "hcias": {
+                                      "content": "Bohusleden"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "MuRnc",
+                                  "type": "ref",
+                                  "ref": "VksmB",
+                                  "name": "Consumer-supplied Draft badge",
+                                  "variant": {
+                                    "published": "false"
+                                  },
+                                  "enabled": false
+                                },
+                                {
+                                  "id": "uiaac",
+                                  "type": "ref",
+                                  "ref": "Imx1x",
+                                  "name": "Direct link direction",
+                                  "variant": {
+                                    "meaning": "Open relation",
+                                    "size": "detail"
+                                  },
+                                  "descendants": {
+                                    "G7F1t": {
+                                      "stroke": "$ink-secondary"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "E1rzSW",
+                      "name": "collapsed",
+                      "width": 320,
+                      "stroke": "$panel-outline-hike",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "fill": "$panel-hike",
+                      "cornerRadius": "$corner",
+                      "reusable": {
+                        "presentation": "collapsed"
+                      },
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "kwHBT",
+                          "name": "Approved entity leading edge",
+                          "width": "fill_container",
+                          "stroke": "$entity-hike",
+                          "strokeWidth": {
+                            "left": 4
+                          },
+                          "strokeAlignment": "inner",
+                          "cornerRadius": "$corner",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "padding": 8,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "V7wOK",
+                              "name": "Native disclosure summary",
+                              "width": "fill_container",
+                              "cornerRadius": "$corner",
+                              "gap": 8,
+                              "padding": [
+                                4,
+                                6
+                              ],
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "DjCnp",
+                                  "name": "Icon aligned with heading line",
+                                  "width": 20,
+                                  "layout": "vertical",
+                                  "padding": [
+                                    3,
+                                    0,
+                                    0,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "QgjoY",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Entity icon",
+                                      "variant": {
+                                        "meaning": "Hike",
+                                        "size": "detail"
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "IBkVy",
+                                  "name": "Relationship heading and count",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 2,
+                                  "children": [
+                                    {
+                                      "id": "eHgHu",
+                                      "type": "ref",
+                                      "ref": "AazWk",
+                                      "name": "Linked hikes",
+                                      "width": "fill_container",
+                                      "variant": {
+                                        "role": "meta"
+                                      },
+                                      "descendants": {
+                                        "W8BkX5": {
+                                          "fill": "$entity-hike",
+                                          "content": "Linked hikes"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "mwsY2",
+                                      "type": "ref",
+                                      "ref": "AazWk",
+                                      "name": "2 hikes",
+                                      "width": "fill_container",
+                                      "variant": {
+                                        "role": "body"
+                                      },
+                                      "descendants": {
+                                        "hcias": {
+                                          "fill": "$ink-secondary",
+                                          "content": "2 hikes"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "JRfXH",
+                                  "name": "Disclosure cue alignment",
+                                  "width": 20,
+                                  "layout": "vertical",
+                                  "padding": [
+                                    18,
+                                    0,
+                                    0,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "YUjFz",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Disclosure direction",
+                                      "variant": {
+                                        "meaning": "Open relation",
+                                        "size": "detail"
+                                      },
+                                      "descendants": {
+                                        "G7F1t": {
+                                          "stroke": "$ink-secondary"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "U0115",
+                      "name": "expanded",
+                      "width": 320,
+                      "stroke": "$panel-outline-hike",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "fill": "$panel-hike",
+                      "cornerRadius": "$corner",
+                      "reusable": {
+                        "presentation": "expanded"
+                      },
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "X36LB",
+                          "name": "Approved entity leading edge",
+                          "width": "fill_container",
+                          "stroke": "$entity-hike",
+                          "strokeWidth": {
+                            "left": 4
+                          },
+                          "strokeAlignment": "inner",
+                          "cornerRadius": "$corner",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "padding": 8,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "YVc0K",
+                              "name": "Native disclosure summary",
+                              "width": "fill_container",
+                              "cornerRadius": "$corner",
+                              "gap": 8,
+                              "padding": [
+                                4,
+                                6
+                              ],
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "B7z7E",
+                                  "name": "Icon aligned with heading line",
+                                  "width": 20,
+                                  "layout": "vertical",
+                                  "padding": [
+                                    3,
+                                    0,
+                                    0,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "gnrGU",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Entity icon",
+                                      "variant": {
+                                        "meaning": "Hike",
+                                        "size": "detail"
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "uIgN1",
+                                  "name": "Relationship heading and count",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 2,
+                                  "children": [
+                                    {
+                                      "id": "a8vYZS",
+                                      "type": "ref",
+                                      "ref": "AazWk",
+                                      "name": "Linked hikes",
+                                      "width": "fill_container",
+                                      "variant": {
+                                        "role": "meta"
+                                      },
+                                      "descendants": {
+                                        "W8BkX5": {
+                                          "fill": "$entity-hike",
+                                          "content": "Linked hikes"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "HC7uK",
+                                      "type": "ref",
+                                      "ref": "AazWk",
+                                      "name": "2 hikes",
+                                      "width": "fill_container",
+                                      "variant": {
+                                        "role": "body"
+                                      },
+                                      "descendants": {
+                                        "hcias": {
+                                          "fill": "$ink-secondary",
+                                          "content": "2 hikes"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "Kdju6",
+                                  "name": "Disclosure cue alignment",
+                                  "width": 20,
+                                  "layout": "vertical",
+                                  "padding": [
+                                    18,
+                                    0,
+                                    0,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "e26ZDp",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Disclosure direction",
+                                      "variant": {
+                                        "meaning": "Open section",
+                                        "size": "detail"
+                                      },
+                                      "descendants": {
+                                        "MZY1Q": {
+                                          "stroke": "$ink-secondary"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "e2AaY",
+                              "name": "Independent record link · Spring walk",
+                              "width": "fill_container",
+                              "fill": {
+                                "type": "gradient",
+                                "gradientType": "linear",
+                                "enabled": true,
+                                "opacity": 0.03,
+                                "rotation": 0,
+                                "size": {
+                                  "height": 1
+                                },
+                                "colors": [
+                                  {
+                                    "color": "$ink-primary",
+                                    "position": 0
+                                  },
+                                  {
+                                    "color": "$ink-primary",
+                                    "position": 1
+                                  }
+                                ]
+                              },
+                              "cornerRadius": "$corner",
+                              "gap": 8,
+                              "padding": [
+                                4,
+                                6
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "id": "rc3fi",
+                                  "type": "ref",
+                                  "ref": "AazWk",
+                                  "name": "Spring walk",
+                                  "width": "fill_container",
+                                  "variant": {
+                                    "role": "body"
+                                  },
+                                  "descendants": {
+                                    "hcias": {
+                                      "content": "Spring walk"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "Xb2Zj",
+                                  "type": "ref",
+                                  "ref": "Imx1x",
+                                  "name": "Direct link direction",
+                                  "variant": {
+                                    "meaning": "Open relation",
+                                    "size": "detail"
+                                  },
+                                  "descendants": {
+                                    "G7F1t": {
+                                      "stroke": "$ink-secondary"
+                                    }
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "ukpKN",
+                              "name": "Independent record link · Southbound",
+                              "width": "fill_container",
+                              "fill": {
+                                "type": "gradient",
+                                "gradientType": "linear",
+                                "enabled": true,
+                                "opacity": 0.03,
+                                "rotation": 0,
+                                "size": {
+                                  "height": 1
+                                },
+                                "colors": [
+                                  {
+                                    "color": "$ink-primary",
+                                    "position": 0
+                                  },
+                                  {
+                                    "color": "$ink-primary",
+                                    "position": 1
+                                  }
+                                ]
+                              },
+                              "cornerRadius": "$corner",
+                              "gap": 8,
+                              "padding": [
+                                4,
+                                6
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "id": "j3vABK",
+                                  "type": "ref",
+                                  "ref": "AazWk",
+                                  "name": "Southbound",
+                                  "width": "fill_container",
+                                  "variant": {
+                                    "role": "body"
+                                  },
+                                  "descendants": {
+                                    "hcias": {
+                                      "content": "Southbound"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "q3fCA",
+                                  "type": "ref",
+                                  "ref": "Imx1x",
+                                  "name": "Direct link direction",
+                                  "variant": {
+                                    "meaning": "Open relation",
+                                    "size": "detail"
+                                  },
+                                  "descendants": {
+                                    "G7F1t": {
+                                      "stroke": "$ink-secondary"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "fd6Eu",
+              "name": "Linked widths · same complete master",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "NR433",
+                  "name": "320 px fixed example",
+                  "width": 378,
+                  "fill": "$group-surface",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "gap": "$space-16",
+                  "padding": "$space-24",
+                  "children": [
+                    {
+                      "id": "D767jU",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Linked master · 320 px fixed",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Linked master · 320 px fixed"
+                        }
+                      }
+                    },
+                    {
+                      "id": "N6yBJ",
+                      "type": "ref",
+                      "ref": "AfBYx",
+                      "name": "RelationshipPanel · fixed",
+                      "variant": {
+                        "presentation": "single"
+                      },
+                      "width": 320
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "vJMyP",
+                  "name": "Fluid width example",
+                  "width": "fill_container",
+                  "fill": "$group-surface",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "gap": "$space-16",
+                  "padding": "$space-24",
+                  "children": [
+                    {
+                      "id": "nElk0",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Linked master · fluid width",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Linked master · fluid width"
+                        }
+                      }
+                    },
+                    {
+                      "id": "GtysD",
+                      "type": "ref",
+                      "ref": "AfBYx",
+                      "name": "RelationshipPanel · fluid",
+                      "variant": {
+                        "presentation": "expanded"
+                      },
+                      "width": "fill_container"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "DiYdA",
+              "name": "Anatomy · review annotations",
+              "width": "fill_container",
+              "gap": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "SkO2F",
+                  "name": "Required inputs",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": "$space-4",
+                  "children": [
+                    {
+                      "id": "nk8fl",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Required inputs",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Required inputs"
+                        }
+                      }
+                    },
+                    {
+                      "id": "fuDd9",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Entity and relationship heading. Supply the record link or the count and governed collection state. The summary and the revealed links retain independent targets.",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Entity and relationship heading. Supply the record link or the count and governed collection state. The summary and the revealed links retain independent targets."
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "iBCsL",
+                  "name": "Optional inputs",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": "$space-4",
+                  "children": [
+                    {
+                      "id": "jNLUo",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Optional inputs",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Optional inputs"
+                        }
+                      }
+                    },
+                    {
+                      "id": "oRySv",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Each record can include contextual metadata and at most one approved standalone badge. The consumer supplies their content. The panel places them.",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Each record can include contextual metadata and at most one approved standalone badge. The consumer supplies their content. The panel places them."
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "b9PIuT",
+              "name": "Anatomy · review annotations",
+              "width": "fill_container",
+              "gap": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "CzhI8",
+                  "name": "Panel owns",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": "$space-4",
+                  "children": [
+                    {
+                      "id": "kO867",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Panel owns",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Panel owns"
+                        }
+                      }
+                    },
+                    {
+                      "id": "l38Ei",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Tinted boundary, inset, record spacing, heading/icon alignment, count appearance, link/disclosure cues and separate hover targets. Presentation is single, collapsed or expanded.",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Tinted boundary, inset, record spacing, heading/icon alignment, count appearance, link/disclosure cues and separate hover targets. Presentation is single, collapsed or expanded."
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "CbndU",
+                  "name": "Parent owns",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": "$space-4",
+                  "children": [
+                    {
+                      "id": "jyaRX",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Parent owns",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Parent owns"
+                        }
+                      }
+                    },
+                    {
+                      "id": "FKjZ8",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Record identity, destination, relationship query/state, containing arrangement, and fixed or fluid width. Zero results follow the caller’s existing rule. Large collection functionality is preserved.",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Record identity, destination, relationship query/state, containing arrangement, and fixed or fluid width. Zero results follow the caller’s existing rule. Large collection functionality is preserved."
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "e5xHF",
+              "x": 36,
+              "y": 428,
+              "name": "Review outline · single",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "complete Level 1 review unit",
+                "targets": [
+                  "BJIHV"
+                ],
+                "padding": 8
+              },
+              "width": 336,
+              "height": 102,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "qV81U",
+              "x": 380,
+              "y": 428,
+              "name": "Review outline · collapsed",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "complete Level 1 review unit",
+                "targets": [
+                  "E1rzSW"
+                ],
+                "padding": 8
+              },
+              "width": 336,
+              "height": 96,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "tuPbT",
+              "x": 724,
+              "y": 428,
+              "name": "Review outline · expanded",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "complete Level 1 review unit",
+                "targets": [
+                  "U0115"
+                ],
+                "padding": 8
+              },
+              "width": 336,
+              "height": 184,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "umsvz",
+              "x": 48,
+              "y": 694,
+              "name": "Review outline · RelationshipPanel · fixed",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "complete Level 1 review unit",
+                "targets": [
+                  "N6yBJ"
+                ],
+                "padding": 8
+              },
+              "width": 336,
+              "height": 102,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "A3BsUF",
+              "x": 450,
+              "y": 694,
+              "name": "Review outline · RelationshipPanel · fluid",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "complete Level 1 review unit",
+                "targets": [
+                  "GtysD"
+                ],
+                "padding": 8
+              },
+              "width": 686,
+              "height": 184,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "XQRns",
+          "x": 17300,
+          "y": 0,
+          "name": "B4.02 · Breadcrumbs · Level 1 [Batch 4 · pending]",
+          "width": 1248,
+          "fill": "$surface",
+          "layout": "vertical",
+          "gap": 20,
+          "padding": 32,
+          "clip": true,
+          "children": [
+            {
+              "id": "WD0t6",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "KV-74 / Phase B / Level 1 / Batch 4 / Owner review",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "KV-74 / Phase B / Level 1 / Batch 4 / Owner review"
+                }
+              }
+            },
+            {
+              "id": "M1Tck1",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "B4.02 · Breadcrumbs · Level 1",
+              "variant": {
+                "role": "title"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "z2hPXI": {
+                  "content": "B4.02 · Breadcrumbs · Level 1"
+                }
+              }
+            },
+            {
+              "id": "WO6aA",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Reconcile the existing ancestor links and current page label. The whole trail is the reusable navigation unit.",
+              "variant": {
+                "role": "body"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "hcias": {
+                  "content": "Reconcile the existing ancestor links and current page label. The whole trail is the reusable navigation unit."
+                }
+              }
+            },
+            {
+              "type": "frame",
+              "id": "G3acwS",
+              "name": "Review only · scope and gate",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "review notes only"
+              },
+              "width": "fill_container",
+              "fill": "$group-surface",
+              "cornerRadius": "$corner",
+              "layout": "vertical",
+              "gap": 4,
+              "padding": [
+                12,
+                16
+              ],
+              "children": [
+                {
+                  "id": "bhxPk",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "REVIEW ONLY  /  BOUNDARY, OWNERSHIP AND GATE",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "REVIEW ONLY  /  BOUNDARY, OWNERSHIP AND GATE"
+                    }
+                  }
+                },
+                {
+                  "id": "o1Ckz",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Boundary · Dashed outlines enclose the complete trail only. Workspace headings and route captions are evidence.",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Boundary · Dashed outlines enclose the complete trail only. Workspace headings and route captions are evidence."
+                    }
+                  }
+                },
+                {
+                  "id": "qI0HK",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Ownership · Ancestor links, their decorative separators and the non-link current page are internal to Breadcrumbs. The surrounding header owns placement.",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Ownership · Ancestor links, their decorative separators and the non-link current page are internal to Breadcrumbs. The surrounding header owns placement."
+                    }
+                  }
+                },
+                {
+                  "id": "OGxk5",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Review gate · Review link/current-page distinction, saved-name fallback and wrapping. The route and destinations stay the same. Assembled headers consuming Breadcrumbs remain Level 2.",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Review gate · Review link/current-page distinction, saved-name fallback and wrapping. The route and destinations stay the same. Assembled headers consuming Breadcrumbs remain Level 2."
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "mC1i7",
+              "name": "Breadcrumbs · isolated wide and narrow states",
+              "width": "fill_container",
+              "layout": "vertical",
+              "padding": 12,
+              "children": [
+                {
+                  "type": "variants",
+                  "id": "bfBul",
+                  "name": "Breadcrumbs [B · Level 1 · Batch 4 · proposed]",
+                  "metadata": {
+                    "type": "design-system",
+                    "classification": "B",
+                    "level": 1,
+                    "batch": 4,
+                    "approval": "pending",
+                    "exportName": "Breadcrumbs"
+                  },
+                  "width": "fill_container",
+                  "gap": 32,
+                  "reusable": {
+                    "presentation": [
+                      "inline",
+                      "wrapped"
+                    ]
+                  },
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Q9ywX",
+                      "name": "inline",
+                      "width": 680,
+                      "reusable": {
+                        "presentation": "inline"
+                      },
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Xqu5v",
+                          "name": "Ancestor links",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "tcGFp",
+                              "name": "Ancestor 1",
+                              "height": 28,
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "id": "K7fb1",
+                                  "type": "ref",
+                                  "ref": "AazWk",
+                                  "name": "Tags",
+                                  "variant": {
+                                    "role": "meta"
+                                  },
+                                  "width": 42,
+                                  "descendants": {
+                                    "W8BkX5": {
+                                      "content": "Tags",
+                                      "fill": "$interactive"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "o4myBb",
+                                  "type": "ref",
+                                  "ref": "Imx1x",
+                                  "name": "Decorative separator",
+                                  "variant": {
+                                    "meaning": "Open relation",
+                                    "size": "detail"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "D8U5pL",
+                              "name": "Ancestor 2",
+                              "height": 28,
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "id": "KNTxN",
+                                  "type": "ref",
+                                  "ref": "AazWk",
+                                  "name": "Group: Terrain",
+                                  "variant": {
+                                    "role": "meta"
+                                  },
+                                  "width": 128,
+                                  "descendants": {
+                                    "W8BkX5": {
+                                      "content": "Group: Terrain",
+                                      "fill": "$interactive"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "ZiAKv",
+                                  "type": "ref",
+                                  "ref": "Imx1x",
+                                  "name": "Decorative separator",
+                                  "variant": {
+                                    "meaning": "Open relation",
+                                    "size": "detail"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "FgDhG",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Tag: Mountain huts and shelters",
+                          "variant": {
+                            "role": "meta"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "W8BkX5": {
+                              "content": "Tag: Mountain huts and shelters"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "mtWfw",
+                      "name": "wrapped",
+                      "width": 320,
+                      "reusable": {
+                        "presentation": "wrapped"
+                      },
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "JQdOO",
+                          "name": "Ancestor links",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "KGkVR",
+                              "name": "Ancestor 1",
+                              "height": 44,
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "id": "u61ur",
+                                  "type": "ref",
+                                  "ref": "AazWk",
+                                  "name": "Tags",
+                                  "variant": {
+                                    "role": "meta"
+                                  },
+                                  "width": 44,
+                                  "descendants": {
+                                    "W8BkX5": {
+                                      "content": "Tags",
+                                      "fill": "$interactive"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "sgg4c",
+                                  "type": "ref",
+                                  "ref": "Imx1x",
+                                  "name": "Decorative separator",
+                                  "variant": {
+                                    "meaning": "Open relation",
+                                    "size": "detail"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "y4Kpy",
+                              "name": "Ancestor 2",
+                              "height": 44,
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "id": "s2s3g7",
+                                  "type": "ref",
+                                  "ref": "AazWk",
+                                  "name": "Group: Terrain",
+                                  "variant": {
+                                    "role": "meta"
+                                  },
+                                  "width": 128,
+                                  "descendants": {
+                                    "W8BkX5": {
+                                      "content": "Group: Terrain",
+                                      "fill": "$interactive"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "ULru5",
+                                  "type": "ref",
+                                  "ref": "Imx1x",
+                                  "name": "Decorative separator",
+                                  "variant": {
+                                    "meaning": "Open relation",
+                                    "size": "detail"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "wKN0o",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Tag: Mountain huts and shelters",
+                          "variant": {
+                            "role": "meta"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "W8BkX5": {
+                              "content": "Tag: Mountain huts and shelters"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "VhDO3",
+              "name": "Routes in context",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "u4QU7g",
+                  "name": "Tags · desktop trail",
+                  "width": "fill_container",
+                  "fill": "$group-surface",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "gap": "$space-16",
+                  "padding": "$space-24",
+                  "children": [
+                    {
+                      "id": "Pzmj3",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Tags · desktop trail",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Tags · desktop trail"
+                        }
+                      }
+                    },
+                    {
+                      "id": "gevqg",
+                      "type": "ref",
+                      "ref": "bfBul",
+                      "name": "Breadcrumbs · inline",
+                      "variant": {
+                        "presentation": "inline"
+                      },
+                      "width": "fill_container"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "lqTzR",
+                  "name": "Tags · narrow trail",
+                  "width": 384,
+                  "fill": "$group-surface",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "gap": "$space-16",
+                  "padding": "$space-24",
+                  "children": [
+                    {
+                      "id": "hbLeC",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Tags · narrow trail",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Tags · narrow trail"
+                        }
+                      }
+                    },
+                    {
+                      "id": "OivcQ",
+                      "type": "ref",
+                      "ref": "bfBul",
+                      "name": "Breadcrumbs · wrapped",
+                      "variant": {
+                        "presentation": "wrapped"
+                      },
+                      "width": "fill_container"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "k9IB9",
+              "name": "Saved and fallback name evidence",
+              "width": "fill_container",
+              "fill": "$group-surface",
+              "cornerRadius": "$corner",
+              "layout": "vertical",
+              "gap": "$space-16",
+              "padding": "$space-24",
+              "children": [
+                {
+                  "id": "OCxGH",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Existing breadcrumb routes",
+                  "variant": {
+                    "role": "panel"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "e5V4aR": {
+                      "content": "Existing breadcrumb routes"
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "pk9JS",
+                  "name": "Existing route example",
+                  "width": "fill_container",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "G4CqdI",
+                      "name": "Ancestor links",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "yf30f",
+                          "name": "Ancestor 1",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "fdd6o",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "Hikes",
+                              "variant": {
+                                "role": "meta"
+                              },
+                              "width": 54,
+                              "descendants": {
+                                "W8BkX5": {
+                                  "content": "Hikes",
+                                  "fill": "$interactive"
+                                }
+                              }
+                            },
+                            {
+                              "id": "t6lzv",
+                              "type": "ref",
+                              "ref": "Imx1x",
+                              "name": "Decorative separator",
+                              "variant": {
+                                "meaning": "Open relation",
+                                "size": "detail"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "IKkcM",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Abisko to Nikkaluokta",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Abisko to Nikkaluokta"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "n8nxjy",
+                  "name": "Existing route example",
+                  "width": "fill_container",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "fk5sh",
+                      "name": "Ancestor links",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "PQG4c",
+                          "name": "Ancestor 1",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "uy96s",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "Translation configurations",
+                              "variant": {
+                                "role": "meta"
+                              },
+                              "width": 242,
+                              "descendants": {
+                                "W8BkX5": {
+                                  "content": "Translation configurations",
+                                  "fill": "$interactive"
+                                }
+                              }
+                            },
+                            {
+                              "id": "WxjHk",
+                              "type": "ref",
+                              "ref": "Imx1x",
+                              "name": "Decorative separator",
+                              "variant": {
+                                "meaning": "Open relation",
+                                "size": "detail"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "OxGkA",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Add configuration",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Add configuration"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "YW81Y",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "A new record uses the route fallback. A saved record uses its persisted name. Routes with no ancestors render no trail.",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "A new record uses the route fallback. A saved record uses its persisted name. Routes with no ancestors render no trail."
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "nN3LO",
+              "name": "Anatomy · review annotations",
+              "width": "fill_container",
+              "gap": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "e4ol54",
+                  "name": "Required inputs",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": "$space-4",
+                  "children": [
+                    {
+                      "id": "w2hGsb",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Required inputs",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Required inputs"
+                        }
+                      }
+                    },
+                    {
+                      "id": "oGECm",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Ordered ancestor labels and destinations, plus the current page label. The parent supplies the route and persisted name; existing route rules decide when no trail is shown.",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Ordered ancestor labels and destinations, plus the current page label. The parent supplies the route and persisted name; existing route rules decide when no trail is shown."
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Ejif9",
+                  "name": "Internal layout and interaction",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": "$space-4",
+                  "children": [
+                    {
+                      "id": "clXgb",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Internal layout and interaction",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Internal layout and interaction"
+                        }
+                      }
+                    },
+                    {
+                      "id": "OBlH1",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Keep ordered navigation semantics, a non-link current item and decorative separators. An ancestor stays one target. The wrapped specimen preserves reading and keyboard order.",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Keep ordered navigation semantics, a non-link current item and decorative separators. An ancestor stays one target. The wrapped specimen preserves reading and keyboard order."
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "ReToG",
+              "x": 36,
+              "y": 402,
+              "name": "Review outline · inline",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "complete Level 1 review unit",
+                "targets": [
+                  "Q9ywX"
+                ],
+                "padding": 8
+              },
+              "width": 696,
+              "height": 44,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "iF8vH",
+              "x": 748,
+              "y": 402,
+              "name": "Review outline · wrapped",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "complete Level 1 review unit",
+                "targets": [
+                  "mtWfw"
+                ],
+                "padding": 8
+              },
+              "width": 336,
+              "height": 94,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "YY6iu",
+              "x": 48,
+              "y": 578,
+              "name": "Review outline · Breadcrumbs · inline",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "complete Level 1 review unit",
+                "targets": [
+                  "gevqg"
+                ],
+                "padding": 8
+              },
+              "width": 744,
+              "height": 42,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "OageV",
+              "x": 848,
+              "y": 578,
+              "name": "Review outline · Breadcrumbs · wrapped",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "complete Level 1 review unit",
+                "targets": [
+                  "OivcQ"
+                ],
+                "padding": 8
+              },
+              "width": 352,
+              "height": 76,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "wjJct",
+          "x": 18680,
+          "y": 0,
+          "name": "B4.03 · Workspace tabs · Level 1 [Batch 4 · pending]",
+          "width": 1328,
+          "fill": "$surface",
+          "layout": "vertical",
+          "gap": 20,
+          "padding": 32,
+          "clip": true,
+          "children": [
+            {
+              "id": "DQY6N",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "KV-74 / Phase B / Level 1 / Batch 4 / Owner review",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "KV-74 / Phase B / Level 1 / Batch 4 / Owner review"
+                }
+              }
+            },
+            {
+              "id": "pDOZQ",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "B4.03 · Workspace tabs · Level 1",
+              "variant": {
+                "role": "title"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "z2hPXI": {
+                  "content": "B4.03 · Workspace tabs · Level 1"
+                }
+              }
+            },
+            {
+              "id": "O5mx7",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Review the existing workspace strip as a complete unit. The internal tabs retain their current panel or route behaviour.",
+              "variant": {
+                "role": "body"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "hcias": {
+                  "content": "Review the existing workspace strip as a complete unit. The internal tabs retain their current panel or route behaviour."
+                }
+              }
+            },
+            {
+              "type": "frame",
+              "id": "oKMgM",
+              "name": "Review only · scope and gate",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "review notes only"
+              },
+              "width": "fill_container",
+              "fill": "$group-surface",
+              "cornerRadius": "$corner",
+              "layout": "vertical",
+              "gap": 4,
+              "padding": [
+                12,
+                16
+              ],
+              "children": [
+                {
+                  "id": "GNowc",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "REVIEW ONLY  /  BOUNDARY, OWNERSHIP AND GATE",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "REVIEW ONLY  /  BOUNDARY, OWNERSHIP AND GATE"
+                    }
+                  }
+                },
+                {
+                  "id": "sJi85",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Boundary · Outlines mark whole workspace strips. Cards, workspace titles, and example captions are context.",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Boundary · Outlines mark whole workspace strips. Cards, workspace titles, and example captions are context."
+                    }
+                  }
+                },
+                {
+                  "id": "GzP8C",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Ownership · The strip owns tab order, state presentation and a single scrollable line. Internal controls use the existing tab or route-link semantics. Counts, language names and flags stay within their owner tab.",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Ownership · The strip owns tab order, state presentation and a single scrollable line. Internal controls use the existing tab or route-link semantics. Counts, language names and flags stay within their owner tab."
+                    }
+                  }
+                },
+                {
+                  "id": "U5bLmz",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Review gate · Review selected-state consistency and readable narrow scrolling against the application. This proposal has no dependency on the separately pending Tab atom.",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Review gate · Review selected-state consistency and readable narrow scrolling against the application. This proposal has no dependency on the separately pending Tab atom."
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "L9AtQ",
+              "name": "Isolated workspace strips",
+              "width": "fill_container",
+              "layout": "vertical",
+              "padding": 12,
+              "children": [
+                {
+                  "type": "variants",
+                  "id": "Q4TyY",
+                  "name": "WorkspaceTabs [B · Level 1 · Batch 4 · proposed]",
+                  "metadata": {
+                    "type": "design-system",
+                    "classification": "B",
+                    "level": 1,
+                    "batch": 4,
+                    "approval": "pending",
+                    "exportName": "WorkspaceTabs"
+                  },
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 32,
+                  "reusable": {
+                    "navigation": [
+                      "in-place",
+                      "route-backed"
+                    ]
+                  },
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "wrJQg",
+                      "name": "in-place",
+                      "width": "fill_container",
+                      "reusable": {
+                        "navigation": "in-place"
+                      },
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "S6goKw",
+                          "name": "Internal tab · Credentials",
+                          "width": 144,
+                          "height": 48,
+                          "stroke": "$selection-mark",
+                          "strokeWidth": {
+                            "bottom": 2
+                          },
+                          "strokeAlignment": "inner",
+                          "fill": "$surface-selected",
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "nN2X8",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "Credentials",
+                              "variant": {
+                                "role": "body"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "hcias": {
+                                  "content": "Credentials",
+                                  "fill": "$ink-primary"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "t6b0h8",
+                          "name": "Internal tab · Access log",
+                          "width": 144,
+                          "height": 48,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "S1RYE",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "Access log",
+                              "variant": {
+                                "role": "body"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "hcias": {
+                                  "content": "Access log",
+                                  "fill": "$ink-secondary"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "wfnW1",
+                      "name": "route-backed",
+                      "width": "fill_container",
+                      "reusable": {
+                        "navigation": "route-backed"
+                      },
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "wZ6U6",
+                          "name": "Internal tab · Configurations",
+                          "width": 180,
+                          "height": 48,
+                          "stroke": "$selection-mark",
+                          "strokeWidth": {
+                            "bottom": 2
+                          },
+                          "strokeAlignment": "inner",
+                          "fill": "$surface-selected",
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "U4qqFf",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "Configurations",
+                              "variant": {
+                                "role": "body"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "hcias": {
+                                  "content": "Configurations",
+                                  "fill": "$ink-primary"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "GUkoG",
+                          "name": "Internal tab · Field assignments",
+                          "width": 202,
+                          "height": 48,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "Ep5lx",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "Field assignments",
+                              "variant": {
+                                "role": "body"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "hcias": {
+                                  "content": "Field assignments",
+                                  "fill": "$ink-secondary"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "BCIf3",
+              "name": "Existing workspaces · linked strips",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "V98kzJ",
+                  "name": "API Access · in-place panel",
+                  "width": "fill_container",
+                  "fill": "$group-surface",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "gap": "$space-16",
+                  "padding": "$space-24",
+                  "children": [
+                    {
+                      "id": "T3hQIA",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "API Access · in-place panel",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "API Access · in-place panel"
+                        }
+                      }
+                    },
+                    {
+                      "id": "j4nRW",
+                      "type": "ref",
+                      "ref": "Q4TyY",
+                      "name": "WorkspaceTabs · in-place",
+                      "variant": {
+                        "navigation": "in-place"
+                      },
+                      "width": "fill_container"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Z0THE",
+                  "name": "Translation configurations · route destinations",
+                  "width": "fill_container",
+                  "fill": "$group-surface",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "gap": "$space-16",
+                  "padding": "$space-24",
+                  "children": [
+                    {
+                      "id": "Uufra",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Translation configurations · route destinations",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Translation configurations · route destinations"
+                        }
+                      }
+                    },
+                    {
+                      "id": "rxZED",
+                      "type": "ref",
+                      "ref": "Q4TyY",
+                      "name": "WorkspaceTabs · route-backed",
+                      "variant": {
+                        "navigation": "route-backed"
+                      },
+                      "width": "fill_container"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "oGMUV",
+              "name": "Translations · existing scrollable queue",
+              "width": "fill_container",
+              "fill": "$group-surface",
+              "cornerRadius": "$corner",
+              "layout": "vertical",
+              "gap": "$space-16",
+              "padding": "$space-24",
+              "children": [
+                {
+                  "id": "ekaM9",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Translations",
+                  "variant": {
+                    "role": "panel"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "e5V4aR": {
+                      "content": "Translations"
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "nzWhe",
+                  "name": "Narrow scrollable viewport",
+                  "width": 424,
+                  "layout": "vertical",
+                  "clip": true,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Oqqm6",
+                      "name": "Tabs extend past viewport edge",
+                      "width": 920,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "LrCNB",
+                          "name": "Internal tab · Requires manual action",
+                          "width": 282,
+                          "height": 48,
+                          "stroke": "$selection-mark",
+                          "strokeWidth": {
+                            "bottom": 2
+                          },
+                          "strokeAlignment": "inner",
+                          "fill": "$surface-selected",
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "vETvS",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "Requires manual action",
+                              "variant": {
+                                "role": "body"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "hcias": {
+                                  "content": "Requires manual action",
+                                  "fill": "$ink-primary"
+                                }
+                              }
+                            },
+                            {
+                              "id": "xcm7E",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "0",
+                              "variant": {
+                                "role": "meta"
+                              },
+                              "width": 26,
+                              "descendants": {
+                                "W8BkX5": {
+                                  "content": "0",
+                                  "fill": "$ink-secondary"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "S1zVCK",
+                          "name": "Internal tab · Awaiting review",
+                          "width": 206,
+                          "height": 48,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "XlDgm",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "Awaiting review",
+                              "variant": {
+                                "role": "body"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "hcias": {
+                                  "content": "Awaiting review",
+                                  "fill": "$ink-secondary"
+                                }
+                              }
+                            },
+                            {
+                              "id": "E1csWj",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "8",
+                              "variant": {
+                                "role": "meta"
+                              },
+                              "width": 26,
+                              "descendants": {
+                                "W8BkX5": {
+                                  "content": "8",
+                                  "fill": "$ink-secondary"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "hnLIU",
+                          "name": "Internal tab · Processing",
+                          "width": 148,
+                          "height": 48,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "m0mDxt",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "Processing",
+                              "variant": {
+                                "role": "body"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "hcias": {
+                                  "content": "Processing",
+                                  "fill": "$ink-secondary"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "TQ6Ih",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Narrow snapshot · the remaining tabs stay reachable by scroll. Busy and discard guards remain with the workspace.",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Narrow snapshot · the remaining tabs stay reachable by scroll. Busy and discard guards remain with the workspace."
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "iAMQa",
+              "name": "Translation configuration locale tabs",
+              "width": "fill_container",
+              "fill": "$group-surface",
+              "cornerRadius": "$corner",
+              "layout": "vertical",
+              "gap": "$space-16",
+              "padding": "$space-24",
+              "children": [
+                {
+                  "id": "ZtH5s",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Configuration · shared and locale settings",
+                  "variant": {
+                    "role": "panel"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "e5V4aR": {
+                      "content": "Configuration · shared and locale settings"
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "nDxgj",
+                  "name": "Existing local tab settings",
+                  "width": "fill_container",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "fmysb",
+                      "name": "Internal tab · Shared settings",
+                      "width": 172,
+                      "height": 48,
+                      "gap": 8,
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "id": "x5ecf",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Shared settings",
+                          "variant": {
+                            "role": "body"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "hcias": {
+                              "content": "Shared settings",
+                              "fill": "$ink-secondary"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ajT7X",
+                      "name": "Internal tab · English",
+                      "width": 142,
+                      "height": 48,
+                      "gap": 8,
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "id": "n7X6WX",
+                          "type": "ref",
+                          "ref": "I2Hvz",
+                          "name": "EN · locale",
+                          "variant": {
+                            "locale": "en"
+                          }
+                        },
+                        {
+                          "id": "NHtPF",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "English",
+                          "variant": {
+                            "role": "body"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "hcias": {
+                              "content": "English",
+                              "fill": "$ink-secondary"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "YPnlF",
+                      "name": "Internal tab · Swedish",
+                      "width": 150,
+                      "height": 48,
+                      "stroke": "$selection-mark",
+                      "strokeWidth": {
+                        "bottom": 2
+                      },
+                      "strokeAlignment": "inner",
+                      "fill": "$surface-selected",
+                      "gap": 8,
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "id": "w0Zjo",
+                          "type": "ref",
+                          "ref": "I2Hvz",
+                          "name": "SV · locale",
+                          "variant": {
+                            "locale": "sv"
+                          }
+                        },
+                        {
+                          "id": "shWtm",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Swedish",
+                          "variant": {
+                            "role": "body"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "hcias": {
+                              "content": "Swedish",
+                              "fill": "$ink-primary"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "oS9I6",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Locale names and flags remain visible.",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Locale names and flags remain visible."
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "BFB8Z",
+              "name": "Anatomy · review annotations",
+              "width": "fill_container",
+              "gap": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "KwYmg",
+                  "name": "Required inputs",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": "$space-4",
+                  "children": [
+                    {
+                      "id": "t03bJ",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Required inputs",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Required inputs"
+                        }
+                      }
+                    },
+                    {
+                      "id": "EyjXj",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Ordered items, visible labels and selected item. Keep local tab-panel semantics for in-place content and route destinations for href-backed navigation.",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Ordered items, visible labels and selected item. Keep local tab-panel semantics for in-place content and route destinations for href-backed navigation."
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "VLSyF",
+                  "name": "Optional inputs and parent",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": "$space-4",
+                  "children": [
+                    {
+                      "id": "uPfIM",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Optional inputs and parent",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Optional inputs and parent"
+                        }
+                      }
+                    },
+                    {
+                      "id": "MJgCd",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Count, language indicator or existing Processing signal. The workspace owns panel or route state, focus guards, busy/dirty rules and the body that changes.",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Count, language indicator or existing Processing signal. The workspace owns panel or route state, focus guards, busy/dirty rules and the body that changes."
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "mtJYf",
+              "x": 36,
+              "y": 402,
+              "name": "Review outline · in-place",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "complete Level 1 review unit",
+                "targets": [
+                  "wrJQg"
+                ],
+                "padding": 8
+              },
+              "width": 1256,
+              "height": 64,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "olKAD",
+              "x": 36,
+              "y": 482,
+              "name": "Review outline · route-backed",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "complete Level 1 review unit",
+                "targets": [
+                  "wfnW1"
+                ],
+                "padding": 8
+              },
+              "width": 1256,
+              "height": 64,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "p4899r",
+              "x": 48,
+              "y": 628,
+              "name": "Review outline · WorkspaceTabs · in-place",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "complete Level 1 review unit",
+                "targets": [
+                  "j4nRW"
+                ],
+                "padding": 8
+              },
+              "width": 588,
+              "height": 64,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "yKyZ4",
+              "x": 692,
+              "y": 628,
+              "name": "Review outline · WorkspaceTabs · route-backed",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "complete Level 1 review unit",
+                "targets": [
+                  "rxZED"
+                ],
+                "padding": 8
+              },
+              "width": 588,
+              "height": 64,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "IjgYm",
+              "x": 48,
+              "y": 790,
+              "name": "Review outline · Narrow scrollable viewport",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "complete Level 1 review unit",
+                "targets": [
+                  "nzWhe"
+                ],
+                "padding": 8
+              },
+              "width": 440,
+              "height": 64,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "R2lUc",
+              "x": 48,
+              "y": 994,
+              "name": "Review outline · Existing local tab settings",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "complete Level 1 review unit",
+                "targets": [
+                  "nDxgj"
+                ],
+                "padding": 8
+              },
+              "width": 1232,
+              "height": 64,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "jmIUh",
+          "x": 20140,
+          "y": 0,
+          "name": "B4.04 · Section index and workspace navigation [Batch 4 · pending]",
+          "width": 1280,
+          "fill": "$surface",
+          "layout": "vertical",
+          "gap": 20,
+          "padding": 32,
+          "clip": true,
+          "children": [
+            {
+              "id": "r0FuJ4",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "KV-74 / Phase B / Level 1 / Batch 4 / Owner review",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "KV-74 / Phase B / Level 1 / Batch 4 / Owner review"
+                }
+              }
+            },
+            {
+              "id": "WEVNi",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "B4.04 · Section index and workspace navigation",
+              "variant": {
+                "role": "title"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "z2hPXI": {
+                  "content": "B4.04 · Section index and workspace navigation"
+                }
+              }
+            },
+            {
+              "id": "GFSEN",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "The section index follows headings within the editor. Workspace navigation links to destinations across the Admin.",
+              "variant": {
+                "role": "body"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "hcias": {
+                  "content": "The section index follows headings within the editor. Workspace navigation links to destinations across the Admin."
+                }
+              }
+            },
+            {
+              "type": "frame",
+              "id": "rXt3J",
+              "name": "Review only · scope and gate",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "review notes only"
+              },
+              "width": "fill_container",
+              "fill": "$group-surface",
+              "cornerRadius": "$corner",
+              "layout": "vertical",
+              "gap": 4,
+              "padding": [
+                12,
+                16
+              ],
+              "children": [
+                {
+                  "id": "Skbxe",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "REVIEW ONLY  /  BOUNDARY, OWNERSHIP AND GATE",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "REVIEW ONLY  /  BOUNDARY, OWNERSHIP AND GATE"
+                    }
+                  }
+                },
+                {
+                  "id": "g7tWF",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Boundary · Outlines mark the existing SectionIndex unit under Level 1 review. The sidebar/drawer destination excerpt is context for the existing shared AdminNavigation.",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Boundary · Outlines mark the existing SectionIndex unit under Level 1 review. The sidebar/drawer destination excerpt is context for the existing shared AdminNavigation."
+                    }
+                  }
+                },
+                {
+                  "id": "h5klqk",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Ownership · The index owns its destination list and narrow toggle. EditorSections supplies readiness, dirty state, the current section and follow/expansion coordination. Navigation links and markers stay internal.",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Ownership · The index owns its destination list and narrow toggle. EditorSections supplies readiness, dirty state, the current section and follow/expansion coordination. Navigation links and markers stay internal."
+                    }
+                  }
+                },
+                {
+                  "id": "niZTU",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Review gate · Confirm the Level 1 index boundary and the current/non-interactive row distinctions. Keep the existing shared AdminNavigation structure. Header assembly and index coordination consuming this unit belong to Level 2.",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Review gate · Confirm the Level 1 index boundary and the current/non-interactive row distinctions. Keep the existing shared AdminNavigation structure. Header assembly and index coordination consuming this unit belong to Level 2."
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "h59nW",
+              "name": "Existing section index at two widths",
+              "width": "fill_container",
+              "layout": "vertical",
+              "padding": 12,
+              "children": [
+                {
+                  "type": "variants",
+                  "id": "DGxAf",
+                  "name": "SectionIndex [B · Level 1 · Batch 4 · proposed]",
+                  "metadata": {
+                    "type": "design-system",
+                    "classification": "B",
+                    "level": 1,
+                    "batch": 4,
+                    "approval": "pending",
+                    "exportName": "SectionIndex"
+                  },
+                  "width": "fill_container",
+                  "gap": 32,
+                  "reusable": {
+                    "presentation": [
+                      "desktop",
+                      "narrow open"
+                    ]
+                  },
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "gvBL2",
+                      "name": "desktop",
+                      "width": 348,
+                      "fill": "$surface",
+                      "cornerRadius": "$corner",
+                      "reusable": {
+                        "presentation": "desktop"
+                      },
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": 8,
+                      "children": [
+                        {
+                          "id": "MCKCp",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Sections",
+                          "variant": {
+                            "role": "panel"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "e5V4aR": {
+                              "content": "Sections"
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "NwT8G",
+                          "name": "General",
+                          "width": "fill_container",
+                          "height": 36,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "m72Fwz",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "1.",
+                              "variant": {
+                                "role": "meta"
+                              },
+                              "width": 26,
+                              "descendants": {
+                                "W8BkX5": {
+                                  "content": "1.",
+                                  "fill": "$ink-secondary"
+                                }
+                              }
+                            },
+                            {
+                              "id": "nEqFX",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "General",
+                              "variant": {
+                                "role": "body"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "hcias": {
+                                  "content": "General",
+                                  "fill": "$ink-primary"
+                                }
+                              }
+                            },
+                            {
+                              "type": "ellipse",
+                              "id": "aD1JG",
+                              "name": "Existing readiness indicator",
+                              "width": 7,
+                              "height": 7,
+                              "fill": "$badge-success"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "A7KQTv",
+                          "name": "Route",
+                          "width": "fill_container",
+                          "height": 36,
+                          "fill": "$surface-selected",
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "M4x2FD",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "2.",
+                              "variant": {
+                                "role": "meta"
+                              },
+                              "width": 26,
+                              "descendants": {
+                                "W8BkX5": {
+                                  "content": "2.",
+                                  "fill": "$ink-secondary"
+                                }
+                              }
+                            },
+                            {
+                              "id": "b6KGB",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "Route",
+                              "variant": {
+                                "role": "body"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "hcias": {
+                                  "content": "Route",
+                                  "fill": "$ink-primary"
+                                }
+                              }
+                            },
+                            {
+                              "type": "ellipse",
+                              "id": "pfhM7",
+                              "name": "Existing readiness indicator",
+                              "width": 7,
+                              "height": 7,
+                              "fill": "$badge-success"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "x7usT",
+                          "name": "Article",
+                          "width": "fill_container",
+                          "height": 36,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "b0FKS",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "4.",
+                              "variant": {
+                                "role": "meta"
+                              },
+                              "width": 26,
+                              "descendants": {
+                                "W8BkX5": {
+                                  "content": "4.",
+                                  "fill": "$ink-secondary"
+                                }
+                              }
+                            },
+                            {
+                              "id": "gnImK",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "Article",
+                              "variant": {
+                                "role": "body"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "hcias": {
+                                  "content": "Article",
+                                  "fill": "$ink-primary"
+                                }
+                              }
+                            },
+                            {
+                              "type": "path",
+                              "id": "L3SxNw",
+                              "name": "Unsaved indicator",
+                              "width": 20,
+                              "height": 20,
+                              "stroke": "$persistence-unsaved",
+                              "strokeWidth": "$stroke-detail",
+                              "strokeLinecap": "round",
+                              "strokeLinejoin": "round",
+                              "geometry": "M4 20h4l10.5-10.5a2.828 2.828 0 1 0-4-4l-10.5 10.5v4m9.5-13.5l4 4",
+                              "viewBox": [
+                                0,
+                                0,
+                                24,
+                                24
+                              ]
+                            },
+                            {
+                              "type": "ellipse",
+                              "id": "tjHxB",
+                              "name": "Existing readiness indicator",
+                              "width": 7,
+                              "height": 7,
+                              "fill": "$badge-warning"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "jPrsk",
+                          "name": "Unavailable destination",
+                          "width": "fill_container",
+                          "height": 36,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "ub1Rl",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "8.",
+                              "variant": {
+                                "role": "meta"
+                              },
+                              "width": 26,
+                              "descendants": {
+                                "W8BkX5": {
+                                  "content": "8.",
+                                  "fill": "$ink-disabled"
+                                }
+                              }
+                            },
+                            {
+                              "id": "acIGJ",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "Stage completion",
+                              "variant": {
+                                "role": "body"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "hcias": {
+                                  "content": "Stage completion",
+                                  "fill": "$ink-disabled"
+                                }
+                              }
+                            },
+                            {
+                              "type": "ellipse",
+                              "id": "s2gdou",
+                              "name": "Existing readiness indicator",
+                              "width": 7,
+                              "height": 7,
+                              "fill": "$ink-disabled"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "hW13X",
+                      "name": "narrow open",
+                      "width": 348,
+                      "fill": "$surface",
+                      "cornerRadius": "$corner",
+                      "reusable": {
+                        "presentation": "narrow open"
+                      },
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "CLTBK",
+                          "name": "Existing narrow index toggle",
+                          "width": "fill_container",
+                          "height": 48,
+                          "fill": "$surface-selected",
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "path",
+                              "id": "Bk249",
+                              "name": "Existing list glyph",
+                              "width": 20,
+                              "height": 20,
+                              "stroke": "$ink-primary",
+                              "strokeWidth": 1.8,
+                              "strokeLinecap": "round",
+                              "strokeLinejoin": "round",
+                              "geometry": "M9 6h11m-11 6h11m-11 6h11m-15-12v0.01m0 5.99v0.01m0 5.99v0.01",
+                              "viewBox": [
+                                0,
+                                0,
+                                24,
+                                24
+                              ]
+                            },
+                            {
+                              "id": "E9SM9B",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "2. Route",
+                              "variant": {
+                                "role": "body"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "hcias": {
+                                  "content": "2. Route"
+                                }
+                              }
+                            },
+                            {
+                              "type": "ellipse",
+                              "id": "PTnYi",
+                              "name": "Active readiness dot",
+                              "width": 7,
+                              "height": 7,
+                              "fill": "$badge-success"
+                            },
+                            {
+                              "id": "RDDHy",
+                              "type": "ref",
+                              "ref": "Imx1x",
+                              "name": "Toggle indication",
+                              "variant": {
+                                "meaning": "Open section",
+                                "size": "detail"
+                              },
+                              "rotation": 180
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "R0gqgp",
+                          "name": "General",
+                          "width": "fill_container",
+                          "height": 44,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "S4Qyct",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "1.",
+                              "variant": {
+                                "role": "meta"
+                              },
+                              "width": 26,
+                              "descendants": {
+                                "W8BkX5": {
+                                  "content": "1.",
+                                  "fill": "$ink-secondary"
+                                }
+                              }
+                            },
+                            {
+                              "id": "m5T8du",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "General",
+                              "variant": {
+                                "role": "body"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "hcias": {
+                                  "content": "General",
+                                  "fill": "$ink-primary"
+                                }
+                              }
+                            },
+                            {
+                              "type": "ellipse",
+                              "id": "y69rhc",
+                              "name": "Existing readiness indicator",
+                              "width": 7,
+                              "height": 7,
+                              "fill": "$badge-success"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "V14rq2",
+                          "name": "Route",
+                          "width": "fill_container",
+                          "height": 44,
+                          "fill": "$surface-selected",
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "QjUXt",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "2.",
+                              "variant": {
+                                "role": "meta"
+                              },
+                              "width": 26,
+                              "descendants": {
+                                "W8BkX5": {
+                                  "content": "2.",
+                                  "fill": "$ink-secondary"
+                                }
+                              }
+                            },
+                            {
+                              "id": "EYh09",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "Route",
+                              "variant": {
+                                "role": "body"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "hcias": {
+                                  "content": "Route",
+                                  "fill": "$ink-primary"
+                                }
+                              }
+                            },
+                            {
+                              "type": "ellipse",
+                              "id": "c6dDT",
+                              "name": "Existing readiness indicator",
+                              "width": 7,
+                              "height": 7,
+                              "fill": "$badge-success"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "m72bX",
+                          "name": "Article",
+                          "width": "fill_container",
+                          "height": 44,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "M7Ideq",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "4.",
+                              "variant": {
+                                "role": "meta"
+                              },
+                              "width": 26,
+                              "descendants": {
+                                "W8BkX5": {
+                                  "content": "4.",
+                                  "fill": "$ink-secondary"
+                                }
+                              }
+                            },
+                            {
+                              "id": "COPmh",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "Article",
+                              "variant": {
+                                "role": "body"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "hcias": {
+                                  "content": "Article",
+                                  "fill": "$ink-primary"
+                                }
+                              }
+                            },
+                            {
+                              "type": "path",
+                              "id": "HHzAc",
+                              "name": "Unsaved indicator",
+                              "width": 20,
+                              "height": 20,
+                              "stroke": "$persistence-unsaved",
+                              "strokeWidth": "$stroke-detail",
+                              "strokeLinecap": "round",
+                              "strokeLinejoin": "round",
+                              "geometry": "M4 20h4l10.5-10.5a2.828 2.828 0 1 0-4-4l-10.5 10.5v4m9.5-13.5l4 4",
+                              "viewBox": [
+                                0,
+                                0,
+                                24,
+                                24
+                              ]
+                            },
+                            {
+                              "type": "ellipse",
+                              "id": "W9dx7g",
+                              "name": "Existing readiness indicator",
+                              "width": 7,
+                              "height": 7,
+                              "fill": "$badge-warning"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "v1fCeV",
+                          "name": "Unavailable destination",
+                          "width": "fill_container",
+                          "height": 44,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "RsVYV",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "8.",
+                              "variant": {
+                                "role": "meta"
+                              },
+                              "width": 26,
+                              "descendants": {
+                                "W8BkX5": {
+                                  "content": "8.",
+                                  "fill": "$ink-disabled"
+                                }
+                              }
+                            },
+                            {
+                              "id": "YkRfv",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "Stage completion",
+                              "variant": {
+                                "role": "body"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "hcias": {
+                                  "content": "Stage completion",
+                                  "fill": "$ink-disabled"
+                                }
+                              }
+                            },
+                            {
+                              "type": "ellipse",
+                              "id": "K9Z1UC",
+                              "name": "Existing readiness indicator",
+                              "width": 7,
+                              "height": 7,
+                              "fill": "$ink-disabled"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "U8bjKl",
+              "name": "Existing mobile index · linked context",
+              "width": "fill_container",
+              "fill": "$group-surface",
+              "cornerRadius": "$corner",
+              "layout": "vertical",
+              "gap": "$space-16",
+              "padding": "$space-24",
+              "children": [
+                {
+                  "id": "PszEy",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Linked narrow index · current Route, Article has edits, Stage completion unavailable",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Linked narrow index · current Route, Article has edits, Stage completion unavailable"
+                    }
+                  }
+                },
+                {
+                  "id": "YBaWN",
+                  "type": "ref",
+                  "ref": "DGxAf",
+                  "name": "SectionIndex · narrow linked instance",
+                  "variant": {
+                    "presentation": "narrow open"
+                  },
+                  "width": 320
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "yhZ3T",
+              "name": "Shared Admin navigation reference",
+              "width": "fill_container",
+              "fill": "$group-surface",
+              "cornerRadius": "$corner",
+              "layout": "vertical",
+              "gap": "$space-16",
+              "padding": "$space-24",
+              "children": [
+                {
+                  "id": "Q5Ea0f",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Shared workspace destinations",
+                  "variant": {
+                    "role": "panel"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "e5V4aR": {
+                      "content": "Shared workspace destinations"
+                    }
+                  }
+                },
+                {
+                  "id": "QiVOc",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Desktop sidebar and mobile drawer use the same AdminNavigation. Their presentation and dismissal belong to the shell.",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Desktop sidebar and mobile drawer use the same AdminNavigation. Their presentation and dismissal belong to the shell."
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "L0rMkY",
+                  "name": "Destination excerpt",
+                  "width": "fill_container",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Ziws5",
+                      "name": "Hikes",
+                      "width": "fill_container",
+                      "height": 48,
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "id": "jCmwQ",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Hikes",
+                          "variant": {
+                            "role": "body"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "hcias": {
+                              "content": "Hikes"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "wFtwS",
+                      "name": "Locations",
+                      "width": "fill_container",
+                      "height": 48,
+                      "stroke": "$selection-mark",
+                      "strokeWidth": {
+                        "left": 2
+                      },
+                      "strokeAlignment": "inner",
+                      "fill": "$surface-selected",
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "id": "jjhUY",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Locations",
+                          "variant": {
+                            "role": "body"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "hcias": {
+                              "content": "Locations"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "v1aop",
+                      "name": "Route templates",
+                      "width": "fill_container",
+                      "height": 48,
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "id": "SrzDM",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Route templates",
+                          "variant": {
+                            "role": "body"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "hcias": {
+                              "content": "Route templates"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "mtNDd",
+                      "name": "Tags",
+                      "width": "fill_container",
+                      "height": 48,
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "id": "YPH0L",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Tags",
+                          "variant": {
+                            "role": "body"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "hcias": {
+                              "content": "Tags"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "KTURp",
+                      "name": "Pages",
+                      "width": "fill_container",
+                      "height": 48,
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "id": "Exd6u",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Pages",
+                          "variant": {
+                            "role": "body"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "hcias": {
+                              "content": "Pages"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "CdoLY",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "An active destination remains a link with current-location semantics. The existing landmarks, Search shortcut, release visibility and footer actions stay in their owners.",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "An active destination remains a link with current-location semantics. The existing landmarks, Search shortcut, release visibility and footer actions stay in their owners."
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "o0b5yf",
+              "name": "Anatomy · review annotations",
+              "width": "fill_container",
+              "gap": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "t2Tkyg",
+                  "name": "Required inputs",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": "$space-4",
+                  "children": [
+                    {
+                      "id": "lBpoh",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Required inputs",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Required inputs"
+                        }
+                      }
+                    },
+                    {
+                      "id": "uef3F",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Ordered section numbers, labels and destinations. The parent supplies readiness, dirty state, current section and unavailable-link policy.",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Ordered section numbers, labels and destinations. The parent supplies readiness, dirty state, current section and unavailable-link policy."
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "mRIu2",
+                  "name": "Existing interaction",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": "$space-4",
+                  "children": [
+                    {
+                      "id": "Lg5UY",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Existing interaction",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Existing interaction"
+                        }
+                      }
+                    },
+                    {
+                      "id": "xIiq6",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Desktop index stays visible. The narrow toggle manages its own open state and Escape. Follow retains focus and expansion handling in EditorSections.",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Desktop index stays visible. The narrow toggle manages its own open state and Escape. Follow retains focus and expansion handling in EditorSections."
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "Z2mBM",
+              "x": 36,
+              "y": 428,
+              "name": "Review outline · desktop",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "complete Level 1 review unit",
+                "targets": [
+                  "gvBL2"
+                ],
+                "padding": 8
+              },
+              "width": 364,
+              "height": 222,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "SNz6W",
+              "x": 416,
+              "y": 428,
+              "name": "Review outline · narrow open",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "complete Level 1 review unit",
+                "targets": [
+                  "hW13X"
+                ],
+                "padding": 8
+              },
+              "width": 364,
+              "height": 272,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "kOwIG",
+              "x": 48,
+              "y": 782,
+              "name": "Review outline · SectionIndex · narrow linked instance",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "complete Level 1 review unit",
+                "targets": [
+                  "YBaWN"
+                ],
+                "padding": 8
+              },
+              "width": 336,
+              "height": 272,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
             }
           ]
         }
@@ -84207,14 +88390,14 @@
               "id": "g22ZR",
               "type": "ref",
               "ref": "AazWk",
-              "name": "Explicit owner approval is required for this atom. Tab-group composition remains outside the extension.",
+              "name": "The standalone Tab proposal awaits explicit approval. The Phase B workspace strip uses the existing internal controls.",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "Explicit owner approval is required for this atom. Tab-group composition remains outside the extension."
+                  "content": "The standalone Tab proposal awaits explicit approval. The Phase B workspace strip uses the existing internal controls."
                 }
               }
             },
@@ -84955,14 +89138,14 @@
                       "id": "wQP4V",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "Approve the atom’s visual states and content slots before tab groups are designed. Breadcrumb link and workspace navigation remain listed in the Batch 4 reference findings.",
+                      "name": "Review the atom separately. The Phase B workspace strip preserves existing internal controls, tab semantics and route behaviour.",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "Approve the atom’s visual states and content slots before tab groups are designed. Breadcrumb link and workspace navigation remain listed in the Batch 4 reference findings."
+                          "content": "Review the atom separately. The Phase B workspace strip preserves existing internal controls, tab semantics and route behaviour."
                         }
                       }
                     }
