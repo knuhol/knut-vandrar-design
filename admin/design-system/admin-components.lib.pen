@@ -91240,6 +91240,21 @@
                       "content": "Review · Verify the 16 px rhythm and surface hierarchy. Dashed outlines mark complete SurfaceLayout specimens. Captions and example content are review context."
                     }
                   }
+                },
+                {
+                  "id": "tNLVC",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Loading contract reference",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Optional · loading (default false) and loadingLabel. See B4.08 for the approved atom in fixed-size and nested specimens."
+                    }
+                  }
                 }
               ]
             },
@@ -91310,23 +91325,31 @@
                 "exportName": "SurfaceLayout"
               },
               "width": "fill_container",
-              "gap": 24,
+              "height": 236,
+              "layout": "none",
               "reusable": {
                 "level": [
                   "1",
                   "2",
                   "3"
+                ],
+                "loading": [
+                  "false",
+                  "true"
                 ]
               },
               "children": [
                 {
                   "type": "frame",
                   "id": "H5JTZ",
+                  "x": 0,
+                  "y": 0,
                   "name": "Surface level 1",
-                  "width": "fill_container",
+                  "width": 341.3333333333333,
                   "fill": "$canvas",
                   "reusable": {
-                    "level": "1"
+                    "level": "1",
+                    "loading": "false"
                   },
                   "layout": "vertical",
                   "gap": "$space-16",
@@ -91362,11 +91385,14 @@
                 {
                   "type": "frame",
                   "id": "WDGxY",
+                  "x": 365.3333333333333,
+                  "y": 0,
                   "name": "Surface level 2",
-                  "width": "fill_container",
+                  "width": 341.3333333333333,
                   "fill": "$shell",
                   "reusable": {
-                    "level": "2"
+                    "level": "2",
+                    "loading": "false"
                   },
                   "layout": "vertical",
                   "gap": "$space-16",
@@ -91402,11 +91428,14 @@
                 {
                   "type": "frame",
                   "id": "VnzIf",
+                  "x": 730.6666666666666,
+                  "y": 0,
                   "name": "Surface level 3",
-                  "width": "fill_container",
+                  "width": 341.3333333333333,
                   "fill": "$surface",
                   "reusable": {
-                    "level": "3"
+                    "level": "3",
+                    "loading": "false"
                   },
                   "layout": "vertical",
                   "gap": "$space-16",
@@ -91436,6 +91465,111 @@
                           }
                         }
                       ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "yxvlc",
+                  "x": 0,
+                  "y": 86,
+                  "name": "Surface level 1 · loading",
+                  "width": 341.3333333333333,
+                  "height": 150,
+                  "fill": "$canvas",
+                  "reusable": {
+                    "level": "1",
+                    "loading": "true"
+                  },
+                  "layout": "vertical",
+                  "gap": "$space-16",
+                  "padding": "$space-16",
+                  "children": [
+                    {
+                      "id": "MTyj3",
+                      "type": "ref",
+                      "ref": "a4SQXq",
+                      "name": "Loading atom",
+                      "variant": {
+                        "phase": "visible"
+                      },
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "descendants": {
+                        "XMDzX": {
+                          "enabled": false
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "sPRw2",
+                  "x": 365.3333333333333,
+                  "y": 86,
+                  "name": "Surface level 2 · loading",
+                  "width": 341.3333333333333,
+                  "height": 150,
+                  "fill": "$shell",
+                  "reusable": {
+                    "level": "2",
+                    "loading": "true"
+                  },
+                  "layout": "vertical",
+                  "gap": "$space-16",
+                  "padding": "$space-16",
+                  "children": [
+                    {
+                      "id": "M7CbO",
+                      "type": "ref",
+                      "ref": "a4SQXq",
+                      "name": "Loading atom",
+                      "variant": {
+                        "phase": "visible"
+                      },
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "descendants": {
+                        "XMDzX": {
+                          "enabled": false
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "HRM1e",
+                  "x": 730.6666666666666,
+                  "y": 86,
+                  "name": "Surface level 3 · loading",
+                  "width": 341.3333333333333,
+                  "height": 150,
+                  "fill": "$surface",
+                  "reusable": {
+                    "level": "3",
+                    "loading": "true"
+                  },
+                  "layout": "vertical",
+                  "gap": "$space-16",
+                  "padding": "$space-16",
+                  "children": [
+                    {
+                      "id": "NOecH",
+                      "type": "ref",
+                      "ref": "a4SQXq",
+                      "name": "Loading atom",
+                      "variant": {
+                        "phase": "visible"
+                      },
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "descendants": {
+                        "XMDzX": {
+                          "enabled": false
+                        }
+                      }
                     }
                   ]
                 }
@@ -91811,7 +91945,7 @@
               "type": "rectangle",
               "id": "jHRZc",
               "x": 24,
-              "y": 506,
+              "y": 540,
               "name": "Review outline · Surface level 1",
               "layoutPosition": "absolute",
               "metadata": {
@@ -91835,7 +91969,7 @@
               "type": "rectangle",
               "id": "n0rps",
               "x": 389.3333333333333,
-              "y": 506,
+              "y": 540,
               "name": "Review outline · Surface level 2",
               "layoutPosition": "absolute",
               "metadata": {
@@ -91859,7 +91993,7 @@
               "type": "rectangle",
               "id": "z1igpJ",
               "x": 754.6666666666666,
-              "y": 506,
+              "y": 540,
               "name": "Review outline · Surface level 3",
               "layoutPosition": "absolute",
               "metadata": {
@@ -91883,7 +92017,7 @@
               "type": "rectangle",
               "id": "ePQNc",
               "x": 24,
-              "y": 628,
+              "y": 838,
               "name": "Review outline · Multiple siblings · content",
               "layoutPosition": "absolute",
               "metadata": {
@@ -91907,7 +92041,7 @@
               "type": "rectangle",
               "id": "lT1UD",
               "x": 24,
-              "y": 858,
+              "y": 1068,
               "name": "Review outline · Workspace surface",
               "layoutPosition": "absolute",
               "metadata": {
@@ -91920,6 +92054,680 @@
               },
               "width": 1088,
               "height": 266,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "zd9xb",
+              "x": 24,
+              "y": 626,
+              "name": "Review outline · Surface level 1 · loading",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "complete SurfaceLayout specimen",
+                "targets": [
+                  "yxvlc"
+                ],
+                "padding": 8
+              },
+              "width": 357.3333333333333,
+              "height": 166,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "a5H1RD",
+              "x": 389.3333333333333,
+              "y": 626,
+              "name": "Review outline · Surface level 2 · loading",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "complete SurfaceLayout specimen",
+                "targets": [
+                  "sPRw2"
+                ],
+                "padding": 8
+              },
+              "width": 357.3333333333333,
+              "height": 166,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "O4OJMw",
+              "x": 754.6666666666666,
+              "y": 626,
+              "name": "Review outline · Surface level 3 · loading",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "complete SurfaceLayout specimen",
+                "targets": [
+                  "HRM1e"
+                ],
+                "padding": 8
+              },
+              "width": 357.33333333333337,
+              "height": 166,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "mW5Di",
+          "x": 17248,
+          "y": 2550,
+          "name": "B4.08 · SurfaceLayout loading [Batch 4 · pending]",
+          "width": 1136,
+          "fill": "$overlay",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 32,
+          "children": [
+            {
+              "id": "u8GbUC",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "KV-74 / Phase B / Level 1 / Batch 4 / Owner review",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "KV-74 / Phase B / Level 1 / Batch 4 / Owner review"
+                }
+              }
+            },
+            {
+              "id": "v6veS",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "B4.08 · SurfaceLayout loading",
+              "variant": {
+                "role": "title"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "z2hPXI": {
+                  "content": "B4.08 · SurfaceLayout loading"
+                }
+              }
+            },
+            {
+              "id": "NyyxB",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "The loading atom replaces the grid within the affected surface.",
+              "variant": {
+                "role": "body"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "hcias": {
+                  "content": "The loading atom replaces the grid within the affected surface."
+                }
+              }
+            },
+            {
+              "type": "frame",
+              "id": "AtwY0",
+              "name": "Review only · loading contract",
+              "width": "fill_container",
+              "fill": "$surface",
+              "layout": "vertical",
+              "gap": 8,
+              "padding": 16,
+              "children": [
+                {
+                  "id": "ED3Z2",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Optional · loading defaults to false. loadingLabel is shown only during loading. The existing AdminPageLoader supplies the spinner and label treatment.",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Optional · loading defaults to false. loadingLabel is shown only during loading. The existing AdminPageLoader supplies the spinner and label treatment."
+                    }
+                  }
+                },
+                {
+                  "id": "hZUrU",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "The surface keeps its background, 16 px inset and allocated dimensions. The consumer controls loading. Background refreshes keep visible content in place.",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "The surface keeps its background, 16 px inset and allocated dimensions. The consumer controls loading. Background refreshes keep visible content in place."
+                    }
+                  }
+                },
+                {
+                  "id": "r2Tvt",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Review · Check centring, stable dimensions and sibling independence. Dashed outlines mark the complete SurfaceLayout specimens. Captions and example content are context.",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Review · Check centring, stable dimensions and sibling independence. Dashed outlines mark the complete SurfaceLayout specimens. Captions and example content are context."
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "rbISJ",
+              "name": "State captions · showcase context",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "id": "keeDJ",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Loaded · size reference",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Loaded · size reference"
+                    }
+                  }
+                },
+                {
+                  "id": "dRE3v",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Loading · no label",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Loading · no label"
+                    }
+                  }
+                },
+                {
+                  "id": "x59Bu",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Loading · with label",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Loading · with label"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "YUl6i",
+              "name": "Matched surface dimensions",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "id": "KN3Pv",
+                  "type": "ref",
+                  "ref": "mFlOG",
+                  "name": "Loaded reference",
+                  "variant": {
+                    "level": "2",
+                    "loading": "false"
+                  },
+                  "width": "fill_container",
+                  "height": 176,
+                  "descendants": {
+                    "IYOFu": {
+                      "type": "frame",
+                      "id": "MD7xO",
+                      "name": "Children",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": "$space-16",
+                      "children": [
+                        {
+                          "id": "s5Vlf",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Route templates",
+                          "variant": {
+                            "role": "panel"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "e5V4aR": {
+                              "content": "Route templates"
+                            }
+                          }
+                        },
+                        {
+                          "id": "b8HQ1",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Northbound",
+                          "variant": {
+                            "role": "body"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "hcias": {
+                              "content": "Northbound"
+                            }
+                          }
+                        },
+                        {
+                          "id": "UCfnU",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Southbound",
+                          "variant": {
+                            "role": "body"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "hcias": {
+                              "content": "Southbound"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "id": "t82ak9",
+                  "type": "ref",
+                  "ref": "mFlOG",
+                  "name": "Loading without label",
+                  "variant": {
+                    "level": "2",
+                    "loading": "true"
+                  },
+                  "width": "fill_container",
+                  "height": 176
+                },
+                {
+                  "id": "W8WaG",
+                  "type": "ref",
+                  "ref": "mFlOG",
+                  "name": "Loading with label",
+                  "variant": {
+                    "level": "2",
+                    "loading": "true"
+                  },
+                  "width": "fill_container",
+                  "height": 176,
+                  "descendants": {
+                    "M7CbO/XMDzX": {
+                      "enabled": true,
+                      "content": "Loading route templates…"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "e9yqS5",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Nested loading · Route templates loads independently",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "Nested loading · Route templates loads independently"
+                }
+              }
+            },
+            {
+              "id": "irbh7",
+              "type": "ref",
+              "ref": "mFlOG",
+              "name": "Workspace · independent loading",
+              "variant": {
+                "level": "1",
+                "loading": "false"
+              },
+              "width": "fill_container",
+              "height": "fit_content",
+              "descendants": {
+                "MrIJ8": {
+                  "type": "frame",
+                  "id": "MqFsV",
+                  "name": "Children",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": "$space-16",
+                  "children": [
+                    {
+                      "id": "QTwws",
+                      "type": "ref",
+                      "ref": "mFlOG",
+                      "name": "Content area",
+                      "variant": {
+                        "level": "2",
+                        "loading": "false"
+                      },
+                      "width": "fill_container",
+                      "height": "fit_content",
+                      "descendants": {
+                        "IYOFu": {
+                          "type": "frame",
+                          "id": "P3aXmT",
+                          "name": "Children",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": "$space-16",
+                          "children": [
+                            {
+                              "id": "shsnu",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "Bergslagsleden",
+                              "variant": {
+                                "role": "section"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "lACvd": {
+                                  "content": "Bergslagsleden"
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "etIYF",
+                              "name": "Pencil grid row",
+                              "width": "fill_container",
+                              "gap": "$space-16",
+                              "children": [
+                                {
+                                  "id": "PjCZg",
+                                  "type": "ref",
+                                  "ref": "mFlOG",
+                                  "name": "Loaded location",
+                                  "variant": {
+                                    "level": "3",
+                                    "loading": "false"
+                                  },
+                                  "width": "fill_container",
+                                  "height": 160,
+                                  "descendants": {
+                                    "uvbK2": {
+                                      "type": "frame",
+                                      "id": "q0PC0r",
+                                      "name": "Children",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": "$space-16",
+                                      "children": [
+                                        {
+                                          "id": "YKDrD",
+                                          "type": "ref",
+                                          "ref": "AazWk",
+                                          "name": "Location",
+                                          "variant": {
+                                            "role": "panel"
+                                          },
+                                          "width": "fill_container",
+                                          "descendants": {
+                                            "e5V4aR": {
+                                              "content": "Location"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "id": "tHcpc",
+                                          "type": "ref",
+                                          "ref": "AazWk",
+                                          "name": "Bergslagsleden",
+                                          "variant": {
+                                            "role": "body"
+                                          },
+                                          "width": "fill_container",
+                                          "descendants": {
+                                            "hcias": {
+                                              "content": "Bergslagsleden"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "DPFaX",
+                                  "type": "ref",
+                                  "ref": "mFlOG",
+                                  "name": "Loading route templates",
+                                  "variant": {
+                                    "level": "3",
+                                    "loading": "true"
+                                  },
+                                  "width": "fill_container",
+                                  "height": 160,
+                                  "descendants": {
+                                    "NOecH/XMDzX": {
+                                      "enabled": true,
+                                      "content": "Loading route templates…"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "hCaNZ",
+                                  "type": "ref",
+                                  "ref": "mFlOG",
+                                  "name": "Loaded hikes",
+                                  "variant": {
+                                    "level": "3",
+                                    "loading": "false"
+                                  },
+                                  "width": "fill_container",
+                                  "height": 160,
+                                  "descendants": {
+                                    "uvbK2": {
+                                      "type": "frame",
+                                      "id": "i8ys8",
+                                      "name": "Children",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": "$space-16",
+                                      "children": [
+                                        {
+                                          "id": "iCjrC",
+                                          "type": "ref",
+                                          "ref": "AazWk",
+                                          "name": "Linked hikes",
+                                          "variant": {
+                                            "role": "panel"
+                                          },
+                                          "width": "fill_container",
+                                          "descendants": {
+                                            "e5V4aR": {
+                                              "content": "Linked hikes"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "id": "XAXn6",
+                                          "type": "ref",
+                                          "ref": "AazWk",
+                                          "name": "Spring walk",
+                                          "variant": {
+                                            "role": "body"
+                                          },
+                                          "width": "fill_container",
+                                          "descendants": {
+                                            "hcias": {
+                                              "content": "Spring walk"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "id": "EzgqF",
+                                          "type": "ref",
+                                          "ref": "AazWk",
+                                          "name": "Evening walk",
+                                          "variant": {
+                                            "role": "body"
+                                          },
+                                          "width": "fill_container",
+                                          "descendants": {
+                                            "hcias": {
+                                              "content": "Evening walk"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "type": "rectangle",
+              "id": "tdKeb",
+              "x": 24,
+              "y": 468,
+              "name": "Review outline · Loaded reference",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "complete SurfaceLayout specimen",
+                "targets": [
+                  "KN3Pv"
+                ],
+                "padding": 8
+              },
+              "width": 357.3333333333333,
+              "height": 192,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "PMShl",
+              "x": 389.3333333333333,
+              "y": 468,
+              "name": "Review outline · Loading without label",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "complete SurfaceLayout specimen",
+                "targets": [
+                  "t82ak9"
+                ],
+                "padding": 8
+              },
+              "width": 357.3333333333333,
+              "height": 192,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "n32mMW",
+              "x": 754.6666666666665,
+              "y": 468,
+              "name": "Review outline · Loading with label",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "complete SurfaceLayout specimen",
+                "targets": [
+                  "W8WaG"
+                ],
+                "padding": 8
+              },
+              "width": 357.33333333333326,
+              "height": 192,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "g8kzlQ",
+              "x": 24,
+              "y": 718,
+              "name": "Review outline · Workspace · independent loading",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "complete SurfaceLayout specimen",
+                "targets": [
+                  "irbh7"
+                ],
+                "padding": 8
+              },
+              "width": 1088,
+              "height": 290,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
