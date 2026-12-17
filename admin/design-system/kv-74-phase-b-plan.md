@@ -32,7 +32,9 @@ An investigation can close with zero new reusable components. Obtain manual owne
 
 ## Required review questions
 
-**B4 · SurfaceLayout.** Review the Level 1 generic surface and grid with arbitrary children and recursive nesting. Verify the three existing Foundations surfaces and a shared 16 px inset and gap. Compare isolated, sibling and nested uses, including an unchanged Breadcrumbs instance and main content on sibling surfaces. Verify that the approved loader centres with or without a label, preserves allocated dimensions and leaves siblings visible. The consumer retains control of loading and keeps displayed content visible during background refreshes.
+**B4 · SurfaceLayout.** Review the Level 1 generic surface and grid with arbitrary children and recursive nesting. Verify the four zero-based Foundations surfaces and a shared 16 px inset and gap. Compare isolated, sibling and nested uses, including Breadcrumbs and main content on sibling surfaces. Verify that the approved loader centres with or without a label, preserves allocated dimensions and leaves siblings visible. The consumer retains control of loading and keeps displayed content visible during background refreshes.
+
+**B4 · Relationship overflow and Breadcrumbs.** Compare name-priority and metadata-priority truncation on the 320 px fixed relationship panel before selecting an overflow rule. In Breadcrumbs, compare the proposed 4 px gap between wrapped rows against the unchanged single-line specimen and verify that the review outline encloses the full trail.
 
 **B4 · TabStrip.** Review the complete Level 1 strip for in-place tabs and routed links. Verify the 48 px height, intrinsic widths, interaction states, counts and icons, and narrow overflow against existing Admin behaviour. The parent places the strip flush against the associated content surface. Both the selected tab and the content use the same Foundations token. The internal tabs belong to TabStrip.
 

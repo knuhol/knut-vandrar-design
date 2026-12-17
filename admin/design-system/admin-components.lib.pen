@@ -85561,14 +85561,14 @@
                   "id": "OGxk5",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Review gate · Review link/current-page distinction, saved-name fallback and wrapping. The route and destinations stay the same. Assembled headers consuming Breadcrumbs remain Level 2.",
+                  "name": "Review gate · Compare the unchanged single-line trail with the proposed 4 px gap between wrapped rows. Review fallback names and current-page distinction. Header assembly remains Level 2.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Review gate · Review link/current-page distinction, saved-name fallback and wrapping. The route and destinations stay the same. Assembled headers consuming Breadcrumbs remain Level 2."
+                      "content": "Review gate · Compare the unchanged single-line trail with the proposed 4 px gap between wrapped rows. Review fallback names and current-page distinction. Header assembly remains Level 2."
                     }
                   }
                 }
@@ -85720,7 +85720,7 @@
                         "presentation": "wrapped"
                       },
                       "layout": "vertical",
-                      "gap": 8,
+                      "gap": "$space-4",
                       "children": [
                         {
                           "type": "frame",
@@ -86217,7 +86217,7 @@
                 "padding": 8
               },
               "width": 336,
-              "height": 94,
+              "height": 90,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -86229,7 +86229,7 @@
               "type": "rectangle",
               "id": "YY6iu",
               "x": 48,
-              "y": 578,
+              "y": 574,
               "name": "Review outline · Breadcrumbs · inline",
               "layoutPosition": "absolute",
               "metadata": {
@@ -86241,7 +86241,7 @@
                 "padding": 8
               },
               "width": 744,
-              "height": 42,
+              "height": 44,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -86253,7 +86253,7 @@
               "type": "rectangle",
               "id": "OageV",
               "x": 848,
-              "y": 578,
+              "y": 574,
               "name": "Review outline · Breadcrumbs · wrapped",
               "layoutPosition": "absolute",
               "metadata": {
@@ -86265,7 +86265,7 @@
                 "padding": 8
               },
               "width": 352,
-              "height": 76,
+              "height": 90,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -86729,7 +86729,7 @@
                           "ref": "mFlOG",
                           "name": "Associated content · SurfaceLayout",
                           "variant": {
-                            "level": "2",
+                            "level": "1",
                             "loading": "false"
                           },
                           "width": "fill_container",
@@ -86827,7 +86827,7 @@
                           "ref": "mFlOG",
                           "name": "Associated content · SurfaceLayout",
                           "variant": {
-                            "level": "2",
+                            "level": "1",
                             "loading": "false"
                           },
                           "width": "fill_container",
@@ -87225,7 +87225,7 @@
                       "ref": "mFlOG",
                       "name": "Associated content · SurfaceLayout",
                       "variant": {
-                        "level": "2",
+                        "level": "1",
                         "loading": "false"
                       },
                       "width": "fill_container",
@@ -87500,7 +87500,7 @@
                       "ref": "mFlOG",
                       "name": "Associated content · SurfaceLayout",
                       "variant": {
-                        "level": "2",
+                        "level": "1",
                         "loading": "false"
                       },
                       "width": "fill_container",
@@ -87891,7 +87891,7 @@
                       "ref": "mFlOG",
                       "name": "Associated content · SurfaceLayout",
                       "variant": {
-                        "level": "2",
+                        "level": "1",
                         "loading": "false"
                       },
                       "width": "fill_container",
@@ -88289,7 +88289,7 @@
                           "ref": "mFlOG",
                           "name": "Associated content · SurfaceLayout",
                           "variant": {
-                            "level": "2",
+                            "level": "1",
                             "loading": "false"
                           },
                           "width": "fill_container",
@@ -88692,7 +88692,7 @@
                           "ref": "mFlOG",
                           "name": "Associated content · SurfaceLayout",
                           "variant": {
-                            "level": "2",
+                            "level": "1",
                             "loading": "false"
                           },
                           "width": "fill_container",
@@ -94186,14 +94186,14 @@
                   "id": "GQAJJ",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Required · level (1, 2 or 3) and children (one or more arbitrary siblings). Children may include another SurfaceLayout. Surface levels are independent of component dependency levels.",
+                  "name": "Required · level (0 workspace, 1 content, 2 panel or 3 raised surface) and children (one or more arbitrary siblings). Children may include another SurfaceLayout. Surface levels are independent of component dependency levels.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Required · level (1, 2 or 3) and children (one or more arbitrary siblings). Children may include another SurfaceLayout. Surface levels are independent of component dependency levels."
+                      "content": "Required · level (0 workspace, 1 content, 2 panel or 3 raised surface) and children (one or more arbitrary siblings). Children may include another SurfaceLayout. Surface levels are independent of component dependency levels."
                     }
                   }
                 },
@@ -94255,14 +94255,14 @@
                   "id": "Z5Y4xV",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "1 · Workspace  #0D0D0D",
+                  "name": "0 · Workspace  #0D0D0D",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "1 · Workspace  #0D0D0D"
+                      "content": "0 · Workspace  #0D0D0D"
                     }
                   }
                 },
@@ -94270,14 +94270,14 @@
                   "id": "lXSvM",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "2 · Content  #121212",
+                  "name": "1 · Content  #121212",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "2 · Content  #121212"
+                      "content": "1 · Content  #121212"
                     }
                   }
                 },
@@ -94285,14 +94285,29 @@
                   "id": "K6c3p",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "3 · Panel  #15191B",
+                  "name": "2 · Panel  #15191B",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "3 · Panel  #15191B"
+                      "content": "2 · Panel  #15191B"
+                    }
+                  }
+                },
+                {
+                  "id": "pIbVr",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "3 · Raised surface  #191919",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "3 · Raised surface  #191919"
                     }
                   }
                 }
@@ -94315,6 +94330,7 @@
               "layout": "none",
               "reusable": {
                 "level": [
+                  "0",
                   "1",
                   "2",
                   "3"
@@ -94330,11 +94346,11 @@
                   "id": "H5JTZ",
                   "x": 0,
                   "y": 0,
-                  "name": "Surface level 1",
-                  "width": 341.3333333333333,
+                  "name": "Surface level 0",
+                  "width": 250,
                   "fill": "$canvas",
                   "reusable": {
-                    "level": "1",
+                    "level": "0",
                     "loading": "false"
                   },
                   "layout": "vertical",
@@ -94371,14 +94387,14 @@
                 {
                   "type": "frame",
                   "id": "WDGxY",
-                  "x": 365.3333333333333,
+                  "x": 274,
                   "y": 0,
-                  "name": "Surface level 2",
-                  "width": 341.3333333333333,
+                  "name": "Surface level 1",
+                  "width": 250,
                   "fill": "$shell",
                   "cornerRadius": "$corner",
                   "reusable": {
-                    "level": "2",
+                    "level": "1",
                     "loading": "false"
                   },
                   "layout": "vertical",
@@ -94415,14 +94431,14 @@
                 {
                   "type": "frame",
                   "id": "VnzIf",
-                  "x": 730.6666666666666,
+                  "x": 548,
                   "y": 0,
-                  "name": "Surface level 3",
-                  "width": 341.3333333333333,
+                  "name": "Surface level 2",
+                  "width": 250,
                   "fill": "$surface",
                   "cornerRadius": "$corner",
                   "reusable": {
-                    "level": "3",
+                    "level": "2",
                     "loading": "false"
                   },
                   "layout": "vertical",
@@ -94461,12 +94477,12 @@
                   "id": "yxvlc",
                   "x": 0,
                   "y": 86,
-                  "name": "Surface level 1 · loading",
-                  "width": 341.3333333333333,
+                  "name": "Surface level 0 · loading",
+                  "width": 250,
                   "height": 150,
                   "fill": "$canvas",
                   "reusable": {
-                    "level": "1",
+                    "level": "0",
                     "loading": "true"
                   },
                   "layout": "vertical",
@@ -94494,15 +94510,15 @@
                 {
                   "type": "frame",
                   "id": "sPRw2",
-                  "x": 365.3333333333333,
+                  "x": 274,
                   "y": 86,
-                  "name": "Surface level 2 · loading",
-                  "width": 341.3333333333333,
+                  "name": "Surface level 1 · loading",
+                  "width": 250,
                   "height": 150,
                   "fill": "$shell",
                   "cornerRadius": "$corner",
                   "reusable": {
-                    "level": "2",
+                    "level": "1",
                     "loading": "true"
                   },
                   "layout": "vertical",
@@ -94530,12 +94546,92 @@
                 {
                   "type": "frame",
                   "id": "HRM1e",
-                  "x": 730.6666666666666,
+                  "x": 548,
                   "y": 86,
-                  "name": "Surface level 3 · loading",
-                  "width": 341.3333333333333,
+                  "name": "Surface level 2 · loading",
+                  "width": 250,
                   "height": 150,
                   "fill": "$surface",
+                  "cornerRadius": "$corner",
+                  "reusable": {
+                    "level": "2",
+                    "loading": "true"
+                  },
+                  "layout": "vertical",
+                  "gap": "$space-16",
+                  "padding": "$space-16",
+                  "children": [
+                    {
+                      "id": "NOecH",
+                      "type": "ref",
+                      "ref": "a4SQXq",
+                      "name": "Loading atom",
+                      "variant": {
+                        "phase": "visible"
+                      },
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "descendants": {
+                        "XMDzX": {
+                          "enabled": false
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "l2hqa",
+                  "x": 822,
+                  "y": 0,
+                  "name": "Surface level 3",
+                  "width": 250,
+                  "fill": "$group-surface",
+                  "cornerRadius": "$corner",
+                  "reusable": {
+                    "level": "3",
+                    "loading": "false"
+                  },
+                  "layout": "vertical",
+                  "gap": "$space-16",
+                  "padding": "$space-16",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "cjfZ0",
+                      "name": "Children",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": "$space-16",
+                      "children": [
+                        {
+                          "id": "OnG3V",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Example child",
+                          "variant": {
+                            "role": "body"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "hcias": {
+                              "content": "Example child"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "U6oZ8S",
+                  "x": 822,
+                  "y": 86,
+                  "name": "Surface level 3 · loading",
+                  "width": 250,
+                  "height": 150,
+                  "fill": "$group-surface",
                   "cornerRadius": "$corner",
                   "reusable": {
                     "level": "3",
@@ -94546,7 +94642,7 @@
                   "padding": "$space-16",
                   "children": [
                     {
-                      "id": "NOecH",
+                      "id": "NI36r",
                       "type": "ref",
                       "ref": "a4SQXq",
                       "name": "Loading atom",
@@ -94594,7 +94690,7 @@
                   "ref": "mFlOG",
                   "name": "Multiple siblings · content",
                   "variant": {
-                    "level": "2"
+                    "level": "1"
                   },
                   "width": "fill_container",
                   "descendants": {
@@ -94619,20 +94715,20 @@
                               "ref": "mFlOG",
                               "name": "Panel · Elevation",
                               "variant": {
-                                "level": "3"
+                                "level": "2"
                               },
                               "width": "fill_container",
                               "descendants": {
                                 "uvbK2": {
                                   "type": "frame",
-                                  "id": "yphqi",
+                                  "id": "mJNP1",
                                   "name": "Children",
                                   "width": "fill_container",
                                   "layout": "vertical",
                                   "gap": "$space-16",
                                   "children": [
                                     {
-                                      "id": "x6TwG",
+                                      "id": "oREBu",
                                       "type": "ref",
                                       "ref": "AazWk",
                                       "name": "Elevation",
@@ -94656,20 +94752,20 @@
                               "ref": "mFlOG",
                               "name": "Panel · Distance",
                               "variant": {
-                                "level": "3"
+                                "level": "2"
                               },
                               "width": "fill_container",
                               "descendants": {
                                 "uvbK2": {
                                   "type": "frame",
-                                  "id": "JZZlb",
+                                  "id": "SkJ2A",
                                   "name": "Children",
                                   "width": "fill_container",
                                   "layout": "vertical",
                                   "gap": "$space-16",
                                   "children": [
                                     {
-                                      "id": "sdcd7",
+                                      "id": "TBuUr",
                                       "type": "ref",
                                       "ref": "AazWk",
                                       "name": "Distance",
@@ -94702,20 +94798,20 @@
                               "ref": "mFlOG",
                               "name": "Panel · Duration",
                               "variant": {
-                                "level": "3"
+                                "level": "2"
                               },
                               "width": "fill_container",
                               "descendants": {
                                 "uvbK2": {
                                   "type": "frame",
-                                  "id": "Lzl5m",
+                                  "id": "aRoBC",
                                   "name": "Children",
                                   "width": "fill_container",
                                   "layout": "vertical",
                                   "gap": "$space-16",
                                   "children": [
                                     {
-                                      "id": "J2sTk3",
+                                      "id": "TglN0",
                                       "type": "ref",
                                       "ref": "AazWk",
                                       "name": "Duration",
@@ -94739,20 +94835,20 @@
                               "ref": "mFlOG",
                               "name": "Panel · Difficulty",
                               "variant": {
-                                "level": "3"
+                                "level": "2"
                               },
                               "width": "fill_container",
                               "descendants": {
                                 "uvbK2": {
                                   "type": "frame",
-                                  "id": "pIVKE",
+                                  "id": "gx6GQ",
                                   "name": "Children",
                                   "width": "fill_container",
                                   "layout": "vertical",
                                   "gap": "$space-16",
                                   "children": [
                                     {
-                                      "id": "OWO1o",
+                                      "id": "LfWmh",
                                       "type": "ref",
                                       "ref": "AazWk",
                                       "name": "Difficulty",
@@ -94807,7 +94903,7 @@
                   "ref": "mFlOG",
                   "name": "Workspace surface",
                   "variant": {
-                    "level": "1"
+                    "level": "0"
                   },
                   "width": "fill_container",
                   "descendants": {
@@ -94825,7 +94921,7 @@
                           "ref": "mFlOG",
                           "name": "Breadcrumb surface",
                           "variant": {
-                            "level": "2"
+                            "level": "1"
                           },
                           "width": "fill_container",
                           "descendants": {
@@ -94857,7 +94953,7 @@
                           "ref": "mFlOG",
                           "name": "Main content surface",
                           "variant": {
-                            "level": "2"
+                            "level": "1"
                           },
                           "width": "fill_container",
                           "descendants": {
@@ -94890,20 +94986,20 @@
                                   "ref": "mFlOG",
                                   "name": "Panel surface",
                                   "variant": {
-                                    "level": "3"
+                                    "level": "2"
                                   },
                                   "width": "fill_container",
                                   "descendants": {
                                     "uvbK2": {
                                       "type": "frame",
-                                      "id": "M0ROCD",
+                                      "id": "R3I43",
                                       "name": "Children",
                                       "width": "fill_container",
                                       "layout": "vertical",
                                       "gap": "$space-16",
                                       "children": [
                                         {
-                                          "id": "ZjaCu",
+                                          "id": "i2oNp",
                                           "type": "ref",
                                           "ref": "AazWk",
                                           "name": "Tag details",
@@ -94914,6 +95010,44 @@
                                           "descendants": {
                                             "hcias": {
                                               "content": "Tag details"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "id": "yos6R",
+                                          "type": "ref",
+                                          "ref": "mFlOG",
+                                          "name": "Raised surface within panel",
+                                          "variant": {
+                                            "level": "3",
+                                            "loading": "false"
+                                          },
+                                          "width": "fill_container",
+                                          "descendants": {
+                                            "cjfZ0": {
+                                              "type": "frame",
+                                              "id": "j7PSZt",
+                                              "name": "Children",
+                                              "width": "fill_container",
+                                              "layout": "vertical",
+                                              "gap": "$space-16",
+                                              "children": [
+                                                {
+                                                  "id": "r6AZG",
+                                                  "type": "ref",
+                                                  "ref": "AazWk",
+                                                  "name": "Group: Terrain",
+                                                  "variant": {
+                                                    "role": "body"
+                                                  },
+                                                  "width": "fill_container",
+                                                  "descendants": {
+                                                    "hcias": {
+                                                      "content": "Group: Terrain"
+                                                    }
+                                                  }
+                                                }
+                                              ]
                                             }
                                           }
                                         }
@@ -94936,7 +95070,7 @@
               "id": "jHRZc",
               "x": 24,
               "y": 540,
-              "name": "Review outline · Surface level 1",
+              "name": "Review outline · Surface level 0",
               "layoutPosition": "absolute",
               "metadata": {
                 "type": "review-annotation",
@@ -94946,7 +95080,7 @@
                 ],
                 "padding": 8
               },
-              "width": 357.3333333333333,
+              "width": 266,
               "height": 76,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
@@ -94958,9 +95092,9 @@
             {
               "type": "rectangle",
               "id": "n0rps",
-              "x": 389.3333333333333,
+              "x": 298,
               "y": 540,
-              "name": "Review outline · Surface level 2",
+              "name": "Review outline · Surface level 1",
               "layoutPosition": "absolute",
               "metadata": {
                 "type": "review-annotation",
@@ -94970,7 +95104,7 @@
                 ],
                 "padding": 8
               },
-              "width": 357.3333333333333,
+              "width": 266,
               "height": 76,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
@@ -94982,9 +95116,9 @@
             {
               "type": "rectangle",
               "id": "z1igpJ",
-              "x": 754.6666666666666,
+              "x": 572,
               "y": 540,
-              "name": "Review outline · Surface level 3",
+              "name": "Review outline · Surface level 2",
               "layoutPosition": "absolute",
               "metadata": {
                 "type": "review-annotation",
@@ -94994,7 +95128,7 @@
                 ],
                 "padding": 8
               },
-              "width": 357.33333333333337,
+              "width": 266,
               "height": 76,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
@@ -95043,7 +95177,7 @@
                 "padding": 8
               },
               "width": 1088,
-              "height": 266,
+              "height": 342,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -95056,7 +95190,7 @@
               "id": "zd9xb",
               "x": 24,
               "y": 626,
-              "name": "Review outline · Surface level 1 · loading",
+              "name": "Review outline · Surface level 0 · loading",
               "layoutPosition": "absolute",
               "metadata": {
                 "type": "review-annotation",
@@ -95066,7 +95200,7 @@
                 ],
                 "padding": 8
               },
-              "width": 357.3333333333333,
+              "width": 266,
               "height": 166,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
@@ -95078,9 +95212,9 @@
             {
               "type": "rectangle",
               "id": "a5H1RD",
-              "x": 389.3333333333333,
+              "x": 298,
               "y": 626,
-              "name": "Review outline · Surface level 2 · loading",
+              "name": "Review outline · Surface level 1 · loading",
               "layoutPosition": "absolute",
               "metadata": {
                 "type": "review-annotation",
@@ -95090,7 +95224,7 @@
                 ],
                 "padding": 8
               },
-              "width": 357.3333333333333,
+              "width": 266,
               "height": 166,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
@@ -95102,9 +95236,9 @@
             {
               "type": "rectangle",
               "id": "O4OJMw",
-              "x": 754.6666666666666,
+              "x": 572,
               "y": 626,
-              "name": "Review outline · Surface level 3 · loading",
+              "name": "Review outline · Surface level 2 · loading",
               "layoutPosition": "absolute",
               "metadata": {
                 "type": "review-annotation",
@@ -95114,7 +95248,55 @@
                 ],
                 "padding": 8
               },
-              "width": 357.33333333333337,
+              "width": 266,
+              "height": 166,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "qSxaB",
+              "x": 846,
+              "y": 540,
+              "name": "Review outline · Surface level 3",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "complete SurfaceLayout specimen",
+                "targets": [
+                  "l2hqa"
+                ],
+                "padding": 8
+              },
+              "width": 266,
+              "height": 76,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "GTfKQ",
+              "x": 846,
+              "y": 626,
+              "name": "Review outline · Surface level 3 · loading",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "complete SurfaceLayout specimen",
+                "targets": [
+                  "U6oZ8S"
+                ],
+                "padding": 8
+              },
+              "width": 266,
               "height": 166,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
@@ -95306,7 +95488,7 @@
                   "ref": "mFlOG",
                   "name": "Loaded reference",
                   "variant": {
-                    "level": "2",
+                    "level": "1",
                     "loading": "false"
                   },
                   "width": "fill_container",
@@ -95375,7 +95557,7 @@
                   "ref": "mFlOG",
                   "name": "Loading without label",
                   "variant": {
-                    "level": "2",
+                    "level": "1",
                     "loading": "true"
                   },
                   "width": "fill_container",
@@ -95387,7 +95569,7 @@
                   "ref": "mFlOG",
                   "name": "Loading with label",
                   "variant": {
-                    "level": "2",
+                    "level": "1",
                     "loading": "true"
                   },
                   "width": "fill_container",
@@ -95422,7 +95604,7 @@
               "ref": "mFlOG",
               "name": "Workspace · independent loading",
               "variant": {
-                "level": "1",
+                "level": "0",
                 "loading": "false"
               },
               "width": "fill_container",
@@ -95442,7 +95624,7 @@
                       "ref": "mFlOG",
                       "name": "Content area",
                       "variant": {
-                        "level": "2",
+                        "level": "1",
                         "loading": "false"
                       },
                       "width": "fill_container",
@@ -95484,7 +95666,7 @@
                                   "ref": "mFlOG",
                                   "name": "Loaded location",
                                   "variant": {
-                                    "level": "3",
+                                    "level": "2",
                                     "loading": "false"
                                   },
                                   "width": "fill_container",
@@ -95492,14 +95674,14 @@
                                   "descendants": {
                                     "uvbK2": {
                                       "type": "frame",
-                                      "id": "q0PC0r",
+                                      "id": "vMGdL",
                                       "name": "Children",
                                       "width": "fill_container",
                                       "layout": "vertical",
                                       "gap": "$space-16",
                                       "children": [
                                         {
-                                          "id": "YKDrD",
+                                          "id": "XH1jS",
                                           "type": "ref",
                                           "ref": "AazWk",
                                           "name": "Location",
@@ -95514,7 +95696,7 @@
                                           }
                                         },
                                         {
-                                          "id": "tHcpc",
+                                          "id": "d0x4lg",
                                           "type": "ref",
                                           "ref": "AazWk",
                                           "name": "Bergslagsleden",
@@ -95538,7 +95720,7 @@
                                   "ref": "mFlOG",
                                   "name": "Loading route templates",
                                   "variant": {
-                                    "level": "3",
+                                    "level": "2",
                                     "loading": "true"
                                   },
                                   "width": "fill_container",
@@ -95556,7 +95738,7 @@
                                   "ref": "mFlOG",
                                   "name": "Loaded hikes",
                                   "variant": {
-                                    "level": "3",
+                                    "level": "2",
                                     "loading": "false"
                                   },
                                   "width": "fill_container",
@@ -95564,14 +95746,14 @@
                                   "descendants": {
                                     "uvbK2": {
                                       "type": "frame",
-                                      "id": "i8ys8",
+                                      "id": "WJPVR",
                                       "name": "Children",
                                       "width": "fill_container",
                                       "layout": "vertical",
                                       "gap": "$space-16",
                                       "children": [
                                         {
-                                          "id": "iCjrC",
+                                          "id": "tdGyj",
                                           "type": "ref",
                                           "ref": "AazWk",
                                           "name": "Linked hikes",
@@ -95586,7 +95768,7 @@
                                           }
                                         },
                                         {
-                                          "id": "XAXn6",
+                                          "id": "pjtry",
                                           "type": "ref",
                                           "ref": "AazWk",
                                           "name": "Spring walk",
@@ -95601,7 +95783,7 @@
                                           }
                                         },
                                         {
-                                          "id": "EzgqF",
+                                          "id": "UFHIg",
                                           "type": "ref",
                                           "ref": "AazWk",
                                           "name": "Evening walk",
@@ -95723,6 +95905,2113 @@
               "strokeDash": [
                 5,
                 4
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "OnE0S",
+          "x": 18680,
+          "y": 2550,
+          "name": "B4.09 · RelationshipPanel fixed-width overflow [Batch 4 · pending]",
+          "width": 1416,
+          "fill": "$surface",
+          "layout": "vertical",
+          "gap": 20,
+          "padding": 32,
+          "clip": true,
+          "children": [
+            {
+              "id": "mJ8x9",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "KV-74 / Phase B / Level 1 / Batch 4 / Owner review",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "KV-74 / Phase B / Level 1 / Batch 4 / Owner review"
+                }
+              }
+            },
+            {
+              "id": "qaEMj",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "B4.09 · RelationshipPanel fixed-width overflow",
+              "variant": {
+                "role": "title"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "z2hPXI": {
+                  "content": "B4.09 · RelationshipPanel fixed-width overflow"
+                }
+              }
+            },
+            {
+              "id": "J4YjT",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Compare two one-line treatments at the approved 320 px fixed width.",
+              "variant": {
+                "role": "body"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "hcias": {
+                  "content": "Compare two one-line treatments at the approved 320 px fixed width."
+                }
+              }
+            },
+            {
+              "type": "frame",
+              "id": "WqAIV",
+              "name": "Review only · scope and gate",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "review notes only"
+              },
+              "width": "fill_container",
+              "fill": "$group-surface",
+              "cornerRadius": "$corner",
+              "layout": "vertical",
+              "gap": 4,
+              "padding": [
+                12,
+                16
+              ],
+              "children": [
+                {
+                  "id": "IBnyD",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "REVIEW ONLY  /  BOUNDARY, OWNERSHIP AND GATE",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "REVIEW ONLY  /  BOUNDARY, OWNERSHIP AND GATE"
+                    }
+                  }
+                },
+                {
+                  "id": "Eh5vb",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Boundary · Each outline encloses one complete RelationshipPanel. Full source labels below are review notes.",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Boundary · Each outline encloses one complete RelationshipPanel. Full source labels below are review notes."
+                    }
+                  }
+                },
+                {
+                  "id": "RIka2",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Ownership · The link keeps its full 36 px target, 4 px vertical and 6 px horizontal padding, and independent navigation. Full text remains available from the existing link title.",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Ownership · The link keeps its full 36 px target, 4 px vertical and 6 px horizontal padding, and independent navigation. Full text remains available from the existing link title."
+                    }
+                  }
+                },
+                {
+                  "id": "b07sVb",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Review gate · Choose which information should retain more visible space when both values are long. These specimens leave the 320 px and fluid component contract unchanged.",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Review gate · Choose which information should retain more visible space when both values are long. These specimens leave the 320 px and fluid component contract unchanged."
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "oRSJx",
+              "name": "Overflow case captions",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "id": "Mv20I",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Long name",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": 320,
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Long name"
+                    }
+                  }
+                },
+                {
+                  "id": "r6rLH",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Short name, long metadata",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": 320,
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Short name, long metadata"
+                    }
+                  }
+                },
+                {
+                  "id": "wgcnT",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Long name with joined metadata",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": 320,
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Long name with joined metadata"
+                    }
+                  }
+                },
+                {
+                  "id": "wU70r",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Joined metadata exceeds available width",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": 320,
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Joined metadata exceeds available width"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "tV01G",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "A · Give the name more room",
+              "variant": {
+                "role": "panel"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "e5V4aR": {
+                  "content": "A · Give the name more room"
+                }
+              }
+            },
+            {
+              "type": "frame",
+              "id": "iauwu",
+              "name": "Four fixed-width specimens",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "RT9fQ",
+                  "name": "Review specimen placement",
+                  "width": 320,
+                  "height": 86,
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "tgUD9",
+                      "x": 0,
+                      "y": 0,
+                      "name": "RelationshipPanel · Long name",
+                      "metadata": {
+                        "type": "reconciliation-study",
+                        "mode": "single",
+                        "entity": "Hike"
+                      },
+                      "width": 320,
+                      "stroke": "$panel-outline-hike",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "fill": "$panel-hike",
+                      "cornerRadius": "$corner",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "A9sYe2",
+                          "name": "Approved entity leading edge",
+                          "width": "fill_container",
+                          "stroke": "$entity-hike",
+                          "strokeWidth": {
+                            "left": 4
+                          },
+                          "strokeAlignment": "inner",
+                          "cornerRadius": "$corner",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "padding": 8,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "GlBm4",
+                              "name": "Relationship heading",
+                              "width": "fill_container",
+                              "height": 26,
+                              "gap": 8,
+                              "padding": [
+                                0,
+                                6
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "OOLn6",
+                                  "name": "Icon aligned with heading line",
+                                  "width": 20,
+                                  "height": 26,
+                                  "layout": "vertical",
+                                  "padding": [
+                                    3,
+                                    0,
+                                    0,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "lFiQZ",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Entity icon",
+                                      "variant": {
+                                        "meaning": "Hike",
+                                        "size": "detail"
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "Y4bcEd",
+                                  "name": "Relationship heading and count",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 2,
+                                  "children": [
+                                    {
+                                      "id": "fQO1g",
+                                      "type": "ref",
+                                      "ref": "AazWk",
+                                      "name": "Linked hike",
+                                      "variant": {
+                                        "role": "meta"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "W8BkX5": {
+                                          "content": "Linked hike",
+                                          "fill": "$entity-hike"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "eI7TZ",
+                              "name": "Independent record link · Kungsleden from Abisko to Nikkaluokta via Alesjaure",
+                              "width": "fill_container",
+                              "height": 36,
+                              "fill": {
+                                "type": "gradient",
+                                "gradientType": "linear",
+                                "enabled": true,
+                                "opacity": 0.03,
+                                "rotation": 0,
+                                "size": {
+                                  "height": 1
+                                },
+                                "colors": [
+                                  {
+                                    "color": "$ink-primary",
+                                    "position": 0
+                                  },
+                                  {
+                                    "color": "$ink-primary",
+                                    "position": 1
+                                  }
+                                ]
+                              },
+                              "cornerRadius": "$corner",
+                              "gap": 8,
+                              "padding": [
+                                4,
+                                6
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "ukByG",
+                                  "name": "Single-line name and metadata",
+                                  "width": "fill_container",
+                                  "gap": 8,
+                                  "alignItems": "center",
+                                  "clip": true,
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "ULVFK",
+                                      "name": "Visible entity name",
+                                      "fill": "$ink-primary",
+                                      "fontFamily": "$font-admin",
+                                      "fontSize": "$font-body",
+                                      "fontWeight": "$weight-normal",
+                                      "lineHeight": "$leading-body",
+                                      "content": "Kungsleden from Abisko to…"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "xVmRi",
+                                  "type": "ref",
+                                  "ref": "Imx1x",
+                                  "name": "Direct link direction",
+                                  "variant": {
+                                    "meaning": "Open relation",
+                                    "size": "detail"
+                                  },
+                                  "descendants": {
+                                    "G7F1t": {
+                                      "stroke": "$ink-secondary"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "I4r36",
+                      "x": -8,
+                      "y": -8,
+                      "name": "Review outline · RelationshipPanel · Long name",
+                      "layoutPosition": "absolute",
+                      "metadata": {
+                        "type": "review-annotation",
+                        "scope": "complete panel overflow specimen",
+                        "targets": [
+                          "tgUD9"
+                        ],
+                        "padding": 8
+                      },
+                      "width": 336,
+                      "height": 102,
+                      "stroke": "$selection-mark",
+                      "strokeWidth": 1,
+                      "strokeDash": [
+                        5,
+                        4
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ZJWJs",
+                  "name": "Review specimen placement",
+                  "width": 320,
+                  "height": 86,
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "LzQZ7",
+                      "x": 0,
+                      "y": 0,
+                      "name": "RelationshipPanel · Short name, long metadata",
+                      "metadata": {
+                        "type": "reconciliation-study",
+                        "mode": "single",
+                        "entity": "Hike"
+                      },
+                      "width": 320,
+                      "stroke": "$panel-outline-hike",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "fill": "$panel-hike",
+                      "cornerRadius": "$corner",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "J8OOe",
+                          "name": "Approved entity leading edge",
+                          "width": "fill_container",
+                          "stroke": "$entity-hike",
+                          "strokeWidth": {
+                            "left": 4
+                          },
+                          "strokeAlignment": "inner",
+                          "cornerRadius": "$corner",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "padding": 8,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "BQjPI",
+                              "name": "Relationship heading",
+                              "width": "fill_container",
+                              "height": 26,
+                              "gap": 8,
+                              "padding": [
+                                0,
+                                6
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "ftRpT",
+                                  "name": "Icon aligned with heading line",
+                                  "width": 20,
+                                  "height": 26,
+                                  "layout": "vertical",
+                                  "padding": [
+                                    3,
+                                    0,
+                                    0,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "HMPOJ",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Entity icon",
+                                      "variant": {
+                                        "meaning": "Hike",
+                                        "size": "detail"
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "CoH6L",
+                                  "name": "Relationship heading and count",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 2,
+                                  "children": [
+                                    {
+                                      "id": "VN4P4",
+                                      "type": "ref",
+                                      "ref": "AazWk",
+                                      "name": "Linked hike",
+                                      "variant": {
+                                        "role": "meta"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "W8BkX5": {
+                                          "content": "Linked hike",
+                                          "fill": "$entity-hike"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "LO3ye",
+                              "name": "Independent record link · Northbound",
+                              "width": "fill_container",
+                              "height": 36,
+                              "fill": {
+                                "type": "gradient",
+                                "gradientType": "linear",
+                                "enabled": true,
+                                "opacity": 0.03,
+                                "rotation": 0,
+                                "size": {
+                                  "height": 1
+                                },
+                                "colors": [
+                                  {
+                                    "color": "$ink-primary",
+                                    "position": 0
+                                  },
+                                  {
+                                    "color": "$ink-primary",
+                                    "position": 1
+                                  }
+                                ]
+                              },
+                              "cornerRadius": "$corner",
+                              "gap": 8,
+                              "padding": [
+                                4,
+                                6
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "GZDcq",
+                                  "name": "Single-line name and metadata",
+                                  "width": "fill_container",
+                                  "gap": 8,
+                                  "alignItems": "center",
+                                  "clip": true,
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "FgGkN",
+                                      "name": "Visible entity name",
+                                      "fill": "$ink-primary",
+                                      "fontFamily": "$font-admin",
+                                      "fontSize": "$font-body",
+                                      "fontWeight": "$weight-normal",
+                                      "lineHeight": "$leading-body",
+                                      "content": "Northbound"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "xhZJq",
+                                      "name": "Visible metadata",
+                                      "fill": "$ink-secondary",
+                                      "fontFamily": "$font-admin",
+                                      "fontSize": "$font-meta",
+                                      "fontWeight": "$weight-normal",
+                                      "lineHeight": "$leading-meta",
+                                      "content": "Current selection…"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "BAoiS",
+                                  "type": "ref",
+                                  "ref": "Imx1x",
+                                  "name": "Direct link direction",
+                                  "variant": {
+                                    "meaning": "Open relation",
+                                    "size": "detail"
+                                  },
+                                  "descendants": {
+                                    "G7F1t": {
+                                      "stroke": "$ink-secondary"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "QAO43",
+                      "x": -8,
+                      "y": -8,
+                      "name": "Review outline · RelationshipPanel · Short name, long metadata",
+                      "layoutPosition": "absolute",
+                      "metadata": {
+                        "type": "review-annotation",
+                        "scope": "complete panel overflow specimen",
+                        "targets": [
+                          "LzQZ7"
+                        ],
+                        "padding": 8
+                      },
+                      "width": 336,
+                      "height": 102,
+                      "stroke": "$selection-mark",
+                      "strokeWidth": 1,
+                      "strokeDash": [
+                        5,
+                        4
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "t3KgN",
+                  "name": "Review specimen placement",
+                  "width": 320,
+                  "height": 86,
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "vnx5H",
+                      "x": 0,
+                      "y": 0,
+                      "name": "RelationshipPanel · Long name with joined metadata",
+                      "metadata": {
+                        "type": "reconciliation-study",
+                        "mode": "single",
+                        "entity": "Hike"
+                      },
+                      "width": 320,
+                      "stroke": "$panel-outline-hike",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "fill": "$panel-hike",
+                      "cornerRadius": "$corner",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "bclHm",
+                          "name": "Approved entity leading edge",
+                          "width": "fill_container",
+                          "stroke": "$entity-hike",
+                          "strokeWidth": {
+                            "left": 4
+                          },
+                          "strokeAlignment": "inner",
+                          "cornerRadius": "$corner",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "padding": 8,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "pj5Ii",
+                              "name": "Relationship heading",
+                              "width": "fill_container",
+                              "height": 26,
+                              "gap": 8,
+                              "padding": [
+                                0,
+                                6
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "DyVQG",
+                                  "name": "Icon aligned with heading line",
+                                  "width": 20,
+                                  "height": 26,
+                                  "layout": "vertical",
+                                  "padding": [
+                                    3,
+                                    0,
+                                    0,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "D9eEtN",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Entity icon",
+                                      "variant": {
+                                        "meaning": "Hike",
+                                        "size": "detail"
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "VxhN7",
+                                  "name": "Relationship heading and count",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 2,
+                                  "children": [
+                                    {
+                                      "id": "Dt0vR",
+                                      "type": "ref",
+                                      "ref": "AazWk",
+                                      "name": "Linked hike",
+                                      "variant": {
+                                        "role": "meta"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "W8BkX5": {
+                                          "content": "Linked hike",
+                                          "fill": "$entity-hike"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "SeNBe",
+                              "name": "Independent record link · Kungsleden via Alesjaure and Tjäktja",
+                              "width": "fill_container",
+                              "height": 36,
+                              "fill": {
+                                "type": "gradient",
+                                "gradientType": "linear",
+                                "enabled": true,
+                                "opacity": 0.03,
+                                "rotation": 0,
+                                "size": {
+                                  "height": 1
+                                },
+                                "colors": [
+                                  {
+                                    "color": "$ink-primary",
+                                    "position": 0
+                                  },
+                                  {
+                                    "color": "$ink-primary",
+                                    "position": 1
+                                  }
+                                ]
+                              },
+                              "cornerRadius": "$corner",
+                              "gap": 8,
+                              "padding": [
+                                4,
+                                6
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "u79FP",
+                                  "name": "Single-line name and metadata",
+                                  "width": "fill_container",
+                                  "gap": 8,
+                                  "alignItems": "center",
+                                  "clip": true,
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "zKAog",
+                                      "name": "Visible entity name",
+                                      "fill": "$ink-primary",
+                                      "fontFamily": "$font-admin",
+                                      "fontSize": "$font-body",
+                                      "fontWeight": "$weight-normal",
+                                      "lineHeight": "$leading-body",
+                                      "content": "Kungsleden via Ale…"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "JXnVP",
+                                      "name": "Visible metadata",
+                                      "fill": "$ink-secondary",
+                                      "fontFamily": "$font-admin",
+                                      "fontSize": "$font-meta",
+                                      "fontWeight": "$weight-normal",
+                                      "lineHeight": "$leading-meta",
+                                      "content": "Owner…"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "IPd6w",
+                                  "type": "ref",
+                                  "ref": "Imx1x",
+                                  "name": "Direct link direction",
+                                  "variant": {
+                                    "meaning": "Open relation",
+                                    "size": "detail"
+                                  },
+                                  "descendants": {
+                                    "G7F1t": {
+                                      "stroke": "$ink-secondary"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "fVvF8",
+                      "x": -8,
+                      "y": -8,
+                      "name": "Review outline · RelationshipPanel · Long name with joined metadata",
+                      "layoutPosition": "absolute",
+                      "metadata": {
+                        "type": "review-annotation",
+                        "scope": "complete panel overflow specimen",
+                        "targets": [
+                          "vnx5H"
+                        ],
+                        "padding": 8
+                      },
+                      "width": 336,
+                      "height": 102,
+                      "stroke": "$selection-mark",
+                      "strokeWidth": 1,
+                      "strokeDash": [
+                        5,
+                        4
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "N9Ip3S",
+                  "name": "Review specimen placement",
+                  "width": 320,
+                  "height": 86,
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "y1dd0",
+                      "x": 0,
+                      "y": 0,
+                      "name": "RelationshipPanel · Joined metadata exceeds available width",
+                      "metadata": {
+                        "type": "reconciliation-study",
+                        "mode": "single",
+                        "entity": "Hike"
+                      },
+                      "width": 320,
+                      "stroke": "$panel-outline-hike",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "fill": "$panel-hike",
+                      "cornerRadius": "$corner",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "w4rN8Y",
+                          "name": "Approved entity leading edge",
+                          "width": "fill_container",
+                          "stroke": "$entity-hike",
+                          "strokeWidth": {
+                            "left": 4
+                          },
+                          "strokeAlignment": "inner",
+                          "cornerRadius": "$corner",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "padding": 8,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "oDcHB",
+                              "name": "Relationship heading",
+                              "width": "fill_container",
+                              "height": 26,
+                              "gap": 8,
+                              "padding": [
+                                0,
+                                6
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "EAbyl",
+                                  "name": "Icon aligned with heading line",
+                                  "width": 20,
+                                  "height": 26,
+                                  "layout": "vertical",
+                                  "padding": [
+                                    3,
+                                    0,
+                                    0,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "md06g",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Entity icon",
+                                      "variant": {
+                                        "meaning": "Hike",
+                                        "size": "detail"
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "rkwDS",
+                                  "name": "Relationship heading and count",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 2,
+                                  "children": [
+                                    {
+                                      "id": "Y3H4fc",
+                                      "type": "ref",
+                                      "ref": "AazWk",
+                                      "name": "Linked hike",
+                                      "variant": {
+                                        "role": "meta"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "W8BkX5": {
+                                          "content": "Linked hike",
+                                          "fill": "$entity-hike"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "BYlRN",
+                              "name": "Independent record link · Southbound",
+                              "width": "fill_container",
+                              "height": 36,
+                              "fill": {
+                                "type": "gradient",
+                                "gradientType": "linear",
+                                "enabled": true,
+                                "opacity": 0.03,
+                                "rotation": 0,
+                                "size": {
+                                  "height": 1
+                                },
+                                "colors": [
+                                  {
+                                    "color": "$ink-primary",
+                                    "position": 0
+                                  },
+                                  {
+                                    "color": "$ink-primary",
+                                    "position": 1
+                                  }
+                                ]
+                              },
+                              "cornerRadius": "$corner",
+                              "gap": 8,
+                              "padding": [
+                                4,
+                                6
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "xk66s",
+                                  "name": "Single-line name and metadata",
+                                  "width": "fill_container",
+                                  "gap": 8,
+                                  "alignItems": "center",
+                                  "clip": true,
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "iMIaO",
+                                      "name": "Visible entity name",
+                                      "fill": "$ink-primary",
+                                      "fontFamily": "$font-admin",
+                                      "fontSize": "$font-body",
+                                      "fontWeight": "$weight-normal",
+                                      "lineHeight": "$leading-body",
+                                      "content": "Southbound"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "RUF0p",
+                                      "name": "Visible metadata",
+                                      "fill": "$ink-secondary",
+                                      "fontFamily": "$font-admin",
+                                      "fontSize": "$font-meta",
+                                      "fontWeight": "$weight-normal",
+                                      "lineHeight": "$leading-meta",
+                                      "content": "Mountain huts…"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "EnuIR",
+                                  "type": "ref",
+                                  "ref": "Imx1x",
+                                  "name": "Direct link direction",
+                                  "variant": {
+                                    "meaning": "Open relation",
+                                    "size": "detail"
+                                  },
+                                  "descendants": {
+                                    "G7F1t": {
+                                      "stroke": "$ink-secondary"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "gl4dK",
+                      "x": -8,
+                      "y": -8,
+                      "name": "Review outline · RelationshipPanel · Joined metadata exceeds available width",
+                      "layoutPosition": "absolute",
+                      "metadata": {
+                        "type": "review-annotation",
+                        "scope": "complete panel overflow specimen",
+                        "targets": [
+                          "y1dd0"
+                        ],
+                        "padding": 8
+                      },
+                      "width": 336,
+                      "height": 102,
+                      "stroke": "$selection-mark",
+                      "strokeWidth": 1,
+                      "strokeDash": [
+                        5,
+                        4
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "oFNzP",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "B · Give more room to metadata",
+              "variant": {
+                "role": "panel"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "e5V4aR": {
+                  "content": "B · Give more room to metadata"
+                }
+              }
+            },
+            {
+              "type": "frame",
+              "id": "ee3cu",
+              "name": "Four fixed-width specimens",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "C4guW",
+                  "name": "Review specimen placement",
+                  "width": 320,
+                  "height": 86,
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "p9Ic8",
+                      "x": 0,
+                      "y": 0,
+                      "name": "RelationshipPanel · Long name",
+                      "metadata": {
+                        "type": "reconciliation-study",
+                        "mode": "single",
+                        "entity": "Hike"
+                      },
+                      "width": 320,
+                      "stroke": "$panel-outline-hike",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "fill": "$panel-hike",
+                      "cornerRadius": "$corner",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "MudlP",
+                          "name": "Approved entity leading edge",
+                          "width": "fill_container",
+                          "stroke": "$entity-hike",
+                          "strokeWidth": {
+                            "left": 4
+                          },
+                          "strokeAlignment": "inner",
+                          "cornerRadius": "$corner",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "padding": 8,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "tvqW4",
+                              "name": "Relationship heading",
+                              "width": "fill_container",
+                              "height": 26,
+                              "gap": 8,
+                              "padding": [
+                                0,
+                                6
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "Z11fuW",
+                                  "name": "Icon aligned with heading line",
+                                  "width": 20,
+                                  "height": 26,
+                                  "layout": "vertical",
+                                  "padding": [
+                                    3,
+                                    0,
+                                    0,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "NJIIz",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Entity icon",
+                                      "variant": {
+                                        "meaning": "Hike",
+                                        "size": "detail"
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "U0rqvA",
+                                  "name": "Relationship heading and count",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 2,
+                                  "children": [
+                                    {
+                                      "id": "rVYNF",
+                                      "type": "ref",
+                                      "ref": "AazWk",
+                                      "name": "Linked hike",
+                                      "variant": {
+                                        "role": "meta"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "W8BkX5": {
+                                          "content": "Linked hike",
+                                          "fill": "$entity-hike"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "txKc3",
+                              "name": "Independent record link · Kungsleden from Abisko to Nikkaluokta via Alesjaure",
+                              "width": "fill_container",
+                              "height": 36,
+                              "fill": {
+                                "type": "gradient",
+                                "gradientType": "linear",
+                                "enabled": true,
+                                "opacity": 0.03,
+                                "rotation": 0,
+                                "size": {
+                                  "height": 1
+                                },
+                                "colors": [
+                                  {
+                                    "color": "$ink-primary",
+                                    "position": 0
+                                  },
+                                  {
+                                    "color": "$ink-primary",
+                                    "position": 1
+                                  }
+                                ]
+                              },
+                              "cornerRadius": "$corner",
+                              "gap": 8,
+                              "padding": [
+                                4,
+                                6
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "vrJ3R",
+                                  "name": "Single-line name and metadata",
+                                  "width": "fill_container",
+                                  "gap": 8,
+                                  "alignItems": "center",
+                                  "clip": true,
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "g9sYyH",
+                                      "name": "Visible entity name",
+                                      "fill": "$ink-primary",
+                                      "fontFamily": "$font-admin",
+                                      "fontSize": "$font-body",
+                                      "fontWeight": "$weight-normal",
+                                      "lineHeight": "$leading-body",
+                                      "content": "Kungsleden from Abisko to…"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "sKDlX",
+                                  "type": "ref",
+                                  "ref": "Imx1x",
+                                  "name": "Direct link direction",
+                                  "variant": {
+                                    "meaning": "Open relation",
+                                    "size": "detail"
+                                  },
+                                  "descendants": {
+                                    "G7F1t": {
+                                      "stroke": "$ink-secondary"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "XhKrf",
+                      "x": -8,
+                      "y": -8,
+                      "name": "Review outline · RelationshipPanel · Long name",
+                      "layoutPosition": "absolute",
+                      "metadata": {
+                        "type": "review-annotation",
+                        "scope": "complete panel overflow specimen",
+                        "targets": [
+                          "p9Ic8"
+                        ],
+                        "padding": 8
+                      },
+                      "width": 336,
+                      "height": 102,
+                      "stroke": "$selection-mark",
+                      "strokeWidth": 1,
+                      "strokeDash": [
+                        5,
+                        4
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "jcWqO",
+                  "name": "Review specimen placement",
+                  "width": 320,
+                  "height": 86,
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "tJZ2J",
+                      "x": 0,
+                      "y": 0,
+                      "name": "RelationshipPanel · Short name, long metadata",
+                      "metadata": {
+                        "type": "reconciliation-study",
+                        "mode": "single",
+                        "entity": "Hike"
+                      },
+                      "width": 320,
+                      "stroke": "$panel-outline-hike",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "fill": "$panel-hike",
+                      "cornerRadius": "$corner",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "EcB3x",
+                          "name": "Approved entity leading edge",
+                          "width": "fill_container",
+                          "stroke": "$entity-hike",
+                          "strokeWidth": {
+                            "left": 4
+                          },
+                          "strokeAlignment": "inner",
+                          "cornerRadius": "$corner",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "padding": 8,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "os3Ep",
+                              "name": "Relationship heading",
+                              "width": "fill_container",
+                              "height": 26,
+                              "gap": 8,
+                              "padding": [
+                                0,
+                                6
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "vnZrj",
+                                  "name": "Icon aligned with heading line",
+                                  "width": 20,
+                                  "height": 26,
+                                  "layout": "vertical",
+                                  "padding": [
+                                    3,
+                                    0,
+                                    0,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "e2DJ9D",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Entity icon",
+                                      "variant": {
+                                        "meaning": "Hike",
+                                        "size": "detail"
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "qiGQj",
+                                  "name": "Relationship heading and count",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 2,
+                                  "children": [
+                                    {
+                                      "id": "P9aeP",
+                                      "type": "ref",
+                                      "ref": "AazWk",
+                                      "name": "Linked hike",
+                                      "variant": {
+                                        "role": "meta"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "W8BkX5": {
+                                          "content": "Linked hike",
+                                          "fill": "$entity-hike"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "d0rn0o",
+                              "name": "Independent record link · Northbound",
+                              "width": "fill_container",
+                              "height": 36,
+                              "fill": {
+                                "type": "gradient",
+                                "gradientType": "linear",
+                                "enabled": true,
+                                "opacity": 0.03,
+                                "rotation": 0,
+                                "size": {
+                                  "height": 1
+                                },
+                                "colors": [
+                                  {
+                                    "color": "$ink-primary",
+                                    "position": 0
+                                  },
+                                  {
+                                    "color": "$ink-primary",
+                                    "position": 1
+                                  }
+                                ]
+                              },
+                              "cornerRadius": "$corner",
+                              "gap": 8,
+                              "padding": [
+                                4,
+                                6
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "bTppu",
+                                  "name": "Single-line name and metadata",
+                                  "width": "fill_container",
+                                  "gap": 8,
+                                  "alignItems": "center",
+                                  "clip": true,
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "pB1V7",
+                                      "name": "Visible entity name",
+                                      "fill": "$ink-primary",
+                                      "fontFamily": "$font-admin",
+                                      "fontSize": "$font-body",
+                                      "fontWeight": "$weight-normal",
+                                      "lineHeight": "$leading-body",
+                                      "content": "Northbound"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "sRyOU",
+                                      "name": "Visible metadata",
+                                      "fill": "$ink-secondary",
+                                      "fontFamily": "$font-admin",
+                                      "fontSize": "$font-meta",
+                                      "fontWeight": "$weight-normal",
+                                      "lineHeight": "$leading-meta",
+                                      "content": "Current selection…"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "U3PEz",
+                                  "type": "ref",
+                                  "ref": "Imx1x",
+                                  "name": "Direct link direction",
+                                  "variant": {
+                                    "meaning": "Open relation",
+                                    "size": "detail"
+                                  },
+                                  "descendants": {
+                                    "G7F1t": {
+                                      "stroke": "$ink-secondary"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "L6qT8O",
+                      "x": -8,
+                      "y": -8,
+                      "name": "Review outline · RelationshipPanel · Short name, long metadata",
+                      "layoutPosition": "absolute",
+                      "metadata": {
+                        "type": "review-annotation",
+                        "scope": "complete panel overflow specimen",
+                        "targets": [
+                          "tJZ2J"
+                        ],
+                        "padding": 8
+                      },
+                      "width": 336,
+                      "height": 102,
+                      "stroke": "$selection-mark",
+                      "strokeWidth": 1,
+                      "strokeDash": [
+                        5,
+                        4
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Q9r1Nu",
+                  "name": "Review specimen placement",
+                  "width": 320,
+                  "height": 86,
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "T86Rn",
+                      "x": 0,
+                      "y": 0,
+                      "name": "RelationshipPanel · Long name with joined metadata",
+                      "metadata": {
+                        "type": "reconciliation-study",
+                        "mode": "single",
+                        "entity": "Hike"
+                      },
+                      "width": 320,
+                      "stroke": "$panel-outline-hike",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "fill": "$panel-hike",
+                      "cornerRadius": "$corner",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "q6xccT",
+                          "name": "Approved entity leading edge",
+                          "width": "fill_container",
+                          "stroke": "$entity-hike",
+                          "strokeWidth": {
+                            "left": 4
+                          },
+                          "strokeAlignment": "inner",
+                          "cornerRadius": "$corner",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "padding": 8,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "yma2G",
+                              "name": "Relationship heading",
+                              "width": "fill_container",
+                              "height": 26,
+                              "gap": 8,
+                              "padding": [
+                                0,
+                                6
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "tS49N",
+                                  "name": "Icon aligned with heading line",
+                                  "width": 20,
+                                  "height": 26,
+                                  "layout": "vertical",
+                                  "padding": [
+                                    3,
+                                    0,
+                                    0,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "sBBMb",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Entity icon",
+                                      "variant": {
+                                        "meaning": "Hike",
+                                        "size": "detail"
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "DM50v",
+                                  "name": "Relationship heading and count",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 2,
+                                  "children": [
+                                    {
+                                      "id": "FUXCs",
+                                      "type": "ref",
+                                      "ref": "AazWk",
+                                      "name": "Linked hike",
+                                      "variant": {
+                                        "role": "meta"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "W8BkX5": {
+                                          "content": "Linked hike",
+                                          "fill": "$entity-hike"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "DhcMF",
+                              "name": "Independent record link · Kungsleden via Alesjaure and Tjäktja",
+                              "width": "fill_container",
+                              "height": 36,
+                              "fill": {
+                                "type": "gradient",
+                                "gradientType": "linear",
+                                "enabled": true,
+                                "opacity": 0.03,
+                                "rotation": 0,
+                                "size": {
+                                  "height": 1
+                                },
+                                "colors": [
+                                  {
+                                    "color": "$ink-primary",
+                                    "position": 0
+                                  },
+                                  {
+                                    "color": "$ink-primary",
+                                    "position": 1
+                                  }
+                                ]
+                              },
+                              "cornerRadius": "$corner",
+                              "gap": 8,
+                              "padding": [
+                                4,
+                                6
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "gjOiN",
+                                  "name": "Single-line name and metadata",
+                                  "width": "fill_container",
+                                  "gap": 8,
+                                  "alignItems": "center",
+                                  "clip": true,
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "RGTxm",
+                                      "name": "Visible entity name",
+                                      "fill": "$ink-primary",
+                                      "fontFamily": "$font-admin",
+                                      "fontSize": "$font-body",
+                                      "fontWeight": "$weight-normal",
+                                      "lineHeight": "$leading-body",
+                                      "content": "Kungsleden…"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "R9bPq",
+                                      "name": "Visible metadata",
+                                      "fill": "$ink-secondary",
+                                      "fontFamily": "$font-admin",
+                                      "fontSize": "$font-meta",
+                                      "fontWeight": "$weight-normal",
+                                      "lineHeight": "$leading-meta",
+                                      "content": "Owner · Current…"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "VdrQq",
+                                  "type": "ref",
+                                  "ref": "Imx1x",
+                                  "name": "Direct link direction",
+                                  "variant": {
+                                    "meaning": "Open relation",
+                                    "size": "detail"
+                                  },
+                                  "descendants": {
+                                    "G7F1t": {
+                                      "stroke": "$ink-secondary"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "mVEK1",
+                      "x": -8,
+                      "y": -8,
+                      "name": "Review outline · RelationshipPanel · Long name with joined metadata",
+                      "layoutPosition": "absolute",
+                      "metadata": {
+                        "type": "review-annotation",
+                        "scope": "complete panel overflow specimen",
+                        "targets": [
+                          "T86Rn"
+                        ],
+                        "padding": 8
+                      },
+                      "width": 336,
+                      "height": 102,
+                      "stroke": "$selection-mark",
+                      "strokeWidth": 1,
+                      "strokeDash": [
+                        5,
+                        4
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "QoOWF",
+                  "name": "Review specimen placement",
+                  "width": 320,
+                  "height": 86,
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "R8Iwg",
+                      "x": 0,
+                      "y": 0,
+                      "name": "RelationshipPanel · Joined metadata exceeds available width",
+                      "metadata": {
+                        "type": "reconciliation-study",
+                        "mode": "single",
+                        "entity": "Hike"
+                      },
+                      "width": 320,
+                      "stroke": "$panel-outline-hike",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "fill": "$panel-hike",
+                      "cornerRadius": "$corner",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "n8VBZ",
+                          "name": "Approved entity leading edge",
+                          "width": "fill_container",
+                          "stroke": "$entity-hike",
+                          "strokeWidth": {
+                            "left": 4
+                          },
+                          "strokeAlignment": "inner",
+                          "cornerRadius": "$corner",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "padding": 8,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "CEgex",
+                              "name": "Relationship heading",
+                              "width": "fill_container",
+                              "height": 26,
+                              "gap": 8,
+                              "padding": [
+                                0,
+                                6
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "KyEl1",
+                                  "name": "Icon aligned with heading line",
+                                  "width": 20,
+                                  "height": 26,
+                                  "layout": "vertical",
+                                  "padding": [
+                                    3,
+                                    0,
+                                    0,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "sj1Hy",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Entity icon",
+                                      "variant": {
+                                        "meaning": "Hike",
+                                        "size": "detail"
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "p0EFr",
+                                  "name": "Relationship heading and count",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 2,
+                                  "children": [
+                                    {
+                                      "id": "Qj4jk",
+                                      "type": "ref",
+                                      "ref": "AazWk",
+                                      "name": "Linked hike",
+                                      "variant": {
+                                        "role": "meta"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "W8BkX5": {
+                                          "content": "Linked hike",
+                                          "fill": "$entity-hike"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "xmROb",
+                              "name": "Independent record link · Southbound",
+                              "width": "fill_container",
+                              "height": 36,
+                              "fill": {
+                                "type": "gradient",
+                                "gradientType": "linear",
+                                "enabled": true,
+                                "opacity": 0.03,
+                                "rotation": 0,
+                                "size": {
+                                  "height": 1
+                                },
+                                "colors": [
+                                  {
+                                    "color": "$ink-primary",
+                                    "position": 0
+                                  },
+                                  {
+                                    "color": "$ink-primary",
+                                    "position": 1
+                                  }
+                                ]
+                              },
+                              "cornerRadius": "$corner",
+                              "gap": 8,
+                              "padding": [
+                                4,
+                                6
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "g2d8F5",
+                                  "name": "Single-line name and metadata",
+                                  "width": "fill_container",
+                                  "gap": 8,
+                                  "alignItems": "center",
+                                  "clip": true,
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "P0rsp",
+                                      "name": "Visible entity name",
+                                      "fill": "$ink-primary",
+                                      "fontFamily": "$font-admin",
+                                      "fontSize": "$font-body",
+                                      "fontWeight": "$weight-normal",
+                                      "lineHeight": "$leading-body",
+                                      "content": "Southbound"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "vuq0c",
+                                      "name": "Visible metadata",
+                                      "fill": "$ink-secondary",
+                                      "fontFamily": "$font-admin",
+                                      "fontSize": "$font-meta",
+                                      "fontWeight": "$weight-normal",
+                                      "lineHeight": "$leading-meta",
+                                      "content": "Mountain huts…"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "woFdI",
+                                  "type": "ref",
+                                  "ref": "Imx1x",
+                                  "name": "Direct link direction",
+                                  "variant": {
+                                    "meaning": "Open relation",
+                                    "size": "detail"
+                                  },
+                                  "descendants": {
+                                    "G7F1t": {
+                                      "stroke": "$ink-secondary"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "w6ETC",
+                      "x": -8,
+                      "y": -8,
+                      "name": "Review outline · RelationshipPanel · Joined metadata exceeds available width",
+                      "layoutPosition": "absolute",
+                      "metadata": {
+                        "type": "review-annotation",
+                        "scope": "complete panel overflow specimen",
+                        "targets": [
+                          "R8Iwg"
+                        ],
+                        "padding": 8
+                      },
+                      "width": 336,
+                      "height": 102,
+                      "stroke": "$selection-mark",
+                      "strokeWidth": 1,
+                      "strokeDash": [
+                        5,
+                        4
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "c0GvNh",
+              "name": "Full source labels · review only",
+              "width": "fill_container",
+              "fill": "$group-surface",
+              "cornerRadius": "$corner",
+              "layout": "vertical",
+              "gap": 4,
+              "padding": 16,
+              "children": [
+                {
+                  "id": "jhoTO",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Full text for comparison",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Full text for comparison"
+                    }
+                  }
+                },
+                {
+                  "id": "l5iq5",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Kungsleden from Abisko to Nikkaluokta via Alesjaure",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Kungsleden from Abisko to Nikkaluokta via Alesjaure"
+                    }
+                  }
+                },
+                {
+                  "id": "tbK7u",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Northbound  /  Current selection · Kungsleden route template",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Northbound  /  Current selection · Kungsleden route template"
+                    }
+                  }
+                },
+                {
+                  "id": "ojmkl",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Kungsleden via Alesjaure and Tjäktja  /  Owner · Current selection",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Kungsleden via Alesjaure and Tjäktja  /  Owner · Current selection"
+                    }
+                  }
+                },
+                {
+                  "id": "bTTUi",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Southbound  /  Mountain huts · Mountain shelters · Emergency shelters · Seasonal huts",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Southbound  /  Mountain huts · Mountain shelters · Emergency shelters · Seasonal huts"
+                    }
+                  }
+                }
               ]
             }
           ]
