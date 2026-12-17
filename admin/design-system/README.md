@@ -71,6 +71,12 @@ The relationship panel study keeps the existing single-record link and multiple-
 
 **Coverage to carry forward.** Breadcrumbs need an approved inline link treatment that preserves link semantics, focus and wrapping. The Tab atom has a separately authorised Phase A review gate. Tab groups await approval of that atom. Headers and workspace navigation remain in scope for their consuming reviews. Audit coverage before final Phase B acceptance.
 
+## Phase A extension · Tab atom
+
+The proposed Tab atom (`V6Q3C4`) is on **A · Tab extension · Owner review**. It follows existing Admin tab usage with a 48 px surface, intrinsic label width and a bottom selection indicator. The Pencil review includes default, hover, selected, selected and hovered, keyboard focus, selected and focused, and disabled states. It shows locale flags, numeric counts including zero, and Processing signals from actual workspace usage.
+
+The existing tablist or routed workspace retains selection, keyboard and scroll behaviour, route or panel ownership, and busy and dirty guards. Only the Tab atom is reopened. Dependent tab-group compositions await explicit approval of the atom.
+
 ## Earlier application and Field references
 
 The remaining inventory, measurements and screenshots document the earlier synchronization and the separate Field workspace. The synchronization baseline is application revision `ec99a2d6eca14db69c29eb0fbe142f6459a63884` from `knut/kv-48-translation-management-audit-and-workflow`. The owner-approved Locations directory remains the reference for listing density and relationship interactions. [Admin UI guidelines](https://github.com/knuhol/knut-vandrar/blob/ec99a2d6eca14db69c29eb0fbe142f6459a63884/docs/admin-ui.md)

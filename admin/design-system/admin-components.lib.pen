@@ -78878,14 +78878,14 @@
               "id": "xn9cz",
               "type": "ref",
               "ref": "AazWk",
-              "name": "Concrete atom gap · Pencil has no approved Tab atom covering selected, keyboard focus and disabled states. Button cannot substitute for tab semantics. A future Tab design requires explicit owner approval to reopen Phase A. Desktop sidebar and mobile drawer keep the existing AdminNavigation.",
+              "name": "Concrete atom gap · The proposed Tab atom is on A · Tab extension · Owner review. Tab groups await its approval. Sidebar and drawer keep the existing AdminNavigation.",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "Concrete atom gap · Pencil has no approved Tab atom covering selected, keyboard focus and disabled states. Button cannot substitute for tab semantics. A future Tab design requires explicit owner approval to reopen Phase A. Desktop sidebar and mobile drawer keep the existing AdminNavigation."
+                  "content": "Concrete atom gap · The proposed Tab atom is on A · Tab extension · Owner review. Tab groups await its approval. Sidebar and drawer keep the existing AdminNavigation."
                 }
               }
             }
@@ -82759,6 +82759,2432 @@
               "strokeWidth": "$focus-width",
               "strokeAlignment": "outer",
               "cornerRadius": "$corner"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "page",
+      "id": "N1ad9H",
+      "name": "A · Tab extension · Owner review",
+      "children": [
+        {
+          "type": "frame",
+          "id": "C0NdP",
+          "x": 0,
+          "y": 0,
+          "name": "Tab · Proposed atom",
+          "width": 1328,
+          "fill": "$surface",
+          "layout": "vertical",
+          "gap": 20,
+          "padding": 32,
+          "clip": true,
+          "children": [
+            {
+              "id": "ixRSp",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "KV-74 / Phase A extension / Tab atom / Pending owner approval",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "KV-74 / Phase A extension / Tab atom / Pending owner approval"
+                }
+              }
+            },
+            {
+              "id": "WXAw3",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Tab · Proposed atom",
+              "variant": {
+                "role": "title"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "z2hPXI": {
+                  "content": "Tab · Proposed atom"
+                }
+              }
+            },
+            {
+              "id": "UeimB",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Reconcile the existing Admin tab label and selected indicator with the approved surface, hover and focus rules.",
+              "variant": {
+                "role": "body"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "hcias": {
+                  "content": "Reconcile the existing Admin tab label and selected indicator with the approved surface, hover and focus rules."
+                }
+              }
+            },
+            {
+              "type": "frame",
+              "id": "MBOHn",
+              "name": "Tab states · review labels and isolated atom",
+              "width": "fill_container",
+              "height": 258,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "variants",
+                  "id": "V6Q3C4",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Tab [A · extension · proposed]",
+                  "metadata": {
+                    "type": "design-system",
+                    "classification": "A",
+                    "phase": "Tab extension",
+                    "approval": "pending",
+                    "exportName": "Tab"
+                  },
+                  "width": 1264,
+                  "height": 258,
+                  "layout": "none",
+                  "reusable": {
+                    "state": [
+                      "default",
+                      "hover",
+                      "selected",
+                      "selected + hover",
+                      "keyboard focus",
+                      "selected + keyboard focus",
+                      "disabled"
+                    ]
+                  },
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ugdwr",
+                      "x": 16,
+                      "y": 37,
+                      "name": "default",
+                      "cornerRadius": 9,
+                      "reusable": {
+                        "state": "default"
+                      },
+                      "padding": 5,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Q0exWe",
+                          "name": "Visible tab",
+                          "height": 48,
+                          "cornerRadius": "$corner",
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "nNZzI",
+                              "type": "ref",
+                              "ref": "I2Hvz",
+                              "name": "Language flag",
+                              "variant": {
+                                "locale": "sv"
+                              },
+                              "enabled": false
+                            },
+                            {
+                              "type": "text",
+                              "id": "l4cdq",
+                              "name": "Tab label",
+                              "fill": "$ink-secondary",
+                              "fontFamily": "$font-admin",
+                              "fontSize": "$font-body",
+                              "fontWeight": "$weight-medium",
+                              "lineHeight": "$leading-body",
+                              "content": "Access log"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "fSMXl",
+                              "x": 0,
+                              "y": 0,
+                              "name": "Inline counter",
+                              "enabled": false,
+                              "fill": {
+                                "type": "gradient",
+                                "gradientType": "linear",
+                                "enabled": true,
+                                "opacity": 0.03,
+                                "rotation": 0,
+                                "size": {
+                                  "height": 1
+                                },
+                                "colors": [
+                                  {
+                                    "color": "$overlay-white",
+                                    "position": 0
+                                  },
+                                  {
+                                    "color": "$overlay-white",
+                                    "position": 1
+                                  }
+                                ]
+                              },
+                              "cornerRadius": 2,
+                              "padding": [
+                                0,
+                                6
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "kZBsW",
+                                  "name": "Count text",
+                                  "fill": "$ink-secondary",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-meta",
+                                  "fontWeight": "$weight-normal",
+                                  "lineHeight": "$leading-meta",
+                                  "content": "0"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "path",
+                              "id": "byelL",
+                              "x": 0,
+                              "y": 4,
+                              "name": "Scheduled retries icon",
+                              "enabled": false,
+                              "width": 20,
+                              "height": 20,
+                              "stroke": "$attention",
+                              "strokeWidth": "$stroke-detail",
+                              "strokeLinecap": "round",
+                              "strokeLinejoin": "round",
+                              "geometry": "M12 9v4m-1.637-9.409l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636-2.87l-8.106-13.536a1.914 1.914 0 0 0-3.274 0m1.637 12.41h0.01",
+                              "viewBox": [
+                                0,
+                                0,
+                                24,
+                                24
+                              ]
+                            },
+                            {
+                              "type": "path",
+                              "id": "P18rf7",
+                              "x": 0,
+                              "y": 4,
+                              "name": "Needs attention icon",
+                              "enabled": false,
+                              "width": 20,
+                              "height": 20,
+                              "stroke": "$critical",
+                              "strokeWidth": "$stroke-detail",
+                              "strokeLinecap": "round",
+                              "strokeLinejoin": "round",
+                              "geometry": "M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0m9-4v4m0 4h0.01",
+                              "viewBox": [
+                                0,
+                                0,
+                                24,
+                                24
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "r2WrxB",
+                      "x": 328,
+                      "y": 37,
+                      "name": "hover",
+                      "cornerRadius": 9,
+                      "reusable": {
+                        "state": "hover"
+                      },
+                      "padding": 5,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "NocwH",
+                          "name": "Visible tab",
+                          "height": 48,
+                          "fill": {
+                            "type": "gradient",
+                            "gradientType": "linear",
+                            "enabled": true,
+                            "opacity": 0.03,
+                            "rotation": 0,
+                            "size": {
+                              "height": 1
+                            },
+                            "colors": [
+                              {
+                                "color": "$overlay-white",
+                                "position": 0
+                              },
+                              {
+                                "color": "$overlay-white",
+                                "position": 1
+                              }
+                            ]
+                          },
+                          "cornerRadius": "$corner",
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "cA9Tb",
+                              "type": "ref",
+                              "ref": "I2Hvz",
+                              "name": "Language flag",
+                              "variant": {
+                                "locale": "sv"
+                              },
+                              "enabled": false
+                            },
+                            {
+                              "type": "text",
+                              "id": "DJmYs",
+                              "name": "Tab label",
+                              "fill": "$ink-secondary",
+                              "fontFamily": "$font-admin",
+                              "fontSize": "$font-body",
+                              "fontWeight": "$weight-medium",
+                              "lineHeight": "$leading-body",
+                              "content": "Access log"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "WlVga",
+                              "x": 0,
+                              "y": 0,
+                              "name": "Inline counter",
+                              "enabled": false,
+                              "fill": {
+                                "type": "gradient",
+                                "gradientType": "linear",
+                                "enabled": true,
+                                "opacity": 0.03,
+                                "rotation": 0,
+                                "size": {
+                                  "height": 1
+                                },
+                                "colors": [
+                                  {
+                                    "color": "$overlay-white",
+                                    "position": 0
+                                  },
+                                  {
+                                    "color": "$overlay-white",
+                                    "position": 1
+                                  }
+                                ]
+                              },
+                              "cornerRadius": 2,
+                              "padding": [
+                                0,
+                                6
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "wl7TS",
+                                  "name": "Count text",
+                                  "fill": "$ink-secondary",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-meta",
+                                  "fontWeight": "$weight-normal",
+                                  "lineHeight": "$leading-meta",
+                                  "content": "0"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "path",
+                              "id": "OvlwV",
+                              "x": 0,
+                              "y": 4,
+                              "name": "Scheduled retries icon",
+                              "enabled": false,
+                              "width": 20,
+                              "height": 20,
+                              "stroke": "$attention",
+                              "strokeWidth": "$stroke-detail",
+                              "strokeLinecap": "round",
+                              "strokeLinejoin": "round",
+                              "geometry": "M12 9v4m-1.637-9.409l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636-2.87l-8.106-13.536a1.914 1.914 0 0 0-3.274 0m1.637 12.41h0.01",
+                              "viewBox": [
+                                0,
+                                0,
+                                24,
+                                24
+                              ]
+                            },
+                            {
+                              "type": "path",
+                              "id": "HF4FO",
+                              "x": 0,
+                              "y": 4,
+                              "name": "Needs attention icon",
+                              "enabled": false,
+                              "width": 20,
+                              "height": 20,
+                              "stroke": "$critical",
+                              "strokeWidth": "$stroke-detail",
+                              "strokeLinecap": "round",
+                              "strokeLinejoin": "round",
+                              "geometry": "M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0m9-4v4m0 4h0.01",
+                              "viewBox": [
+                                0,
+                                0,
+                                24,
+                                24
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "OW2vq",
+                      "x": 640,
+                      "y": 37,
+                      "name": "selected",
+                      "cornerRadius": 9,
+                      "reusable": {
+                        "state": "selected"
+                      },
+                      "padding": 5,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "gqF0N",
+                          "name": "Visible tab",
+                          "height": 48,
+                          "stroke": "$selection-mark",
+                          "strokeWidth": {
+                            "bottom": 2
+                          },
+                          "strokeAlignment": "inner",
+                          "fill": "$surface-selected",
+                          "cornerRadius": "$corner",
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "EyoXv",
+                              "type": "ref",
+                              "ref": "I2Hvz",
+                              "name": "Language flag",
+                              "variant": {
+                                "locale": "sv"
+                              },
+                              "enabled": false
+                            },
+                            {
+                              "type": "text",
+                              "id": "eNzCy",
+                              "name": "Tab label",
+                              "fill": "$ink-primary",
+                              "fontFamily": "$font-admin",
+                              "fontSize": "$font-body",
+                              "fontWeight": "$weight-medium",
+                              "lineHeight": "$leading-body",
+                              "content": "Access log"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "d6ntMV",
+                              "x": 0,
+                              "y": 0,
+                              "name": "Inline counter",
+                              "enabled": false,
+                              "fill": {
+                                "type": "gradient",
+                                "gradientType": "linear",
+                                "enabled": true,
+                                "opacity": 0.03,
+                                "rotation": 0,
+                                "size": {
+                                  "height": 1
+                                },
+                                "colors": [
+                                  {
+                                    "color": "$overlay-white",
+                                    "position": 0
+                                  },
+                                  {
+                                    "color": "$overlay-white",
+                                    "position": 1
+                                  }
+                                ]
+                              },
+                              "cornerRadius": 2,
+                              "padding": [
+                                0,
+                                6
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "YU4Jx",
+                                  "name": "Count text",
+                                  "fill": "$ink-secondary",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-meta",
+                                  "fontWeight": "$weight-normal",
+                                  "lineHeight": "$leading-meta",
+                                  "content": "0"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "path",
+                              "id": "IRDVf",
+                              "x": 0,
+                              "y": 4,
+                              "name": "Scheduled retries icon",
+                              "enabled": false,
+                              "width": 20,
+                              "height": 20,
+                              "stroke": "$attention",
+                              "strokeWidth": "$stroke-detail",
+                              "strokeLinecap": "round",
+                              "strokeLinejoin": "round",
+                              "geometry": "M12 9v4m-1.637-9.409l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636-2.87l-8.106-13.536a1.914 1.914 0 0 0-3.274 0m1.637 12.41h0.01",
+                              "viewBox": [
+                                0,
+                                0,
+                                24,
+                                24
+                              ]
+                            },
+                            {
+                              "type": "path",
+                              "id": "i6lowN",
+                              "x": 0,
+                              "y": 4,
+                              "name": "Needs attention icon",
+                              "enabled": false,
+                              "width": 20,
+                              "height": 20,
+                              "stroke": "$critical",
+                              "strokeWidth": "$stroke-detail",
+                              "strokeLinecap": "round",
+                              "strokeLinejoin": "round",
+                              "geometry": "M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0m9-4v4m0 4h0.01",
+                              "viewBox": [
+                                0,
+                                0,
+                                24,
+                                24
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "asBJq",
+                      "x": 952,
+                      "y": 37,
+                      "name": "selected + hover",
+                      "cornerRadius": 9,
+                      "reusable": {
+                        "state": "selected + hover"
+                      },
+                      "padding": 5,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "OTg8j",
+                          "name": "Visible tab",
+                          "height": 48,
+                          "stroke": "$selection-mark",
+                          "strokeWidth": {
+                            "bottom": 2
+                          },
+                          "strokeAlignment": "inner",
+                          "fill": [
+                            "$surface-selected",
+                            {
+                              "type": "gradient",
+                              "gradientType": "linear",
+                              "enabled": true,
+                              "opacity": 0.03,
+                              "rotation": 0,
+                              "size": {
+                                "height": 1
+                              },
+                              "colors": [
+                                {
+                                  "color": "$overlay-white",
+                                  "position": 0
+                                },
+                                {
+                                  "color": "$overlay-white",
+                                  "position": 1
+                                }
+                              ]
+                            }
+                          ],
+                          "cornerRadius": "$corner",
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "anpVu",
+                              "type": "ref",
+                              "ref": "I2Hvz",
+                              "name": "Language flag",
+                              "variant": {
+                                "locale": "sv"
+                              },
+                              "enabled": false
+                            },
+                            {
+                              "type": "text",
+                              "id": "oh0H1",
+                              "name": "Tab label",
+                              "fill": "$ink-primary",
+                              "fontFamily": "$font-admin",
+                              "fontSize": "$font-body",
+                              "fontWeight": "$weight-medium",
+                              "lineHeight": "$leading-body",
+                              "content": "Access log"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "r5utU",
+                              "x": 0,
+                              "y": 0,
+                              "name": "Inline counter",
+                              "enabled": false,
+                              "fill": {
+                                "type": "gradient",
+                                "gradientType": "linear",
+                                "enabled": true,
+                                "opacity": 0.03,
+                                "rotation": 0,
+                                "size": {
+                                  "height": 1
+                                },
+                                "colors": [
+                                  {
+                                    "color": "$overlay-white",
+                                    "position": 0
+                                  },
+                                  {
+                                    "color": "$overlay-white",
+                                    "position": 1
+                                  }
+                                ]
+                              },
+                              "cornerRadius": 2,
+                              "padding": [
+                                0,
+                                6
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Z1ainr",
+                                  "name": "Count text",
+                                  "fill": "$ink-secondary",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-meta",
+                                  "fontWeight": "$weight-normal",
+                                  "lineHeight": "$leading-meta",
+                                  "content": "0"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "path",
+                              "id": "kSaGh",
+                              "x": 0,
+                              "y": 4,
+                              "name": "Scheduled retries icon",
+                              "enabled": false,
+                              "width": 20,
+                              "height": 20,
+                              "stroke": "$attention",
+                              "strokeWidth": "$stroke-detail",
+                              "strokeLinecap": "round",
+                              "strokeLinejoin": "round",
+                              "geometry": "M12 9v4m-1.637-9.409l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636-2.87l-8.106-13.536a1.914 1.914 0 0 0-3.274 0m1.637 12.41h0.01",
+                              "viewBox": [
+                                0,
+                                0,
+                                24,
+                                24
+                              ]
+                            },
+                            {
+                              "type": "path",
+                              "id": "c5XpRv",
+                              "x": 0,
+                              "y": 4,
+                              "name": "Needs attention icon",
+                              "enabled": false,
+                              "width": 20,
+                              "height": 20,
+                              "stroke": "$critical",
+                              "strokeWidth": "$stroke-detail",
+                              "strokeLinecap": "round",
+                              "strokeLinejoin": "round",
+                              "geometry": "M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0m9-4v4m0 4h0.01",
+                              "viewBox": [
+                                0,
+                                0,
+                                24,
+                                24
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "DrW17",
+                      "x": 16,
+                      "y": 155,
+                      "name": "keyboard focus",
+                      "stroke": "$focus",
+                      "strokeWidth": "$focus-width",
+                      "strokeAlignment": "inner",
+                      "cornerRadius": 9,
+                      "reusable": {
+                        "state": "keyboard focus"
+                      },
+                      "padding": 5,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "m2lApK",
+                          "name": "Visible tab",
+                          "height": 48,
+                          "cornerRadius": "$corner",
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "N53qx7",
+                              "type": "ref",
+                              "ref": "I2Hvz",
+                              "name": "Language flag",
+                              "variant": {
+                                "locale": "sv"
+                              },
+                              "enabled": false
+                            },
+                            {
+                              "type": "text",
+                              "id": "r50eRm",
+                              "name": "Tab label",
+                              "fill": "$ink-secondary",
+                              "fontFamily": "$font-admin",
+                              "fontSize": "$font-body",
+                              "fontWeight": "$weight-medium",
+                              "lineHeight": "$leading-body",
+                              "content": "Access log"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "n0QXW",
+                              "x": 0,
+                              "y": 0,
+                              "name": "Inline counter",
+                              "enabled": false,
+                              "fill": {
+                                "type": "gradient",
+                                "gradientType": "linear",
+                                "enabled": true,
+                                "opacity": 0.03,
+                                "rotation": 0,
+                                "size": {
+                                  "height": 1
+                                },
+                                "colors": [
+                                  {
+                                    "color": "$overlay-white",
+                                    "position": 0
+                                  },
+                                  {
+                                    "color": "$overlay-white",
+                                    "position": 1
+                                  }
+                                ]
+                              },
+                              "cornerRadius": 2,
+                              "padding": [
+                                0,
+                                6
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "t11IF",
+                                  "name": "Count text",
+                                  "fill": "$ink-secondary",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-meta",
+                                  "fontWeight": "$weight-normal",
+                                  "lineHeight": "$leading-meta",
+                                  "content": "0"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "path",
+                              "id": "L85Ha",
+                              "x": 0,
+                              "y": 4,
+                              "name": "Scheduled retries icon",
+                              "enabled": false,
+                              "width": 20,
+                              "height": 20,
+                              "stroke": "$attention",
+                              "strokeWidth": "$stroke-detail",
+                              "strokeLinecap": "round",
+                              "strokeLinejoin": "round",
+                              "geometry": "M12 9v4m-1.637-9.409l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636-2.87l-8.106-13.536a1.914 1.914 0 0 0-3.274 0m1.637 12.41h0.01",
+                              "viewBox": [
+                                0,
+                                0,
+                                24,
+                                24
+                              ]
+                            },
+                            {
+                              "type": "path",
+                              "id": "Dxzxa",
+                              "x": 0,
+                              "y": 4,
+                              "name": "Needs attention icon",
+                              "enabled": false,
+                              "width": 20,
+                              "height": 20,
+                              "stroke": "$critical",
+                              "strokeWidth": "$stroke-detail",
+                              "strokeLinecap": "round",
+                              "strokeLinejoin": "round",
+                              "geometry": "M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0m9-4v4m0 4h0.01",
+                              "viewBox": [
+                                0,
+                                0,
+                                24,
+                                24
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "L5vYPB",
+                      "x": 328,
+                      "y": 155,
+                      "name": "selected + keyboard focus",
+                      "stroke": "$focus",
+                      "strokeWidth": "$focus-width",
+                      "strokeAlignment": "inner",
+                      "cornerRadius": 9,
+                      "reusable": {
+                        "state": "selected + keyboard focus"
+                      },
+                      "padding": 5,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Q8weC",
+                          "name": "Visible tab",
+                          "height": 48,
+                          "stroke": "$selection-mark",
+                          "strokeWidth": {
+                            "bottom": 2
+                          },
+                          "strokeAlignment": "inner",
+                          "fill": "$surface-selected",
+                          "cornerRadius": "$corner",
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "je1pU",
+                              "type": "ref",
+                              "ref": "I2Hvz",
+                              "name": "Language flag",
+                              "variant": {
+                                "locale": "sv"
+                              },
+                              "enabled": false
+                            },
+                            {
+                              "type": "text",
+                              "id": "JwGcS",
+                              "name": "Tab label",
+                              "fill": "$ink-primary",
+                              "fontFamily": "$font-admin",
+                              "fontSize": "$font-body",
+                              "fontWeight": "$weight-medium",
+                              "lineHeight": "$leading-body",
+                              "content": "Access log"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "SPGLt",
+                              "x": 0,
+                              "y": 0,
+                              "name": "Inline counter",
+                              "enabled": false,
+                              "fill": {
+                                "type": "gradient",
+                                "gradientType": "linear",
+                                "enabled": true,
+                                "opacity": 0.03,
+                                "rotation": 0,
+                                "size": {
+                                  "height": 1
+                                },
+                                "colors": [
+                                  {
+                                    "color": "$overlay-white",
+                                    "position": 0
+                                  },
+                                  {
+                                    "color": "$overlay-white",
+                                    "position": 1
+                                  }
+                                ]
+                              },
+                              "cornerRadius": 2,
+                              "padding": [
+                                0,
+                                6
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "GLoTL",
+                                  "name": "Count text",
+                                  "fill": "$ink-secondary",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-meta",
+                                  "fontWeight": "$weight-normal",
+                                  "lineHeight": "$leading-meta",
+                                  "content": "0"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "path",
+                              "id": "i6eer",
+                              "x": 0,
+                              "y": 4,
+                              "name": "Scheduled retries icon",
+                              "enabled": false,
+                              "width": 20,
+                              "height": 20,
+                              "stroke": "$attention",
+                              "strokeWidth": "$stroke-detail",
+                              "strokeLinecap": "round",
+                              "strokeLinejoin": "round",
+                              "geometry": "M12 9v4m-1.637-9.409l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636-2.87l-8.106-13.536a1.914 1.914 0 0 0-3.274 0m1.637 12.41h0.01",
+                              "viewBox": [
+                                0,
+                                0,
+                                24,
+                                24
+                              ]
+                            },
+                            {
+                              "type": "path",
+                              "id": "AwZMf",
+                              "x": 0,
+                              "y": 4,
+                              "name": "Needs attention icon",
+                              "enabled": false,
+                              "width": 20,
+                              "height": 20,
+                              "stroke": "$critical",
+                              "strokeWidth": "$stroke-detail",
+                              "strokeLinecap": "round",
+                              "strokeLinejoin": "round",
+                              "geometry": "M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0m9-4v4m0 4h0.01",
+                              "viewBox": [
+                                0,
+                                0,
+                                24,
+                                24
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "f9To3p",
+                      "x": 640,
+                      "y": 155,
+                      "name": "disabled",
+                      "cornerRadius": 9,
+                      "reusable": {
+                        "state": "disabled"
+                      },
+                      "padding": 5,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "LGGU5",
+                          "name": "Visible tab",
+                          "height": 48,
+                          "cornerRadius": "$corner",
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "aaLWa",
+                              "type": "ref",
+                              "ref": "I2Hvz",
+                              "name": "Language flag",
+                              "variant": {
+                                "locale": "sv"
+                              },
+                              "enabled": false
+                            },
+                            {
+                              "type": "text",
+                              "id": "xmiar",
+                              "name": "Tab label",
+                              "fill": "$ink-disabled",
+                              "fontFamily": "$font-admin",
+                              "fontSize": "$font-body",
+                              "fontWeight": "$weight-medium",
+                              "lineHeight": "$leading-body",
+                              "content": "Access log"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "UIDNu",
+                              "x": 0,
+                              "y": 0,
+                              "name": "Inline counter",
+                              "enabled": false,
+                              "fill": {
+                                "type": "gradient",
+                                "gradientType": "linear",
+                                "enabled": true,
+                                "opacity": 0.03,
+                                "rotation": 0,
+                                "size": {
+                                  "height": 1
+                                },
+                                "colors": [
+                                  {
+                                    "color": "$overlay-white",
+                                    "position": 0
+                                  },
+                                  {
+                                    "color": "$overlay-white",
+                                    "position": 1
+                                  }
+                                ]
+                              },
+                              "cornerRadius": 2,
+                              "padding": [
+                                0,
+                                6
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "D8SrT",
+                                  "name": "Count text",
+                                  "fill": "$ink-disabled",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-meta",
+                                  "fontWeight": "$weight-normal",
+                                  "lineHeight": "$leading-meta",
+                                  "content": "0"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "path",
+                              "id": "ifXEf",
+                              "x": 0,
+                              "y": 4,
+                              "name": "Scheduled retries icon",
+                              "enabled": false,
+                              "width": 20,
+                              "height": 20,
+                              "stroke": "$attention",
+                              "strokeWidth": "$stroke-detail",
+                              "strokeLinecap": "round",
+                              "strokeLinejoin": "round",
+                              "geometry": "M12 9v4m-1.637-9.409l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636-2.87l-8.106-13.536a1.914 1.914 0 0 0-3.274 0m1.637 12.41h0.01",
+                              "viewBox": [
+                                0,
+                                0,
+                                24,
+                                24
+                              ]
+                            },
+                            {
+                              "type": "path",
+                              "id": "LVP4A",
+                              "x": 0,
+                              "y": 4,
+                              "name": "Needs attention icon",
+                              "enabled": false,
+                              "width": 20,
+                              "height": 20,
+                              "stroke": "$critical",
+                              "strokeWidth": "$stroke-detail",
+                              "strokeLinecap": "round",
+                              "strokeLinejoin": "round",
+                              "geometry": "M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0m9-4v4m0 4h0.01",
+                              "viewBox": [
+                                0,
+                                0,
+                                24,
+                                24
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "vyKjG",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Review caption · Default",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": 260,
+                  "x": 16,
+                  "y": 4,
+                  "layoutPosition": "absolute",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Default"
+                    }
+                  }
+                },
+                {
+                  "id": "vBxoq",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Review caption · Hover",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": 260,
+                  "x": 328,
+                  "y": 4,
+                  "layoutPosition": "absolute",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Hover"
+                    }
+                  }
+                },
+                {
+                  "id": "APN2i",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Review caption · Selected",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": 260,
+                  "x": 640,
+                  "y": 4,
+                  "layoutPosition": "absolute",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Selected"
+                    }
+                  }
+                },
+                {
+                  "id": "x70nXA",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Review caption · Selected and hovered",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": 260,
+                  "x": 952,
+                  "y": 4,
+                  "layoutPosition": "absolute",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Selected and hovered"
+                    }
+                  }
+                },
+                {
+                  "id": "rZkee",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Review caption · Keyboard focus",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": 260,
+                  "x": 16,
+                  "y": 122,
+                  "layoutPosition": "absolute",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Keyboard focus"
+                    }
+                  }
+                },
+                {
+                  "id": "NBlsr",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Review caption · Selected and focused",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": 260,
+                  "x": 328,
+                  "y": 122,
+                  "layoutPosition": "absolute",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Selected and focused"
+                    }
+                  }
+                },
+                {
+                  "id": "kZC5T",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Review caption · Disabled",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": 260,
+                  "x": 640,
+                  "y": 122,
+                  "layoutPosition": "absolute",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Disabled"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "W9gSkN",
+              "name": "Anatomy · review annotations",
+              "width": "fill_container",
+              "gap": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "IFrfw",
+                  "name": "Required slot",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": "$space-4",
+                  "children": [
+                    {
+                      "id": "fTmU6",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Required slot",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Required slot"
+                        }
+                      }
+                    },
+                    {
+                      "id": "NZB09",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Visible text and accessible tab label. Its surface is 48 px high. The label keeps its natural width; long labels stay on one line in the existing scrollable strip.",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Visible text and accessible tab label. Its surface is 48 px high. The label keeps its natural width; long labels stay on one line in the existing scrollable strip."
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Z05c4H",
+                  "name": "Optional content",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": "$space-4",
+                  "children": [
+                    {
+                      "id": "NzWVE",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Optional content",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Optional content"
+                        }
+                      }
+                    },
+                    {
+                      "id": "pFpph",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Leading approved language flag. An inline numeric counter or trailing Processing signal may appear when the workspace supplies it. Zero is a visible count. These cues remain part of the tab label.",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Leading approved language flag. An inline numeric counter or trailing Processing signal may appear when the workspace supplies it. Zero is a visible count. These cues remain part of the tab label."
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "XShCR",
+              "name": "Anatomy · review annotations",
+              "width": "fill_container",
+              "gap": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Oiw6u",
+                  "name": "Visual contract",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": "$space-4",
+                  "children": [
+                    {
+                      "id": "cB52Q",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Visual contract",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Visual contract"
+                        }
+                      }
+                    },
+                    {
+                      "id": "dyoFX",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Keep the bottom selection indicator. Use approved selection fill and a 3% white hover overlay over the resting state. The independent focus ring has 2 px clearance. Disabled text retains its approved tone.",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Keep the bottom selection indicator. Use approved selection fill and a 3% white hover overlay over the resting state. The independent focus ring has 2 px clearance. Disabled text retains its approved tone."
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "HgVG6",
+                  "name": "Consumer owns",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": "$space-4",
+                  "children": [
+                    {
+                      "id": "c7xJ8",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Consumer owns",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Consumer owns"
+                        }
+                      }
+                    },
+                    {
+                      "id": "Xuco8",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "The existing tablist or routed workspace owns selection, tab-panel relationships, scroll, keyboard behaviour, routing, busy guards and dirty confirmation. The atom introduces no change to these rules.",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "The existing tablist or routed workspace owns selection, tab-panel relationships, scroll, keyboard behaviour, routing, busy guards and dirty confirmation. The atom introduces no change to these rules."
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "g22ZR",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Explicit owner approval is required for this atom. Tab-group composition remains outside the extension.",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "Explicit owner approval is required for this atom. Tab-group composition remains outside the extension."
+                }
+              }
+            },
+            {
+              "type": "rectangle",
+              "id": "ARdQA",
+              "x": 40,
+              "y": 215,
+              "name": "Review outline · default",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "pending Tab atom",
+                "targets": [
+                  "ugdwr"
+                ],
+                "padding": 8
+              },
+              "width": 147,
+              "height": 74,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "sIkRu",
+              "x": 352,
+              "y": 215,
+              "name": "Review outline · hover",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "pending Tab atom",
+                "targets": [
+                  "r2WrxB"
+                ],
+                "padding": 8
+              },
+              "width": 147,
+              "height": 74,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "RWtFg",
+              "x": 664,
+              "y": 215,
+              "name": "Review outline · selected",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "pending Tab atom",
+                "targets": [
+                  "OW2vq"
+                ],
+                "padding": 8
+              },
+              "width": 147,
+              "height": 74,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "dKpCD",
+              "x": 976,
+              "y": 215,
+              "name": "Review outline · selected + hover",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "pending Tab atom",
+                "targets": [
+                  "asBJq"
+                ],
+                "padding": 8
+              },
+              "width": 147,
+              "height": 74,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "sripQ",
+              "x": 40,
+              "y": 333,
+              "name": "Review outline · keyboard focus",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "pending Tab atom",
+                "targets": [
+                  "DrW17"
+                ],
+                "padding": 8
+              },
+              "width": 147,
+              "height": 74,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "ikWby",
+              "x": 352,
+              "y": 333,
+              "name": "Review outline · selected + keyboard focus",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "pending Tab atom",
+                "targets": [
+                  "L5vYPB"
+                ],
+                "padding": 8
+              },
+              "width": 147,
+              "height": 74,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "aIpjM",
+              "x": 664,
+              "y": 333,
+              "name": "Review outline · disabled",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "pending Tab atom",
+                "targets": [
+                  "f9To3p"
+                ],
+                "padding": 8
+              },
+              "width": 147,
+              "height": 74,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "z9iEA",
+          "x": 1456,
+          "y": 0,
+          "name": "Tab · Existing Admin usages",
+          "width": 1328,
+          "fill": "$surface",
+          "layout": "vertical",
+          "gap": 20,
+          "padding": 32,
+          "clip": true,
+          "children": [
+            {
+              "id": "wawNJ",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "KV-74 / Phase A extension / Tab atom / Pending owner approval",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "KV-74 / Phase A extension / Tab atom / Pending owner approval"
+                }
+              }
+            },
+            {
+              "id": "b4ry7",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Tab · Existing Admin usages",
+              "variant": {
+                "role": "title"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "z2hPXI": {
+                  "content": "Tab · Existing Admin usages"
+                }
+              }
+            },
+            {
+              "id": "yP00d",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Each example isolates a single tab from its existing workspace. The surrounding cards identify usage and preserve the tab-group review gate.",
+              "variant": {
+                "role": "body"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "hcias": {
+                  "content": "Each example isolates a single tab from its existing workspace. The surrounding cards identify usage and preserve the tab-group review gate."
+                }
+              }
+            },
+            {
+              "type": "frame",
+              "id": "UXUhc",
+              "name": "Independent contextual specimens",
+              "width": "fill_container",
+              "gap": 28,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "r5Eng9",
+                  "name": "API Access",
+                  "width": "fill_container",
+                  "fill": "$group-surface",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "gap": "$space-16",
+                  "padding": "$space-24",
+                  "children": [
+                    {
+                      "id": "Pk1iE",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "API Access",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "API Access"
+                        }
+                      }
+                    },
+                    {
+                      "id": "SKxD6",
+                      "type": "ref",
+                      "ref": "V6Q3C4",
+                      "name": "Tab · Credentials",
+                      "variant": {
+                        "state": "selected"
+                      },
+                      "descendants": {
+                        "eNzCy": {
+                          "content": "Credentials"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "b8Fj7t",
+                  "name": "API Access",
+                  "width": "fill_container",
+                  "fill": "$group-surface",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "gap": "$space-16",
+                  "padding": "$space-24",
+                  "children": [
+                    {
+                      "id": "ZeOqs",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "API Access",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "API Access"
+                        }
+                      }
+                    },
+                    {
+                      "id": "HXC6u",
+                      "type": "ref",
+                      "ref": "V6Q3C4",
+                      "name": "Tab · Access log",
+                      "variant": {
+                        "state": "hover"
+                      },
+                      "descendants": {
+                        "DJmYs": {
+                          "content": "Access log"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Bl30a",
+                  "name": "Configurations · route link",
+                  "width": "fill_container",
+                  "fill": "$group-surface",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "gap": "$space-16",
+                  "padding": "$space-24",
+                  "children": [
+                    {
+                      "id": "d42mW",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Configurations · route link",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Configurations · route link"
+                        }
+                      }
+                    },
+                    {
+                      "id": "p4UUNU",
+                      "type": "ref",
+                      "ref": "V6Q3C4",
+                      "name": "Tab · Field assignments",
+                      "variant": {
+                        "state": "selected + keyboard focus"
+                      },
+                      "descendants": {
+                        "JwGcS": {
+                          "content": "Field assignments"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "GHh7c",
+              "name": "Independent contextual specimens",
+              "width": "fill_container",
+              "gap": 28,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "B5fm6D",
+                  "name": "Translations · queue count",
+                  "width": "fill_container",
+                  "fill": "$group-surface",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "gap": "$space-16",
+                  "padding": "$space-24",
+                  "children": [
+                    {
+                      "id": "JjKg4",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Translations · queue count",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Translations · queue count"
+                        }
+                      }
+                    },
+                    {
+                      "id": "FPL6l",
+                      "type": "ref",
+                      "ref": "V6Q3C4",
+                      "name": "Tab · Awaiting AI translation",
+                      "variant": {
+                        "state": "default"
+                      },
+                      "descendants": {
+                        "l4cdq": {
+                          "content": "Awaiting AI translation"
+                        },
+                        "fSMXl": {
+                          "enabled": true
+                        },
+                        "kZBsW": {
+                          "content": "14"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "mPYWb",
+                  "name": "Translations · visible zero",
+                  "width": "fill_container",
+                  "fill": "$group-surface",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "gap": "$space-16",
+                  "padding": "$space-24",
+                  "children": [
+                    {
+                      "id": "DFIEz",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Translations · visible zero",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Translations · visible zero"
+                        }
+                      }
+                    },
+                    {
+                      "id": "eDLuZ",
+                      "type": "ref",
+                      "ref": "V6Q3C4",
+                      "name": "Tab · Requires manual action",
+                      "variant": {
+                        "state": "selected"
+                      },
+                      "descendants": {
+                        "eNzCy": {
+                          "content": "Requires manual action"
+                        },
+                        "d6ntMV": {
+                          "enabled": true
+                        },
+                        "YU4Jx": {
+                          "content": "0"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "mOlvE",
+                  "name": "Translations · busy",
+                  "width": "fill_container",
+                  "fill": "$group-surface",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "gap": "$space-16",
+                  "padding": "$space-24",
+                  "children": [
+                    {
+                      "id": "d9tZN",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Translations · busy",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Translations · busy"
+                        }
+                      }
+                    },
+                    {
+                      "id": "JtBCH",
+                      "type": "ref",
+                      "ref": "V6Q3C4",
+                      "name": "Tab · Awaiting review",
+                      "variant": {
+                        "state": "disabled"
+                      },
+                      "descendants": {
+                        "xmiar": {
+                          "content": "Awaiting review"
+                        },
+                        "UIDNu": {
+                          "enabled": true
+                        },
+                        "D8SrT": {
+                          "content": "8"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "t5G8JD",
+              "name": "Independent contextual specimens",
+              "width": "fill_container",
+              "gap": 28,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "bLvZq",
+                  "name": "Translations · scheduled retries",
+                  "width": "fill_container",
+                  "fill": "$group-surface",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "gap": "$space-16",
+                  "padding": "$space-24",
+                  "children": [
+                    {
+                      "id": "PzLHk",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Translations · scheduled retries",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Translations · scheduled retries"
+                        }
+                      }
+                    },
+                    {
+                      "id": "k6OEjf",
+                      "type": "ref",
+                      "ref": "V6Q3C4",
+                      "name": "Tab · Processing",
+                      "variant": {
+                        "state": "default"
+                      },
+                      "descendants": {
+                        "l4cdq": {
+                          "content": "Processing"
+                        },
+                        "byelL": {
+                          "enabled": true
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "M1D2aM",
+                  "name": "Translations · needs attention",
+                  "width": "fill_container",
+                  "fill": "$group-surface",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "gap": "$space-16",
+                  "padding": "$space-24",
+                  "children": [
+                    {
+                      "id": "RiGva",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Translations · needs attention",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Translations · needs attention"
+                        }
+                      }
+                    },
+                    {
+                      "id": "UJfNe",
+                      "type": "ref",
+                      "ref": "V6Q3C4",
+                      "name": "Tab · Processing",
+                      "variant": {
+                        "state": "default"
+                      },
+                      "descendants": {
+                        "l4cdq": {
+                          "content": "Processing"
+                        },
+                        "P18rf7": {
+                          "enabled": true
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "C6ey2",
+                  "name": "Configuration · locale settings",
+                  "width": "fill_container",
+                  "fill": "$group-surface",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "gap": "$space-16",
+                  "padding": "$space-24",
+                  "children": [
+                    {
+                      "id": "ga7FR",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Configuration · locale settings",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Configuration · locale settings"
+                        }
+                      }
+                    },
+                    {
+                      "id": "DcXSl",
+                      "type": "ref",
+                      "ref": "V6Q3C4",
+                      "name": "Tab · Swedish",
+                      "variant": {
+                        "state": "selected + hover"
+                      },
+                      "descendants": {
+                        "anpVu": {
+                          "enabled": true,
+                          "variant": {
+                            "locale": "sv"
+                          }
+                        },
+                        "oh0H1": {
+                          "content": "Swedish"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "o49ZG",
+              "name": "Anatomy · review annotations",
+              "width": "fill_container",
+              "gap": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "RE0hm",
+                  "name": "In-place and routed uses",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": "$space-4",
+                  "children": [
+                    {
+                      "id": "jkfCE",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "In-place and routed uses",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "In-place and routed uses"
+                        }
+                      }
+                    },
+                    {
+                      "id": "TkUBm",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "API Access and Translations keep their existing local tab behaviour. Configuration directory and Field assignments retain their existing href destinations. Tab styling does not change semantics.",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "API Access and Translations keep their existing local tab behaviour. Configuration directory and Field assignments retain their existing href destinations. Tab styling does not change semantics."
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "N5e05c",
+                  "name": "Review decision",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": "$space-4",
+                  "children": [
+                    {
+                      "id": "ZRrSi",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Review decision",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Review decision"
+                        }
+                      }
+                    },
+                    {
+                      "id": "wQP4V",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Approve the atom’s visual states and content slots before tab groups are designed. Breadcrumb link and workspace navigation remain listed in the Batch 4 reference findings.",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Approve the atom’s visual states and content slots before tab groups are designed. Breadcrumb link and workspace navigation remain listed in the Batch 4 reference findings."
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "vZqUx",
+              "x": 48,
+              "y": 244,
+              "name": "Review outline · Tab · Credentials",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "pending Tab atom",
+                "targets": [
+                  "SKxD6"
+                ],
+                "padding": 8
+              },
+              "width": 153,
+              "height": 74,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "LmQJQ",
+              "x": 478.6666666666667,
+              "y": 244,
+              "name": "Review outline · Tab · Access log",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "pending Tab atom",
+                "targets": [
+                  "HXC6u"
+                ],
+                "padding": 8
+              },
+              "width": 147.00000000000006,
+              "height": 74,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "C2VcK",
+              "x": 909.3333333333334,
+              "y": 244,
+              "name": "Review outline · Tab · Field assignments",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "pending Tab atom",
+                "targets": [
+                  "p4UUNU"
+                ],
+                "padding": 8
+              },
+              "width": 215.0000000000001,
+              "height": 74,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "VhSXs",
+              "x": 48,
+              "y": 412,
+              "name": "Review outline · Tab · Awaiting AI translation",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "pending Tab atom",
+                "targets": [
+                  "FPL6l"
+                ],
+                "padding": 8
+              },
+              "width": 296,
+              "height": 74,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "PK3eR",
+              "x": 478.6666666666667,
+              "y": 412,
+              "name": "Review outline · Tab · Requires manual action",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "pending Tab atom",
+                "targets": [
+                  "eDLuZ"
+                ],
+                "padding": 8
+              },
+              "width": 295.00000000000006,
+              "height": 74,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "EWyUv",
+              "x": 909.3333333333334,
+              "y": 412,
+              "name": "Review outline · Tab · Awaiting review",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "pending Tab atom",
+                "targets": [
+                  "JtBCH"
+                ],
+                "padding": 8
+              },
+              "width": 224.0000000000001,
+              "height": 74,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "GxrXY",
+              "x": 48,
+              "y": 580,
+              "name": "Review outline · Tab · Processing",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "pending Tab atom",
+                "targets": [
+                  "k6OEjf"
+                ],
+                "padding": 8
+              },
+              "width": 177,
+              "height": 74,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "W7u4bo",
+              "x": 478.6666666666667,
+              "y": 580,
+              "name": "Review outline · Tab · Processing",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "pending Tab atom",
+                "targets": [
+                  "UJfNe"
+                ],
+                "padding": 8
+              },
+              "width": 177.00000000000006,
+              "height": 74,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "G2TKz",
+              "x": 909.3333333333334,
+              "y": 580,
+              "name": "Review outline · Tab · Swedish",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "pending Tab atom",
+                "targets": [
+                  "DcXSl"
+                ],
+                "padding": 8
+              },
+              "width": 153.0000000000001,
+              "height": 74,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
             }
           ]
         }
