@@ -70918,14 +70918,14 @@
                       "id": "fkcJT",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "Inline and stacked references demonstrate the two endpoints. Pencil uses explicit layouts because its frames do not wrap automatically.",
+                      "name": "Inline and stacked references show the endpoints. B2.04 uses explicit showcase rows to test intermediate wrapping, equal widths and a lone final button. These are review arrangements, not new masters.",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "Inline and stacked references demonstrate the two endpoints. Pencil uses explicit layouts because its frames do not wrap automatically."
+                          "content": "Inline and stacked references show the endpoints. B2.04 uses explicit showcase rows to test intermediate wrapping, equal widths and a lone final button. These are review arrangements, not new masters."
                         }
                       }
                     }
@@ -70958,14 +70958,14 @@
                       "id": "QMGvJ",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "Compare 8 and 12 px spacing and compact vs distributed placement. The group has no surface, stroke, shadow or elevation.",
+                      "name": "Compare visible gaps in B2.03, partial wrapping in B2.04, parent placement and ordering in B2.05, and scoped feedback in B2.06. The group has no surface, stroke, shadow or elevation.",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "Compare 8 and 12 px spacing and compact vs distributed placement. The group has no surface, stroke, shadow or elevation."
+                          "content": "Compare visible gaps in B2.03, partial wrapping in B2.04, parent placement and ordering in B2.05, and scoped feedback in B2.06. The group has no surface, stroke, shadow or elevation."
                         }
                       }
                     }
@@ -72526,6 +72526,3694 @@
               "descendants": {
                 "W8BkX5": {
                   "content": "Review · Keep failure close to the originating action. Pending has no invented percent. Explicit retry during autosave failure stays local to the failed operation."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Y9m1Uh",
+          "x": 6240,
+          "y": 2336,
+          "name": "B2.03 · Button combinations and spacing [Batch 2 · pending]",
+          "width": 1200,
+          "fill": "$surface",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 32,
+          "clip": true,
+          "children": [
+            {
+              "id": "pqCLs",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "KV-74 / Phase B / Level 1 / Batch 2 / Owner review",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "KV-74 / Phase B / Level 1 / Batch 2 / Owner review"
+                }
+              }
+            },
+            {
+              "id": "jWj0B",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "B2.03 · Button combinations and spacing",
+              "variant": {
+                "role": "title"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "z2hPXI": {
+                  "content": "B2.03 · Button combinations and spacing"
+                }
+              }
+            },
+            {
+              "id": "F2V2X",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Compare the same commands at 8 and 12 px between visible button edges. Each row is a contextual specimen.",
+              "variant": {
+                "role": "body"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "hcias": {
+                  "content": "Compare the same commands at 8 and 12 px between visible button edges. Each row is a contextual specimen."
+                }
+              }
+            },
+            {
+              "type": "frame",
+              "id": "kYDOW",
+              "name": "API access · credential dialog",
+              "width": "fill_container",
+              "fill": "$group-surface",
+              "cornerRadius": "$corner",
+              "layout": "vertical",
+              "gap": "$space-16",
+              "padding": "$space-24",
+              "children": [
+                {
+                  "id": "A65SG",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "API access · credential dialog",
+                  "variant": {
+                    "role": "panel"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "e5V4aR": {
+                      "content": "API access · credential dialog"
+                    }
+                  }
+                },
+                {
+                  "id": "wn9JS",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Current order. The primary action and Cancel are text-only.",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Current order. The primary action and Cancel are text-only."
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "tq7kS",
+                  "name": "Spacing sample · 8",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "id": "hRNuL",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "8 px",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "8 px"
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "IeNiH",
+                      "name": "Visible gap 8 px · start",
+                      "width": "fill_container",
+                      "gap": -2,
+                      "padding": [
+                        0,
+                        -5
+                      ],
+                      "children": [
+                        {
+                          "id": "K0JDWW",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Create credential",
+                          "variant": {
+                            "tone": "primary",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "FvrBC": {
+                              "enabled": false
+                            },
+                            "mhKpb": {
+                              "content": "Create credential"
+                            }
+                          }
+                        },
+                        {
+                          "id": "gbc6T",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Cancel",
+                          "variant": {
+                            "tone": "ordinary",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "udvcb": {
+                              "enabled": false
+                            },
+                            "FT6SR": {
+                              "content": "Cancel"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Vmvo4",
+                  "name": "Spacing sample · 12",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "id": "FzFBb",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "12 px",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "12 px"
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Vqhq5",
+                      "name": "Visible gap 12 px · start",
+                      "width": "fill_container",
+                      "gap": 2,
+                      "padding": [
+                        0,
+                        -5
+                      ],
+                      "children": [
+                        {
+                          "id": "QXyi1",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Create credential",
+                          "variant": {
+                            "tone": "primary",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "FvrBC": {
+                              "enabled": false
+                            },
+                            "mhKpb": {
+                              "content": "Create credential"
+                            }
+                          }
+                        },
+                        {
+                          "id": "UO1xZ",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Cancel",
+                          "variant": {
+                            "tone": "ordinary",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "udvcb": {
+                              "enabled": false
+                            },
+                            "FT6SR": {
+                              "content": "Cancel"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ppCrp",
+              "name": "Gallery · selected photo",
+              "width": "fill_container",
+              "fill": "$group-surface",
+              "cornerRadius": "$corner",
+              "layout": "vertical",
+              "gap": "$space-16",
+              "padding": "$space-24",
+              "children": [
+                {
+                  "id": "i4Qv0H",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Gallery · selected photo",
+                  "variant": {
+                    "role": "panel"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "e5V4aR": {
+                      "content": "Gallery · selected photo"
+                    }
+                  }
+                },
+                {
+                  "id": "zlNsC",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Download and cover selection keep their own roles. Deleting still requires confirmation.",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Download and cover selection keep their own roles. Deleting still requires confirmation."
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "NxeKA",
+                  "name": "Spacing sample · 8",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "id": "LwBTr",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "8 px",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "8 px"
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "cDGkc",
+                      "name": "Visible gap 8 px · start",
+                      "width": "fill_container",
+                      "gap": -2,
+                      "padding": [
+                        0,
+                        -5
+                      ],
+                      "children": [
+                        {
+                          "id": "GRR2O",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Download original",
+                          "variant": {
+                            "tone": "ordinary",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "udvcb": {
+                              "enabled": true
+                            },
+                            "FT6SR": {
+                              "content": "Download original"
+                            }
+                          }
+                        },
+                        {
+                          "id": "l0lqWs",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Set as cover",
+                          "variant": {
+                            "tone": "meaningful",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "B3szK": {
+                              "enabled": false
+                            },
+                            "K98UC": {
+                              "content": "Set as cover"
+                            }
+                          }
+                        },
+                        {
+                          "id": "YmhlU",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Delete photo",
+                          "variant": {
+                            "tone": "destructive",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "ZDk1J": {
+                              "enabled": false
+                            },
+                            "Jrvz5": {
+                              "content": "Delete photo"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "odLhp",
+                  "name": "Spacing sample · 12",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "id": "us9Sh",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "12 px",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "12 px"
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Mne4D",
+                      "name": "Visible gap 12 px · start",
+                      "width": "fill_container",
+                      "gap": 2,
+                      "padding": [
+                        0,
+                        -5
+                      ],
+                      "children": [
+                        {
+                          "id": "kWF39",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Download original",
+                          "variant": {
+                            "tone": "ordinary",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "udvcb": {
+                              "enabled": true
+                            },
+                            "FT6SR": {
+                              "content": "Download original"
+                            }
+                          }
+                        },
+                        {
+                          "id": "rtPJ1",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Set as cover",
+                          "variant": {
+                            "tone": "meaningful",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "B3szK": {
+                              "enabled": false
+                            },
+                            "K98UC": {
+                              "content": "Set as cover"
+                            }
+                          }
+                        },
+                        {
+                          "id": "kAae6",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Delete photo",
+                          "variant": {
+                            "tone": "destructive",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "ZDk1J": {
+                              "enabled": false
+                            },
+                            "Jrvz5": {
+                              "content": "Delete photo"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "m9iTp",
+              "name": "Gallery · collection save",
+              "width": "fill_container",
+              "fill": "$group-surface",
+              "cornerRadius": "$corner",
+              "layout": "vertical",
+              "gap": "$space-16",
+              "padding": "$space-24",
+              "children": [
+                {
+                  "id": "St8vt",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Gallery · collection save",
+                  "variant": {
+                    "role": "panel"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "e5V4aR": {
+                      "content": "Gallery · collection save"
+                    }
+                  }
+                },
+                {
+                  "id": "Y5LVM",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "A staged cover change and a failed featured change can expose both cancellation commands.",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "A staged cover change and a failed featured change can expose both cancellation commands."
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "nPMvv",
+                  "name": "Spacing sample · 8",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "id": "a40Biy",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "8 px",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "8 px"
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "M2R64",
+                      "name": "Visible gap 8 px · start",
+                      "width": "fill_container",
+                      "gap": -2,
+                      "padding": [
+                        0,
+                        -5
+                      ],
+                      "children": [
+                        {
+                          "id": "hs7uQ",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Save photos",
+                          "variant": {
+                            "tone": "primary",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "FvrBC": {
+                              "enabled": false
+                            },
+                            "mhKpb": {
+                              "content": "Save photos"
+                            }
+                          }
+                        },
+                        {
+                          "id": "FuVMq",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Cancel",
+                          "variant": {
+                            "tone": "ordinary",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "udvcb": {
+                              "enabled": false
+                            },
+                            "FT6SR": {
+                              "content": "Cancel"
+                            }
+                          }
+                        },
+                        {
+                          "id": "IzpDD",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Discard featured changes",
+                          "variant": {
+                            "tone": "ordinary",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "udvcb": {
+                              "enabled": false
+                            },
+                            "FT6SR": {
+                              "content": "Discard featured changes"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "J6oOME",
+                  "name": "Spacing sample · 12",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "id": "eEEPl",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "12 px",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "12 px"
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "k1V5lD",
+                      "name": "Visible gap 12 px · start",
+                      "width": "fill_container",
+                      "gap": 2,
+                      "padding": [
+                        0,
+                        -5
+                      ],
+                      "children": [
+                        {
+                          "id": "s0SdL",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Save photos",
+                          "variant": {
+                            "tone": "primary",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "FvrBC": {
+                              "enabled": false
+                            },
+                            "mhKpb": {
+                              "content": "Save photos"
+                            }
+                          }
+                        },
+                        {
+                          "id": "MLNKJ",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Cancel",
+                          "variant": {
+                            "tone": "ordinary",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "udvcb": {
+                              "enabled": false
+                            },
+                            "FT6SR": {
+                              "content": "Cancel"
+                            }
+                          }
+                        },
+                        {
+                          "id": "ph7QY",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Discard featured changes",
+                          "variant": {
+                            "tone": "ordinary",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "udvcb": {
+                              "enabled": false
+                            },
+                            "FT6SR": {
+                              "content": "Discard featured changes"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "YdHFW",
+              "name": "Gallery · action density stress test",
+              "width": "fill_container",
+              "fill": "$group-surface",
+              "cornerRadius": "$corner",
+              "layout": "vertical",
+              "gap": "$space-16",
+              "padding": "$space-24",
+              "children": [
+                {
+                  "id": "BMNwO",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Gallery · action density stress test",
+                  "variant": {
+                    "role": "panel"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "e5V4aR": {
+                      "content": "Gallery · action density stress test"
+                    }
+                  }
+                },
+                {
+                  "id": "yWgfJ",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Four existing commands in an illustrative row. Saving photo text and managing the cover keep separate scopes.",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Four existing commands in an illustrative row. Saving photo text and managing the cover keep separate scopes."
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "qBZA1",
+                  "name": "Spacing sample · 8",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "id": "dDw5p",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "8 px",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "8 px"
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "rXU0O",
+                      "name": "Visible gap 8 px · start",
+                      "width": "fill_container",
+                      "gap": -2,
+                      "padding": [
+                        0,
+                        -5
+                      ],
+                      "children": [
+                        {
+                          "id": "C1AQyv",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Save photo text",
+                          "variant": {
+                            "tone": "primary",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "FvrBC": {
+                              "enabled": false
+                            },
+                            "mhKpb": {
+                              "content": "Save photo text"
+                            }
+                          }
+                        },
+                        {
+                          "id": "eOrzL",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Download original",
+                          "variant": {
+                            "tone": "ordinary",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "udvcb": {
+                              "enabled": true
+                            },
+                            "FT6SR": {
+                              "content": "Download original"
+                            }
+                          }
+                        },
+                        {
+                          "id": "LD4xC",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Set as cover",
+                          "variant": {
+                            "tone": "meaningful",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "B3szK": {
+                              "enabled": false
+                            },
+                            "K98UC": {
+                              "content": "Set as cover"
+                            }
+                          }
+                        },
+                        {
+                          "id": "BIfcU",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Delete photo",
+                          "variant": {
+                            "tone": "destructive",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "ZDk1J": {
+                              "enabled": false
+                            },
+                            "Jrvz5": {
+                              "content": "Delete photo"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "LYFCH",
+                  "name": "Spacing sample · 12",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "id": "aclp5",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "12 px",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "12 px"
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "hkDoV",
+                      "name": "Visible gap 12 px · start",
+                      "width": "fill_container",
+                      "gap": 2,
+                      "padding": [
+                        0,
+                        -5
+                      ],
+                      "children": [
+                        {
+                          "id": "kNGRT",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Save photo text",
+                          "variant": {
+                            "tone": "primary",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "FvrBC": {
+                              "enabled": false
+                            },
+                            "mhKpb": {
+                              "content": "Save photo text"
+                            }
+                          }
+                        },
+                        {
+                          "id": "i15WR",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Download original",
+                          "variant": {
+                            "tone": "ordinary",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "udvcb": {
+                              "enabled": true
+                            },
+                            "FT6SR": {
+                              "content": "Download original"
+                            }
+                          }
+                        },
+                        {
+                          "id": "xMvB4",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Set as cover",
+                          "variant": {
+                            "tone": "meaningful",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "B3szK": {
+                              "enabled": false
+                            },
+                            "K98UC": {
+                              "content": "Set as cover"
+                            }
+                          }
+                        },
+                        {
+                          "id": "tgYRR",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Delete photo",
+                          "variant": {
+                            "tone": "destructive",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "ZDk1J": {
+                              "enabled": false
+                            },
+                            "Jrvz5": {
+                              "content": "Delete photo"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "M6enP",
+          "x": 7456,
+          "y": 0,
+          "name": "B2.04 · Same commands at different widths [Batch 2 · pending]",
+          "width": 1200,
+          "fill": "$surface",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 32,
+          "clip": true,
+          "children": [
+            {
+              "id": "rO1i7",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "KV-74 / Phase B / Level 1 / Batch 2 / Owner review",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "KV-74 / Phase B / Level 1 / Batch 2 / Owner review"
+                }
+              }
+            },
+            {
+              "id": "w2hI8",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "B2.04 · Same commands at different widths",
+              "variant": {
+                "role": "title"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "z2hPXI": {
+                  "content": "B2.04 · Same commands at different widths"
+                }
+              }
+            },
+            {
+              "id": "V3sDSW",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Read in source order across each row and then down. Pencil uses explicit rows to demonstrate reflow.",
+              "variant": {
+                "role": "body"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "hcias": {
+                  "content": "Read in source order across each row and then down. Pencil uses explicit rows to demonstrate reflow."
+                }
+              }
+            },
+            {
+              "type": "frame",
+              "id": "b2dDuH",
+              "name": "Wide photo actions",
+              "width": "fill_container",
+              "stroke": "$panel-outline-hike",
+              "strokeWidth": "$hairline",
+              "strokeAlignment": "inner",
+              "fill": "$panel-hike",
+              "cornerRadius": "$corner",
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Oje8x",
+                  "name": "Entity leading edge",
+                  "width": "fill_container",
+                  "stroke": "$entity-hike",
+                  "strokeWidth": {
+                    "left": 4
+                  },
+                  "strokeAlignment": "inner",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "gap": "$space-16",
+                  "padding": "$space-24",
+                  "children": [
+                    {
+                      "id": "V5h6a",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Gallery photo · 1088 px available",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Gallery photo · 1088 px available"
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "OWdMx",
+                      "name": "Visible gap 12 px · start",
+                      "width": "fill_container",
+                      "gap": 2,
+                      "padding": [
+                        0,
+                        -5
+                      ],
+                      "children": [
+                        {
+                          "id": "TtaYY",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Download original",
+                          "variant": {
+                            "tone": "ordinary",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "udvcb": {
+                              "enabled": true
+                            },
+                            "FT6SR": {
+                              "content": "Download original"
+                            }
+                          }
+                        },
+                        {
+                          "id": "etszO",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Set as cover",
+                          "variant": {
+                            "tone": "meaningful",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "B3szK": {
+                              "enabled": false
+                            },
+                            "K98UC": {
+                              "content": "Set as cover"
+                            }
+                          }
+                        },
+                        {
+                          "id": "ThOIA",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Delete photo",
+                          "variant": {
+                            "tone": "destructive",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "ZDk1J": {
+                              "enabled": false
+                            },
+                            "Jrvz5": {
+                              "content": "Delete photo"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "AR7L7",
+              "name": "Intermediate and narrow photo panels",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "yD8Rn",
+                  "name": "424 px · two plus one",
+                  "width": 472,
+                  "stroke": "$panel-outline-hike",
+                  "strokeWidth": "$hairline",
+                  "strokeAlignment": "inner",
+                  "fill": "$panel-hike",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "s2bRn",
+                      "name": "Entity leading edge",
+                      "width": "fill_container",
+                      "stroke": "$entity-hike",
+                      "strokeWidth": {
+                        "left": 4
+                      },
+                      "strokeAlignment": "inner",
+                      "cornerRadius": "$corner",
+                      "layout": "vertical",
+                      "gap": "$space-16",
+                      "padding": "$space-24",
+                      "children": [
+                        {
+                          "id": "IKBP7",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "424 px · two plus one",
+                          "variant": {
+                            "role": "panel"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "e5V4aR": {
+                              "content": "424 px · two plus one"
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "CtImX",
+                          "name": "Wrapped command rows",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "skCDH",
+                              "name": "Visible gap 12 px · start",
+                              "width": "fill_container",
+                              "gap": 2,
+                              "padding": [
+                                0,
+                                -5
+                              ],
+                              "children": [
+                                {
+                                  "id": "AhO9X",
+                                  "type": "ref",
+                                  "ref": "RSydl",
+                                  "name": "Download original",
+                                  "variant": {
+                                    "tone": "ordinary",
+                                    "state": "rest",
+                                    "size": "standard"
+                                  },
+                                  "descendants": {
+                                    "udvcb": {
+                                      "enabled": true
+                                    },
+                                    "FT6SR": {
+                                      "content": "Download original"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "N5kcLR",
+                                  "type": "ref",
+                                  "ref": "RSydl",
+                                  "name": "Set as cover",
+                                  "variant": {
+                                    "tone": "meaningful",
+                                    "state": "rest",
+                                    "size": "standard"
+                                  },
+                                  "descendants": {
+                                    "B3szK": {
+                                      "enabled": false
+                                    },
+                                    "K98UC": {
+                                      "content": "Set as cover"
+                                    }
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "XJQmf",
+                              "name": "Visible gap 12 px · start",
+                              "width": "fill_container",
+                              "gap": 2,
+                              "padding": [
+                                0,
+                                -5
+                              ],
+                              "children": [
+                                {
+                                  "id": "pTaTq",
+                                  "type": "ref",
+                                  "ref": "RSydl",
+                                  "name": "Delete photo",
+                                  "variant": {
+                                    "tone": "destructive",
+                                    "state": "rest",
+                                    "size": "standard"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "tfuCX": {
+                                      "width": "fill_container"
+                                    },
+                                    "ZDk1J": {
+                                      "enabled": false
+                                    },
+                                    "Jrvz5": {
+                                      "content": "Delete photo"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "X2QKl",
+                  "name": "280 px · fully stacked",
+                  "width": 328,
+                  "stroke": "$panel-outline-hike",
+                  "strokeWidth": "$hairline",
+                  "strokeAlignment": "inner",
+                  "fill": "$panel-hike",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "pW608",
+                      "name": "Entity leading edge",
+                      "width": "fill_container",
+                      "stroke": "$entity-hike",
+                      "strokeWidth": {
+                        "left": 4
+                      },
+                      "strokeAlignment": "inner",
+                      "cornerRadius": "$corner",
+                      "layout": "vertical",
+                      "gap": "$space-16",
+                      "padding": "$space-24",
+                      "children": [
+                        {
+                          "id": "JcEoz",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "280 px · fully stacked",
+                          "variant": {
+                            "role": "panel"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "e5V4aR": {
+                              "content": "280 px · fully stacked"
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "uNVYY",
+                          "name": "Wrapped command rows",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "pSoYT",
+                              "name": "Visible gap 12 px · start",
+                              "width": "fill_container",
+                              "gap": 2,
+                              "padding": [
+                                0,
+                                -5
+                              ],
+                              "children": [
+                                {
+                                  "id": "T3FwD",
+                                  "type": "ref",
+                                  "ref": "RSydl",
+                                  "name": "Download original",
+                                  "variant": {
+                                    "tone": "ordinary",
+                                    "state": "rest",
+                                    "size": "standard"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "l2sjq": {
+                                      "width": "fill_container"
+                                    },
+                                    "udvcb": {
+                                      "enabled": true
+                                    },
+                                    "FT6SR": {
+                                      "content": "Download original"
+                                    }
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "yS6Ta",
+                              "name": "Visible gap 12 px · start",
+                              "width": "fill_container",
+                              "gap": 2,
+                              "padding": [
+                                0,
+                                -5
+                              ],
+                              "children": [
+                                {
+                                  "id": "zoEc6",
+                                  "type": "ref",
+                                  "ref": "RSydl",
+                                  "name": "Set as cover",
+                                  "variant": {
+                                    "tone": "meaningful",
+                                    "state": "rest",
+                                    "size": "standard"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "kAUvj": {
+                                      "width": "fill_container"
+                                    },
+                                    "B3szK": {
+                                      "enabled": false
+                                    },
+                                    "K98UC": {
+                                      "content": "Set as cover"
+                                    }
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "fbDqz",
+                              "name": "Visible gap 12 px · start",
+                              "width": "fill_container",
+                              "gap": 2,
+                              "padding": [
+                                0,
+                                -5
+                              ],
+                              "children": [
+                                {
+                                  "id": "JmU5X",
+                                  "type": "ref",
+                                  "ref": "RSydl",
+                                  "name": "Delete photo",
+                                  "variant": {
+                                    "tone": "destructive",
+                                    "state": "rest",
+                                    "size": "standard"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "tfuCX": {
+                                      "width": "fill_container"
+                                    },
+                                    "ZDk1J": {
+                                      "enabled": false
+                                    },
+                                    "Jrvz5": {
+                                      "content": "Delete photo"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "TmsBL",
+              "name": "Gallery collection actions with equal widths",
+              "width": "fill_container",
+              "fill": "$group-surface",
+              "cornerRadius": "$corner",
+              "layout": "vertical",
+              "gap": "$space-16",
+              "padding": "$space-24",
+              "children": [
+                {
+                  "id": "tnbUN",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Gallery collection · save and cancellation commands",
+                  "variant": {
+                    "role": "panel"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "e5V4aR": {
+                      "content": "Gallery collection · save and cancellation commands"
+                    }
+                  }
+                },
+                {
+                  "id": "gx3te",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "The longest label needs 278 px at its approved padding. It moves to a separate row before the label or padding is compressed.",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "The longest label needs 278 px at its approved padding. It moves to a separate row before the label or padding is compressed."
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "sTOdE",
+                  "name": "Collection · wide",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "id": "Vx3eQ",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "1088 px · one row",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "1088 px · one row"
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ZAlR9",
+                      "name": "Visible gap 12 px · start",
+                      "width": "fill_container",
+                      "gap": 2,
+                      "padding": [
+                        0,
+                        -5
+                      ],
+                      "children": [
+                        {
+                          "id": "T4GQ3",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Save photos",
+                          "variant": {
+                            "tone": "primary",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "FvrBC": {
+                              "enabled": false
+                            },
+                            "mhKpb": {
+                              "content": "Save photos"
+                            }
+                          }
+                        },
+                        {
+                          "id": "ZI162",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Cancel",
+                          "variant": {
+                            "tone": "ordinary",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "udvcb": {
+                              "enabled": false
+                            },
+                            "FT6SR": {
+                              "content": "Cancel"
+                            }
+                          }
+                        },
+                        {
+                          "id": "VJ0Dc",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Discard featured changes",
+                          "variant": {
+                            "tone": "ordinary",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "udvcb": {
+                              "enabled": false
+                            },
+                            "FT6SR": {
+                              "content": "Discard featured changes"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "xKzdy",
+                  "name": "Collection responsive comparisons",
+                  "width": "fill_container",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "yH5L7",
+                      "name": "420 px · two plus one",
+                      "width": 420,
+                      "layout": "vertical",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "id": "ZhLyN",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "420 px · two plus one",
+                          "variant": {
+                            "role": "meta"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "W8BkX5": {
+                              "content": "420 px · two plus one"
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "YZSfS",
+                          "name": "Visible gap 12 px · start",
+                          "width": "fill_container",
+                          "gap": 2,
+                          "padding": [
+                            0,
+                            -5
+                          ],
+                          "children": [
+                            {
+                              "id": "D07B9Z",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Save photos",
+                              "variant": {
+                                "tone": "primary",
+                                "state": "rest",
+                                "size": "standard"
+                              },
+                              "descendants": {
+                                "FvrBC": {
+                                  "enabled": false
+                                },
+                                "mhKpb": {
+                                  "content": "Save photos"
+                                }
+                              }
+                            },
+                            {
+                              "id": "s286kr",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Cancel",
+                              "variant": {
+                                "tone": "ordinary",
+                                "state": "rest",
+                                "size": "standard"
+                              },
+                              "descendants": {
+                                "udvcb": {
+                                  "enabled": false
+                                },
+                                "FT6SR": {
+                                  "content": "Cancel"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "uICKv",
+                          "name": "Visible gap 12 px · start",
+                          "width": "fill_container",
+                          "gap": 2,
+                          "padding": [
+                            0,
+                            -5
+                          ],
+                          "children": [
+                            {
+                              "id": "ogcVW",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Discard featured changes",
+                              "variant": {
+                                "tone": "ordinary",
+                                "state": "rest",
+                                "size": "standard"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "l2sjq": {
+                                  "width": "fill_container"
+                                },
+                                "udvcb": {
+                                  "enabled": false
+                                },
+                                "FT6SR": {
+                                  "content": "Discard featured changes"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "oegy7",
+                      "name": "336 px · equal pair plus one",
+                      "width": 336,
+                      "layout": "vertical",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "id": "CUe1T",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "336 px · equal pair plus one",
+                          "variant": {
+                            "role": "meta"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "W8BkX5": {
+                              "content": "336 px · equal pair plus one"
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Lp6lq",
+                          "name": "Visible gap 12 px · start",
+                          "width": "fill_container",
+                          "gap": 2,
+                          "padding": [
+                            0,
+                            -5
+                          ],
+                          "children": [
+                            {
+                              "id": "HqpmD",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Save photos",
+                              "variant": {
+                                "tone": "primary",
+                                "state": "rest",
+                                "size": "standard"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "bF0bd": {
+                                  "width": "fill_container"
+                                },
+                                "FvrBC": {
+                                  "enabled": false
+                                },
+                                "mhKpb": {
+                                  "content": "Save photos"
+                                }
+                              }
+                            },
+                            {
+                              "id": "EztTy",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Cancel",
+                              "variant": {
+                                "tone": "ordinary",
+                                "state": "rest",
+                                "size": "standard"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "l2sjq": {
+                                  "width": "fill_container"
+                                },
+                                "udvcb": {
+                                  "enabled": false
+                                },
+                                "FT6SR": {
+                                  "content": "Cancel"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "tAMGD",
+                          "name": "Visible gap 12 px · start",
+                          "width": "fill_container",
+                          "gap": 2,
+                          "padding": [
+                            0,
+                            -5
+                          ],
+                          "children": [
+                            {
+                              "id": "moDKP",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Discard featured changes",
+                              "variant": {
+                                "tone": "ordinary",
+                                "state": "rest",
+                                "size": "standard"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "l2sjq": {
+                                  "width": "fill_container"
+                                },
+                                "udvcb": {
+                                  "enabled": false
+                                },
+                                "FT6SR": {
+                                  "content": "Discard featured changes"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "OxzYn",
+                      "name": "288 px · fully stacked",
+                      "width": 288,
+                      "layout": "vertical",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "id": "V6cUr",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "288 px · fully stacked",
+                          "variant": {
+                            "role": "meta"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "W8BkX5": {
+                              "content": "288 px · fully stacked"
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "TUVQx",
+                          "name": "Visible gap 12 px · start",
+                          "width": "fill_container",
+                          "gap": 2,
+                          "padding": [
+                            0,
+                            -5
+                          ],
+                          "children": [
+                            {
+                              "id": "XNnOK",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Save photos",
+                              "variant": {
+                                "tone": "primary",
+                                "state": "rest",
+                                "size": "standard"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "bF0bd": {
+                                  "width": "fill_container"
+                                },
+                                "FvrBC": {
+                                  "enabled": false
+                                },
+                                "mhKpb": {
+                                  "content": "Save photos"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Bz7wu",
+                          "name": "Visible gap 12 px · start",
+                          "width": "fill_container",
+                          "gap": 2,
+                          "padding": [
+                            0,
+                            -5
+                          ],
+                          "children": [
+                            {
+                              "id": "KfFJZ",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Cancel",
+                              "variant": {
+                                "tone": "ordinary",
+                                "state": "rest",
+                                "size": "standard"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "l2sjq": {
+                                  "width": "fill_container"
+                                },
+                                "udvcb": {
+                                  "enabled": false
+                                },
+                                "FT6SR": {
+                                  "content": "Cancel"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Vh4KM",
+                          "name": "Visible gap 12 px · start",
+                          "width": "fill_container",
+                          "gap": 2,
+                          "padding": [
+                            0,
+                            -5
+                          ],
+                          "children": [
+                            {
+                              "id": "gV8IE",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Discard featured changes",
+                              "variant": {
+                                "tone": "ordinary",
+                                "state": "rest",
+                                "size": "standard"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "l2sjq": {
+                                  "width": "fill_container"
+                                },
+                                "udvcb": {
+                                  "enabled": false
+                                },
+                                "FT6SR": {
+                                  "content": "Discard featured changes"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "oggnu",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "The group spaces commands without reordering them. The parent supplies width and places the group within the panel. Widths here illustrate fit for these labels.",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "The group spaces commands without reordering them. The parent supplies width and places the group within the panel. Widths here illustrate fit for these labels."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "uvofJ",
+          "x": 7456,
+          "y": 1520,
+          "name": "B2.05 · Parent alignment and command order [Batch 2 · pending]",
+          "width": 1376,
+          "fill": "$surface",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 32,
+          "clip": true,
+          "children": [
+            {
+              "id": "uuejW",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "KV-74 / Phase B / Level 1 / Batch 2 / Owner review",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "KV-74 / Phase B / Level 1 / Batch 2 / Owner review"
+                }
+              }
+            },
+            {
+              "id": "zyQg4",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "B2.05 · Parent alignment and command order",
+              "variant": {
+                "role": "title"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "z2hPXI": {
+                  "content": "B2.05 · Parent alignment and command order"
+                }
+              }
+            },
+            {
+              "id": "q1zPn",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "These placements belong to the parent. Compare them with action styling, scope and confirmation behaviour held constant.",
+              "variant": {
+                "role": "body"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "hcias": {
+                  "content": "These placements belong to the parent. Compare them with action styling, scope and confirmation behaviour held constant."
+                }
+              }
+            },
+            {
+              "type": "frame",
+              "id": "BodUq",
+              "name": "Panel-level command examples",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "NuhQE",
+                  "name": "API access panel",
+                  "width": "fill_container",
+                  "fill": "$group-surface",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "gap": "$space-16",
+                  "padding": "$space-24",
+                  "children": [
+                    {
+                      "id": "YBwZi",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "API access",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "API access"
+                        }
+                      }
+                    },
+                    {
+                      "id": "un9YZ",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Credentials",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Credentials"
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "TFzxQ",
+                      "name": "Visible gap 12 px · start",
+                      "width": "fill_container",
+                      "gap": 2,
+                      "padding": [
+                        0,
+                        -5
+                      ],
+                      "children": [
+                        {
+                          "id": "gJYfA",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Create credential",
+                          "variant": {
+                            "tone": "primary",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "FvrBC": {
+                              "enabled": false
+                            },
+                            "mhKpb": {
+                              "content": "Create credential"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "MuTy8",
+                  "name": "Photo editing scopes",
+                  "width": "fill_container",
+                  "stroke": "$panel-outline-hike",
+                  "strokeWidth": "$hairline",
+                  "strokeAlignment": "inner",
+                  "fill": "$panel-hike",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "s4dbn",
+                      "name": "Entity leading edge",
+                      "width": "fill_container",
+                      "stroke": "$entity-hike",
+                      "strokeWidth": {
+                        "left": 4
+                      },
+                      "strokeAlignment": "inner",
+                      "cornerRadius": "$corner",
+                      "layout": "vertical",
+                      "gap": "$space-16",
+                      "padding": "$space-24",
+                      "children": [
+                        {
+                          "id": "H3Dyl",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Gallery photo",
+                          "variant": {
+                            "role": "panel"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "e5V4aR": {
+                              "content": "Gallery photo"
+                            }
+                          }
+                        },
+                        {
+                          "id": "u6iYL",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Illustrative pairing · save text and stage a cover change",
+                          "variant": {
+                            "role": "meta"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "W8BkX5": {
+                              "content": "Illustrative pairing · save text and stage a cover change"
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "y1fchB",
+                          "name": "Visible gap 12 px · start",
+                          "width": "fill_container",
+                          "gap": 2,
+                          "padding": [
+                            0,
+                            -5
+                          ],
+                          "children": [
+                            {
+                              "id": "AC1P5",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Save photo text",
+                              "variant": {
+                                "tone": "primary",
+                                "state": "rest",
+                                "size": "standard"
+                              },
+                              "descendants": {
+                                "FvrBC": {
+                                  "enabled": false
+                                },
+                                "mhKpb": {
+                                  "content": "Save photo text"
+                                }
+                              }
+                            },
+                            {
+                              "id": "o9utu",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Set as cover",
+                              "variant": {
+                                "tone": "meaningful",
+                                "state": "rest",
+                                "size": "standard"
+                              },
+                              "descendants": {
+                                "B3szK": {
+                                  "enabled": false
+                                },
+                                "K98UC": {
+                                  "content": "Set as cover"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "s8Cv0",
+              "name": "Right-aligned credential confirmation alternatives",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "fmW3o",
+                  "name": "A · Primary then Cancel",
+                  "width": "fill_container",
+                  "fill": "$group-surface",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "gap": "$space-16",
+                  "padding": "$space-24",
+                  "children": [
+                    {
+                      "id": "q0pqW",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Create credential",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Create credential"
+                        }
+                      }
+                    },
+                    {
+                      "id": "Hyi9C",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "A · Primary then Cancel · right-aligned",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "A · Primary then Cancel · right-aligned"
+                        }
+                      }
+                    },
+                    {
+                      "id": "N0fYjz",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Route import · Read hikes",
+                      "variant": {
+                        "role": "body"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "hcias": {
+                          "content": "Route import · Read hikes"
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "BVvw9",
+                      "name": "Visible gap 12 px · end",
+                      "width": "fill_container",
+                      "gap": 2,
+                      "padding": [
+                        0,
+                        -5
+                      ],
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "id": "TDlK5",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Create credential",
+                          "variant": {
+                            "tone": "primary",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "FvrBC": {
+                              "enabled": false
+                            },
+                            "mhKpb": {
+                              "content": "Create credential"
+                            }
+                          }
+                        },
+                        {
+                          "id": "ueIPV",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Cancel",
+                          "variant": {
+                            "tone": "ordinary",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "udvcb": {
+                              "enabled": false
+                            },
+                            "FT6SR": {
+                              "content": "Cancel"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "q0zjn",
+                  "name": "B · Cancel then primary",
+                  "width": "fill_container",
+                  "fill": "$group-surface",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "gap": "$space-16",
+                  "padding": "$space-24",
+                  "children": [
+                    {
+                      "id": "kwIAN",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Create credential",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Create credential"
+                        }
+                      }
+                    },
+                    {
+                      "id": "ldshZ",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "B · Cancel then primary · right-aligned",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "B · Cancel then primary · right-aligned"
+                        }
+                      }
+                    },
+                    {
+                      "id": "aFlxx",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Route import · Read hikes",
+                      "variant": {
+                        "role": "body"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "hcias": {
+                          "content": "Route import · Read hikes"
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "r590A",
+                      "name": "Visible gap 12 px · end",
+                      "width": "fill_container",
+                      "gap": 2,
+                      "padding": [
+                        0,
+                        -5
+                      ],
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "id": "AZvPc",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Cancel",
+                          "variant": {
+                            "tone": "ordinary",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "udvcb": {
+                              "enabled": false
+                            },
+                            "FT6SR": {
+                              "content": "Cancel"
+                            }
+                          }
+                        },
+                        {
+                          "id": "OyS6K",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Create credential",
+                          "variant": {
+                            "tone": "primary",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "FvrBC": {
+                              "enabled": false
+                            },
+                            "mhKpb": {
+                              "content": "Create credential"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "PTfqB",
+              "name": "Hike description form excerpt",
+              "width": "fill_container",
+              "stroke": "$panel-outline-hike",
+              "strokeWidth": "$hairline",
+              "strokeAlignment": "inner",
+              "fill": "$panel-hike",
+              "cornerRadius": "$corner",
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "p5YNP",
+                  "name": "Entity leading edge",
+                  "width": "fill_container",
+                  "stroke": "$entity-hike",
+                  "strokeWidth": {
+                    "left": 4
+                  },
+                  "strokeAlignment": "inner",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "gap": "$space-16",
+                  "padding": "$space-24",
+                  "children": [
+                    {
+                      "id": "VQ6WA",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Hike description",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Hike description"
+                        }
+                      }
+                    },
+                    {
+                      "id": "BRX3j",
+                      "type": "ref",
+                      "ref": "Acuqx",
+                      "name": "EditorFieldRow · Description",
+                      "variant": {
+                        "placement": "aligned"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "ox4SM": {
+                          "variant": {
+                            "state": "optional"
+                          }
+                        },
+                        "ox4SM/XfhPi": {
+                          "content": "Description"
+                        },
+                        "bye0C": {
+                          "id": "I2TWCh",
+                          "type": "ref",
+                          "ref": "JvpSE",
+                          "name": "Input",
+                          "variant": {
+                            "kind": "multiline",
+                            "requirement": "optional",
+                            "state": "rest"
+                          },
+                          "descendants": {
+                            "JUwPT": {
+                              "content": "Follow the boardwalk from the lake to the shelter."
+                            }
+                          }
+                        },
+                        "GEVqP": {
+                          "enabled": false
+                        },
+                        "UZtiD": {
+                          "enabled": false
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "XqMRg",
+                      "name": "Actions aligned with visible control edge",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "padding": [
+                        0,
+                        0,
+                        0,
+                        176
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "A9zCdR",
+                          "name": "Visible gap 12 px · start",
+                          "width": "fill_container",
+                          "gap": 2,
+                          "padding": [
+                            0,
+                            -5
+                          ],
+                          "children": [
+                            {
+                              "id": "Iug9I",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Preview Markdown",
+                              "variant": {
+                                "tone": "ordinary",
+                                "state": "rest",
+                                "size": "standard"
+                              },
+                              "descendants": {
+                                "udvcb": {
+                                  "enabled": false
+                                },
+                                "FT6SR": {
+                                  "content": "Preview Markdown"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "Z54Qe",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Input-aligned · the parent shares the field’s control track.",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Input-aligned · the parent shares the field’s control track."
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "y6HiN",
+              "name": "Selected photo destructive placement alternatives",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "grGik",
+                  "name": "A · Delete follows photo actions",
+                  "width": "fill_container",
+                  "fill": "$group-surface",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "gap": "$space-16",
+                  "padding": "$space-24",
+                  "children": [
+                    {
+                      "id": "AkKL5",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Gallery photo",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Gallery photo"
+                        }
+                      }
+                    },
+                    {
+                      "id": "LCAb8",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "A · Delete follows photo actions",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "A · Delete follows photo actions"
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "wt1nc",
+                      "name": "Visible gap 12 px · start",
+                      "width": "fill_container",
+                      "gap": 2,
+                      "padding": [
+                        0,
+                        -5
+                      ],
+                      "children": [
+                        {
+                          "id": "Tk9eF",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Download original",
+                          "variant": {
+                            "tone": "ordinary",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "udvcb": {
+                              "enabled": false
+                            },
+                            "FT6SR": {
+                              "content": "Download original"
+                            }
+                          }
+                        },
+                        {
+                          "id": "tGAJM",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Set as cover",
+                          "variant": {
+                            "tone": "meaningful",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "B3szK": {
+                              "enabled": false
+                            },
+                            "K98UC": {
+                              "content": "Set as cover"
+                            }
+                          }
+                        },
+                        {
+                          "id": "FBQrf",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Delete photo",
+                          "variant": {
+                            "tone": "destructive",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "ZDk1J": {
+                              "enabled": false
+                            },
+                            "Jrvz5": {
+                              "content": "Delete photo"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Uvveb",
+                  "name": "B · Delete separated at the end",
+                  "width": "fill_container",
+                  "fill": "$group-surface",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "gap": "$space-16",
+                  "padding": "$space-24",
+                  "children": [
+                    {
+                      "id": "HUx6f",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Gallery photo",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Gallery photo"
+                        }
+                      }
+                    },
+                    {
+                      "id": "FJnrN",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "B · Delete separated at the end",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "B · Delete separated at the end"
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "qic1b",
+                      "name": "Distribute local clusters",
+                      "width": "fill_container",
+                      "gap": 12,
+                      "padding": [
+                        0,
+                        -5
+                      ],
+                      "justifyContent": "space_between",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Pg0Xr",
+                          "name": "Photo actions",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "id": "w3DeBG",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Download original",
+                              "variant": {
+                                "tone": "ordinary",
+                                "state": "rest",
+                                "size": "standard"
+                              },
+                              "descendants": {
+                                "udvcb": {
+                                  "enabled": false
+                                },
+                                "FT6SR": {
+                                  "content": "Download original"
+                                }
+                              }
+                            },
+                            {
+                              "id": "qcLrH",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Set as cover",
+                              "variant": {
+                                "tone": "meaningful",
+                                "state": "rest",
+                                "size": "standard"
+                              },
+                              "descendants": {
+                                "B3szK": {
+                                  "enabled": false
+                                },
+                                "K98UC": {
+                                  "content": "Set as cover"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "sqOvM",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Delete photo",
+                          "variant": {
+                            "tone": "destructive",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "ZDk1J": {
+                              "enabled": false
+                            },
+                            "Jrvz5": {
+                              "content": "Delete photo"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "fkxQH",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Revoke confirmation stays in B2.01. Moving a destructive action never removes the confirmation or changes its scope.",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "Revoke confirmation stays in B2.01. Moving a destructive action never removes the confirmation or changes its scope."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "ohdSO",
+          "x": 7456,
+          "y": 3060,
+          "name": "B2.06 · Operation feedback in context [Batch 2 · pending]",
+          "width": 1232,
+          "fill": "$surface",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 32,
+          "clip": true,
+          "children": [
+            {
+              "id": "WgeON",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "KV-74 / Phase B / Level 1 / Batch 2 / Owner review",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "KV-74 / Phase B / Level 1 / Batch 2 / Owner review"
+                }
+              }
+            },
+            {
+              "id": "E9JsPz",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "B2.06 · Operation feedback in context",
+              "variant": {
+                "role": "title"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "z2hPXI": {
+                  "content": "B2.06 · Operation feedback in context"
+                }
+              }
+            },
+            {
+              "id": "JVxnQ",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Each panel shows a separate moment. Feedback stays with the action or save scope that produced it.",
+              "variant": {
+                "role": "body"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "hcias": {
+                  "content": "Each panel shows a separate moment. Feedback stays with the action or save scope that produced it."
+                }
+              }
+            },
+            {
+              "type": "frame",
+              "id": "VvP2k",
+              "name": "MapShare successful result",
+              "width": "fill_container",
+              "stroke": "$panel-outline-garmin",
+              "strokeWidth": "$hairline",
+              "strokeAlignment": "inner",
+              "fill": "$panel-garmin",
+              "cornerRadius": "$corner",
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "FzGRO",
+                  "name": "Entity leading edge",
+                  "width": "fill_container",
+                  "stroke": "$entity-garmin",
+                  "strokeWidth": {
+                    "left": 4
+                  },
+                  "strokeAlignment": "inner",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "gap": "$space-16",
+                  "padding": "$space-24",
+                  "children": [
+                    {
+                      "id": "lKG5C",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "MapShare connection test",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "MapShare connection test"
+                        }
+                      }
+                    },
+                    {
+                      "id": "oaGEx",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Successful test · compare idle, pending and retry in B2.02",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Successful test · compare idle, pending and retry in B2.02"
+                        }
+                      }
+                    },
+                    {
+                      "id": "n009Jj",
+                      "type": "ref",
+                      "ref": "W6F6kQ",
+                      "name": "Connection successful",
+                      "variant": {
+                        "severity": "success"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "C2ml4L": {
+                          "content": "Connection successful",
+                          "width": "fill_container",
+                          "textGrowth": "fixed-width"
+                        }
+                      }
+                    },
+                    {
+                      "id": "iV015",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Last tested · 17 Dec 2026, 09:42:18",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Last tested · 17 Dec 2026, 09:42:18"
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "dCKqZ",
+                      "name": "Visible gap 12 px · start",
+                      "width": "fill_container",
+                      "gap": 2,
+                      "padding": [
+                        0,
+                        -5
+                      ],
+                      "children": [
+                        {
+                          "id": "P09THz",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Test MapShare connection",
+                          "variant": {
+                            "tone": "ordinary",
+                            "state": "idle with pending label",
+                            "size": "standard"
+                          },
+                          "width": 298,
+                          "descendants": {
+                            "CF3z4": {
+                              "width": "fill_container"
+                            },
+                            "hOx77": {
+                              "enabled": false
+                            },
+                            "bnBHH": {
+                              "content": "Test MapShare connection"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "KaBin",
+              "name": "Draft overnight stay · autosave",
+              "width": "fill_container",
+              "fill": "$group-surface",
+              "cornerRadius": "$corner",
+              "layout": "vertical",
+              "gap": "$space-16",
+              "padding": "$space-24",
+              "children": [
+                {
+                  "id": "TyKrZ",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Overnight stay · Karlstorp",
+                  "variant": {
+                    "role": "panel"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "e5V4aR": {
+                      "content": "Overnight stay · Karlstorp"
+                    }
+                  }
+                },
+                {
+                  "id": "kdQ8M",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Draft autosave starts when the required entry is complete. Retry belongs to this stay.",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Draft autosave starts when the required entry is complete. Retry belongs to this stay."
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "UEthi",
+                  "name": "Overnight stay save moments",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "fVmBS",
+                      "name": "Waiting",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "id": "rsz6m",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Waiting",
+                          "variant": {
+                            "role": "meta"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "W8BkX5": {
+                              "content": "Waiting"
+                            }
+                          }
+                        },
+                        {
+                          "id": "VCkXg",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Enter coordinates, the first date and the number of nights to autosave.",
+                          "variant": {
+                            "role": "meta"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "W8BkX5": {
+                              "content": "Enter coordinates, the first date and the number of nights to autosave."
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "e1Fjc",
+                      "name": "Pending",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "id": "e2tiq",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Pending",
+                          "variant": {
+                            "role": "meta"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "W8BkX5": {
+                              "content": "Pending"
+                            }
+                          }
+                        },
+                        {
+                          "id": "D5ajSw",
+                          "type": "ref",
+                          "ref": "W6F6kQ",
+                          "name": "Saving…",
+                          "variant": {
+                            "severity": "info"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "c4v04": {
+                              "content": "Saving…",
+                              "width": "fill_container",
+                              "textGrowth": "fixed-width"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "yLsfn",
+                      "name": "Saved",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "id": "VLV6x",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Saved",
+                          "variant": {
+                            "role": "meta"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "W8BkX5": {
+                              "content": "Saved"
+                            }
+                          }
+                        },
+                        {
+                          "id": "h3y2D",
+                          "type": "ref",
+                          "ref": "W6F6kQ",
+                          "name": "Saved",
+                          "variant": {
+                            "severity": "success"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "C2ml4L": {
+                              "content": "Saved",
+                              "width": "fill_container",
+                              "textGrowth": "fixed-width"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Q1KoAS",
+                      "name": "Failed",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "id": "As1Bf",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Failed",
+                          "variant": {
+                            "role": "meta"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "W8BkX5": {
+                              "content": "Failed"
+                            }
+                          }
+                        },
+                        {
+                          "id": "u7sW7o",
+                          "type": "ref",
+                          "ref": "W6F6kQ",
+                          "name": "Could not save your changes.",
+                          "variant": {
+                            "severity": "error"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "CKaeg": {
+                              "content": "Could not save your changes.",
+                              "width": "fill_container",
+                              "textGrowth": "fixed-width"
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "CX9il",
+                          "name": "Visible gap 12 px · start",
+                          "width": "fill_container",
+                          "gap": 2,
+                          "padding": [
+                            0,
+                            -5
+                          ],
+                          "children": [
+                            {
+                              "id": "NuJcL",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Retry",
+                              "variant": {
+                                "tone": "primary",
+                                "state": "rest",
+                                "size": "standard"
+                              },
+                              "descendants": {
+                                "FvrBC": {
+                                  "enabled": false
+                                },
+                                "mhKpb": {
+                                  "content": "Retry"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "OphRj",
+              "name": "Stage wands idle",
+              "width": "fill_container",
+              "fill": "$group-surface",
+              "cornerRadius": "$corner",
+              "layout": "vertical",
+              "gap": "$space-16",
+              "padding": "$space-24",
+              "children": [
+                {
+                  "id": "IHCEB",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Stage wands",
+                  "variant": {
+                    "role": "panel"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "e5V4aR": {
+                      "content": "Stage wands"
+                    }
+                  }
+                },
+                {
+                  "id": "FE7vn",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Idle · this itinerary has both enabled and disabled wands",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Idle · this itinerary has both enabled and disabled wands"
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "pwJHu",
+                  "name": "Visible gap 12 px · start",
+                  "width": "fill_container",
+                  "gap": 2,
+                  "padding": [
+                    0,
+                    -5
+                  ],
+                  "children": [
+                    {
+                      "id": "kWneP",
+                      "type": "ref",
+                      "ref": "RSydl",
+                      "name": "Enable all wands",
+                      "variant": {
+                        "tone": "ordinary",
+                        "state": "rest",
+                        "size": "standard"
+                      },
+                      "width": 250,
+                      "descendants": {
+                        "l2sjq": {
+                          "width": "fill_container"
+                        },
+                        "udvcb": {
+                          "enabled": false
+                        },
+                        "FT6SR": {
+                          "content": "Enable all wands"
+                        }
+                      }
+                    },
+                    {
+                      "id": "Gnfwz",
+                      "type": "ref",
+                      "ref": "RSydl",
+                      "name": "Disable all wands",
+                      "variant": {
+                        "tone": "ordinary",
+                        "state": "rest",
+                        "size": "standard"
+                      },
+                      "width": 250,
+                      "descendants": {
+                        "l2sjq": {
+                          "width": "fill_container"
+                        },
+                        "udvcb": {
+                          "enabled": false
+                        },
+                        "FT6SR": {
+                          "content": "Disable all wands"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "i9DrK4",
+              "name": "Stage wand actions · same pair during pending and failure",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "biueO",
+                  "name": "Pending",
+                  "width": "fill_container",
+                  "fill": "$group-surface",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "gap": "$space-16",
+                  "padding": "$space-24",
+                  "children": [
+                    {
+                      "id": "xwgAS",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Stage wands",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Stage wands"
+                        }
+                      }
+                    },
+                    {
+                      "id": "DLSck",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Pending",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Pending"
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "zZ3ZF",
+                      "name": "Visible gap 12 px · start",
+                      "width": "fill_container",
+                      "gap": 2,
+                      "padding": [
+                        0,
+                        -5
+                      ],
+                      "children": [
+                        {
+                          "id": "Ld32K",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Applying…",
+                          "variant": {
+                            "tone": "ordinary",
+                            "state": "pending",
+                            "size": "standard"
+                          },
+                          "width": 250,
+                          "descendants": {
+                            "RNFBX": {
+                              "width": "fill_container"
+                            },
+                            "Bj64Y": {
+                              "content": "Applying…"
+                            }
+                          }
+                        },
+                        {
+                          "id": "z9j3I9",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Disable all wands",
+                          "variant": {
+                            "tone": "ordinary",
+                            "state": "disabled",
+                            "size": "standard"
+                          },
+                          "width": 250,
+                          "descendants": {
+                            "xuF2C": {
+                              "width": "fill_container"
+                            },
+                            "NRqpA": {
+                              "enabled": false
+                            },
+                            "RuucO": {
+                              "content": "Disable all wands"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ui9Ey",
+                  "name": "Failure · retry from Enable",
+                  "width": "fill_container",
+                  "fill": "$group-surface",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "gap": "$space-16",
+                  "padding": "$space-24",
+                  "children": [
+                    {
+                      "id": "SJ2cm",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Stage wands",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Stage wands"
+                        }
+                      }
+                    },
+                    {
+                      "id": "ybATF",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Failure · retry from Enable",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Failure · retry from Enable"
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "xt5en",
+                      "name": "Visible gap 12 px · start",
+                      "width": "fill_container",
+                      "gap": 2,
+                      "padding": [
+                        0,
+                        -5
+                      ],
+                      "children": [
+                        {
+                          "id": "Q5CP0",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Enable all wands",
+                          "variant": {
+                            "tone": "ordinary",
+                            "state": "focus",
+                            "size": "standard"
+                          },
+                          "width": 250,
+                          "descendants": {
+                            "sSmFX": {
+                              "width": "fill_container"
+                            },
+                            "VhUES": {
+                              "enabled": false
+                            },
+                            "gJ6YD": {
+                              "content": "Enable all wands"
+                            }
+                          }
+                        },
+                        {
+                          "id": "bS7K9",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Disable all wands",
+                          "variant": {
+                            "tone": "ordinary",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "width": 250,
+                          "descendants": {
+                            "l2sjq": {
+                              "width": "fill_container"
+                            },
+                            "udvcb": {
+                              "enabled": false
+                            },
+                            "FT6SR": {
+                              "content": "Disable all wands"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "GymbH",
+                      "type": "ref",
+                      "ref": "W6F6kQ",
+                      "name": "Could not enable all wands.",
+                      "variant": {
+                        "severity": "error"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "CKaeg": {
+                          "content": "Could not enable all wands.",
+                          "width": "fill_container",
+                          "textGrowth": "fixed-width"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "N9nPUY",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Stage wands · Both commands are unavailable during the operation. On failure, the initiating command regains focus and can retry. The sibling has no duplicate error.",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "Stage wands · Both commands are unavailable during the operation. On failure, the initiating command regains focus and can retry. The sibling has no duplicate error."
                 }
               }
             }
