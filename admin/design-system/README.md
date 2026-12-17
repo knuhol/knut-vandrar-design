@@ -67,6 +67,7 @@ The complete relationship panel is Level 1. It keeps the existing single-record 
 - Use a 320 px fixed width or fluid full width. Align the entity icon with the heading and use secondary text for the record count.
 - Use an 8 px record inset measured from the panel boundary and an equal gap between record links. The 4 px leading accent sits inside the panel boundary. Each compact link uses 4 px vertical and 6 px horizontal padding.
 - Single-record and collapsed panels rest at 86 px across widths and entity types. Every linked row is 36 px, including rows with inline metadata. Expanding a disclosure keeps its summary height and adds results below it. An always-visible collection grows with its contents.
+- The panel owns its resting and expanded height. The parent aligns sibling panels at the top and lets each retain its own height. The B4 desktop showcase shows expanded and collapsed siblings, an expanded panel beside a single-record panel, and two expanded panels with different result counts.
 - Show optional metadata as inline secondary text beside the name. Preserve Owner, Current selection and existing joined labels. The consumer supplies the metadata and the panel owns its placement. The relationship link has no badge slot. Keep entity-specific business rules in consuming views.
 - Apply 3% white over the resting surface of the hovered summary or record link independently. Static panel headings have no hover treatment.
 

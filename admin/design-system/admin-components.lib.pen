@@ -80456,21 +80456,6 @@
               ]
             },
             {
-              "id": "B8Lw0y",
-              "type": "ref",
-              "ref": "AazWk",
-              "name": "Desktop · Compare the single link, collapsed disclosure and expanded disclosure at 320 px fixed width. The expanded summary shows hover.",
-              "variant": {
-                "role": "meta"
-              },
-              "width": "fill_container",
-              "descendants": {
-                "W8BkX5": {
-                  "content": "Desktop · Compare the single link, collapsed disclosure and expanded disclosure at 320 px fixed width. The expanded summary shows hover."
-                }
-              }
-            },
-            {
               "type": "rectangle",
               "id": "TlpuQ",
               "x": 432,
@@ -80607,6 +80592,1257 @@
               },
               "width": 336,
               "height": 102,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ZIqLY",
+              "name": "Locations · one disclosure expanded",
+              "width": "fill_container",
+              "fill": "$group-surface",
+              "cornerRadius": "$corner",
+              "layout": "vertical",
+              "gap": "$space-16",
+              "padding": "$space-24",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "QZnh8",
+                  "name": "Location row · showcase only",
+                  "width": "fill_container",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ILqmR",
+                      "name": "Location identity · showcase only",
+                      "width": 360,
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "id": "taFTU",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Kungsleden",
+                          "variant": {
+                            "role": "panel"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "e5V4aR": {
+                              "content": "Kungsleden"
+                            }
+                          }
+                        },
+                        {
+                          "id": "J1IpKg",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Hikes expanded · route templates collapsed",
+                          "variant": {
+                            "role": "meta"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "W8BkX5": {
+                              "content": "Hikes expanded · route templates collapsed"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "nMIuQ",
+                      "name": "Sibling relationship tracks · showcase only",
+                      "width": "fill_container",
+                      "gap": 20,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "yHLYu",
+                          "name": "Relationship panel · Linked hikes",
+                          "metadata": {
+                            "type": "reconciliation-study",
+                            "mode": "open",
+                            "entity": "Hike"
+                          },
+                          "width": 320,
+                          "stroke": "$panel-outline-hike",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$panel-hike",
+                          "cornerRadius": "$corner",
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "W5O6UX",
+                              "name": "Approved entity leading edge",
+                              "width": "fill_container",
+                              "stroke": "$entity-hike",
+                              "strokeWidth": {
+                                "left": 4
+                              },
+                              "strokeAlignment": "inner",
+                              "cornerRadius": "$corner",
+                              "layout": "vertical",
+                              "gap": 8,
+                              "padding": 8,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "H4uXt",
+                                  "name": "Native disclosure summary",
+                                  "width": "fill_container",
+                                  "height": 70,
+                                  "gap": 8,
+                                  "padding": [
+                                    4,
+                                    6
+                                  ],
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "hVQdE",
+                                      "name": "Icon aligned with heading line",
+                                      "width": 20,
+                                      "height": 56,
+                                      "layout": "vertical",
+                                      "padding": [
+                                        3,
+                                        0,
+                                        0,
+                                        0
+                                      ],
+                                      "children": [
+                                        {
+                                          "id": "Zngpl",
+                                          "type": "ref",
+                                          "ref": "Imx1x",
+                                          "name": "Entity icon",
+                                          "variant": {
+                                            "meaning": "Hike",
+                                            "size": "detail"
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "iIpWk",
+                                      "name": "Relationship heading and count",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": 2,
+                                      "children": [
+                                        {
+                                          "id": "cqjPz",
+                                          "type": "ref",
+                                          "ref": "AazWk",
+                                          "name": "Linked hikes",
+                                          "variant": {
+                                            "role": "meta"
+                                          },
+                                          "width": "fill_container",
+                                          "descendants": {
+                                            "W8BkX5": {
+                                              "content": "Linked hikes",
+                                              "fill": "$entity-hike"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "id": "ZFBPY",
+                                          "type": "ref",
+                                          "ref": "AazWk",
+                                          "name": "2 hikes",
+                                          "variant": {
+                                            "role": "body"
+                                          },
+                                          "width": "fill_container",
+                                          "descendants": {
+                                            "hcias": {
+                                              "content": "2 hikes",
+                                              "fill": "$ink-secondary"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "oFgmp",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Disclosure direction",
+                                      "variant": {
+                                        "meaning": "Open section",
+                                        "size": "detail"
+                                      },
+                                      "descendants": {
+                                        "MZY1Q": {
+                                          "stroke": "$ink-secondary"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "sezn3",
+                                  "name": "Independent record link · Abisko to Nikkaluokta",
+                                  "width": "fill_container",
+                                  "height": 36,
+                                  "fill": {
+                                    "type": "gradient",
+                                    "gradientType": "linear",
+                                    "enabled": true,
+                                    "opacity": 0.03,
+                                    "rotation": 0,
+                                    "size": {
+                                      "height": 1
+                                    },
+                                    "colors": [
+                                      {
+                                        "color": "$ink-primary",
+                                        "position": 0
+                                      },
+                                      {
+                                        "color": "$ink-primary",
+                                        "position": 1
+                                      }
+                                    ]
+                                  },
+                                  "cornerRadius": "$corner",
+                                  "gap": 8,
+                                  "padding": [
+                                    4,
+                                    6
+                                  ],
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "id": "gpBt8",
+                                      "type": "ref",
+                                      "ref": "AazWk",
+                                      "name": "Abisko to Nikkaluokta",
+                                      "variant": {
+                                        "role": "body"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "hcias": {
+                                          "content": "Abisko to Nikkaluokta"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "eCqM3",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Direct link direction",
+                                      "variant": {
+                                        "meaning": "Open relation",
+                                        "size": "detail"
+                                      },
+                                      "descendants": {
+                                        "G7F1t": {
+                                          "stroke": "$ink-secondary"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "FtmgF",
+                                  "name": "Independent record link · A week on Kungsleden",
+                                  "width": "fill_container",
+                                  "height": 36,
+                                  "fill": {
+                                    "type": "gradient",
+                                    "gradientType": "linear",
+                                    "enabled": true,
+                                    "opacity": 0.03,
+                                    "rotation": 0,
+                                    "size": {
+                                      "height": 1
+                                    },
+                                    "colors": [
+                                      {
+                                        "color": "$ink-primary",
+                                        "position": 0
+                                      },
+                                      {
+                                        "color": "$ink-primary",
+                                        "position": 1
+                                      }
+                                    ]
+                                  },
+                                  "cornerRadius": "$corner",
+                                  "gap": 8,
+                                  "padding": [
+                                    4,
+                                    6
+                                  ],
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "id": "gJSKO",
+                                      "type": "ref",
+                                      "ref": "AazWk",
+                                      "name": "A week on Kungsleden",
+                                      "variant": {
+                                        "role": "body"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "hcias": {
+                                          "content": "A week on Kungsleden"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "e3fTg",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Direct link direction",
+                                      "variant": {
+                                        "meaning": "Open relation",
+                                        "size": "detail"
+                                      },
+                                      "descendants": {
+                                        "G7F1t": {
+                                          "stroke": "$ink-secondary"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ERgTw",
+                          "name": "Relationship panel · Linked route templates",
+                          "metadata": {
+                            "type": "reconciliation-study",
+                            "mode": "closed",
+                            "entity": "Route template"
+                          },
+                          "width": 320,
+                          "stroke": "$panel-outline-template",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$panel-template",
+                          "cornerRadius": "$corner",
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "F5bqpz",
+                              "name": "Approved entity leading edge",
+                              "width": "fill_container",
+                              "stroke": "$entity-template",
+                              "strokeWidth": {
+                                "left": 4
+                              },
+                              "strokeAlignment": "inner",
+                              "cornerRadius": "$corner",
+                              "layout": "vertical",
+                              "gap": 8,
+                              "padding": 8,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "nFDcv",
+                                  "name": "Native disclosure summary",
+                                  "width": "fill_container",
+                                  "height": 70,
+                                  "gap": 8,
+                                  "padding": [
+                                    4,
+                                    6
+                                  ],
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "ESoS2",
+                                      "name": "Icon aligned with heading line",
+                                      "width": 20,
+                                      "height": 56,
+                                      "layout": "vertical",
+                                      "padding": [
+                                        3,
+                                        0,
+                                        0,
+                                        0
+                                      ],
+                                      "children": [
+                                        {
+                                          "id": "QY7jP",
+                                          "type": "ref",
+                                          "ref": "Imx1x",
+                                          "name": "Entity icon",
+                                          "variant": {
+                                            "meaning": "Route template",
+                                            "size": "detail"
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "ZCrka",
+                                      "name": "Relationship heading and count",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": 2,
+                                      "children": [
+                                        {
+                                          "id": "b5HE2",
+                                          "type": "ref",
+                                          "ref": "AazWk",
+                                          "name": "Linked route templates",
+                                          "variant": {
+                                            "role": "meta"
+                                          },
+                                          "width": "fill_container",
+                                          "descendants": {
+                                            "W8BkX5": {
+                                              "content": "Linked route templates",
+                                              "fill": "$entity-template"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "id": "TlUio",
+                                          "type": "ref",
+                                          "ref": "AazWk",
+                                          "name": "3 route templates",
+                                          "variant": {
+                                            "role": "body"
+                                          },
+                                          "width": "fill_container",
+                                          "descendants": {
+                                            "hcias": {
+                                              "content": "3 route templates",
+                                              "fill": "$ink-secondary"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "E0s31i",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Disclosure direction",
+                                      "variant": {
+                                        "meaning": "Open relation",
+                                        "size": "detail"
+                                      },
+                                      "descendants": {
+                                        "G7F1t": {
+                                          "stroke": "$ink-secondary"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "mtWCZ",
+              "name": "Locations · both disclosures expanded",
+              "width": "fill_container",
+              "fill": "$group-surface",
+              "cornerRadius": "$corner",
+              "layout": "vertical",
+              "gap": "$space-16",
+              "padding": "$space-24",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "zKA1o",
+                  "name": "Location row · showcase only",
+                  "width": "fill_container",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "H5d37",
+                      "name": "Location identity · showcase only",
+                      "width": 360,
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "id": "K4vQ9b",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Kungsleden",
+                          "variant": {
+                            "role": "panel"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "e5V4aR": {
+                              "content": "Kungsleden"
+                            }
+                          }
+                        },
+                        {
+                          "id": "TsLJ0",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Both disclosures expanded",
+                          "variant": {
+                            "role": "meta"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "W8BkX5": {
+                              "content": "Both disclosures expanded"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "lFHgu",
+                      "name": "Sibling relationship tracks · showcase only",
+                      "width": "fill_container",
+                      "gap": 20,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "NfCh3",
+                          "name": "Relationship panel · Linked hikes",
+                          "metadata": {
+                            "type": "reconciliation-study",
+                            "mode": "open",
+                            "entity": "Hike"
+                          },
+                          "width": 320,
+                          "stroke": "$panel-outline-hike",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$panel-hike",
+                          "cornerRadius": "$corner",
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "bhPWP",
+                              "name": "Approved entity leading edge",
+                              "width": "fill_container",
+                              "stroke": "$entity-hike",
+                              "strokeWidth": {
+                                "left": 4
+                              },
+                              "strokeAlignment": "inner",
+                              "cornerRadius": "$corner",
+                              "layout": "vertical",
+                              "gap": 8,
+                              "padding": 8,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "TBieL",
+                                  "name": "Native disclosure summary",
+                                  "width": "fill_container",
+                                  "height": 70,
+                                  "gap": 8,
+                                  "padding": [
+                                    4,
+                                    6
+                                  ],
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "h1ZpZ",
+                                      "name": "Icon aligned with heading line",
+                                      "width": 20,
+                                      "height": 56,
+                                      "layout": "vertical",
+                                      "padding": [
+                                        3,
+                                        0,
+                                        0,
+                                        0
+                                      ],
+                                      "children": [
+                                        {
+                                          "id": "BfaSm",
+                                          "type": "ref",
+                                          "ref": "Imx1x",
+                                          "name": "Entity icon",
+                                          "variant": {
+                                            "meaning": "Hike",
+                                            "size": "detail"
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "ZTXUT",
+                                      "name": "Relationship heading and count",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": 2,
+                                      "children": [
+                                        {
+                                          "id": "R5UG8c",
+                                          "type": "ref",
+                                          "ref": "AazWk",
+                                          "name": "Linked hikes",
+                                          "variant": {
+                                            "role": "meta"
+                                          },
+                                          "width": "fill_container",
+                                          "descendants": {
+                                            "W8BkX5": {
+                                              "content": "Linked hikes",
+                                              "fill": "$entity-hike"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "id": "VRM2u",
+                                          "type": "ref",
+                                          "ref": "AazWk",
+                                          "name": "2 hikes",
+                                          "variant": {
+                                            "role": "body"
+                                          },
+                                          "width": "fill_container",
+                                          "descendants": {
+                                            "hcias": {
+                                              "content": "2 hikes",
+                                              "fill": "$ink-secondary"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "doH16",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Disclosure direction",
+                                      "variant": {
+                                        "meaning": "Open section",
+                                        "size": "detail"
+                                      },
+                                      "descendants": {
+                                        "MZY1Q": {
+                                          "stroke": "$ink-secondary"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "hrNmE",
+                                  "name": "Independent record link · Abisko to Nikkaluokta",
+                                  "width": "fill_container",
+                                  "height": 36,
+                                  "fill": {
+                                    "type": "gradient",
+                                    "gradientType": "linear",
+                                    "enabled": true,
+                                    "opacity": 0.03,
+                                    "rotation": 0,
+                                    "size": {
+                                      "height": 1
+                                    },
+                                    "colors": [
+                                      {
+                                        "color": "$ink-primary",
+                                        "position": 0
+                                      },
+                                      {
+                                        "color": "$ink-primary",
+                                        "position": 1
+                                      }
+                                    ]
+                                  },
+                                  "cornerRadius": "$corner",
+                                  "gap": 8,
+                                  "padding": [
+                                    4,
+                                    6
+                                  ],
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "id": "CRmdT",
+                                      "type": "ref",
+                                      "ref": "AazWk",
+                                      "name": "Abisko to Nikkaluokta",
+                                      "variant": {
+                                        "role": "body"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "hcias": {
+                                          "content": "Abisko to Nikkaluokta"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "q1aH7E",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Direct link direction",
+                                      "variant": {
+                                        "meaning": "Open relation",
+                                        "size": "detail"
+                                      },
+                                      "descendants": {
+                                        "G7F1t": {
+                                          "stroke": "$ink-secondary"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "UhUIn",
+                                  "name": "Independent record link · A week on Kungsleden",
+                                  "width": "fill_container",
+                                  "height": 36,
+                                  "fill": {
+                                    "type": "gradient",
+                                    "gradientType": "linear",
+                                    "enabled": true,
+                                    "opacity": 0.03,
+                                    "rotation": 0,
+                                    "size": {
+                                      "height": 1
+                                    },
+                                    "colors": [
+                                      {
+                                        "color": "$ink-primary",
+                                        "position": 0
+                                      },
+                                      {
+                                        "color": "$ink-primary",
+                                        "position": 1
+                                      }
+                                    ]
+                                  },
+                                  "cornerRadius": "$corner",
+                                  "gap": 8,
+                                  "padding": [
+                                    4,
+                                    6
+                                  ],
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "id": "MO7Vk",
+                                      "type": "ref",
+                                      "ref": "AazWk",
+                                      "name": "A week on Kungsleden",
+                                      "variant": {
+                                        "role": "body"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "hcias": {
+                                          "content": "A week on Kungsleden"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "kEW8q",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Direct link direction",
+                                      "variant": {
+                                        "meaning": "Open relation",
+                                        "size": "detail"
+                                      },
+                                      "descendants": {
+                                        "G7F1t": {
+                                          "stroke": "$ink-secondary"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "m1ofn",
+                          "name": "Relationship panel · Linked route templates",
+                          "metadata": {
+                            "type": "reconciliation-study",
+                            "mode": "open",
+                            "entity": "Route template"
+                          },
+                          "width": 320,
+                          "stroke": "$panel-outline-template",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "fill": "$panel-template",
+                          "cornerRadius": "$corner",
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "ExAyX",
+                              "name": "Approved entity leading edge",
+                              "width": "fill_container",
+                              "stroke": "$entity-template",
+                              "strokeWidth": {
+                                "left": 4
+                              },
+                              "strokeAlignment": "inner",
+                              "cornerRadius": "$corner",
+                              "layout": "vertical",
+                              "gap": 8,
+                              "padding": 8,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "TnfDD",
+                                  "name": "Native disclosure summary",
+                                  "width": "fill_container",
+                                  "height": 70,
+                                  "gap": 8,
+                                  "padding": [
+                                    4,
+                                    6
+                                  ],
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "mS1m2",
+                                      "name": "Icon aligned with heading line",
+                                      "width": 20,
+                                      "height": 56,
+                                      "layout": "vertical",
+                                      "padding": [
+                                        3,
+                                        0,
+                                        0,
+                                        0
+                                      ],
+                                      "children": [
+                                        {
+                                          "id": "O92br",
+                                          "type": "ref",
+                                          "ref": "Imx1x",
+                                          "name": "Entity icon",
+                                          "variant": {
+                                            "meaning": "Route template",
+                                            "size": "detail"
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "Ga2vS",
+                                      "name": "Relationship heading and count",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": 2,
+                                      "children": [
+                                        {
+                                          "id": "W2Ey3j",
+                                          "type": "ref",
+                                          "ref": "AazWk",
+                                          "name": "Linked route templates",
+                                          "variant": {
+                                            "role": "meta"
+                                          },
+                                          "width": "fill_container",
+                                          "descendants": {
+                                            "W8BkX5": {
+                                              "content": "Linked route templates",
+                                              "fill": "$entity-template"
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "id": "kgZOx",
+                                          "type": "ref",
+                                          "ref": "AazWk",
+                                          "name": "3 route templates",
+                                          "variant": {
+                                            "role": "body"
+                                          },
+                                          "width": "fill_container",
+                                          "descendants": {
+                                            "hcias": {
+                                              "content": "3 route templates",
+                                              "fill": "$ink-secondary"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "oSlX6",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Disclosure direction",
+                                      "variant": {
+                                        "meaning": "Open section",
+                                        "size": "detail"
+                                      },
+                                      "descendants": {
+                                        "MZY1Q": {
+                                          "stroke": "$ink-secondary"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "bxKgN",
+                                  "name": "Independent record link · Kungsleden north",
+                                  "width": "fill_container",
+                                  "height": 36,
+                                  "fill": {
+                                    "type": "gradient",
+                                    "gradientType": "linear",
+                                    "enabled": true,
+                                    "opacity": 0.03,
+                                    "rotation": 0,
+                                    "size": {
+                                      "height": 1
+                                    },
+                                    "colors": [
+                                      {
+                                        "color": "$ink-primary",
+                                        "position": 0
+                                      },
+                                      {
+                                        "color": "$ink-primary",
+                                        "position": 1
+                                      }
+                                    ]
+                                  },
+                                  "cornerRadius": "$corner",
+                                  "gap": 8,
+                                  "padding": [
+                                    4,
+                                    6
+                                  ],
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "id": "c2L5aD",
+                                      "type": "ref",
+                                      "ref": "AazWk",
+                                      "name": "Kungsleden north",
+                                      "variant": {
+                                        "role": "body"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "hcias": {
+                                          "content": "Kungsleden north"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "tnLmu",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Direct link direction",
+                                      "variant": {
+                                        "meaning": "Open relation",
+                                        "size": "detail"
+                                      },
+                                      "descendants": {
+                                        "G7F1t": {
+                                          "stroke": "$ink-secondary"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "u6dKB",
+                                  "name": "Independent record link · Kungsleden south",
+                                  "width": "fill_container",
+                                  "height": 36,
+                                  "fill": {
+                                    "type": "gradient",
+                                    "gradientType": "linear",
+                                    "enabled": true,
+                                    "opacity": 0.03,
+                                    "rotation": 0,
+                                    "size": {
+                                      "height": 1
+                                    },
+                                    "colors": [
+                                      {
+                                        "color": "$ink-primary",
+                                        "position": 0
+                                      },
+                                      {
+                                        "color": "$ink-primary",
+                                        "position": 1
+                                      }
+                                    ]
+                                  },
+                                  "cornerRadius": "$corner",
+                                  "gap": 8,
+                                  "padding": [
+                                    4,
+                                    6
+                                  ],
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "id": "r3FvC",
+                                      "type": "ref",
+                                      "ref": "AazWk",
+                                      "name": "Kungsleden south",
+                                      "variant": {
+                                        "role": "body"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "hcias": {
+                                          "content": "Kungsleden south"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "v6uwt",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Direct link direction",
+                                      "variant": {
+                                        "meaning": "Open relation",
+                                        "size": "detail"
+                                      },
+                                      "descendants": {
+                                        "G7F1t": {
+                                          "stroke": "$ink-secondary"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "JkU1M",
+                                  "name": "Independent record link · Abisko to Kebnekaise",
+                                  "width": "fill_container",
+                                  "height": 36,
+                                  "fill": {
+                                    "type": "gradient",
+                                    "gradientType": "linear",
+                                    "enabled": true,
+                                    "opacity": 0.03,
+                                    "rotation": 0,
+                                    "size": {
+                                      "height": 1
+                                    },
+                                    "colors": [
+                                      {
+                                        "color": "$ink-primary",
+                                        "position": 0
+                                      },
+                                      {
+                                        "color": "$ink-primary",
+                                        "position": 1
+                                      }
+                                    ]
+                                  },
+                                  "cornerRadius": "$corner",
+                                  "gap": 8,
+                                  "padding": [
+                                    4,
+                                    6
+                                  ],
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "id": "n7t0S",
+                                      "type": "ref",
+                                      "ref": "AazWk",
+                                      "name": "Abisko to Kebnekaise",
+                                      "variant": {
+                                        "role": "body"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "hcias": {
+                                          "content": "Abisko to Kebnekaise"
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "k2MjdK",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Direct link direction",
+                                      "variant": {
+                                        "meaning": "Open relation",
+                                        "size": "detail"
+                                      },
+                                      "descendants": {
+                                        "G7F1t": {
+                                          "stroke": "$ink-secondary"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "B8Lw0y",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Desktop · Siblings align at the top. Single and collapsed panels keep their 86 px resting height. Each expanded panel grows with its own results.",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "Desktop · Siblings align at the top. Single and collapsed panels keep their 86 px resting height. Each expanded panel grows with its own results."
+                }
+              }
+            },
+            {
+              "type": "rectangle",
+              "id": "VISLv",
+              "x": 432,
+              "y": 990,
+              "name": "Review outline · Relationship panel · Linked hikes",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "complete panel reconciliation",
+                "targets": [
+                  "yHLYu"
+                ],
+                "padding": 8
+              },
+              "width": 336,
+              "height": 190,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "WhKjX",
+              "x": 772,
+              "y": 990,
+              "name": "Review outline · Relationship panel · Linked route templates",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "complete panel reconciliation",
+                "targets": [
+                  "ERgTw"
+                ],
+                "padding": 8
+              },
+              "width": 336,
+              "height": 102,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "zZSqC",
+              "x": 432,
+              "y": 1232,
+              "name": "Review outline · Relationship panel · Linked hikes",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "complete panel reconciliation",
+                "targets": [
+                  "NfCh3"
+                ],
+                "padding": 8
+              },
+              "width": 336,
+              "height": 190,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "VkHU9",
+              "x": 772,
+              "y": 1232,
+              "name": "Review outline · Relationship panel · Linked route templates",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "complete panel reconciliation",
+                "targets": [
+                  "m1ofn"
+                ],
+                "padding": 8
+              },
+              "width": 336,
+              "height": 234,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
