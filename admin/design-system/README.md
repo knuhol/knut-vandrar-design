@@ -24,6 +24,12 @@ Open page `siBxy` for the masters and specimens. The five master frames hold 26 
 
 The final Phase A Pencil file has SHA-256 `afaea90bf643a95baf5be1b41972b8fffda761f1fa5707d5e11f97cf3df378cd`. The [original Foundations snapshot](kv-74-foundations-approved.pen) and its [23-page PDF](kv-74-foundations-approved.pdf) preserve the earlier acceptance. The [24-page Foundations PDF](kv-74-foundations.pdf) records the later interaction and progress extensions. Export future PDFs only on explicit owner request.
 
+## Phase B review convention
+
+Every review frame has a **Review only** block identifying the component boundary, component and parent responsibilities, and the current approval gate. Cyan corners mark the exact footprint of an isolated master variant or a linked instance. Grey corners identify a local comparison and sit clear of its visible edges. Feedback-only showcases have no reusable master boundary.
+
+Name which slots and spacing the component owns. Identify the surrounding headings, surfaces, messages, spacing and arrangements that the parent supplies. State which decisions are open, which rules are already approved, and which compositions belong to a later batch or level. Keep all review notes and markers outside the reusable definitions and their instances.
+
 ## Phase B · Level 1 · Batch 1
 
 The owner accepted Batch 1 at checkpoint `d2a0662` on `codex/kv-74-phase-1`. The **B · Level 1** page contains the accepted `EditorFieldRow` (`Acuqx`), `EditorChoiceGroup` (`vObnl`), and `EditorReadOnlyFields` (`I3QUe6`) masters and contracts. [Linear acceptance record](https://linear.app/knutvandrar/issue/KV-74/reconcile-and-consolidate-the-pencil-design-system#comment-78858c07-ec55-4282-89ba-66818a5a2cee)
