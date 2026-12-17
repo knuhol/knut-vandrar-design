@@ -1,6 +1,32 @@
 # Knut vandrar admin design library
 
-The synchronization baseline is application revision `ec99a2d6eca14db69c29eb0fbe142f6459a63884` from `knut/kv-48-translation-management-audit-and-workflow`. The owner-approved Locations directory remains the reference for listing density and relationship interactions. [Admin UI guidelines](https://github.com/knuhol/knut-vandrar/blob/ec99a2d6eca14db69c29eb0fbe142f6459a63884/docs/admin-ui.md)
+## Standard Admin dashboard
+
+The [canonical Pencil library](admin-components.lib.pen) contains the approved **Foundations** and **A · Atomic components** pages. Read the [Foundations rules](foundations.md) for the visual language. The owner accepted and closed Phase A on 17 December 2026. [Linear acceptance record](https://linear.app/knutvandrar/issue/KV-74/reconcile-and-consolidate-the-pencil-design-system#comment-f903b411-9b08-4b01-a072-4001204cff37)
+
+## Approved atomic components
+
+Open page `siBxy` for the masters and specimens. The five master frames hold 26 native variant sets. Each set has an adjacent component contract and application mapping.
+
+| Master family | Pencil frame | Contents |
+| --- | --- | --- |
+| Text and labels | `bJ36k` | Typography, form labels, circular language indicators and Tabler icons |
+| Fields and choice controls | `gkqIQ` | TextField, Select, Autocomplete, field help, checkbox, radio and switch |
+| Actions and icon buttons | `VXbwC` | Button, IconButton and file upload trigger, including applicable pending and validation states |
+| Status indicators | `n1YWS` | Publication, lifecycle, readiness, persistence, credentials, operation outcomes, translation and environment |
+| Alerts and progress | `tgqtQ` | Alerts, inline feedback, measured progress and the initial page loader |
+
+**Input sizing.** Input atoms fill the available container. This applies when a consumer inserts the master and when its parent resizes. Phase B owns field widths, label placement and labelled-field composition.
+
+**Button examples.** The desktop sizing frame `c9EJo` and narrow wrapping frame `PhhKR` demonstrate the approved capabilities. Standard desktop buttons start at 128 px, expand to fit their labels and stay 48 px high. A narrow row gives its buttons equal widths, wraps whole buttons and lets a single button fill the row. Group composition, spacing, alignment, action hierarchy and destructive-action placement require Phase B design and approval.
+
+**Readiness.** Frame `W04WPx` contains the nine individual badges. Phase B owns their composition with warning messages.
+
+The final Phase A Pencil file has SHA-256 `afaea90bf643a95baf5be1b41972b8fffda761f1fa5707d5e11f97cf3df378cd`. The [original Foundations snapshot](kv-74-foundations-approved.pen) and its [23-page PDF](kv-74-foundations-approved.pdf) preserve the earlier acceptance. The [24-page Foundations PDF](kv-74-foundations.pdf) records the later interaction and progress extensions. Export future PDFs only on explicit owner request.
+
+## Earlier application and Field references
+
+The remaining inventory, measurements and screenshots document the earlier synchronization and the separate Field workspace. The synchronization baseline is application revision `ec99a2d6eca14db69c29eb0fbe142f6459a63884` from `knut/kv-48-translation-management-audit-and-workflow`. The owner-approved Locations directory remains the reference for listing density and relationship interactions. [Admin UI guidelines](https://github.com/knuhol/knut-vandrar/blob/ec99a2d6eca14db69c29eb0fbe142f6459a63884/docs/admin-ui.md)
 
 - [Admin library](admin.lib.pen) holds the editable foundations, form controls, shell, directory rows, editor sections, persistence, Field and translation workflow controls.
 - [Reference screens](reference.pen) holds desktop and mobile examples for standard admin and Field. Its component source and variable snapshots travel with the document. The original KV-37 browser captures are kept in a separate page and use relative paths into [captures](captures).

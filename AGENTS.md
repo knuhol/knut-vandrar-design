@@ -9,6 +9,7 @@
 
 ## Pencil files
 
+- Pencil is the canonical visual design source. Export a PDF only when the owner explicitly requests one.
 - Keep one feature file and one canvas per Linear issue. Use the lowercase issue identifier as the filename, such as `kv-48.pen`.
 - Place related screens and interaction states next to each other. Use clear group headings and enough space between mockups.
 - Update existing mockups. Add a mockup only when needed to show a distinct interaction state.
@@ -16,13 +17,13 @@
 
 ## Admin design
 
-Use the accepted admin application revision recorded in the [admin design system](admin/design-system/README.md) as the visual baseline. Use the approved Locations workspace for listing density and relationship interactions. The admin interface is English-only and uses a dark theme. Prioritize low cognitive load, accessibility, predictability and efficient scanning.
+Use the [owner-approved KV-74 Foundations](admin/design-system/foundations.md) for all subsequent Standard Admin dashboard design. The [admin library notes](admin/design-system/README.md) retain the earlier application and Field references. Use the approved Locations workspace for listing density and relationship interactions. The admin interface is English-only and uses a dark theme. Prioritize low cognitive load, accessibility, predictability and efficient scanning.
 
 - Use the established components directly. Keep typography, spacing, alignment, iconography and controls consistent.
-- Use the shared Roboto typography in both standard admin and Field. Use sentence case for field labels and preserve proper nouns and abbreviations. Required labels use 16 px medium (500) primary text. Optional labels use 16 px regular (400) secondary text. Omit asterisks. Use a rounded 2 px leading border in the panel’s semantic colour for required controls. Measure padding from the inner border and preserve dimensions through hover, focus and validation. Apply hover highlight to all sides. Retain the app’s disabled and read-only treatment.
+- For Standard Admin, follow the approved type, requirement and validation rules in Foundations. The following legacy typography and field measurements apply to Field. Use its shared Roboto typography. Use sentence case for field labels and preserve proper nouns and abbreviations. Required labels use 16 px medium (500) primary text. Optional labels use 16 px regular (400) secondary text. Omit asterisks. Use a rounded 2 px leading border in the panel’s semantic colour for required controls. Measure padding from the inner border and preserve dimensions through hover, focus and validation. Apply hover highlight to all sides. Retain the app’s disabled and read-only treatment.
 - Prefer compact, readable layouts and avoid unnecessary containers, nested panels, badges, labels and controls.
 - Use whitespace, alignment and typography for separation. Add a divider only where separation would otherwise be unclear. Avoid repeating information already visible elsewhere.
-- Use semantic colors purposefully and sparingly. Apply entity-specific colors to icons. Make entity names readable in the standard text color and convey important states through text, iconography or other cues alongside color.
+- Use semantic colors purposefully and sparingly. Apply entity-specific colors to icons. Use the approved accent for entity panel headings and standard text for ordinary record names and convey important states through text, iconography or other cues alongside color.
 - Give primary actions clear visual priority over secondary actions. Prefer inline editing for configuration tables. Use switches for genuine binary settings and explicit buttons for editorial decisions.
 - Preserve predictable save behavior and clearly communicate unsaved changes.
 - Keep content visible by default. Use progressive disclosure where it genuinely reduces complexity.
