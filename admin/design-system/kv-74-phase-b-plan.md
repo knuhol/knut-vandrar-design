@@ -32,6 +32,8 @@ An investigation can close with zero new reusable components. Obtain manual owne
 
 ## Required review questions
 
+Before presenting a composition, inspect its implementation and all consumers. Inventory actual states, layouts, metadata and adjacent components. Include a representative specimen for each meaningful usage and measure height, padding and alignment across comparable states. Correct inconsistencies that the accepted rules already resolve. Identify genuine design choices separately for owner review.
+
 ### Whole-field width
 
 Treat **128 px, 192 px, 256 px, 384 px and fluid full width** as candidates. Compare these as widths for the entire labelled field. The wrapper includes the label, fill-width input, icons or language indicators, units, auxiliary controls, help and validation. Compare a compact number or date with units, an ordinary text field, a long select or reference with internal controls, multilingual values, and a long editor. Use realistic text and narrow panels, including an error and supporting text together. Observe usable control space, clipping, wrapping, accessory access and reading order. Prefer one shared width per panel. Record when a content requirement justifies another family and which candidates can be dropped. Validate the candidate set and exceptions with the owner before establishing any width token.
