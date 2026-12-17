@@ -78995,6 +78995,21 @@
               }
             },
             {
+              "id": "wMu4H",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Phase C · Similar-tag validation in Tags. The tag editor opens the matched tag. The new-member editor can reuse it as a group member. Group, scope and usage count compare matches. The existing separate-tag acknowledgement stays in both flows. Review these workflows in context.",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "Phase C · Similar-tag validation in Tags. The tag editor opens the matched tag. The new-member editor can reuse it as a group member. Group, scope and usage count compare matches. The existing separate-tag acknowledgement stays in both flows. Review these workflows in context."
+                }
+              }
+            },
+            {
               "id": "lqyV9",
               "type": "ref",
               "ref": "AazWk",
@@ -90755,14 +90770,14 @@
                   "id": "E7jdxh",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Ownership · The caller deduplicates destinations and supplies joined metadata. The relationship panel keeps one link per destination. A neighbouring Use existing tag control remains its own target.",
+                  "name": "Ownership · The caller deduplicates destinations and supplies joined metadata. The relationship panel keeps one link per destination.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Ownership · The caller deduplicates destinations and supplies joined metadata. The relationship panel keeps one link per destination. A neighbouring Use existing tag control remains its own target."
+                      "content": "Ownership · The caller deduplicates destinations and supplies joined metadata. The relationship panel keeps one link per destination."
                     }
                   }
                 },
@@ -90770,14 +90785,14 @@
                   "id": "q0mW6",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Review gate · Verify the combined text, row height and independent targets. Owner and Current selection are current behaviour here. The authorised Phase C investigation remains deferred.",
+                  "name": "Review gate · Verify inline text and row height on the remaining relationship links. Owner and Current selection retain their existing meaning.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Review gate · Verify the combined text, row height and independent targets. Owner and Current selection are current behaviour here. The authorised Phase C investigation remains deferred."
+                      "content": "Review gate · Verify inline text and row height on the remaining relationship links. Owner and Current selection retain their existing meaning."
                     }
                   }
                 }
@@ -91200,392 +91215,6 @@
             },
             {
               "type": "frame",
-              "id": "AWFtW",
-              "name": "Tag validation · matching records",
-              "width": "fill_container",
-              "fill": "$group-surface",
-              "cornerRadius": "$corner",
-              "layout": "vertical",
-              "gap": "$space-16",
-              "padding": "$space-24",
-              "children": [
-                {
-                  "id": "HiJdS",
-                  "type": "ref",
-                  "ref": "AazWk",
-                  "name": "Tag validation · similar tag",
-                  "variant": {
-                    "role": "panel"
-                  },
-                  "width": "fill_container",
-                  "descendants": {
-                    "e5V4aR": {
-                      "content": "Tag validation · similar tag"
-                    }
-                  }
-                },
-                {
-                  "id": "cPfcL",
-                  "type": "ref",
-                  "ref": "AazWk",
-                  "name": "Group, scope and usage count remain on the existing tag link",
-                  "variant": {
-                    "role": "meta"
-                  },
-                  "width": "fill_container",
-                  "descendants": {
-                    "W8BkX5": {
-                      "content": "Group, scope and usage count remain on the existing tag link"
-                    }
-                  }
-                },
-                {
-                  "type": "frame",
-                  "id": "e8LwoQ",
-                  "name": "Relationship panel · Linked tags",
-                  "metadata": {
-                    "type": "reconciliation-study",
-                    "mode": "collection",
-                    "entity": "Tag"
-                  },
-                  "width": "fill_container",
-                  "stroke": "$panel-outline-tag",
-                  "strokeWidth": 1,
-                  "strokeAlignment": "inner",
-                  "fill": "$panel-tag",
-                  "cornerRadius": "$corner",
-                  "layout": "vertical",
-                  "children": [
-                    {
-                      "type": "frame",
-                      "id": "siRnl",
-                      "name": "Approved entity leading edge",
-                      "width": "fill_container",
-                      "stroke": "$entity-tag",
-                      "strokeWidth": {
-                        "left": 4
-                      },
-                      "strokeAlignment": "inner",
-                      "cornerRadius": "$corner",
-                      "layout": "vertical",
-                      "gap": 8,
-                      "padding": 8,
-                      "children": [
-                        {
-                          "type": "frame",
-                          "id": "f06BT",
-                          "name": "Relationship heading",
-                          "width": "fill_container",
-                          "height": 26,
-                          "gap": 8,
-                          "padding": [
-                            0,
-                            6
-                          ],
-                          "alignItems": "center",
-                          "children": [
-                            {
-                              "type": "frame",
-                              "id": "g5odoC",
-                              "name": "Icon aligned with heading line",
-                              "width": 20,
-                              "height": 26,
-                              "layout": "vertical",
-                              "padding": [
-                                3,
-                                0,
-                                0,
-                                0
-                              ],
-                              "children": [
-                                {
-                                  "id": "iEkB1",
-                                  "type": "ref",
-                                  "ref": "Imx1x",
-                                  "name": "Entity icon",
-                                  "variant": {
-                                    "meaning": "Tag",
-                                    "size": "detail"
-                                  }
-                                }
-                              ]
-                            },
-                            {
-                              "type": "frame",
-                              "id": "u9aYpm",
-                              "name": "Relationship heading and count",
-                              "width": "fill_container",
-                              "layout": "vertical",
-                              "gap": 2,
-                              "children": [
-                                {
-                                  "id": "IhDxj",
-                                  "type": "ref",
-                                  "ref": "AazWk",
-                                  "name": "Linked tags",
-                                  "variant": {
-                                    "role": "meta"
-                                  },
-                                  "width": "fill_container",
-                                  "descendants": {
-                                    "W8BkX5": {
-                                      "content": "Linked tags",
-                                      "fill": "$entity-tag"
-                                    }
-                                  }
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "type": "frame",
-                          "id": "RHogc",
-                          "name": "Separate record and Use existing targets",
-                          "width": "fill_container",
-                          "gap": 8,
-                          "alignItems": "center",
-                          "children": [
-                            {
-                              "type": "frame",
-                              "id": "OPfAt",
-                              "name": "Independent record link · Mountain huts",
-                              "width": "fill_container",
-                              "height": 36,
-                              "fill": {
-                                "type": "gradient",
-                                "gradientType": "linear",
-                                "enabled": true,
-                                "opacity": 0.03,
-                                "rotation": 0,
-                                "size": {
-                                  "height": 1
-                                },
-                                "colors": [
-                                  {
-                                    "color": "$ink-primary",
-                                    "position": 0
-                                  },
-                                  {
-                                    "color": "$ink-primary",
-                                    "position": 1
-                                  }
-                                ]
-                              },
-                              "cornerRadius": "$corner",
-                              "gap": 8,
-                              "padding": [
-                                4,
-                                6
-                              ],
-                              "alignItems": "center",
-                              "children": [
-                                {
-                                  "type": "frame",
-                                  "id": "v9bFX6",
-                                  "name": "Record label and metadata",
-                                  "width": "fill_container",
-                                  "gap": 8,
-                                  "alignItems": "center",
-                                  "children": [
-                                    {
-                                      "id": "sD8Y5",
-                                      "type": "ref",
-                                      "ref": "AazWk",
-                                      "name": "Mountain huts",
-                                      "variant": {
-                                        "role": "body"
-                                      },
-                                      "width": 130,
-                                      "descendants": {
-                                        "hcias": {
-                                          "content": "Mountain huts"
-                                        }
-                                      }
-                                    },
-                                    {
-                                      "id": "kChdk",
-                                      "type": "ref",
-                                      "ref": "AazWk",
-                                      "name": "Shelters · Hikes · 3 uses",
-                                      "variant": {
-                                        "role": "meta"
-                                      },
-                                      "width": 260,
-                                      "descendants": {
-                                        "W8BkX5": {
-                                          "content": "Shelters · Hikes · 3 uses"
-                                        }
-                                      }
-                                    }
-                                  ]
-                                },
-                                {
-                                  "id": "PV4wO",
-                                  "type": "ref",
-                                  "ref": "Imx1x",
-                                  "name": "Direct link direction",
-                                  "variant": {
-                                    "meaning": "Open relation",
-                                    "size": "detail"
-                                  },
-                                  "descendants": {
-                                    "G7F1t": {
-                                      "stroke": "$ink-secondary"
-                                    }
-                                  }
-                                }
-                              ]
-                            },
-                            {
-                              "id": "KOPG9",
-                              "type": "ref",
-                              "ref": "RSydl",
-                              "name": "Use existing tag",
-                              "variant": {
-                                "tone": "ordinary",
-                                "state": "rest",
-                                "size": "inline"
-                              },
-                              "descendants": {
-                                "uljDu": {
-                                  "enabled": false
-                                },
-                                "LlkTl": {
-                                  "content": "Use existing tag"
-                                }
-                              }
-                            }
-                          ]
-                        },
-                        {
-                          "type": "frame",
-                          "id": "V7jf3",
-                          "name": "Separate record and Use existing targets",
-                          "width": "fill_container",
-                          "gap": 8,
-                          "alignItems": "center",
-                          "children": [
-                            {
-                              "type": "frame",
-                              "id": "wYQfN",
-                              "name": "Independent record link · Mountain shelters",
-                              "width": "fill_container",
-                              "height": 36,
-                              "fill": {
-                                "type": "gradient",
-                                "gradientType": "linear",
-                                "enabled": true,
-                                "opacity": 0.03,
-                                "rotation": 0,
-                                "size": {
-                                  "height": 1
-                                },
-                                "colors": [
-                                  {
-                                    "color": "$ink-primary",
-                                    "position": 0
-                                  },
-                                  {
-                                    "color": "$ink-primary",
-                                    "position": 1
-                                  }
-                                ]
-                              },
-                              "cornerRadius": "$corner",
-                              "gap": 8,
-                              "padding": [
-                                4,
-                                6
-                              ],
-                              "alignItems": "center",
-                              "children": [
-                                {
-                                  "type": "frame",
-                                  "id": "zRoZF",
-                                  "name": "Record label and metadata",
-                                  "width": "fill_container",
-                                  "gap": 8,
-                                  "alignItems": "center",
-                                  "children": [
-                                    {
-                                      "id": "kbDXz",
-                                      "type": "ref",
-                                      "ref": "AazWk",
-                                      "name": "Mountain shelters",
-                                      "variant": {
-                                        "role": "body"
-                                      },
-                                      "width": 170,
-                                      "descendants": {
-                                        "hcias": {
-                                          "content": "Mountain shelters"
-                                        }
-                                      }
-                                    },
-                                    {
-                                      "id": "S0ZgCd",
-                                      "type": "ref",
-                                      "ref": "AazWk",
-                                      "name": "Shelters · All types · 1 use",
-                                      "variant": {
-                                        "role": "meta"
-                                      },
-                                      "width": 275,
-                                      "descendants": {
-                                        "W8BkX5": {
-                                          "content": "Shelters · All types · 1 use"
-                                        }
-                                      }
-                                    }
-                                  ]
-                                },
-                                {
-                                  "id": "Y3wMzv",
-                                  "type": "ref",
-                                  "ref": "Imx1x",
-                                  "name": "Direct link direction",
-                                  "variant": {
-                                    "meaning": "Open relation",
-                                    "size": "detail"
-                                  },
-                                  "descendants": {
-                                    "G7F1t": {
-                                      "stroke": "$ink-secondary"
-                                    }
-                                  }
-                                }
-                              ]
-                            },
-                            {
-                              "id": "QeCGt",
-                              "type": "ref",
-                              "ref": "RSydl",
-                              "name": "Use existing tag",
-                              "variant": {
-                                "tone": "ordinary",
-                                "state": "rest",
-                                "size": "inline"
-                              },
-                              "descendants": {
-                                "uljDu": {
-                                  "enabled": false
-                                },
-                                "LlkTl": {
-                                  "content": "Use existing tag"
-                                }
-                              }
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "frame",
               "id": "GOjuj",
               "name": "Tag validation · affected linked records",
               "width": "fill_container",
@@ -91825,7 +91454,7 @@
               "type": "rectangle",
               "id": "iWxus",
               "x": 48,
-              "y": 502,
+              "y": 450,
               "name": "Review outline · Relationship panel · Linked trail",
               "layoutPosition": "absolute",
               "metadata": {
@@ -91849,7 +91478,7 @@
               "type": "rectangle",
               "id": "sk2eD",
               "x": 684,
-              "y": 502,
+              "y": 450,
               "name": "Review outline · Relationship panel · Linked hike",
               "layoutPosition": "absolute",
               "metadata": {
@@ -91871,33 +91500,9 @@
             },
             {
               "type": "rectangle",
-              "id": "zSebK",
-              "x": 48,
-              "y": 744,
-              "name": "Review outline · Relationship panel · Linked tags",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete panel reconciliation",
-                "targets": [
-                  "e8LwoQ"
-                ],
-                "padding": 8
-              },
-              "width": 1264,
-              "height": 174,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
               "id": "g3MM8m",
               "x": 48,
-              "y": 1058,
+              "y": 692,
               "name": "Review outline · Relationship panel · Linked hike",
               "layoutPosition": "absolute",
               "metadata": {
