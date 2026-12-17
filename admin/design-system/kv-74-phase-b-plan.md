@@ -36,6 +36,8 @@ An investigation can close with zero new reusable components. Obtain manual owne
 
 **B4 · TabStrip.** Review the complete Level 1 strip for in-place tabs and routed links. Verify the 48 px height, intrinsic widths, interaction states, counts and icons, and narrow overflow against existing Admin behaviour. The parent places the strip flush against the associated content surface. Both the selected tab and the content use the same Foundations token. The internal tabs belong to TabStrip.
 
+**B4 · EditorSectionIndex.** Review the full-width mobile toggle and navigation rows with their selection, hover, readiness, unsaved and unavailable states. Verify the single bottom stroke at the edge in both states. The sticky header join and coordination with EditorSections belong to the Level 2 parent.
+
 Before presenting a composition, inspect its implementation and all consumers. Inventory actual states, layouts, metadata and adjacent components. Include a representative specimen for each meaningful usage and measure height, padding and alignment across comparable states. Correct inconsistencies that the accepted rules already resolve. Identify genuine design choices separately for owner review.
 
 ### Whole-field width

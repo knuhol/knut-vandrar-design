@@ -88995,14 +88995,14 @@
               "id": "WEVNi",
               "type": "ref",
               "ref": "AazWk",
-              "name": "B4.04 · Section index and workspace navigation",
+              "name": "B4.04 · EditorSectionIndex",
               "variant": {
                 "role": "title"
               },
               "width": "fill_container",
               "descendants": {
                 "z2hPXI": {
-                  "content": "B4.04 · Section index and workspace navigation"
+                  "content": "B4.04 · EditorSectionIndex"
                 }
               }
             },
@@ -89010,14 +89010,14 @@
               "id": "GFSEN",
               "type": "ref",
               "ref": "AazWk",
-              "name": "The section index follows headings within the editor. Workspace navigation links to destinations across the Admin.",
+              "name": "Mobile navigation uses the full viewport width and sits flush below the header.",
               "variant": {
                 "role": "body"
               },
               "width": "fill_container",
               "descendants": {
                 "hcias": {
-                  "content": "The section index follows headings within the editor. Workspace navigation links to destinations across the Admin."
+                  "content": "Mobile navigation uses the full viewport width and sits flush below the header."
                 }
               }
             },
@@ -89058,14 +89058,14 @@
                   "id": "g7tWF",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Boundary · Outlines mark the existing SectionIndex unit under Level 1 review. The sidebar/drawer destination excerpt is context for the existing shared AdminNavigation.",
+                  "name": "Boundary · Dashed outlines mark the mobile index. Header and padded editor content are context. The desktop master is retained beside the mobile master.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Boundary · Outlines mark the existing SectionIndex unit under Level 1 review. The sidebar/drawer destination excerpt is context for the existing shared AdminNavigation."
+                      "content": "Boundary · Dashed outlines mark the mobile index. Header and padded editor content are context. The desktop master is retained beside the mobile master."
                     }
                   }
                 },
@@ -89073,14 +89073,14 @@
                   "id": "h5klqk",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Ownership · The index owns its destination list and narrow toggle. EditorSections supplies readiness, dirty state, the current section and follow/expansion coordination. Navigation links and markers stay internal.",
+                  "name": "Ownership · EditorSectionIndex owns toggle, rows and the single bottom rule. The parent supplies readiness, dirty state, current section and follow coordination.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Ownership · The index owns its destination list and narrow toggle. EditorSections supplies readiness, dirty state, the current section and follow/expansion coordination. Navigation links and markers stay internal."
+                      "content": "Ownership · EditorSectionIndex owns toggle, rows and the single bottom rule. The parent supplies readiness, dirty state, current section and follow coordination."
                     }
                   }
                 },
@@ -89088,14 +89088,14 @@
                   "id": "niZTU",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Review gate · Confirm the Level 1 index boundary and the current/non-interactive row distinctions. Keep the existing shared AdminNavigation structure. Header assembly and index coordination consuming this unit belong to Level 2.",
+                  "name": "Review · Check the flush header join, full-width hover and selection, unavailable styling and the bottom rule in both states. Sticky placement and EditorSections coordination are Level 2.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Review gate · Confirm the Level 1 index boundary and the current/non-interactive row distinctions. Keep the existing shared AdminNavigation structure. Header assembly and index coordination consuming this unit belong to Level 2."
+                      "content": "Review · Check the flush header join, full-width hover and selection, unavailable styling and the bottom rule in both states. Sticky placement and EditorSections coordination are Level 2."
                     }
                   }
                 }
@@ -89104,7 +89104,7 @@
             {
               "type": "frame",
               "id": "h59nW",
-              "name": "Existing section index at two widths",
+              "name": "Existing desktop master and refined mobile master",
               "width": "fill_container",
               "layout": "vertical",
               "padding": 12,
@@ -89112,7 +89112,7 @@
                 {
                   "type": "variants",
                   "id": "DGxAf",
-                  "name": "SectionIndex [B · Level 1 · Batch 4 · proposed]",
+                  "name": "EditorSectionIndex [B · Level 1 · Batch 4 · proposed]",
                   "metadata": {
                     "type": "design-system",
                     "classification": "B",
@@ -89121,7 +89121,7 @@
                     "approval": "pending",
                     "exportName": "SectionIndex"
                   },
-                  "width": "fill_container",
+                  "width": 744,
                   "gap": 32,
                   "reusable": {
                     "presentation": [
@@ -89404,48 +89404,57 @@
                       "type": "frame",
                       "id": "hW13X",
                       "name": "narrow open",
-                      "width": 348,
-                      "fill": "$surface",
-                      "cornerRadius": "$corner",
+                      "width": "fill_container",
+                      "stroke": {
+                        "type": "gradient",
+                        "gradientType": "linear",
+                        "enabled": true,
+                        "opacity": 0.065,
+                        "rotation": 0,
+                        "size": {
+                          "height": 1
+                        },
+                        "colors": [
+                          {
+                            "color": "$overlay-white",
+                            "position": 0
+                          },
+                          {
+                            "color": "$overlay-white",
+                            "position": 1
+                          }
+                        ]
+                      },
+                      "strokeWidth": {
+                        "bottom": "$hairline"
+                      },
+                      "strokeAlignment": "inner",
+                      "fill": "$canvas",
                       "reusable": {
                         "presentation": "narrow open"
                       },
                       "layout": "vertical",
-                      "gap": 4,
-                      "padding": 8,
+                      "padding": [
+                        0,
+                        0,
+                        1,
+                        0
+                      ],
                       "children": [
                         {
                           "type": "frame",
                           "id": "CLTBK",
-                          "name": "Existing narrow index toggle",
+                          "name": "Mobile section toggle",
                           "width": "fill_container",
                           "height": 48,
                           "fill": "$surface-selected",
                           "gap": 8,
                           "padding": [
                             0,
-                            12
+                            "$space-16"
                           ],
                           "alignItems": "center",
                           "children": [
-                            {
-                              "type": "path",
-                              "id": "Bk249",
-                              "name": "Existing list glyph",
-                              "width": 20,
-                              "height": 20,
-                              "stroke": "$ink-primary",
-                              "strokeWidth": 1.8,
-                              "strokeLinecap": "round",
-                              "strokeLinejoin": "round",
-                              "geometry": "M9 6h11m-11 6h11m-11 6h11m-15-12v0.01m0 5.99v0.01m0 5.99v0.01",
-                              "viewBox": [
-                                0,
-                                0,
-                                24,
-                                24
-                              ]
-                            },
                             {
                               "id": "E9SM9B",
                               "type": "ref",
@@ -89460,6 +89469,27 @@
                                   "content": "2. Route"
                                 }
                               }
+                            },
+                            {
+                              "type": "path",
+                              "id": "IhbwL",
+                              "x": 285,
+                              "y": 12,
+                              "name": "Current section unsaved indicator",
+                              "enabled": false,
+                              "width": 20,
+                              "height": 20,
+                              "stroke": "$persistence-unsaved",
+                              "strokeWidth": "$stroke-detail",
+                              "strokeLinecap": "round",
+                              "strokeLinejoin": "round",
+                              "geometry": "M4 20h4l10.5-10.5a2.828 2.828 0 1 0-4-4l-10.5 10.5v4m9.5-13.5l4 4",
+                              "viewBox": [
+                                0,
+                                0,
+                                24,
+                                24
+                              ]
                             },
                             {
                               "type": "ellipse",
@@ -89491,7 +89521,7 @@
                           "gap": 8,
                           "padding": [
                             0,
-                            12
+                            "$space-16"
                           ],
                           "alignItems": "center",
                           "children": [
@@ -89547,7 +89577,7 @@
                           "gap": 8,
                           "padding": [
                             0,
-                            12
+                            "$space-16"
                           ],
                           "alignItems": "center",
                           "children": [
@@ -89602,7 +89632,7 @@
                           "gap": 8,
                           "padding": [
                             0,
-                            12
+                            "$space-16"
                           ],
                           "alignItems": "center",
                           "children": [
@@ -89675,7 +89705,7 @@
                           "gap": 8,
                           "padding": [
                             0,
-                            12
+                            "$space-16"
                           ],
                           "alignItems": "center",
                           "children": [
@@ -89730,38 +89760,483 @@
             {
               "type": "frame",
               "id": "U8bjKl",
-              "name": "Existing mobile index · linked context",
+              "name": "Sticky mobile · linked specimens",
               "width": "fill_container",
               "fill": "$group-surface",
               "cornerRadius": "$corner",
               "layout": "vertical",
-              "gap": "$space-16",
-              "padding": "$space-24",
+              "gap": 12,
+              "padding": 24,
               "children": [
                 {
-                  "id": "PszEy",
+                  "id": "F7GCP",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Linked narrow index · current Route, Article has edits, Stage completion unavailable",
+                  "name": "Parent context · header and editor body shown for spacing only",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Linked narrow index · current Route, Article has edits, Stage completion unavailable"
+                      "content": "Parent context · header and editor body shown for spacing only"
                     }
                   }
                 },
                 {
-                  "id": "YBaWN",
-                  "type": "ref",
-                  "ref": "DGxAf",
-                  "name": "SectionIndex · narrow linked instance",
-                  "variant": {
-                    "presentation": "narrow open"
-                  },
-                  "width": 320
+                  "type": "frame",
+                  "id": "kpTlM",
+                  "name": "Mobile scenes with linked indexes",
+                  "width": "fill_container",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "uFHH6",
+                      "name": "Collapsed",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "id": "koJXy",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Collapsed",
+                          "variant": {
+                            "role": "meta"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "W8BkX5": {
+                              "content": "Collapsed"
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "L2z4P9",
+                          "name": "Mobile page · showcase only",
+                          "width": "fill_container",
+                          "fill": "$shell",
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "qGN3p",
+                              "name": "Editor header · showcase only",
+                              "width": "fill_container",
+                              "fill": "$surface",
+                              "layout": "vertical",
+                              "padding": [
+                                12,
+                                "$space-16"
+                              ],
+                              "children": [
+                                {
+                                  "id": "kfTd3",
+                                  "type": "ref",
+                                  "ref": "AazWk",
+                                  "name": "Bergslagsleden",
+                                  "variant": {
+                                    "role": "panel"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "e5V4aR": {
+                                      "content": "Bergslagsleden"
+                                    }
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "s1KwBD",
+                              "type": "ref",
+                              "ref": "DGxAf",
+                              "name": "EditorSectionIndex · collapsed",
+                              "variant": {
+                                "presentation": "narrow open"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "E9SM9B/hcias": {
+                                  "content": "4. Article"
+                                },
+                                "IhbwL": {
+                                  "enabled": true
+                                },
+                                "PTnYi": {
+                                  "fill": "$badge-warning"
+                                },
+                                "RDDHy": {
+                                  "rotation": 0
+                                },
+                                "R0gqgp": {
+                                  "enabled": false
+                                },
+                                "V14rq2": {
+                                  "enabled": false
+                                },
+                                "m72bX": {
+                                  "enabled": false
+                                },
+                                "v1fCeV": {
+                                  "enabled": false
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "WuOyn",
+                              "name": "Editor body · showcase only",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 8,
+                              "padding": "$space-16",
+                              "children": [
+                                {
+                                  "id": "E1UMWq",
+                                  "type": "ref",
+                                  "ref": "AazWk",
+                                  "name": "4. Article",
+                                  "variant": {
+                                    "role": "panel"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "e5V4aR": {
+                                      "content": "4. Article"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "v6Obw",
+                                  "type": "ref",
+                                  "ref": "AazWk",
+                                  "name": "English · source text",
+                                  "variant": {
+                                    "role": "meta"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "W8BkX5": {
+                                      "content": "English · source text"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "R5y0dE",
+                      "name": "Collapsed · toggle hover",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "id": "I8Cdr",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Collapsed · toggle hover",
+                          "variant": {
+                            "role": "meta"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "W8BkX5": {
+                              "content": "Collapsed · toggle hover"
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "V6arsj",
+                          "name": "Mobile page · showcase only",
+                          "width": "fill_container",
+                          "fill": "$shell",
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "BguCR",
+                              "name": "Editor header · showcase only",
+                              "width": "fill_container",
+                              "fill": "$surface",
+                              "layout": "vertical",
+                              "padding": [
+                                12,
+                                "$space-16"
+                              ],
+                              "children": [
+                                {
+                                  "id": "x6YBB",
+                                  "type": "ref",
+                                  "ref": "AazWk",
+                                  "name": "Bergslagsleden",
+                                  "variant": {
+                                    "role": "panel"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "e5V4aR": {
+                                      "content": "Bergslagsleden"
+                                    }
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "nbfBL",
+                              "type": "ref",
+                              "ref": "DGxAf",
+                              "name": "EditorSectionIndex · collapsed · toggle hover",
+                              "variant": {
+                                "presentation": "narrow open"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "CLTBK": {
+                                  "fill": [
+                                    "$surface-selected",
+                                    {
+                                      "type": "gradient",
+                                      "gradientType": "linear",
+                                      "enabled": true,
+                                      "opacity": "$hover-overlay-opacity",
+                                      "rotation": 0,
+                                      "size": {
+                                        "height": 1
+                                      },
+                                      "colors": [
+                                        {
+                                          "color": "$overlay-white",
+                                          "position": 0
+                                        },
+                                        {
+                                          "color": "$overlay-white",
+                                          "position": 1
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                "E9SM9B/hcias": {
+                                  "content": "4. Article"
+                                },
+                                "IhbwL": {
+                                  "enabled": true
+                                },
+                                "PTnYi": {
+                                  "fill": "$badge-warning"
+                                },
+                                "RDDHy": {
+                                  "rotation": 0
+                                },
+                                "R0gqgp": {
+                                  "enabled": false
+                                },
+                                "V14rq2": {
+                                  "enabled": false
+                                },
+                                "m72bX": {
+                                  "enabled": false
+                                },
+                                "v1fCeV": {
+                                  "enabled": false
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "p2DLh",
+                              "name": "Editor body · showcase only",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 8,
+                              "padding": "$space-16",
+                              "children": [
+                                {
+                                  "id": "FdfYD",
+                                  "type": "ref",
+                                  "ref": "AazWk",
+                                  "name": "4. Article",
+                                  "variant": {
+                                    "role": "panel"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "e5V4aR": {
+                                      "content": "4. Article"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "O27EyJ",
+                                  "type": "ref",
+                                  "ref": "AazWk",
+                                  "name": "English · source text",
+                                  "variant": {
+                                    "role": "meta"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "W8BkX5": {
+                                      "content": "English · source text"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "e5OqR",
+                      "name": "Expanded",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "id": "Cqs6J",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Expanded · General row hover",
+                          "variant": {
+                            "role": "meta"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "W8BkX5": {
+                              "content": "Expanded · General row hover"
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "NA0AJ",
+                          "name": "Mobile page · showcase only",
+                          "width": "fill_container",
+                          "fill": "$shell",
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "IyxMW",
+                              "name": "Editor header · showcase only",
+                              "width": "fill_container",
+                              "fill": "$surface",
+                              "layout": "vertical",
+                              "padding": [
+                                12,
+                                "$space-16"
+                              ],
+                              "children": [
+                                {
+                                  "id": "HSWjW",
+                                  "type": "ref",
+                                  "ref": "AazWk",
+                                  "name": "Bergslagsleden",
+                                  "variant": {
+                                    "role": "panel"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "e5V4aR": {
+                                      "content": "Bergslagsleden"
+                                    }
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "YBaWN",
+                              "type": "ref",
+                              "ref": "DGxAf",
+                              "name": "EditorSectionIndex · expanded",
+                              "variant": {
+                                "presentation": "narrow open"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "R0gqgp": {
+                                  "fill": {
+                                    "type": "gradient",
+                                    "gradientType": "linear",
+                                    "enabled": true,
+                                    "opacity": "$hover-overlay-opacity",
+                                    "rotation": 0,
+                                    "size": {
+                                      "height": 1
+                                    },
+                                    "colors": [
+                                      {
+                                        "color": "$overlay-white",
+                                        "position": 0
+                                      },
+                                      {
+                                        "color": "$overlay-white",
+                                        "position": 1
+                                      }
+                                    ]
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "iyTSZ",
+                              "name": "Editor body · showcase only",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 8,
+                              "padding": "$space-16",
+                              "children": [
+                                {
+                                  "id": "gOKQP",
+                                  "type": "ref",
+                                  "ref": "AazWk",
+                                  "name": "2. Route",
+                                  "variant": {
+                                    "role": "panel"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "e5V4aR": {
+                                      "content": "2. Route"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "IzO2s",
+                                  "type": "ref",
+                                  "ref": "AazWk",
+                                  "name": "Linked route templates",
+                                  "variant": {
+                                    "role": "meta"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "W8BkX5": {
+                                      "content": "Linked route templates"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             },
@@ -90057,14 +90532,14 @@
                       "id": "xIiq6",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "Desktop index stays visible. The narrow toggle manages its own open state and Escape. Follow retains focus and expansion handling in EditorSections.",
+                      "name": "The mobile toggle manages disclosure and Escape. The parent retains sticky offsets, focus restoration when following a link, scroll coordination and the editor body's standard inset.",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "Desktop index stays visible. The narrow toggle manages its own open state and Escape. Follow retains focus and expansion handling in EditorSections."
+                          "content": "The mobile toggle manages disclosure and Escape. The parent retains sticky offsets, focus restoration when following a link, scroll coordination and the editor body's standard inset."
                         }
                       }
                     }
@@ -90074,45 +90549,21 @@
             },
             {
               "type": "rectangle",
-              "id": "Z2mBM",
-              "x": 36,
-              "y": 428,
-              "name": "Review outline · desktop",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "complete Level 1 review unit",
-                "targets": [
-                  "gvBL2"
-                ],
-                "padding": 8
-              },
-              "width": 364,
-              "height": 222,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "SNz6W",
+              "id": "MeprD",
               "x": 416,
               "y": 428,
               "name": "Review outline · narrow open",
               "layoutPosition": "absolute",
               "metadata": {
                 "type": "review-annotation",
-                "scope": "complete Level 1 review unit",
+                "scope": "complete mobile EditorSectionIndex",
                 "targets": [
                   "hW13X"
                 ],
                 "padding": 8
               },
-              "width": 364,
-              "height": 272,
+              "width": 380,
+              "height": 241,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -90122,21 +90573,69 @@
             },
             {
               "type": "rectangle",
-              "id": "kOwIG",
+              "id": "K6Be0",
               "x": 48,
-              "y": 782,
-              "name": "Review outline · SectionIndex · narrow linked instance",
+              "y": 839,
+              "name": "Review outline · EditorSectionIndex · collapsed",
               "layoutPosition": "absolute",
               "metadata": {
                 "type": "review-annotation",
-                "scope": "complete Level 1 review unit",
+                "scope": "complete mobile EditorSectionIndex",
+                "targets": [
+                  "s1KwBD"
+                ],
+                "padding": 8
+              },
+              "width": 389.3333333333333,
+              "height": 65,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "r96jA",
+              "x": 445.3333333333333,
+              "y": 839,
+              "name": "Review outline · EditorSectionIndex · collapsed · toggle hover",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "complete mobile EditorSectionIndex",
+                "targets": [
+                  "nbfBL"
+                ],
+                "padding": 8
+              },
+              "width": 389.3333333333333,
+              "height": 65,
+              "stroke": "$selection-mark",
+              "strokeWidth": 1,
+              "strokeDash": [
+                5,
+                4
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "eySxM",
+              "x": 842.6666666666666,
+              "y": 839,
+              "name": "Review outline · EditorSectionIndex · expanded",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "scope": "complete mobile EditorSectionIndex",
                 "targets": [
                   "YBaWN"
                 ],
                 "padding": 8
               },
-              "width": 336,
-              "height": 272,
+              "width": 389.33333333333337,
+              "height": 241,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
