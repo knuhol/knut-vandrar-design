@@ -76,6 +76,11 @@ The complete relationship panel is Level 1. It keeps the existing single-record 
 
 **Orientation and navigation.** The active Pencil masters are `RelationshipPanel` (`AfBYx`), `Breadcrumbs` (`bfBul`), `WorkspaceTabs` (`Q4TyY`) and `SectionIndex` (`DGxAf`). They have no B-level children. Breadcrumbs owns its ancestor links, separators and current item. WorkspaceTabs retains ordinary tab controls, counts and flags. SectionIndex retains links, readiness indicators and its narrow toggle. The existing AdminNavigation also has no B-level dependency. Its shared sidebar and drawer destinations stay in their existing owner, with the shell outside this review. Assembled headers consuming Breadcrumbs or EditorActionGroup and reusable editor assemblies consuming SectionIndex are Level 2. Audit coverage before final Phase B acceptance.
 
+**SurfaceLayout · proposed for review.** Pencil board B4.07 contains the Level 1 master, isolated surfaces and linked specimens. The required `level` resolves to workspace (1, `$canvas`, `#0D0D0D`), content (2, `$shell`, `#121212`) or panel (3, `$surface`, `#15191B`). The required `children` accepts one or more arbitrary siblings, including other SurfaceLayout instances. Surface levels are independent of component dependency levels.
+
+- Use the proposed 16 px token for every internal inset and both grid gaps. Padding and gaps have no separate consumer overrides. SurfaceLayout owns the background and grid. The consumer supplies child content, order and available space. Children own their styling and behaviour.
+- In the workspace specimen, Breadcrumbs and main content sit on separate level 2 sibling surfaces inside level 1. Breadcrumbs inherits the content surface and uses its existing linked master.
+
 ## Phase A extension · Tab atom
 
 The proposed Tab atom (`V6Q3C4`) is on **A · Tab extension · Owner review**. It follows existing Admin tab usage with a 48 px surface, intrinsic label width and a bottom selection indicator. The Pencil review includes default, hover, selected, selected and hovered, keyboard focus, selected and focused, and disabled states. It shows locale flags, numeric counts including zero, and Processing signals from actual workspace usage.

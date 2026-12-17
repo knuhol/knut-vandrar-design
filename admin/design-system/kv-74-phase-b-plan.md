@@ -32,6 +32,8 @@ An investigation can close with zero new reusable components. Obtain manual owne
 
 ## Required review questions
 
+**B4 · SurfaceLayout.** Review the Level 1 generic surface and grid with arbitrary children and recursive nesting. Verify the three existing Foundations surfaces and a shared 16 px inset and gap. Compare isolated, sibling and nested uses, including an unchanged Breadcrumbs instance and main content on sibling surfaces.
+
 Before presenting a composition, inspect its implementation and all consumers. Inventory actual states, layouts, metadata and adjacent components. Include a representative specimen for each meaningful usage and measure height, padding and alignment across comparable states. Correct inconsistencies that the accepted rules already resolve. Identify genuine design choices separately for owner review.
 
 ### Whole-field width
