@@ -76075,7 +76075,7 @@
           "id": "QmwxS",
           "x": 9000,
           "y": 0,
-          "name": "B3 · SectionReadiness [Batch 3 · pending]",
+          "name": "B3 · Standalone badge principle [owner decision and usage evidence]",
           "width": 1080,
           "fill": "$surface",
           "layout": "vertical",
@@ -76087,14 +76087,14 @@
               "id": "U6cRtE",
               "type": "ref",
               "ref": "AazWk",
-              "name": "KV-74 / Phase B / Level 1 / Batch 3 / Owner review",
+              "name": "KV-74 / Phase B / Level 1 / Batch 3 / Owner decision",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "KV-74 / Phase B / Level 1 / Batch 3 / Owner review"
+                  "content": "KV-74 / Phase B / Level 1 / Batch 3 / Owner decision"
                 }
               }
             },
@@ -76102,14 +76102,14 @@
               "id": "oRWCt",
               "type": "ref",
               "ref": "AazWk",
-              "name": "B3 · SectionReadiness",
+              "name": "Badges communicate standalone states",
               "variant": {
                 "role": "title"
               },
               "width": "fill_container",
               "descendants": {
                 "z2hPXI": {
-                  "content": "B3 · SectionReadiness"
+                  "content": "Badges communicate standalone states"
                 }
               }
             },
@@ -76117,314 +76117,59 @@
               "id": "DAUhy",
               "type": "ref",
               "ref": "AazWk",
-              "name": "Make section readiness readable with its approved badge. Add a short reason when the section needs one.",
+              "name": "A badge’s label and icon must communicate its state or classification on their own.",
               "variant": {
                 "role": "body"
               },
               "width": "fill_container",
               "descendants": {
                 "hcias": {
-                  "content": "Make section readiness readable with its approved badge. Add a short reason when the section needs one."
+                  "content": "A badge’s label and icon must communicate its state or classification on their own."
                 }
               }
             },
             {
               "type": "frame",
-              "id": "k2yROt",
-              "name": "Review only · scope and gate",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "review notes only"
-              },
-              "width": "fill_container",
-              "fill": "$group-surface",
-              "cornerRadius": "$corner",
-              "layout": "vertical",
-              "gap": 4,
-              "padding": [
-                12,
-                16
-              ],
-              "children": [
-                {
-                  "id": "fbgFr",
-                  "type": "ref",
-                  "ref": "AazWk",
-                  "name": "REVIEW ONLY  /  BOUNDARY, OWNERSHIP AND GATE",
-                  "variant": {
-                    "role": "meta"
-                  },
-                  "width": "fill_container",
-                  "descendants": {
-                    "W8BkX5": {
-                      "content": "REVIEW ONLY  /  BOUNDARY, OWNERSHIP AND GATE"
-                    }
-                  }
-                },
-                {
-                  "id": "JoVfj",
-                  "type": "ref",
-                  "ref": "AazWk",
-                  "name": "Boundary · Each dashed outline surrounds one complete SectionReadiness variant. The heading, variant caption and panel are review context.",
-                  "variant": {
-                    "role": "meta"
-                  },
-                  "width": "fill_container",
-                  "descendants": {
-                    "W8BkX5": {
-                      "content": "Boundary · Each dashed outline surrounds one complete SectionReadiness variant. The heading, variant caption and panel are review context."
-                    }
-                  }
-                },
-                {
-                  "id": "KrtZC",
-                  "type": "ref",
-                  "ref": "AazWk",
-                  "name": "Ownership · The proposed component owns the badge/reason relationship and its spacing. The parent supplies the resolved state and applicable reason, and decides where the unit sits.",
-                  "variant": {
-                    "role": "meta"
-                  },
-                  "width": "fill_container",
-                  "descendants": {
-                    "W8BkX5": {
-                      "content": "Ownership · The proposed component owns the badge/reason relationship and its spacing. The parent supplies the resolved state and applicable reason, and decides where the unit sits."
-                    }
-                  }
-                },
-                {
-                  "id": "AowgT",
-                  "type": "ref",
-                  "ref": "AazWk",
-                  "name": "Review gate · Compare beside versus below for contextual reasons. Decide whether this is one reusable pattern. Header, index and operation containers remain deferred to Level 2.",
-                  "variant": {
-                    "role": "meta"
-                  },
-                  "width": "fill_container",
-                  "descendants": {
-                    "W8BkX5": {
-                      "content": "Review gate · Compare beside versus below for contextual reasons. Decide whether this is one reusable pattern. Header, index and operation containers remain deferred to Level 2."
-                    }
-                  }
-                }
-              ]
-            },
-            {
-              "type": "frame",
-              "id": "aiUuR",
-              "name": "Isolation · review only",
-              "width": "fill_container",
-              "layout": "vertical",
-              "gap": "$space-12",
-              "children": [
-                {
-                  "id": "Czm5p",
-                  "type": "ref",
-                  "ref": "AazWk",
-                  "name": "Isolated master variants · review outlines include 8 px clearance",
-                  "variant": {
-                    "role": "meta"
-                  },
-                  "width": "fill_container",
-                  "descendants": {
-                    "W8BkX5": {
-                      "content": "Isolated master variants · review outlines include 8 px clearance"
-                    }
-                  }
-                },
-                {
-                  "type": "frame",
-                  "id": "f94zS",
-                  "name": "Variant captions · outside components",
-                  "width": "fill_container",
-                  "gap": 32,
-                  "padding": [
-                    0,
-                    12
-                  ],
-                  "children": [
-                    {
-                      "id": "hTaFO",
-                      "type": "ref",
-                      "ref": "AazWk",
-                      "name": "A · Reason beside the badge",
-                      "variant": {
-                        "role": "panel"
-                      },
-                      "width": "fill_container",
-                      "descendants": {
-                        "e5V4aR": {
-                          "content": "A · Reason beside the badge"
-                        }
-                      }
-                    },
-                    {
-                      "id": "xytL8",
-                      "type": "ref",
-                      "ref": "AazWk",
-                      "name": "B · Reason below the badge",
-                      "variant": {
-                        "role": "panel"
-                      },
-                      "width": "fill_container",
-                      "descendants": {
-                        "e5V4aR": {
-                          "content": "B · Reason below the badge"
-                        }
-                      }
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "sD0aa",
-                  "name": "Boundary annotations and masters",
-                  "width": "fill_container",
-                  "layout": "vertical",
-                  "padding": 12,
-                  "children": [
-                    {
-                      "type": "variants",
-                      "id": "IEsTT",
-                      "name": "SectionReadiness [B · Level 1 · Batch 3 · proposed]",
-                      "metadata": {
-                        "type": "design-system",
-                        "classification": "B",
-                        "level": 1,
-                        "batch": 3,
-                        "approval": "pending",
-                        "exportName": "SectionReadiness"
-                      },
-                      "width": "fill_container",
-                      "gap": 32,
-                      "reusable": {
-                        "reasonPlacement": [
-                          "beside",
-                          "below"
-                        ]
-                      },
-                      "children": [
-                        {
-                          "type": "frame",
-                          "id": "n58ER",
-                          "name": "beside",
-                          "width": "fill_container",
-                          "reusable": {
-                            "reasonPlacement": "beside"
-                          },
-                          "gap": 12,
-                          "alignItems": "center",
-                          "children": [
-                            {
-                              "id": "wZRHW",
-                              "type": "ref",
-                              "ref": "f3uVm",
-                              "name": "Not yet available",
-                              "variant": {
-                                "assessment": "Not yet available"
-                              }
-                            },
-                            {
-                              "id": "N5EwiA",
-                              "type": "ref",
-                              "ref": "AazWk",
-                              "name": "Select and save a route template to manage stage completion.",
-                              "variant": {
-                                "role": "meta"
-                              },
-                              "width": "fill_container",
-                              "descendants": {
-                                "W8BkX5": {
-                                  "content": "Select and save a route template to manage stage completion."
-                                }
-                              }
-                            }
-                          ]
-                        },
-                        {
-                          "type": "frame",
-                          "id": "lanxV",
-                          "name": "below",
-                          "width": "fill_container",
-                          "reusable": {
-                            "reasonPlacement": "below"
-                          },
-                          "layout": "vertical",
-                          "gap": 8,
-                          "children": [
-                            {
-                              "id": "AIt1h",
-                              "type": "ref",
-                              "ref": "f3uVm",
-                              "name": "Not yet available",
-                              "variant": {
-                                "assessment": "Not yet available"
-                              }
-                            },
-                            {
-                              "id": "X9iXI",
-                              "type": "ref",
-                              "ref": "AazWk",
-                              "name": "Select and save a route template to manage stage completion.",
-                              "variant": {
-                                "role": "meta"
-                              },
-                              "width": "fill_container",
-                              "descendants": {
-                                "W8BkX5": {
-                                  "content": "Select and save a route template to manage stage completion."
-                                }
-                              }
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "frame",
-              "id": "KzkOv",
+              "id": "m0tiKs",
               "name": "Anatomy · review annotations",
               "width": "fill_container",
               "gap": 32,
               "children": [
                 {
                   "type": "frame",
-                  "id": "c6mPNN",
-                  "name": "Required slot",
+                  "id": "TXZJp",
+                  "name": "Badge",
                   "width": "fill_container",
                   "layout": "vertical",
                   "gap": "$space-4",
                   "children": [
                     {
-                      "id": "Bg8Hw",
+                      "id": "PsnbG",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "Required slot",
+                      "name": "Badge",
                       "variant": {
                         "role": "panel"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "e5V4aR": {
-                          "content": "Required slot"
+                          "content": "Badge"
                         }
                       }
                     },
                     {
-                      "id": "U21VL",
+                      "id": "xXt9Y",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "One approved ReadinessBadge with the already-resolved assessment. Preserve the existing label and colour.",
+                      "name": "Use the approved badge atom as a standalone state. Never attach explanatory text or introduce a badge-plus-text component.",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "One approved ReadinessBadge with the already-resolved assessment. Preserve the existing label and colour."
+                          "content": "Use the approved badge atom as a standalone state. Never attach explanatory text or introduce a badge-plus-text component."
                         }
                       }
                     }
@@ -76432,39 +76177,39 @@
                 },
                 {
                   "type": "frame",
-                  "id": "R9Jnz",
-                  "name": "Optional slot",
+                  "id": "jfix6",
+                  "name": "Message",
                   "width": "fill_container",
                   "layout": "vertical",
                   "gap": "$space-4",
                   "children": [
                     {
-                      "id": "M34aM",
+                      "id": "UF26t",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "Optional slot",
+                      "name": "Message",
                       "variant": {
                         "role": "panel"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "e5V4aR": {
-                          "content": "Optional slot"
+                          "content": "Message"
                         }
                       }
                     },
                     {
-                      "id": "dsnke",
+                      "id": "h4hnNJ",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "A short secondary reason, prerequisite or next step using approved Typography. Omit the slot when the badge suffices or when expanded content already carries the same reason.",
+                      "name": "Use approved information or feedback patterns when the meaning depends on an explanation, prerequisite, instruction or contextual detail.",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "A short secondary reason, prerequisite or next step using approved Typography. Omit the slot when the badge suffices or when expanded content already carries the same reason."
+                          "content": "Use approved information or feedback patterns when the meaning depends on an explanation, prerequisite, instruction or contextual detail."
                         }
                       }
                     }
@@ -76474,46 +76219,46 @@
             },
             {
               "type": "frame",
-              "id": "FMp3f",
+              "id": "CpsCi",
               "name": "Anatomy · review annotations",
               "width": "fill_container",
               "gap": 32,
               "children": [
                 {
                   "type": "frame",
-                  "id": "XGOOa",
-                  "name": "Component owns",
+                  "id": "qkFOf",
+                  "name": "Investigation outcome",
                   "width": "fill_container",
                   "layout": "vertical",
                   "gap": "$space-4",
                   "children": [
                     {
-                      "id": "m4JzP",
+                      "id": "unA9C",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "Component owns",
+                      "name": "Investigation outcome",
                       "variant": {
                         "role": "panel"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "e5V4aR": {
-                          "content": "Component owns"
+                          "content": "Investigation outcome"
                         }
                       }
                     },
                     {
-                      "id": "t64Lt0",
+                      "id": "C623A",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "The badge and optional reason stay together. The beside study allows natural wrapping in the remaining track. The below study gives the reason the full width.",
+                      "name": "Level 1 Batch 3 is closed with zero new masters. An investigation can end without a new abstraction.",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "The badge and optional reason stay together. The beside study allows natural wrapping in the remaining track. The below study gives the reason the full width."
+                          "content": "Level 1 Batch 3 is closed with zero new masters. An investigation can end without a new abstraction."
                         }
                       }
                     }
@@ -76521,39 +76266,39 @@
                 },
                 {
                   "type": "frame",
-                  "id": "uMN8B",
-                  "name": "Parent owns",
+                  "id": "dBMYL",
+                  "name": "Evidence carried forward",
                   "width": "fill_container",
                   "layout": "vertical",
                   "gap": "$space-4",
                   "children": [
                     {
-                      "id": "Z36Djs",
+                      "id": "tdZiv",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "Parent owns",
+                      "name": "Evidence carried forward",
                       "variant": {
                         "role": "panel"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "e5V4aR": {
-                          "content": "Parent owns"
+                          "content": "Evidence carried forward"
                         }
                       }
                     },
                     {
-                      "id": "lrdNa",
+                      "id": "EUIeL",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "Readiness and override predicates, content, validation, disabled interaction, and placement in the header or index. The parent chooses a fitting layout.",
+                      "name": "The B3 usage boards retain standalone statuses and source scenarios for header, section index and scoped-feedback review. Existing predicates and capabilities are binding.",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "Readiness and override predicates, content, validation, disabled interaction, and placement in the header or index. The parent chooses a fitting layout."
+                          "content": "The B3 usage boards retain standalone statuses and source scenarios for header, section index and scoped-feedback review. Existing predicates and capabilities are binding."
                         }
                       }
                     }
@@ -76562,141 +76307,19 @@
               ]
             },
             {
-              "type": "frame",
-              "id": "gGFB5",
-              "name": "Anatomy · review annotations",
+              "id": "KejZx",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Owner decision · KV-74 / Linear comment a39f23ac-b7d8-4708-843c-b622227fd045",
+              "variant": {
+                "role": "meta"
+              },
               "width": "fill_container",
-              "gap": 32,
-              "children": [
-                {
-                  "type": "frame",
-                  "id": "v1bb5w",
-                  "name": "Consumer supplies",
-                  "width": "fill_container",
-                  "layout": "vertical",
-                  "gap": "$space-4",
-                  "children": [
-                    {
-                      "id": "o33OSO",
-                      "type": "ref",
-                      "ref": "AazWk",
-                      "name": "Consumer supplies",
-                      "variant": {
-                        "role": "panel"
-                      },
-                      "width": "fill_container",
-                      "descendants": {
-                        "e5V4aR": {
-                          "content": "Consumer supplies"
-                        }
-                      }
-                    },
-                    {
-                      "id": "g1HXi",
-                      "type": "ref",
-                      "ref": "AazWk",
-                      "name": "Resolved assessment, optional reason, available width and presentation placement. Use a single badge for every resolved state.",
-                      "variant": {
-                        "role": "meta"
-                      },
-                      "width": "fill_container",
-                      "descendants": {
-                        "W8BkX5": {
-                          "content": "Resolved assessment, optional reason, available width and presentation placement. Use a single badge for every resolved state."
-                        }
-                      }
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "UfxxV",
-                  "name": "Out of scope",
-                  "width": "fill_container",
-                  "layout": "vertical",
-                  "gap": "$space-4",
-                  "children": [
-                    {
-                      "id": "TEx42",
-                      "type": "ref",
-                      "ref": "AazWk",
-                      "name": "Out of scope",
-                      "variant": {
-                        "role": "panel"
-                      },
-                      "width": "fill_container",
-                      "descendants": {
-                        "e5V4aR": {
-                          "content": "Out of scope"
-                        }
-                      }
-                    },
-                    {
-                      "id": "Mlcje",
-                      "type": "ref",
-                      "ref": "AazWk",
-                      "name": "Section title, section numbering, disclosure, links, focus policy, validation, Unsaved, and operation failures belong to the parent or their own atoms.",
-                      "variant": {
-                        "role": "meta"
-                      },
-                      "width": "fill_container",
-                      "descendants": {
-                        "W8BkX5": {
-                          "content": "Section title, section numbering, disclosure, links, focus policy, validation, Unsaved, and operation failures belong to the parent or their own atoms."
-                        }
-                      }
-                    }
-                  ]
+              "descendants": {
+                "W8BkX5": {
+                  "content": "Owner decision · KV-74 / Linear comment a39f23ac-b7d8-4708-843c-b622227fd045"
                 }
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "zDOFh",
-              "x": 36,
-              "y": 508,
-              "name": "Review outline · beside",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "n58ER"
-                ],
-                "padding": 8
-              },
-              "width": 496,
-              "height": 68,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "Afesj",
-              "x": 548,
-              "y": 508,
-              "name": "Review outline · below",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "lanxV"
-                ],
-                "padding": 8
-              },
-              "width": 496,
-              "height": 112,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
+              }
             }
           ]
         },
@@ -76705,7 +76328,7 @@
           "id": "nE7n3",
           "x": 10200,
           "y": 0,
-          "name": "B3.01 · Readiness with no extra message [Batch 3 · pending]",
+          "name": "B3.01 · Readiness with no extra message [Batch 3 · usage evidence]",
           "width": 1248,
           "fill": "$surface",
           "layout": "vertical",
@@ -76717,14 +76340,14 @@
               "id": "c77R5",
               "type": "ref",
               "ref": "AazWk",
-              "name": "KV-74 / Phase B / Level 1 / Batch 3 / Owner review",
+              "name": "KV-74 / Phase B / Level 1 / Batch 3 / Investigation closed",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "KV-74 / Phase B / Level 1 / Batch 3 / Owner review"
+                  "content": "KV-74 / Phase B / Level 1 / Batch 3 / Investigation closed"
                 }
               }
             },
@@ -76795,14 +76418,14 @@
                   "id": "lAPlY",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Boundary · Outlines mark SectionReadiness instances, including badge-only instances. Titles, numbering, panel backgrounds and index rows are context.",
+                  "name": "Evidence · Existing readiness badges stand alone. Index row layout, numbering and status placement are data for the future index review.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Boundary · Outlines mark SectionReadiness instances, including badge-only instances. Titles, numbering, panel backgrounds and index rows are context."
+                      "content": "Evidence · Existing readiness badges stand alone. Index row layout, numbering and status placement are data for the future index review."
                     }
                   }
                 },
@@ -76825,14 +76448,14 @@
                   "id": "QOYxF",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Review gate · Compare near-title versus shared-column placement and the narrow fallback. Only SectionReadiness is proposed here. Index navigation, active row, focus and disclosure belong to Level 2.",
+                  "name": "Deferred · Review near-title and shared-column placement with the section index. Navigation, current location, focus and disclosure stay with the consumer.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Review gate · Compare near-title versus shared-column placement and the narrow fallback. Only SectionReadiness is proposed here. Index navigation, active row, focus and disclosure belong to Level 2."
+                      "content": "Deferred · Review near-title and shared-column placement with the section index. Navigation, current location, focus and disclosure stay with the consumer."
                     }
                   }
                 }
@@ -76903,23 +76526,12 @@
                               }
                             },
                             {
-                              "id": "WxjXH",
+                              "id": "m5Nv2t",
                               "type": "ref",
-                              "ref": "IEsTT",
-                              "name": "SectionReadiness · Ready",
+                              "ref": "f3uVm",
+                              "name": "Ready",
                               "variant": {
-                                "reasonPlacement": "below"
-                              },
-                              "width": "fit_content",
-                              "descendants": {
-                                "AIt1h": {
-                                  "variant": {
-                                    "assessment": "Ready"
-                                  }
-                                },
-                                "X9iXI": {
-                                  "enabled": false
-                                }
+                                "assessment": "Ready"
                               }
                             }
                           ]
@@ -76948,23 +76560,12 @@
                               }
                             },
                             {
-                              "id": "Iu609",
+                              "id": "nQL83",
                               "type": "ref",
-                              "ref": "IEsTT",
-                              "name": "SectionReadiness · Not assessed",
+                              "ref": "f3uVm",
+                              "name": "Not assessed",
                               "variant": {
-                                "reasonPlacement": "below"
-                              },
-                              "width": "fit_content",
-                              "descendants": {
-                                "AIt1h": {
-                                  "variant": {
-                                    "assessment": "Not assessed"
-                                  }
-                                },
-                                "X9iXI": {
-                                  "enabled": false
-                                }
+                                "assessment": "Not assessed"
                               }
                             }
                           ]
@@ -76993,23 +76594,12 @@
                               }
                             },
                             {
-                              "id": "YSqSx",
+                              "id": "oIbWU",
                               "type": "ref",
-                              "ref": "IEsTT",
-                              "name": "SectionReadiness · Optional",
+                              "ref": "f3uVm",
+                              "name": "Optional",
                               "variant": {
-                                "reasonPlacement": "below"
-                              },
-                              "width": "fit_content",
-                              "descendants": {
-                                "AIt1h": {
-                                  "variant": {
-                                    "assessment": "Optional"
-                                  }
-                                },
-                                "X9iXI": {
-                                  "enabled": false
-                                }
+                                "assessment": "Optional"
                               }
                             }
                           ]
@@ -77076,23 +76666,12 @@
                               }
                             },
                             {
-                              "id": "g0qcJ",
+                              "id": "AJLW8",
                               "type": "ref",
-                              "ref": "IEsTT",
-                              "name": "SectionReadiness · Ready",
+                              "ref": "f3uVm",
+                              "name": "Ready",
                               "variant": {
-                                "reasonPlacement": "below"
-                              },
-                              "width": "fit_content",
-                              "descendants": {
-                                "AIt1h": {
-                                  "variant": {
-                                    "assessment": "Ready"
-                                  }
-                                },
-                                "X9iXI": {
-                                  "enabled": false
-                                }
+                                "assessment": "Ready"
                               }
                             }
                           ]
@@ -77121,23 +76700,12 @@
                               }
                             },
                             {
-                              "id": "BSHR9",
+                              "id": "Vmbj8",
                               "type": "ref",
-                              "ref": "IEsTT",
-                              "name": "SectionReadiness · Not assessed",
+                              "ref": "f3uVm",
+                              "name": "Not assessed",
                               "variant": {
-                                "reasonPlacement": "below"
-                              },
-                              "width": "fit_content",
-                              "descendants": {
-                                "AIt1h": {
-                                  "variant": {
-                                    "assessment": "Not assessed"
-                                  }
-                                },
-                                "X9iXI": {
-                                  "enabled": false
-                                }
+                                "assessment": "Not assessed"
                               }
                             }
                           ]
@@ -77166,23 +76734,12 @@
                               }
                             },
                             {
-                              "id": "YS7Tw",
+                              "id": "Cdoi0",
                               "type": "ref",
-                              "ref": "IEsTT",
-                              "name": "SectionReadiness · Optional",
+                              "ref": "f3uVm",
+                              "name": "Optional",
                               "variant": {
-                                "reasonPlacement": "below"
-                              },
-                              "width": "fit_content",
-                              "descendants": {
-                                "AIt1h": {
-                                  "variant": {
-                                    "assessment": "Optional"
-                                  }
-                                },
-                                "X9iXI": {
-                                  "enabled": false
-                                }
+                                "assessment": "Optional"
                               }
                             }
                           ]
@@ -77242,23 +76799,12 @@
                       }
                     },
                     {
-                      "id": "kby6M",
+                      "id": "Crn6N",
                       "type": "ref",
-                      "ref": "IEsTT",
-                      "name": "SectionReadiness · Missing translations",
+                      "ref": "f3uVm",
+                      "name": "Missing translations",
                       "variant": {
-                        "reasonPlacement": "below"
-                      },
-                      "width": "fit_content",
-                      "descendants": {
-                        "AIt1h": {
-                          "variant": {
-                            "assessment": "Missing translations"
-                          }
-                        },
-                        "X9iXI": {
-                          "enabled": false
-                        }
+                        "assessment": "Missing translations"
                       }
                     },
                     {
@@ -77305,23 +76851,12 @@
                       }
                     },
                     {
-                      "id": "B1FmAS",
+                      "id": "KQUCi",
                       "type": "ref",
-                      "ref": "IEsTT",
-                      "name": "SectionReadiness · Ready",
+                      "ref": "f3uVm",
+                      "name": "Ready",
                       "variant": {
-                        "reasonPlacement": "below"
-                      },
-                      "width": "fit_content",
-                      "descendants": {
-                        "AIt1h": {
-                          "variant": {
-                            "assessment": "Ready"
-                          }
-                        },
-                        "X9iXI": {
-                          "enabled": false
-                        }
+                        "assessment": "Ready"
                       }
                     },
                     {
@@ -77416,23 +76951,12 @@
                               }
                             },
                             {
-                              "id": "CnXmH",
+                              "id": "xB0JK",
                               "type": "ref",
-                              "ref": "IEsTT",
-                              "name": "SectionReadiness · Action",
+                              "ref": "f3uVm",
+                              "name": "Action",
                               "variant": {
-                                "reasonPlacement": "below"
-                              },
-                              "width": "fit_content",
-                              "descendants": {
-                                "AIt1h": {
-                                  "variant": {
-                                    "assessment": "Action"
-                                  }
-                                },
-                                "X9iXI": {
-                                  "enabled": false
-                                }
+                                "assessment": "Action"
                               }
                             },
                             {
@@ -77476,23 +77000,12 @@
                               }
                             },
                             {
-                              "id": "NIpfd",
+                              "id": "Cdk7J",
                               "type": "ref",
-                              "ref": "IEsTT",
-                              "name": "SectionReadiness · Incomplete",
+                              "ref": "f3uVm",
+                              "name": "Incomplete",
                               "variant": {
-                                "reasonPlacement": "below"
-                              },
-                              "width": "fill_container",
-                              "descendants": {
-                                "AIt1h": {
-                                  "variant": {
-                                    "assessment": "Incomplete"
-                                  }
-                                },
-                                "X9iXI/W8BkX5": {
-                                  "content": "Test the saved MapShare connection."
-                                }
+                                "assessment": "Incomplete"
                               }
                             },
                             {
@@ -77517,246 +77030,6 @@
                   ]
                 }
               ]
-            },
-            {
-              "type": "rectangle",
-              "id": "pyOzu",
-              "x": 152,
-              "y": 486,
-              "name": "Review outline · SectionReadiness · Ready",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "WxjXH"
-                ],
-                "padding": 8
-              },
-              "width": 122,
-              "height": 52,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "PHXxB",
-              "x": 250,
-              "y": 542,
-              "name": "Review outline · SectionReadiness · Not assessed",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "Iu609"
-                ],
-                "padding": 8
-              },
-              "width": 186,
-              "height": 52,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "iLuS5",
-              "x": 160,
-              "y": 598,
-              "name": "Review outline · SectionReadiness · Optional",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "YSqSx"
-                ],
-                "padding": 8
-              },
-              "width": 143,
-              "height": 52,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "JJR50",
-              "x": 914,
-              "y": 486,
-              "name": "Review outline · SectionReadiness · Ready",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "g0qcJ"
-                ],
-                "padding": 8
-              },
-              "width": 122,
-              "height": 52,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "JbhMP",
-              "x": 914,
-              "y": 542,
-              "name": "Review outline · SectionReadiness · Not assessed",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "BSHR9"
-                ],
-                "padding": 8
-              },
-              "width": 186,
-              "height": 52,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "gynIu",
-              "x": 914,
-              "y": 598,
-              "name": "Review outline · SectionReadiness · Optional",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "YS7Tw"
-                ],
-                "padding": 8
-              },
-              "width": 143,
-              "height": 52,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "mWuj5",
-              "x": 48,
-              "y": 792,
-              "name": "Review outline · SectionReadiness · Missing translations",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "kby6M"
-                ],
-                "padding": 8
-              },
-              "width": 245,
-              "height": 52,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "rP01o",
-              "x": 438,
-              "y": 748,
-              "name": "Review outline · SectionReadiness · Ready",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "B1FmAS"
-                ],
-                "padding": 8
-              },
-              "width": 122,
-              "height": 52,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "txHNu",
-              "x": 48,
-              "y": 1050,
-              "name": "Review outline · SectionReadiness · Action",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "CnXmH"
-                ],
-                "padding": 8
-              },
-              "width": 124,
-              "height": 52,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "UR0xk",
-              "x": 628,
-              "y": 1050,
-              "name": "Review outline · SectionReadiness · Incomplete",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "NIpfd"
-                ],
-                "padding": 8
-              },
-              "width": 572,
-              "height": 86,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
             }
           ]
         },
@@ -77765,7 +77038,7 @@
           "id": "b9r5t",
           "x": 10200,
           "y": 1300,
-          "name": "B3.02 · Missing translations and precedence [Batch 3 · pending]",
+          "name": "B3.02 · Missing translations and precedence [Batch 3 · usage evidence]",
           "width": 1248,
           "fill": "$surface",
           "layout": "vertical",
@@ -77777,14 +77050,14 @@
               "id": "z7knE",
               "type": "ref",
               "ref": "AazWk",
-              "name": "KV-74 / Phase B / Level 1 / Batch 3 / Owner review",
+              "name": "KV-74 / Phase B / Level 1 / Batch 3 / Investigation closed",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "KV-74 / Phase B / Level 1 / Batch 3 / Owner review"
+                  "content": "KV-74 / Phase B / Level 1 / Batch 3 / Investigation closed"
                 }
               }
             },
@@ -77855,14 +77128,14 @@
                   "id": "ZaVOs",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Boundary · Outlines mark one SectionReadiness result per case. Scenario captions above the headings are review evidence.",
+                  "name": "Evidence · One standalone readiness badge per example. Scenario captions show the source conditions for review.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Boundary · Outlines mark one SectionReadiness result per case. Scenario captions above the headings are review evidence."
+                      "content": "Evidence · One standalone readiness badge per example. Scenario captions show the source conditions for review."
                     }
                   }
                 },
@@ -77885,14 +77158,14 @@
                   "id": "hm4xd",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Review gate · Review the badge and adjacent reason as one visual unit. Optional + target gap is shown as a predicate case; it is not asserted as a live record. Translation controls belong to B6.",
+                  "name": "Deferred · Translation controls belong to B6. Optional plus target gap is a predicate case rather than a recorded example.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Review gate · Review the badge and adjacent reason as one visual unit. Optional + target gap is shown as a predicate case; it is not asserted as a live record. Translation controls belong to B6."
+                      "content": "Deferred · Translation controls belong to B6. Optional plus target gap is a predicate case rather than a recorded example."
                     }
                   }
                 }
@@ -77963,23 +77236,12 @@
                           }
                         },
                         {
-                          "id": "M98WBD",
+                          "id": "u6mWEG",
                           "type": "ref",
-                          "ref": "IEsTT",
-                          "name": "SectionReadiness · Ready",
+                          "ref": "f3uVm",
+                          "name": "Ready",
                           "variant": {
-                            "reasonPlacement": "below"
-                          },
-                          "width": "fit_content",
-                          "descendants": {
-                            "AIt1h": {
-                              "variant": {
-                                "assessment": "Ready"
-                              }
-                            },
-                            "X9iXI": {
-                              "enabled": false
-                            }
+                            "assessment": "Ready"
                           }
                         }
                       ]
@@ -78044,23 +77306,12 @@
                           }
                         },
                         {
-                          "id": "eJanD",
+                          "id": "Mg8ki",
                           "type": "ref",
-                          "ref": "IEsTT",
-                          "name": "SectionReadiness · Missing translations",
+                          "ref": "f3uVm",
+                          "name": "Missing translations",
                           "variant": {
-                            "reasonPlacement": "below"
-                          },
-                          "width": "fill_container",
-                          "descendants": {
-                            "AIt1h": {
-                              "variant": {
-                                "assessment": "Missing translations"
-                              }
-                            },
-                            "X9iXI/W8BkX5": {
-                              "content": "Swedish introduction missing."
-                            }
+                            "assessment": "Missing translations"
                           }
                         }
                       ]
@@ -78134,23 +77385,12 @@
                           }
                         },
                         {
-                          "id": "PPxbu",
+                          "id": "vLmAl",
                           "type": "ref",
-                          "ref": "IEsTT",
-                          "name": "SectionReadiness · Missing translations",
+                          "ref": "f3uVm",
+                          "name": "Missing translations",
                           "variant": {
-                            "reasonPlacement": "below"
-                          },
-                          "width": "fit_content",
-                          "descendants": {
-                            "AIt1h": {
-                              "variant": {
-                                "assessment": "Missing translations"
-                              }
-                            },
-                            "X9iXI": {
-                              "enabled": false
-                            }
+                            "assessment": "Missing translations"
                           }
                         }
                       ]
@@ -78215,23 +77455,12 @@
                           }
                         },
                         {
-                          "id": "pki6g",
+                          "id": "s4reMQ",
                           "type": "ref",
-                          "ref": "IEsTT",
-                          "name": "SectionReadiness · Missing",
+                          "ref": "f3uVm",
+                          "name": "Missing",
                           "variant": {
-                            "reasonPlacement": "below"
-                          },
-                          "width": "fill_container",
-                          "descendants": {
-                            "AIt1h": {
-                              "variant": {
-                                "assessment": "Missing"
-                              }
-                            },
-                            "X9iXI/W8BkX5": {
-                              "content": "Enter the Czech title."
-                            }
+                            "assessment": "Missing"
                           }
                         }
                       ]
@@ -78254,102 +77483,6 @@
                   "content": "Input conditions are shown above the headings for review. The live UI presents only the resolved label and any useful reason."
                 }
               }
-            },
-            {
-              "type": "rectangle",
-              "id": "i7Rbcz",
-              "x": 48,
-              "y": 530,
-              "name": "Review outline · SectionReadiness · Ready",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "M98WBD"
-                ],
-                "padding": 8
-              },
-              "width": 122,
-              "height": 52,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "e3C5h",
-              "x": 652,
-              "y": 530,
-              "name": "Review outline · SectionReadiness · Missing translations",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "eJanD"
-                ],
-                "padding": 8
-              },
-              "width": 548,
-              "height": 86,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "MvKDh",
-              "x": 48,
-              "y": 756,
-              "name": "Review outline · SectionReadiness · Missing translations",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "PPxbu"
-                ],
-                "padding": 8
-              },
-              "width": 245,
-              "height": 52,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "cQiid",
-              "x": 652,
-              "y": 756,
-              "name": "Review outline · SectionReadiness · Missing",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "pki6g"
-                ],
-                "padding": 8
-              },
-              "width": 548,
-              "height": 86,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
             }
           ]
         },
@@ -78358,7 +77491,7 @@
           "id": "ETgKB",
           "x": 11576,
           "y": 0,
-          "name": "B3.03 · Contextual reasons and unavailable sections [Batch 3 · pending]",
+          "name": "B3.03 · Contextual reasons and unavailable sections [Batch 3 · usage evidence]",
           "width": 1248,
           "fill": "$surface",
           "layout": "vertical",
@@ -78370,14 +77503,14 @@
               "id": "OGZKp",
               "type": "ref",
               "ref": "AazWk",
-              "name": "KV-74 / Phase B / Level 1 / Batch 3 / Owner review",
+              "name": "KV-74 / Phase B / Level 1 / Batch 3 / Investigation closed",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "KV-74 / Phase B / Level 1 / Batch 3 / Owner review"
+                  "content": "KV-74 / Phase B / Level 1 / Batch 3 / Investigation closed"
                 }
               }
             },
@@ -78400,14 +77533,14 @@
               "id": "W6hEq",
               "type": "ref",
               "ref": "AazWk",
-              "name": "Keep the prerequisite visible when a section cannot open. Compare beside and below placement using the same Stage completion state.",
+              "name": "Stage completion and Overnight stays can be unavailable or inapplicable for different reasons. The consuming section must retain its independent prerequisite or reason.",
               "variant": {
                 "role": "body"
               },
               "width": "fill_container",
               "descendants": {
                 "hcias": {
-                  "content": "Keep the prerequisite visible when a section cannot open. Compare beside and below placement using the same Stage completion state."
+                  "content": "Stage completion and Overnight stays can be unavailable or inapplicable for different reasons. The consuming section must retain its independent prerequisite or reason."
                 }
               }
             },
@@ -78448,14 +77581,14 @@
                   "id": "TTIh3",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Boundary · Outlines include the badge and its optional reason. Titles, panels, and the sample expanded field are context. No disclosure or index-row component is proposed.",
+                  "name": "Evidence · The badges stand on their own. The examples below record the existing unavailable, inapplicable and open section states.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Boundary · Outlines include the badge and its optional reason. Titles, panels, and the sample expanded field are context. No disclosure or index-row component is proposed."
+                      "content": "Evidence · The badges stand on their own. The examples below record the existing unavailable, inapplicable and open section states."
                     }
                   }
                 },
@@ -78478,14 +77611,14 @@
                   "id": "QeEtE",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Review gate · Compare reason placement at desktop and narrow widths. When expanded content already explains a blocker, review presenting the detail only once. Do not hide a disabled section’s only explanation.",
+                  "name": "Carry forward · Stage completion needs a selected, saved route template. A single-stage hike does not use stage completion. Overnight stays depend on the 04:00 local-time cutoff. Expanded Route shows its requirement at the field.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Review gate · Compare reason placement at desktop and narrow widths. When expanded content already explains a blocker, review presenting the detail only once. Do not hide a disabled section’s only explanation."
+                      "content": "Carry forward · Stage completion needs a selected, saved route template. A single-stage hike does not use stage completion. Overnight stays depend on the 04:00 local-time cutoff. Expanded Route shows its requirement at the field."
                     }
                   }
                 }
@@ -78494,7 +77627,7 @@
             {
               "type": "frame",
               "id": "cttYh",
-              "name": "Same disabled section · two reason positions",
+              "name": "Stage completion · unavailable versus inapplicable",
               "width": "fill_container",
               "gap": 24,
               "children": [
@@ -78529,14 +77662,14 @@
                           "id": "UkuBN",
                           "type": "ref",
                           "ref": "AazWk",
-                          "name": "A · Reason beside badge",
+                          "name": "Unavailable · no saved route template",
                           "variant": {
                             "role": "meta"
                           },
                           "width": "fill_container",
                           "descendants": {
                             "W8BkX5": {
-                              "content": "A · Reason beside badge"
+                              "content": "Unavailable · no saved route template"
                             }
                           }
                         },
@@ -78557,20 +77690,12 @@
                           }
                         },
                         {
-                          "id": "HCjmr",
+                          "id": "Z9cMpf",
                           "type": "ref",
-                          "ref": "IEsTT",
-                          "name": "SectionReadiness · Not yet available",
+                          "ref": "f3uVm",
+                          "name": "Not yet available",
                           "variant": {
-                            "reasonPlacement": "beside"
-                          },
-                          "width": "fill_container",
-                          "descendants": {
-                            "wZRHW": {
-                              "variant": {
-                                "assessment": "Not yet available"
-                              }
-                            }
+                            "assessment": "Not yet available"
                           }
                         }
                       ]
@@ -78608,14 +77733,14 @@
                           "id": "e6yaO",
                           "type": "ref",
                           "ref": "AazWk",
-                          "name": "B · Reason below badge",
+                          "name": "Not applicable · single-stage hike",
                           "variant": {
                             "role": "meta"
                           },
                           "width": "fill_container",
                           "descendants": {
                             "W8BkX5": {
-                              "content": "B · Reason below badge"
+                              "content": "Not applicable · single-stage hike"
                             }
                           }
                         },
@@ -78636,20 +77761,12 @@
                           }
                         },
                         {
-                          "id": "tdnX4",
+                          "id": "qkpiS",
                           "type": "ref",
-                          "ref": "IEsTT",
-                          "name": "SectionReadiness · Not yet available",
+                          "ref": "f3uVm",
+                          "name": "Not applicable",
                           "variant": {
-                            "reasonPlacement": "below"
-                          },
-                          "width": "fill_container",
-                          "descendants": {
-                            "AIt1h": {
-                              "variant": {
-                                "assessment": "Not yet available"
-                              }
-                            }
+                            "assessment": "Not applicable"
                           }
                         }
                       ]
@@ -78693,20 +77810,12 @@
                       }
                     },
                     {
-                      "id": "U49A8e",
+                      "id": "h8QKz",
                       "type": "ref",
-                      "ref": "IEsTT",
-                      "name": "SectionReadiness · Not yet available",
+                      "ref": "f3uVm",
+                      "name": "Not yet available",
                       "variant": {
-                        "reasonPlacement": "below"
-                      },
-                      "width": "fill_container",
-                      "descendants": {
-                        "AIt1h": {
-                          "variant": {
-                            "assessment": "Not yet available"
-                          }
-                        }
+                        "assessment": "Not yet available"
                       }
                     }
                   ]
@@ -78739,23 +77848,12 @@
                       }
                     },
                     {
-                      "id": "Zi7Bc",
+                      "id": "Wn5ZS",
                       "type": "ref",
-                      "ref": "IEsTT",
-                      "name": "SectionReadiness · Not applicable",
+                      "ref": "f3uVm",
+                      "name": "Not applicable",
                       "variant": {
-                        "reasonPlacement": "below"
-                      },
-                      "width": "fill_container",
-                      "descendants": {
-                        "AIt1h": {
-                          "variant": {
-                            "assessment": "Not applicable"
-                          }
-                        },
-                        "X9iXI/W8BkX5": {
-                          "content": "The hike does not cross the 04:00 cutoff in its local time zone."
-                        }
+                        "assessment": "Not applicable"
                       }
                     }
                   ]
@@ -78784,14 +77882,14 @@
                       "id": "GBGV6",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "Collapsed · show the next step",
+                      "name": "Collapsed · section readiness",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "Collapsed · show the next step"
+                          "content": "Collapsed · section readiness"
                         }
                       }
                     },
@@ -78811,23 +77909,12 @@
                       }
                     },
                     {
-                      "id": "P1MbU",
+                      "id": "AVZYz",
                       "type": "ref",
-                      "ref": "IEsTT",
-                      "name": "SectionReadiness · Missing",
+                      "ref": "f3uVm",
+                      "name": "Missing",
                       "variant": {
-                        "reasonPlacement": "below"
-                      },
-                      "width": "fill_container",
-                      "descendants": {
-                        "AIt1h": {
-                          "variant": {
-                            "assessment": "Missing"
-                          }
-                        },
-                        "X9iXI/W8BkX5": {
-                          "content": "Choose an end stage to complete the range."
-                        }
+                        "assessment": "Missing"
                       }
                     }
                   ]
@@ -78847,14 +77934,14 @@
                       "id": "ZFKGB",
                       "type": "ref",
                       "ref": "AazWk",
-                      "name": "Expanded · detail at the field",
+                      "name": "Expanded · required field remains in context",
                       "variant": {
                         "role": "meta"
                       },
                       "width": "fill_container",
                       "descendants": {
                         "W8BkX5": {
-                          "content": "Expanded · detail at the field"
+                          "content": "Expanded · required field remains in context"
                         }
                       }
                     },
@@ -78874,23 +77961,12 @@
                       }
                     },
                     {
-                      "id": "Q8Rcx",
+                      "id": "Gmwqo",
                       "type": "ref",
-                      "ref": "IEsTT",
-                      "name": "SectionReadiness · Missing",
+                      "ref": "f3uVm",
+                      "name": "Missing",
                       "variant": {
-                        "reasonPlacement": "below"
-                      },
-                      "width": "fit_content",
-                      "descendants": {
-                        "AIt1h": {
-                          "variant": {
-                            "assessment": "Missing"
-                          }
-                        },
-                        "X9iXI": {
-                          "enabled": false
-                        }
+                        "assessment": "Missing"
                       }
                     },
                     {
@@ -78941,150 +78017,6 @@
                   ]
                 }
               ]
-            },
-            {
-              "type": "rectangle",
-              "id": "eSqpR",
-              "x": 48,
-              "y": 556,
-              "name": "Review outline · SectionReadiness · Not yet available",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "HCjmr"
-                ],
-                "padding": 8
-              },
-              "width": 548,
-              "height": 68,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "yiuUQ",
-              "x": 652,
-              "y": 556,
-              "name": "Review outline · SectionReadiness · Not yet available",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "tdnX4"
-                ],
-                "padding": 8
-              },
-              "width": 548,
-              "height": 86,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "cI2DP",
-              "x": 48,
-              "y": 740,
-              "name": "Review outline · SectionReadiness · Not yet available",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "U49A8e"
-                ],
-                "padding": 8
-              },
-              "width": 340,
-              "height": 112,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "HBQNz",
-              "x": 444,
-              "y": 740,
-              "name": "Review outline · SectionReadiness · Not applicable",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "Zi7Bc"
-                ],
-                "padding": 8
-              },
-              "width": 340,
-              "height": 112,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "Qt0un",
-              "x": 48,
-              "y": 992,
-              "name": "Review outline · SectionReadiness · Missing",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "P1MbU"
-                ],
-                "padding": 8
-              },
-              "width": 548,
-              "height": 86,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "rMNFb",
-              "x": 652,
-              "y": 992,
-              "name": "Review outline · SectionReadiness · Missing",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "Q8Rcx"
-                ],
-                "padding": 8
-              },
-              "width": 136,
-              "height": 52,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
             }
           ]
         },
@@ -79093,7 +78025,7 @@
           "id": "L7s1k",
           "x": 11576,
           "y": 1500,
-          "name": "B3.04 · Readiness, validation and unsaved work [Batch 3 · pending]",
+          "name": "B3.04 · Readiness, validation and unsaved work [Batch 3 · usage evidence]",
           "width": 1248,
           "fill": "$surface",
           "layout": "vertical",
@@ -79105,14 +78037,14 @@
               "id": "vfOkk",
               "type": "ref",
               "ref": "AazWk",
-              "name": "KV-74 / Phase B / Level 1 / Batch 3 / Owner review",
+              "name": "KV-74 / Phase B / Level 1 / Batch 3 / Investigation closed",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "KV-74 / Phase B / Level 1 / Batch 3 / Owner review"
+                  "content": "KV-74 / Phase B / Level 1 / Batch 3 / Investigation closed"
                 }
               }
             },
@@ -79183,14 +78115,14 @@
                   "id": "n0PZH",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Boundary · Outlines mark only SectionReadiness instances. Validation, Unsaved, the save result and the retry command remain outside that component.",
+                  "name": "Evidence · Readiness, validation, Unsaved, the save result and Retry represent independent scopes.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Boundary · Outlines mark only SectionReadiness instances. Validation, Unsaved, the save result and the retry command remain outside that component."
+                      "content": "Evidence · Readiness, validation, Unsaved, the save result and Retry represent independent scopes."
                     }
                   }
                 },
@@ -79213,14 +78145,14 @@
                   "id": "Um7dR",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Review gate · Compare adjacent versus separated Unsaved placement at the header. Check that the details point to one place to recover. Header, index and save containers are deferred to Level 2.",
+                  "name": "Deferred · Header placement, index placement and save containers are Level 2 work.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Review gate · Compare adjacent versus separated Unsaved placement at the header. Check that the details point to one place to recover. Header, index and save containers are deferred to Level 2."
+                      "content": "Deferred · Header placement, index placement and save containers are Level 2 work."
                     }
                   }
                 }
@@ -79299,23 +78231,12 @@
                           "alignItems": "center",
                           "children": [
                             {
-                              "id": "A5Ohfx",
+                              "id": "TCHG4",
                               "type": "ref",
-                              "ref": "IEsTT",
-                              "name": "SectionReadiness · Ready",
+                              "ref": "f3uVm",
+                              "name": "Ready",
                               "variant": {
-                                "reasonPlacement": "below"
-                              },
-                              "width": "fit_content",
-                              "descendants": {
-                                "AIt1h": {
-                                  "variant": {
-                                    "assessment": "Ready"
-                                  }
-                                },
-                                "X9iXI": {
-                                  "enabled": false
-                                }
+                                "assessment": "Ready"
                               }
                             },
                             {
@@ -79400,23 +78321,12 @@
                           "alignItems": "center",
                           "children": [
                             {
-                              "id": "W7hHO",
+                              "id": "D8q9xO",
                               "type": "ref",
-                              "ref": "IEsTT",
-                              "name": "SectionReadiness · Ready",
+                              "ref": "f3uVm",
+                              "name": "Ready",
                               "variant": {
-                                "reasonPlacement": "below"
-                              },
-                              "width": "fit_content",
-                              "descendants": {
-                                "AIt1h": {
-                                  "variant": {
-                                    "assessment": "Ready"
-                                  }
-                                },
-                                "X9iXI": {
-                                  "enabled": false
-                                }
+                                "assessment": "Ready"
                               }
                             },
                             {
@@ -79569,23 +78479,12 @@
                       }
                     },
                     {
-                      "id": "qpOWK",
+                      "id": "nPrso",
                       "type": "ref",
-                      "ref": "IEsTT",
-                      "name": "SectionReadiness · Missing",
+                      "ref": "f3uVm",
+                      "name": "Missing",
                       "variant": {
-                        "reasonPlacement": "below"
-                      },
-                      "width": "fit_content",
-                      "descendants": {
-                        "AIt1h": {
-                          "variant": {
-                            "assessment": "Missing"
-                          }
-                        },
-                        "X9iXI": {
-                          "enabled": false
-                        }
+                        "assessment": "Missing"
                       }
                     },
                     {
@@ -79684,23 +78583,12 @@
                       "alignItems": "center",
                       "children": [
                         {
-                          "id": "PmZCR",
+                          "id": "WV0W2",
                           "type": "ref",
-                          "ref": "IEsTT",
-                          "name": "SectionReadiness · Ready",
+                          "ref": "f3uVm",
+                          "name": "Ready",
                           "variant": {
-                            "reasonPlacement": "below"
-                          },
-                          "width": "fit_content",
-                          "descendants": {
-                            "AIt1h": {
-                              "variant": {
-                                "assessment": "Ready"
-                              }
-                            },
-                            "X9iXI": {
-                              "enabled": false
-                            }
+                            "assessment": "Ready"
                           }
                         },
                         {
@@ -79790,102 +78678,6 @@
                   "content": "Repeated cues · Keep one readiness label per section surface. Keep Unsaved and validation distinct, and locate recovery with the failed operation."
                 }
               }
-            },
-            {
-              "type": "rectangle",
-              "id": "gZT67",
-              "x": 48,
-              "y": 528,
-              "name": "Review outline · SectionReadiness · Ready",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "A5Ohfx"
-                ],
-                "padding": 8
-              },
-              "width": 122,
-              "height": 52,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "XdYfz",
-              "x": 652,
-              "y": 528,
-              "name": "Review outline · SectionReadiness · Ready",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "W7hHO"
-                ],
-                "padding": 8
-              },
-              "width": 122,
-              "height": 52,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "ZrYIp",
-              "x": 652,
-              "y": 720,
-              "name": "Review outline · SectionReadiness · Missing",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "qpOWK"
-                ],
-                "padding": 8
-              },
-              "width": 136,
-              "height": 52,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "MV6cb",
-              "x": 48,
-              "y": 1000,
-              "name": "Review outline · SectionReadiness · Ready",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "PmZCR"
-                ],
-                "padding": 8
-              },
-              "width": 122,
-              "height": 52,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
             }
           ]
         }

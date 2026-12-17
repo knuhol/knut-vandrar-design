@@ -49,6 +49,15 @@ The owner accepted **EditorActionGroup** at checkpoint `28f5d39` on `codex/kv-74
 - When a trailing destructive action wraps alone below a row of multiple equal-width buttons, it automatically matches the width and rightmost alignment of that row. Keep the 12 px standard or 8 px small vertical gap. This rule takes precedence over lone-button fill. Fully stacked groups retain full-width buttons.
 - The 8 px clearance inside the dashed boundary belongs to the review annotation. Panel, dialog and operation feedback compositions remain outside this master.
 
+## Phase B · Level 1 · Batch 3
+
+The owner closed Batch 3 after investigating readiness at checkpoint `e0ad8be`. The investigation produced zero new masters. `SectionReadiness` and the badge-plus-text specimens were removed. The canonical Pencil page retains the standalone badge principle (`QmwxS`) and four usage evidence boards. The approved readiness badge remains available directly. [Owner decision in Linear](https://linear.app/knutvandrar/issue/KV-74/reconcile-and-consolidate-the-pencil-design-system#comment-a39f23ac-b7d8-4708-843c-b622227fd045)
+
+- `sectionReadinessBadges` returns one label. Missing target translations override Ready or Optional. Missing source or required data retains Missing. The Optional override specimen records the predicate without claiming a live occurrence.
+- `EditorSection` may suppress readiness when custom status or validation is present. Validation retains the Missing badge where applicable. `SectionIndex` still reports its own readiness and dirty state. Unsaved, validation and operation failures remain independent.
+- Stage completion without a saved route template is unavailable. A single-stage hike and the overnight cutoff illustrate inapplicability. Carry the independent reasons and existing interaction constraints into the consuming-surface reviews.
+- Header, section index and scoped feedback placement are later consuming-composition work. An investigation can close with zero new components. Introduce a reusable abstraction only when it earns its own contract.
+
 ## Earlier application and Field references
 
 The remaining inventory, measurements and screenshots document the earlier synchronization and the separate Field workspace. The synchronization baseline is application revision `ec99a2d6eca14db69c29eb0fbe142f6459a63884` from `knut/kv-48-translation-management-audit-and-workflow`. The owner-approved Locations directory remains the reference for listing density and relationship interactions. [Admin UI guidelines](https://github.com/knuhol/knut-vandrar/blob/ec99a2d6eca14db69c29eb0fbe142f6459a63884/docs/admin-ui.md)
