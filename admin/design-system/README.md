@@ -26,7 +26,7 @@ The final Phase A Pencil file has SHA-256 `afaea90bf643a95baf5be1b41972b8fffda76
 
 ## Phase B review convention
 
-Every review frame has a **Review only** block identifying the component boundary, component and parent responsibilities, and the current approval gate. Enclose each complete review unit in one continuous 1 px dashed outline using the existing light selection-indicator colour, with 8 px of review-only clearance on every side. An action-group outline encloses all its buttons across every wrapped row. Keep headings, surfaces and other showcase context outside the outline unless they belong to a separately identified review unit. Feedback-only showcases have no reusable boundary.
+Every review frame has a **Review only** block identifying the component boundary, component and parent responsibilities, and the current approval gate. Enclose each complete unit under current review in one continuous 1 px dashed outline using the existing light selection-indicator colour, with 8 px of review-only clearance on every side. An action-group outline encloses all its buttons across every wrapped row. Accepted and deferred components, headings, surfaces and other showcase context stay outside the review outlines.
 
 Name which slots and spacing the component owns. Identify the surrounding headings, surfaces, messages, spacing and arrangements that the parent supplies. State which decisions are open, which rules are already approved, and which compositions belong to a later batch or level. Keep all review notes and markers outside the reusable definitions and their instances.
 
@@ -41,7 +41,7 @@ The owner accepted Batch 1 at checkpoint `d2a0662` on `codex/kv-74-phase-1`. The
 
 ## Phase B · Level 1 · Batch 2
 
-The refined **EditorActionGroup** contract is in Pencil and awaits final owner acceptance.
+The owner accepted **EditorActionGroup** at checkpoint `28f5d39` on `codex/kv-74-phase-1`. Its master (`Y8uNrC`) and accepted contract are on **B · Level 1**. The inline and stacked Pencil states demonstrate reflow within one group. In the application, the existing `EditorActionRow` and `EntityActions` are the closest usage references. The group takes ordered approved Button atoms. Parents supply command roles, availability, confirmation and operation state. [Linear acceptance record](https://linear.app/knutvandrar/issue/KV-74/reconcile-and-consolidate-the-pencil-design-system#comment-dbeaf4e3-67ba-48c8-98c0-f541e0adac61)
 
 - Use 12 px between visible edges for 48 px standard buttons and 8 px for 40 px small buttons. Apply the same gap across and down. Preserve the atoms’ focus clearance and interaction targets. Consumers have no spacing override.
 - Keep commands in one compact cluster. The parent positions the whole group. The group preserves command order and handles wrapping internally. Wide buttons retain intrinsic sizing and the 128 px standard minimum. Narrow rows give their buttons equal widths, and a lone button fills its narrow row.

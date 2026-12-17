@@ -62734,14 +62734,14 @@
               "id": "lDVRK",
               "type": "ref",
               "ref": "AazWk",
-              "name": "Showcase B1.01    /    Corners mark EditorFieldRow · aligned credential name",
+              "name": "Showcase B1.01 / Accepted field placement",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "Showcase B1.01    /    Corners mark EditorFieldRow · aligned credential name"
+                  "content": "Showcase B1.01 / Accepted field placement"
                 }
               }
             },
@@ -62812,14 +62812,14 @@
                   "id": "hFWlH",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Boundary · Corners mark accepted EditorFieldRow instances. Each contains the label, control and its attached slots.",
+                  "name": "Scope · Linked EditorFieldRow instances contain a label, a control and its attached slots.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Boundary · Corners mark accepted EditorFieldRow instances. Each contains the label, control and its attached slots."
+                      "content": "Scope · Linked EditorFieldRow instances contain a label, a control and its attached slots."
                     }
                   }
                 },
@@ -63329,150 +63329,6 @@
                   "content": "The aligned variant uses 160 px for every label and 16 px before the control. The parent can switch the whole row to stacked placement as space contracts."
                 }
               }
-            },
-            {
-              "type": "rectangle",
-              "id": "s12lR",
-              "x": 48,
-              "y": 564,
-              "name": "Review outline · EditorFieldRow · Credential name",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "x1qKuH"
-                ],
-                "padding": 8
-              },
-              "width": 400,
-              "height": 74,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "gCb8R",
-              "x": 48,
-              "y": 638,
-              "name": "Review outline · EditorFieldRow · Expiry date (optional)",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "TCxyZ"
-                ],
-                "padding": 8
-              },
-              "width": 400,
-              "height": 77,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "YWkDz",
-              "x": 508,
-              "y": 564,
-              "name": "Review outline · EditorFieldRow · Credential name",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "E1t9K"
-                ],
-                "padding": 8
-              },
-              "width": 400,
-              "height": 106,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "q2SvA",
-              "x": 508,
-              "y": 670,
-              "name": "Review outline · EditorFieldRow · Expiry date (optional)",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "EMoqB"
-                ],
-                "padding": 8
-              },
-              "width": 400,
-              "height": 106,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "UeBWH",
-              "x": 48,
-              "y": 870,
-              "name": "Review outline · EditorFieldRow · Credential name",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "kU9Hh"
-                ],
-                "padding": 8
-              },
-              "width": 304,
-              "height": 106,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "YGcTx",
-              "x": 48,
-              "y": 976,
-              "name": "Review outline · EditorFieldRow · Expiry date (optional)",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "F021k"
-                ],
-                "padding": 8
-              },
-              "width": 304,
-              "height": 106,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
             }
           ]
         },
@@ -63493,14 +63349,14 @@
               "id": "ettVG",
               "type": "ref",
               "ref": "AazWk",
-              "name": "Showcase B1.02    /    Corners mark EditorFieldRow · 384 px tag group selector",
+              "name": "Showcase B1.02 / Accepted whole-field widths",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "Showcase B1.02    /    Corners mark EditorFieldRow · 384 px tag group selector"
+                  "content": "Showcase B1.02 / Accepted whole-field widths"
                 }
               }
             },
@@ -63571,14 +63427,14 @@
                   "id": "S1zpt",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Boundary · Corners mark complete accepted EditorFieldRow instances, including the control and all field slots.",
+                  "name": "Scope · Each linked EditorFieldRow includes its control and all field slots.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Boundary · Corners mark complete accepted EditorFieldRow instances, including the control and all field slots."
+                      "content": "Scope · Each linked EditorFieldRow includes its control and all field slots."
                     }
                   }
                 },
@@ -64684,414 +64540,6 @@
                   "content": "Approved whole-field widths · 128, 192, 256, 384 px and fluid full width. Use stacked placement when the control has insufficient room."
                 }
               }
-            },
-            {
-              "type": "rectangle",
-              "id": "tyFnD",
-              "x": 48,
-              "y": 504,
-              "name": "Review outline · EditorFieldRow · Distance (km)",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "Z55Etg"
-                ],
-                "padding": 8
-              },
-              "width": 144,
-              "height": 106,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "rCkjD",
-              "x": 48,
-              "y": 610,
-              "name": "Review outline · EditorFieldRow · Expiry date (optional)",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "NYYOv"
-                ],
-                "padding": 8
-              },
-              "width": 144,
-              "height": 134,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "fOzSW",
-              "x": 48,
-              "y": 744,
-              "name": "Review outline · EditorFieldRow · Credential name",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "lH5tl"
-                ],
-                "padding": 8
-              },
-              "width": 144,
-              "height": 134,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "jAzGJ",
-              "x": 208,
-              "y": 504,
-              "name": "Review outline · EditorFieldRow · Distance (km)",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "p98eFZ"
-                ],
-                "padding": 8
-              },
-              "width": 208,
-              "height": 106,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "l6EDqA",
-              "x": 208,
-              "y": 610,
-              "name": "Review outline · EditorFieldRow · Expiry date (optional)",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "K6Q9P"
-                ],
-                "padding": 8
-              },
-              "width": 208,
-              "height": 106,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "nRAHd",
-              "x": 208,
-              "y": 716,
-              "name": "Review outline · EditorFieldRow · Credential name",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "g7rpq5"
-                ],
-                "padding": 8
-              },
-              "width": 208,
-              "height": 106,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "uhh5W",
-              "x": 432,
-              "y": 504,
-              "name": "Review outline · EditorFieldRow · Distance (km)",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "h6yEz"
-                ],
-                "padding": 8
-              },
-              "width": 272,
-              "height": 106,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "vT11s",
-              "x": 432,
-              "y": 610,
-              "name": "Review outline · EditorFieldRow · Expiry date (optional)",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "h2B8GK"
-                ],
-                "padding": 8
-              },
-              "width": 272,
-              "height": 106,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "v6kIc",
-              "x": 432,
-              "y": 716,
-              "name": "Review outline · EditorFieldRow · Credential name",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "Qkblp"
-                ],
-                "padding": 8
-              },
-              "width": 272,
-              "height": 106,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "E6y5o2",
-              "x": 48,
-              "y": 1168,
-              "name": "Review outline · EditorFieldRow · Distance (km)",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "B2IGcq"
-                ],
-                "padding": 8
-              },
-              "width": 400,
-              "height": 106,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "h08HTn",
-              "x": 48,
-              "y": 1274,
-              "name": "Review outline · EditorFieldRow · Expiry date (optional)",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "Z3kodZ"
-                ],
-                "padding": 8
-              },
-              "width": 400,
-              "height": 106,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "Iueo2",
-              "x": 48,
-              "y": 1380,
-              "name": "Review outline · EditorFieldRow · Credential name",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "x93oBB"
-                ],
-                "padding": 8
-              },
-              "width": 400,
-              "height": 106,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "T5MiRT",
-              "x": 504,
-              "y": 1168,
-              "name": "Review outline · EditorFieldRow · Distance (km)",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "e5nhd"
-                ],
-                "padding": 8
-              },
-              "width": 528,
-              "height": 106,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "vyebS",
-              "x": 504,
-              "y": 1274,
-              "name": "Review outline · EditorFieldRow · Expiry date (optional)",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "SyT1K"
-                ],
-                "padding": 8
-              },
-              "width": 528,
-              "height": 106,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "W9FP2K",
-              "x": 504,
-              "y": 1380,
-              "name": "Review outline · EditorFieldRow · Credential name",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "PuLzv"
-                ],
-                "padding": 8
-              },
-              "width": 528,
-              "height": 106,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "D3nC9G",
-              "x": 48,
-              "y": 1626,
-              "name": "Review outline · EditorFieldRow · Group",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "f6F9FX"
-                ],
-                "padding": 8
-              },
-              "width": 400,
-              "height": 106,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "ekmaz",
-              "x": 464,
-              "y": 1626,
-              "name": "Review outline · EditorFieldRow · Group",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "X2IQ0"
-                ],
-                "padding": 8
-              },
-              "width": 568,
-              "height": 106,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
             }
           ]
         },
@@ -65112,14 +64560,14 @@
               "id": "wmF0P",
               "type": "ref",
               "ref": "AazWk",
-              "name": "Showcase B1.03    /    Corners mark EditorFieldRow · invalid interval with guidance",
+              "name": "Showcase B1.03 / Accepted recovery alignment",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "Showcase B1.03    /    Corners mark EditorFieldRow · invalid interval with guidance"
+                  "content": "Showcase B1.03 / Accepted recovery alignment"
                 }
               }
             },
@@ -65190,14 +64638,14 @@
                   "id": "uoI4H",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Boundary · Corners mark accepted EditorFieldRow instances. The label, interval input, unit, validation and guidance are part of the field footprint when present.",
+                  "name": "Scope · The label, interval input, unit, validation and guidance belong to the linked field when present.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Boundary · Corners mark accepted EditorFieldRow instances. The label, interval input, unit, validation and guidance are part of the field footprint when present."
+                      "content": "Scope · The label, interval input, unit, validation and guidance belong to the linked field when present."
                     }
                   }
                 },
@@ -65548,54 +64996,6 @@
                   "content": "Review choice   ·   Keep the correction first and the device guidance immediately below it. The input keeps the entered value and its unit."
                 }
               }
-            },
-            {
-              "type": "rectangle",
-              "id": "VHirH",
-              "x": 48,
-              "y": 590,
-              "name": "Review outline · EditorFieldRow · Device tracking interval",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "q7ILeE"
-                ],
-                "padding": 8
-              },
-              "width": 304,
-              "height": 162,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "h4Rug",
-              "x": 432,
-              "y": 590,
-              "name": "Review outline · EditorFieldRow · Device tracking interval",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "s9JGi"
-                ],
-                "padding": 8
-              },
-              "width": 304,
-              "height": 192,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
             }
           ]
         },
@@ -65616,14 +65016,14 @@
               "id": "F7jXLW",
               "type": "ref",
               "ref": "AazWk",
-              "name": "Showcase B1.04    /    Corners mark EditorFieldRow · narrow Czech name",
+              "name": "Showcase B1.04 / Accepted language indicator placement",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "Showcase B1.04    /    Corners mark EditorFieldRow · narrow Czech name"
+                  "content": "Showcase B1.04 / Accepted language indicator placement"
                 }
               }
             },
@@ -65694,14 +65094,14 @@
                   "id": "kYCc8",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Boundary · Corners mark accepted EditorFieldRow instances. The circular source indicator and its 8 px gap belong to the label slot when supplied.",
+                  "name": "Scope · The circular source indicator and its 8 px gap belong to the linked label slot when supplied.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Boundary · Corners mark accepted EditorFieldRow instances. The circular source indicator and its 8 px gap belong to the label slot when supplied."
+                      "content": "Scope · The circular source indicator and its 8 px gap belong to the linked label slot when supplied."
                     }
                   }
                 },
@@ -66301,174 +65701,6 @@
                   "content": "The circular language indicator sits 8 px before the label at both widths. Long text gets the available line length."
                 }
               }
-            },
-            {
-              "type": "rectangle",
-              "id": "MvSq5",
-              "x": 48,
-              "y": 564,
-              "name": "Review outline · EditorFieldRow · Name",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "VyWE8"
-                ],
-                "padding": 8
-              },
-              "width": 400,
-              "height": 106,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "lpl2a",
-              "x": 48,
-              "y": 670,
-              "name": "Review outline · EditorFieldRow · Group",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "g9XPen"
-                ],
-                "padding": 8
-              },
-              "width": 400,
-              "height": 106,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "Vr2k6",
-              "x": 48,
-              "y": 820,
-              "name": "Review outline · EditorFieldRow · Shared instructions",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "EjiS3"
-                ],
-                "padding": 8
-              },
-              "width": 520,
-              "height": 158,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "eCY2S",
-              "x": 632,
-              "y": 564,
-              "name": "Review outline · EditorFieldRow · Name",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "uJa4z"
-                ],
-                "padding": 8
-              },
-              "width": 320,
-              "height": 106,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "i1fCAt",
-              "x": 632,
-              "y": 670,
-              "name": "Review outline · EditorFieldRow · Group",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "j3ocA"
-                ],
-                "padding": 8
-              },
-              "width": 320,
-              "height": 106,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "UHBIH",
-              "x": 632,
-              "y": 820,
-              "name": "Review outline · EditorFieldRow · Shared instructions",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "VRq68"
-                ],
-                "padding": 8
-              },
-              "width": 320,
-              "height": 158,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "GVNq3",
-              "x": 48,
-              "y": 1080,
-              "name": "Review outline · EditorFieldRow · Name",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "xgyef"
-                ],
-                "padding": 8
-              },
-              "width": 984,
-              "height": 74,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
             }
           ]
         },
@@ -66489,14 +65721,14 @@
               "id": "VWScH",
               "type": "ref",
               "ref": "AazWk",
-              "name": "Showcase B1.05    /    Corners mark EditorChoiceGroup · one-column permissions",
+              "name": "Showcase B1.05 / Accepted option alignment",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "Showcase B1.05    /    Corners mark EditorChoiceGroup · one-column permissions"
+                  "content": "Showcase B1.05 / Accepted option alignment"
                 }
               }
             },
@@ -66567,14 +65799,14 @@
                   "id": "TMxma",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Boundary · Corners mark accepted EditorChoiceGroup instances. The unmarked split write-options example is a local arrangement, with no reusable master boundary.",
+                  "name": "Scope · The linked EditorChoiceGroup owns its legend, choices and attached help. The split write-options example remains a local arrangement.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Boundary · Corners mark accepted EditorChoiceGroup instances. The unmarked split write-options example is a local arrangement, with no reusable master boundary."
+                      "content": "Scope · The linked EditorChoiceGroup owns its legend, choices and attached help. The split write-options example remains a local arrangement."
                     }
                   }
                 },
@@ -66964,54 +66196,6 @@
                   ]
                 }
               ]
-            },
-            {
-              "type": "rectangle",
-              "id": "TpUsz",
-              "x": 48,
-              "y": 536,
-              "name": "Review outline · EditorChoiceGroup · credential grants",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "Fo2DA"
-                ],
-                "padding": 8
-              },
-              "width": 500,
-              "height": 256,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "U5Gu8a",
-              "x": 48,
-              "y": 924,
-              "name": "Review outline · EditorChoiceGroup · read access only",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "lTUY2"
-                ],
-                "padding": 8
-              },
-              "width": 304,
-              "height": 282,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
             }
           ]
         },
@@ -67032,14 +66216,14 @@
               "id": "QTPBY",
               "type": "ref",
               "ref": "AazWk",
-              "name": "Showcase B1.06    /    Corners mark EditorReadOnlyFields · both saved credential rows",
+              "name": "Showcase B1.06 / Accepted saved-value presentation",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "Showcase B1.06    /    Corners mark EditorReadOnlyFields · both saved credential rows"
+                  "content": "Showcase B1.06 / Accepted saved-value presentation"
                 }
               }
             },
@@ -67110,14 +66294,14 @@
                   "id": "xx9xb",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Boundary · Corners mark the complete accepted EditorReadOnlyFields lists and the separate accepted EditorFieldRow with a disabled editable control.",
+                  "name": "Scope · Saved facts use EditorReadOnlyFields. The disabled editable control is a separate EditorFieldRow.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Boundary · Corners mark the complete accepted EditorReadOnlyFields lists and the separate accepted EditorFieldRow with a disabled editable control."
+                      "content": "Scope · Saved facts use EditorReadOnlyFields. The disabled editable control is a separate EditorFieldRow."
                     }
                   }
                 },
@@ -67449,126 +66633,6 @@
                   "content": "Keep the saved meaning explicit. Let identifiers wrap in reading order. An active translation configuration retains the application's editing restriction."
                 }
               }
-            },
-            {
-              "type": "rectangle",
-              "id": "a42Pup",
-              "x": 48,
-              "y": 564,
-              "name": "Review outline · EditorReadOnlyFields · saved credential",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "TwIVX"
-                ],
-                "padding": 8
-              },
-              "width": 520,
-              "height": 148,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "U1NNey",
-              "x": 48,
-              "y": 756,
-              "name": "Review outline · EditorReadOnlyFields · request identifier",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "p8hwfl"
-                ],
-                "padding": 8
-              },
-              "width": 520,
-              "height": 106,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "eiBuD",
-              "x": 632,
-              "y": 564,
-              "name": "Review outline · EditorReadOnlyFields · saved credential",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "wdFi2"
-                ],
-                "padding": 8
-              },
-              "width": 304,
-              "height": 212,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "AjRY1",
-              "x": 632,
-              "y": 820,
-              "name": "Review outline · EditorReadOnlyFields · request identifier",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "kOY9T"
-                ],
-                "padding": 8
-              },
-              "width": 304,
-              "height": 130,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "sg4Yz",
-              "x": 48,
-              "y": 1006,
-              "name": "Review outline · EditorFieldRow · Configuration name",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "EYqSM"
-                ],
-                "padding": 8
-              },
-              "width": 400,
-              "height": 106,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
             }
           ]
         },
@@ -67667,14 +66731,14 @@
                   "id": "u5WVhl",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Boundary · Accepted EditorFieldRow · dashed outlines enclose each isolated variant. Form label, input, and optional language indicator, unit and descriptions inside the outline are component slots.",
+                  "name": "Scope · The isolated EditorFieldRow variants contain the label, input and optional language indicator, unit and descriptions.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Boundary · Accepted EditorFieldRow · dashed outlines enclose each isolated variant. Form label, input, and optional language indicator, unit and descriptions inside the outline are component slots."
+                      "content": "Scope · The isolated EditorFieldRow variants contain the label, input and optional language indicator, unit and descriptions."
                     }
                   }
                 },
@@ -67722,14 +66786,14 @@
                   "id": "F3jpSC",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Isolated master variants    ·    Dashed outlines show the component boundary",
+                  "name": "Accepted master · isolated layout states",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Isolated master variants    ·    Dashed outlines show the component boundary"
+                      "content": "Accepted master · isolated layout states"
                     }
                   }
                 },
@@ -68447,54 +67511,6 @@
                   ]
                 }
               ]
-            },
-            {
-              "type": "rectangle",
-              "id": "B2GU4I",
-              "x": 36,
-              "y": 524,
-              "name": "Review outline · stacked",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "sgPdE"
-                ],
-                "padding": 8
-              },
-              "width": 496,
-              "height": 136,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "Bd9oI",
-              "x": 548,
-              "y": 524,
-              "name": "Review outline · aligned",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "HCJhg"
-                ],
-                "padding": 8
-              },
-              "width": 496,
-              "height": 130,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
             }
           ]
         },
@@ -68593,14 +67609,14 @@
                   "id": "g30Nba",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Boundary · Accepted EditorChoiceGroup · corners mark each isolated variant, including its legend, choices and any option or group message.",
+                  "name": "Scope · The isolated EditorChoiceGroup variants contain the legend, choices and any option or group message.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Boundary · Accepted EditorChoiceGroup · corners mark each isolated variant, including its legend, choices and any option or group message."
+                      "content": "Scope · The isolated EditorChoiceGroup variants contain the legend, choices and any option or group message."
                     }
                   }
                 },
@@ -68648,14 +67664,14 @@
                   "id": "aUb97",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Isolated master variants    ·    Dashed outlines show the component boundary",
+                  "name": "Accepted master · isolated choice modes",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Isolated master variants    ·    Dashed outlines show the component boundary"
+                      "content": "Accepted master · isolated choice modes"
                     }
                   }
                 },
@@ -69295,54 +68311,6 @@
                   ]
                 }
               ]
-            },
-            {
-              "type": "rectangle",
-              "id": "kHlxY",
-              "x": 36,
-              "y": 552,
-              "name": "Review outline · multiple",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "Dm5eL"
-                ],
-                "padding": 8
-              },
-              "width": 496,
-              "height": 256,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "GpvRU",
-              "x": 548,
-              "y": 552,
-              "name": "Review outline · single",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "xHNsN"
-                ],
-                "padding": 8
-              },
-              "width": 496,
-              "height": 210,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
             }
           ]
         },
@@ -69441,14 +68409,14 @@
                   "id": "AfSWH",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Boundary · Accepted EditorReadOnlyFields · dashed outlines enclose the complete term–value list for each variant. The subtle value surfaces inside the outline belong to the component.",
+                  "name": "Scope · Each isolated EditorReadOnlyFields variant contains the complete term–value list and its subtle value surfaces.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Boundary · Accepted EditorReadOnlyFields · dashed outlines enclose the complete term–value list for each variant. The subtle value surfaces inside the outline belong to the component."
+                      "content": "Scope · Each isolated EditorReadOnlyFields variant contains the complete term–value list and its subtle value surfaces."
                     }
                   }
                 },
@@ -69496,14 +68464,14 @@
                   "id": "N7Sos",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Isolated master variants    ·    Dashed outlines show the component boundary",
+                  "name": "Accepted master · isolated layout states",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Isolated master variants    ·    Dashed outlines show the component boundary"
+                      "content": "Accepted master · isolated layout states"
                     }
                   }
                 },
@@ -70359,54 +69327,6 @@
                   ]
                 }
               ]
-            },
-            {
-              "type": "rectangle",
-              "id": "dp5Bh",
-              "x": 36,
-              "y": 552,
-              "name": "Review outline · aligned",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "zPnDh"
-                ],
-                "padding": 8
-              },
-              "width": 496,
-              "height": 148,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "Z7E6Ij",
-              "x": 548,
-              "y": 552,
-              "name": "Review outline · stacked",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "oDw94"
-                ],
-                "padding": 8
-              },
-              "width": 496,
-              "height": 212,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
             }
           ]
         },
@@ -70427,14 +69347,14 @@
               "id": "ReP5j",
               "type": "ref",
               "ref": "AazWk",
-              "name": "Showcase B1.07    /    Corners mark EditorFieldRow · completion status",
+              "name": "Showcase B1.07 / Desktop field pairs",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "Showcase B1.07    /    Corners mark EditorFieldRow · completion status"
+                  "content": "Showcase B1.07 / Desktop field pairs"
                 }
               }
             },
@@ -70505,14 +69425,14 @@
                   "id": "h6zeZv",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Boundary · Corners mark each accepted EditorFieldRow and EditorReadOnlyFields instance. No reusable boundary surrounds a pair of components.",
+                  "name": "Scope · The fields and saved values are separate accepted instances. The two-pair row is surrounding context.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Boundary · Corners mark each accepted EditorFieldRow and EditorReadOnlyFields instance. No reusable boundary surrounds a pair of components."
+                      "content": "Scope · The fields and saved values are separate accepted instances. The two-pair row is surrounding context."
                     }
                   }
                 },
@@ -70834,150 +69754,6 @@
                   "content": "Label check · 43 existing English Admin labels at 160 px. 32 used one line, 11 used two, and none used three. Examples include Configuration name, Recorded completion and Device tracking interval."
                 }
               }
-            },
-            {
-              "type": "rectangle",
-              "id": "toKbU",
-              "x": 48,
-              "y": 476,
-              "name": "Review outline · EditorFieldRow · Configuration name",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "g8iRla"
-                ],
-                "padding": 8
-              },
-              "width": 608,
-              "height": 77,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "ZKmXj",
-              "x": 672,
-              "y": 476,
-              "name": "Review outline · EditorFieldRow · Model",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "B7DIRi"
-                ],
-                "padding": 8
-              },
-              "width": 608,
-              "height": 74,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "OpLic",
-              "x": 48,
-              "y": 655,
-              "name": "Review outline · EditorReadOnlyFields · Distance (km)",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "I5Uv3"
-                ],
-                "padding": 8
-              },
-              "width": 608,
-              "height": 74,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "kTOd9",
-              "x": 672,
-              "y": 655,
-              "name": "Review outline · EditorReadOnlyFields · Ascent (m)",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "DkkvV"
-                ],
-                "padding": 8
-              },
-              "width": 608,
-              "height": 74,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "m3srK",
-              "x": 48,
-              "y": 729,
-              "name": "Review outline · EditorReadOnlyFields · Recorded completion",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "lzc0f"
-                ],
-                "padding": 8
-              },
-              "width": 608,
-              "height": 77,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "JrsWk",
-              "x": 672,
-              "y": 729,
-              "name": "Review outline · EditorFieldRow · Completion status",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "etVJq"
-                ],
-                "padding": 8
-              },
-              "width": 608,
-              "height": 77,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
             }
           ]
         },
@@ -70986,7 +69762,7 @@
           "id": "sRcG5",
           "x": 5056,
           "y": 0,
-          "name": "B2 · EditorActionGroup [Batch 2 · pending]",
+          "name": "B2 · EditorActionGroup [Batch 2 · accepted master]",
           "width": 1080,
           "fill": "$surface",
           "layout": "vertical",
@@ -70998,14 +69774,14 @@
               "id": "Kd6az",
               "type": "ref",
               "ref": "AazWk",
-              "name": "KV-74 / Phase B / Level 1 / Batch 2 / Owner review",
+              "name": "KV-74 / Phase B / Level 1 / Batch 2 / Owner accepted",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "KV-74 / Phase B / Level 1 / Batch 2 / Owner review"
+                  "content": "KV-74 / Phase B / Level 1 / Batch 2 / Owner accepted"
                 }
               }
             },
@@ -71076,14 +69852,14 @@
                   "id": "RKKZc",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Boundary · One dashed outline surrounds each complete EditorActionGroup variant. The buttons and their internal spacing are in scope. Captions, notes and the surrounding surface are showcase context.",
+                  "name": "Scope · EditorActionGroup contains the ordered buttons and their internal layout. Captions, notes and the surrounding surface are showcase context.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Boundary · One dashed outline surrounds each complete EditorActionGroup variant. The buttons and their internal spacing are in scope. Captions, notes and the surrounding surface are showcase context."
+                      "content": "Scope · EditorActionGroup contains the ordered buttons and their internal layout. Captions, notes and the surrounding surface are showcase context."
                     }
                   }
                 },
@@ -71106,14 +69882,14 @@
                   "id": "B8eo46",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Review gate · Verify compact grouping, size-based gaps and the single-row and wrapped destructive rules. Dialog, persistence and operation-feedback compositions remain deferred.",
+                  "name": "Accepted at 28f5d39 · Compact grouping, size-based gaps and both destructive rules. Dialog, persistence and operation-feedback compositions remain deferred.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Review gate · Verify compact grouping, size-based gaps and the single-row and wrapped destructive rules. Dialog, persistence and operation-feedback compositions remain deferred."
+                      "content": "Accepted at 28f5d39 · Compact grouping, size-based gaps and both destructive rules. Dialog, persistence and operation-feedback compositions remain deferred."
                     }
                   }
                 }
@@ -71131,14 +69907,14 @@
                   "id": "mTgKX",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Isolated master variants    ·    Dashed outlines show the component boundary",
+                  "name": "Accepted master · isolated layout states",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Isolated master variants    ·    Dashed outlines show the component boundary"
+                      "content": "Accepted master · isolated layout states"
                     }
                   }
                 },
@@ -71196,7 +69972,7 @@
                     {
                       "type": "variants",
                       "id": "Y8uNrC",
-                      "name": "EditorActionGroup [B · Level 1 · proposed]",
+                      "name": "EditorActionGroup",
                       "metadata": {
                         "type": "design-system",
                         "classification": "B",
@@ -71606,54 +70382,6 @@
                   ]
                 }
               ]
-            },
-            {
-              "type": "rectangle",
-              "id": "nVlDY",
-              "x": 36,
-              "y": 524,
-              "name": "Review outline · inline",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "nnyx0"
-                ],
-                "padding": 8
-              },
-              "width": 496,
-              "height": 74,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "GVJjL",
-              "x": 548,
-              "y": 524,
-              "name": "Review outline · stacked",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "q6dKS3"
-                ],
-                "padding": 8
-              },
-              "width": 496,
-              "height": 124,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
             }
           ]
         },
@@ -71662,7 +70390,7 @@
           "id": "V3btJ",
           "x": 6240,
           "y": 0,
-          "name": "B2.01 · Action order and placement [Batch 2 · pending]",
+          "name": "B2.01 · Action order and placement [Batch 2 · accepted review showcase]",
           "width": 1200,
           "fill": "$surface",
           "layout": "vertical",
@@ -71674,14 +70402,14 @@
               "id": "Pwgmv",
               "type": "ref",
               "ref": "AazWk",
-              "name": "KV-74 / Level 1 / Batch 2 / Action group placement study",
+              "name": "KV-74 / Phase B / Level 1 / Batch 2 / Owner accepted",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "KV-74 / Level 1 / Batch 2 / Action group placement study"
+                  "content": "KV-74 / Phase B / Level 1 / Batch 2 / Owner accepted"
                 }
               }
             },
@@ -71752,14 +70480,14 @@
                   "id": "x1MC5",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Boundary · Dashed outlines mark complete linked action groups and local comparisons of the proposed unit. Dialog titles, explanation, surfaces, padding and gutters are showcase context.",
+                  "name": "Scope · Action-group specimens demonstrate parent placement. Dialog titles, explanation, surfaces, padding and gutters are showcase context.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Boundary · Dashed outlines mark complete linked action groups and local comparisons of the proposed unit. Dialog titles, explanation, surfaces, padding and gutters are showcase context."
+                      "content": "Scope · Action-group specimens demonstrate parent placement. Dialog titles, explanation, surfaces, padding and gutters are showcase context."
                     }
                   }
                 },
@@ -71782,14 +70510,14 @@
                   "id": "Udorl",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Review gate · Confirm the compact cluster in both placements and the narrow linked group. Reusable confirmation dialogs and persistence compositions are deferred to Level 2.",
+                  "name": "Accepted context · Compact confirmation clusters retain their spacing and initial focus on Cancel. Reusable confirmation dialogs and persistence compositions are deferred to Level 2.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Review gate · Confirm the compact cluster in both placements and the narrow linked group. Reusable confirmation dialogs and persistence compositions are deferred to Level 2."
+                      "content": "Accepted context · Compact confirmation clusters retain their spacing and initial focus on Cancel. Reusable confirmation dialogs and persistence compositions are deferred to Level 2."
                     }
                   }
                 }
@@ -72368,126 +71096,6 @@
                   "content": "These two standard buttons keep the 12 px gap. Initial focus stays on Cancel."
                 }
               }
-            },
-            {
-              "type": "rectangle",
-              "id": "fV532",
-              "x": 48,
-              "y": 588,
-              "name": "Review outline · EditorActionGroup · Revoke credential / Cancel",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "xeMEe"
-                ],
-                "padding": 8
-              },
-              "width": 524,
-              "height": 74,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "IKJEX",
-              "x": 48,
-              "y": 806,
-              "name": "Review outline · EditorActionGroup · Move earlier / Move later",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "j9RkC0"
-                ],
-                "padding": 8
-              },
-              "width": 752,
-              "height": 74,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "D3UpaP",
-              "x": 856,
-              "y": 832,
-              "name": "Review outline · EditorActionGroup · Download original / Set as cover",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "qKsRy"
-                ],
-                "padding": 8
-              },
-              "width": 296,
-              "height": 124,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "AqdUf",
-              "x": 48,
-              "y": 1102,
-              "name": "Review outline · EditorActionGroup · Create credential / Cancel",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "master footprint",
-                "targets": [
-                  "urB5d"
-                ],
-                "padding": 8
-              },
-              "width": 1104,
-              "height": 74,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "K05xE",
-              "x": 787,
-              "y": 593,
-              "name": "Review outline · Distributed local placement",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "action group study",
-                "targets": [
-                  "cPg5q"
-                ],
-                "padding": 8
-              },
-              "width": 365,
-              "height": 64,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
             }
           ]
         },
@@ -72496,7 +71104,7 @@
           "id": "NCuxR",
           "x": 6240,
           "y": 1446,
-          "name": "B2.02 · Scoped feedback [Batch 2 · pending]",
+          "name": "B2.02 · Scoped feedback [Batch 2 · accepted review showcase]",
           "width": 1200,
           "fill": "$surface",
           "layout": "vertical",
@@ -72508,14 +71116,14 @@
               "id": "QE9ma",
               "type": "ref",
               "ref": "AazWk",
-              "name": "KV-74 / Phase B / Level 1 / Batch 2 / Owner review",
+              "name": "KV-74 / Phase B / Level 1 / Batch 2 / Owner accepted",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "KV-74 / Phase B / Level 1 / Batch 2 / Owner review"
+                  "content": "KV-74 / Phase B / Level 1 / Batch 2 / Owner accepted"
                 }
               }
             },
@@ -72586,14 +71194,14 @@
                   "id": "bAsra",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Boundary · Showcase only. Review the two MapShare failure messages before and after the command. Neither the messages nor the enclosing panels are reusable units under review here.",
+                  "name": "Scope · Before and after MapShare message placements are contextual specimens. The feedback, buttons and surrounding panels do not form an accepted operation master.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Boundary · Showcase only. Review the two MapShare failure messages before and after the command. Neither the messages nor the enclosing panels are reusable units under review here."
+                      "content": "Scope · Before and after MapShare message placements are contextual specimens. The feedback, buttons and surrounding panels do not form an accepted operation master."
                     }
                   }
                 },
@@ -72616,14 +71224,14 @@
                   "id": "BLmu1",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Review gate · Review the placement of the same MapShare failure before versus after its command. Idle, pending and retry-ready illustrate scope. Autosave and feedback containers are deferred to Level 2.",
+                  "name": "Deferred · Autosave and feedback containers remain for Level 2. Existing operation states and retry behaviour continue to apply.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Review gate · Review the placement of the same MapShare failure before versus after its command. Idle, pending and retry-ready illustrate scope. Autosave and feedback containers are deferred to Level 2."
+                      "content": "Deferred · Autosave and feedback containers remain for Level 2. Existing operation states and retry behaviour continue to apply."
                     }
                   }
                 }
@@ -73334,7 +71942,7 @@
           "id": "Y9m1Uh",
           "x": 6240,
           "y": 2772,
-          "name": "B2.03 · Button combinations and spacing [Batch 2 · pending]",
+          "name": "B2.03 · Button combinations and spacing [Batch 2 · accepted review showcase]",
           "width": 1200,
           "fill": "$surface",
           "layout": "vertical",
@@ -73346,14 +71954,14 @@
               "id": "pqCLs",
               "type": "ref",
               "ref": "AazWk",
-              "name": "KV-74 / Phase B / Level 1 / Batch 2 / Owner review",
+              "name": "KV-74 / Phase B / Level 1 / Batch 2 / Owner accepted",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "KV-74 / Phase B / Level 1 / Batch 2 / Owner review"
+                  "content": "KV-74 / Phase B / Level 1 / Batch 2 / Owner accepted"
                 }
               }
             },
@@ -73424,14 +72032,14 @@
                   "id": "fiZUg",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Boundary · Each dashed outline surrounds one complete action-group spacing specimen. These are local comparisons. Panels, headings, captions, surfaces and specimen gaps are showcase context.",
+                  "name": "Scope · Action-group specimens demonstrate the accepted spacing rules. Panels, headings, captions, surfaces and specimen gaps are showcase context.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Boundary · Each dashed outline surrounds one complete action-group spacing specimen. These are local comparisons. Panels, headings, captions, surfaces and specimen gaps are showcase context."
+                      "content": "Scope · Action-group specimens demonstrate the accepted spacing rules. Panels, headings, captions, surfaces and specimen gaps are showcase context."
                     }
                   }
                 },
@@ -73454,14 +72062,14 @@
                   "id": "ReaCX",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Review gate · Verify the standard gap across group sizes. B2.04 tests small groups. The four-command row is a stress test with separate save and cover scopes. Composition of save controls is deferred to Level 2.",
+                  "name": "Accepted spacing · The gap follows size. The four-command row illustrates fit with separate save and cover scopes. Composition of save controls is deferred to Level 2.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Review gate · Verify the standard gap across group sizes. B2.04 tests small groups. The four-command row is a stress test with separate save and cover scopes. Composition of save controls is deferred to Level 2."
+                      "content": "Accepted spacing · The gap follows size. The four-command row illustrates fit with separate save and cover scopes. Composition of save controls is deferred to Level 2."
                     }
                   }
                 }
@@ -74034,102 +72642,6 @@
                   ]
                 }
               ]
-            },
-            {
-              "type": "rectangle",
-              "id": "KUtuX",
-              "x": 48,
-              "y": 607,
-              "name": "Review outline · Visible gap 12 px · start",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "action group study",
-                "targets": [
-                  "Vqhq5"
-                ],
-                "padding": 8
-              },
-              "width": 359,
-              "height": 64,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "tMJa4",
-              "x": 48,
-              "y": 855,
-              "name": "Review outline · Visible gap 12 px · start",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "action group study",
-                "targets": [
-                  "Mne4D"
-                ],
-                "padding": 8
-              },
-              "width": 624,
-              "height": 64,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "AWEFQ",
-              "x": 48,
-              "y": 1103,
-              "name": "Review outline · Visible gap 12 px · start",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "action group study",
-                "targets": [
-                  "k1V5lD"
-                ],
-                "padding": 8
-              },
-              "width": 605,
-              "height": 64,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "SHIbf",
-              "x": 48,
-              "y": 1351,
-              "name": "Review outline · Visible gap 12 px · start",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "action group study",
-                "targets": [
-                  "hkDoV"
-                ],
-                "padding": 8
-              },
-              "width": 825,
-              "height": 64,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
             }
           ]
         },
@@ -74138,7 +72650,7 @@
           "id": "M6enP",
           "x": 7456,
           "y": 0,
-          "name": "B2.04 · Same commands at different widths [Batch 2 · pending]",
+          "name": "B2.04 · Same commands at different widths [Batch 2 · accepted review showcase]",
           "width": 1200,
           "fill": "$surface",
           "layout": "vertical",
@@ -74150,14 +72662,14 @@
               "id": "rO1i7",
               "type": "ref",
               "ref": "AazWk",
-              "name": "KV-74 / Phase B / Level 1 / Batch 2 / Owner review",
+              "name": "KV-74 / Phase B / Level 1 / Batch 2 / Owner accepted",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "KV-74 / Phase B / Level 1 / Batch 2 / Owner review"
+                  "content": "KV-74 / Phase B / Level 1 / Batch 2 / Owner accepted"
                 }
               }
             },
@@ -74228,14 +72740,14 @@
                   "id": "NSwjH",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Boundary · One dashed outline surrounds all buttons in each action group under B2 review, across every wrapped row. Captions, panels and comparison gutters are showcase context.",
+                  "name": "Scope · All buttons across wrapped rows form one EditorActionGroup. Captions, panels and comparison gutters are showcase context.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Boundary · One dashed outline surrounds all buttons in each action group under B2 review, across every wrapped row. Captions, panels and comparison gutters are showcase context."
+                      "content": "Scope · All buttons across wrapped rows form one EditorActionGroup. Captions, panels and comparison gutters are showcase context."
                     }
                   }
                 },
@@ -74258,14 +72770,14 @@
                   "id": "P5D98o",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Review gate · Verify both sizes across inline, wrapped and stacked layouts. When Delete wraps alone below equal-width siblings, it matches and aligns with the rightmost button above. Fully stacked buttons still fill the available width.",
+                  "name": "Accepted reflow · Right-aligned Delete matches the equal-width sibling above. Fully stacked buttons fill the available width.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Review gate · Verify both sizes across inline, wrapped and stacked layouts. When Delete wraps alone below equal-width siblings, it matches and aligns with the rightmost button above. Fully stacked buttons still fill the available width."
+                      "content": "Accepted reflow · Right-aligned Delete matches the equal-width sibling above. Fully stacked buttons fill the available width."
                     }
                   }
                 }
@@ -75240,181 +73752,6 @@
               ]
             },
             {
-              "type": "rectangle",
-              "id": "FDKdz",
-              "x": 48,
-              "y": 507,
-              "name": "Review outline · Visible gap 12 px · start",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "action group study",
-                "targets": [
-                  "OWdMx"
-                ],
-                "padding": 8
-              },
-              "width": 624,
-              "height": 64,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "CS39r",
-              "x": 48,
-              "y": 683,
-              "name": "Review outline · EditorActionGroup · complete wrapped specimen",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "action group study",
-                "targets": [
-                  "skCDH",
-                  "XJQmf"
-                ],
-                "padding": 8
-              },
-              "width": 528,
-              "height": 124,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "jDENQ",
-              "x": 632,
-              "y": 683,
-              "name": "Review outline · EditorActionGroup · complete wrapped specimen",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "action group study",
-                "targets": [
-                  "pSoYT",
-                  "yS6Ta",
-                  "fbDqz"
-                ],
-                "padding": 8
-              },
-              "width": 296,
-              "height": 184,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "PvpGa",
-              "x": 48,
-              "y": 1051,
-              "name": "Review outline · Visible gap 12 px · start",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "action group study",
-                "targets": [
-                  "ZAlR9"
-                ],
-                "padding": 8
-              },
-              "width": 605,
-              "height": 64,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "P7TkA",
-              "x": 48,
-              "y": 1153,
-              "name": "Review outline · EditorActionGroup · complete wrapped specimen",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "action group study",
-                "targets": [
-                  "YZSfS",
-                  "uICKv"
-                ],
-                "padding": 8
-              },
-              "width": 436,
-              "height": 124,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "I6Kywu",
-              "x": 488,
-              "y": 1153,
-              "name": "Review outline · EditorActionGroup · complete wrapped specimen",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "action group study",
-                "targets": [
-                  "Lp6lq",
-                  "tAMGD"
-                ],
-                "padding": 8
-              },
-              "width": 352,
-              "height": 124,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "U6Jma",
-              "x": 844,
-              "y": 1153,
-              "name": "Review outline · EditorActionGroup · complete wrapped specimen",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "action group study",
-                "targets": [
-                  "TUVQx",
-                  "Bz7wu",
-                  "Vh4KM"
-                ],
-                "padding": 8
-              },
-              "width": 304,
-              "height": 184,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
               "type": "frame",
               "id": "aH8E1",
               "name": "Gallery photo · 40 px small buttons",
@@ -75857,81 +74194,6 @@
                   "content": "The group spaces commands without reordering them. The parent supplies width and places the group within the panel. Widths here illustrate fit for these labels."
                 }
               }
-            },
-            {
-              "type": "rectangle",
-              "id": "QW7eG",
-              "x": 48,
-              "y": 1517,
-              "name": "Review outline · EditorActionGroup · complete small specimen",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "action group study",
-                "targets": [
-                  "QGXO9"
-                ],
-                "padding": 8
-              },
-              "width": 480,
-              "height": 56,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "SY7yS",
-              "x": 48,
-              "y": 1647,
-              "name": "Review outline · EditorActionGroup · complete small specimen",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "action group study",
-                "targets": [
-                  "YR7Yb",
-                  "TBwB0"
-                ],
-                "padding": 8
-              },
-              "width": 416,
-              "height": 104,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "Z4rQ12",
-              "x": 480,
-              "y": 1621,
-              "name": "Review outline · EditorActionGroup · complete small specimen",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "action group study",
-                "targets": [
-                  "FamfN",
-                  "QXZFH",
-                  "llKqk"
-                ],
-                "padding": 8
-              },
-              "width": 224,
-              "height": 152,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
             }
           ]
         },
@@ -75940,7 +74202,7 @@
           "id": "uvofJ",
           "x": 7456,
           "y": 1980,
-          "name": "B2.05 · Parent alignment and command order [Batch 2 · pending]",
+          "name": "B2.05 · Parent alignment and command order [Batch 2 · accepted review showcase]",
           "width": 1376,
           "fill": "$surface",
           "layout": "vertical",
@@ -75952,14 +74214,14 @@
               "id": "uuejW",
               "type": "ref",
               "ref": "AazWk",
-              "name": "KV-74 / Phase B / Level 1 / Batch 2 / Owner review",
+              "name": "KV-74 / Phase B / Level 1 / Batch 2 / Owner accepted",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "KV-74 / Phase B / Level 1 / Batch 2 / Owner review"
+                  "content": "KV-74 / Phase B / Level 1 / Batch 2 / Owner accepted"
                 }
               }
             },
@@ -76030,14 +74292,14 @@
                   "id": "eRsfh",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Boundary · Dashed outlines mark only the action groups under B2 review. The Hike Article textarea, panel headings, surfaces, helper copy and padding are showcase context.",
+                  "name": "Scope · Only action-group behaviour is established here. The Hike Article textarea, panel headings, surfaces, helper copy and padding are showcase context.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Boundary · Dashed outlines mark only the action groups under B2 review. The Hike Article textarea, panel headings, surfaces, helper copy and padding are showcase context."
+                      "content": "Scope · Only action-group behaviour is established here. The Hike Article textarea, panel headings, surfaces, helper copy and padding are showcase context."
                     }
                   }
                 },
@@ -76060,14 +74322,14 @@
                   "id": "oHQkq",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Review gate · Verify 32 px in the eligible single row and the right-aligned, matched-width Delete after wrapping. The textarea follows accepted field rules. Markdown-specific design is deferred to B6.",
+                  "name": "Accepted · Automatic 32 px separation on an eligible single row and matched-width, right-aligned Delete after wrapping. Markdown-specific design is deferred to B6.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Review gate · Verify 32 px in the eligible single row and the right-aligned, matched-width Delete after wrapping. The textarea follows accepted field rules. Markdown-specific design is deferred to B6."
+                      "content": "Accepted · Automatic 32 px separation on an eligible single row and matched-width, right-aligned Delete after wrapping. Markdown-specific design is deferred to B6."
                     }
                   }
                 }
@@ -76942,175 +75204,6 @@
                   "content": "Illustrative gallery group using existing commands. Delete still requires confirmation. No destructive separation applies after wrapping."
                 }
               }
-            },
-            {
-              "type": "rectangle",
-              "id": "n0C3fZ",
-              "x": 48,
-              "y": 549,
-              "name": "Review outline · Visible gap 12 px · start",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "action group study",
-                "targets": [
-                  "TFzxQ"
-                ],
-                "padding": 8
-              },
-              "width": 219,
-              "height": 64,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "iO4VE",
-              "x": 716,
-              "y": 549,
-              "name": "Review outline · Visible gap 12 px · start",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "action group study",
-                "targets": [
-                  "y1fchB"
-                ],
-                "padding": 8
-              },
-              "width": 376,
-              "height": 64,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "VBmAX",
-              "x": 301,
-              "y": 811,
-              "name": "Review outline · Visible gap 12 px · end",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "action group study",
-                "targets": [
-                  "BVvw9"
-                ],
-                "padding": 8
-              },
-              "width": 359,
-              "height": 64,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "n2oX8i",
-              "x": 969,
-              "y": 811,
-              "name": "Review outline · Visible gap 12 px · end",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "action group study",
-                "targets": [
-                  "r590A"
-                ],
-                "padding": 8
-              },
-              "width": 359,
-              "height": 64,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "zECOC",
-              "x": 48,
-              "y": 1145,
-              "name": "Review outline · Visible gap 12 px · start",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "action group study",
-                "targets": [
-                  "A9zCdR"
-                ],
-                "padding": 8
-              },
-              "width": 233,
-              "height": 64,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "JBzhy",
-              "x": 48,
-              "y": 1405,
-              "name": "Review outline · Distribute local clusters",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "action group study",
-                "targets": [
-                  "qic1b"
-                ],
-                "padding": 8
-              },
-              "width": 598,
-              "height": 64,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
-            },
-            {
-              "type": "rectangle",
-              "id": "y5QzKW",
-              "x": 48,
-              "y": 1649,
-              "name": "Review outline · EditorActionGroup · complete wrapped specimen",
-              "layoutPosition": "absolute",
-              "metadata": {
-                "type": "review-annotation",
-                "scope": "action group study",
-                "targets": [
-                  "mgT8w",
-                  "fZKsy"
-                ],
-                "padding": 8
-              },
-              "width": 464,
-              "height": 124,
-              "stroke": "$selection-mark",
-              "strokeWidth": 1,
-              "strokeDash": [
-                5,
-                4
-              ]
             }
           ]
         },
@@ -77119,7 +75212,7 @@
           "id": "ohdSO",
           "x": 7456,
           "y": 3902,
-          "name": "B2.06 · Operation feedback in context [Batch 2 · pending]",
+          "name": "B2.06 · Operation feedback in context [Batch 2 · accepted review showcase]",
           "width": 1232,
           "fill": "$surface",
           "layout": "vertical",
@@ -77131,14 +75224,14 @@
               "id": "WgeON",
               "type": "ref",
               "ref": "AazWk",
-              "name": "KV-74 / Phase B / Level 1 / Batch 2 / Owner review",
+              "name": "KV-74 / Phase B / Level 1 / Batch 2 / Owner accepted",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "KV-74 / Phase B / Level 1 / Batch 2 / Owner review"
+                  "content": "KV-74 / Phase B / Level 1 / Batch 2 / Owner accepted"
                 }
               }
             },
@@ -77209,14 +75302,14 @@
                   "id": "gAEQY",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Boundary · Showcase only. Review the overnight-stay autosave feedback and the stage-wand error. The feedback, buttons and surrounding panels do not form a proposed reusable unit here.",
+                  "name": "Scope · Showcase only. The feedback, buttons and surrounding panels illustrate existing operation scopes.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Boundary · Showcase only. Review the overnight-stay autosave feedback and the stage-wand error. The feedback, buttons and surrounding panels do not form a proposed reusable unit here."
+                      "content": "Scope · Showcase only. The feedback, buttons and surrounding panels illustrate existing operation scopes."
                     }
                   }
                 },
@@ -77239,14 +75332,14 @@
                   "id": "Wlg2T",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Review gate · Review whether the error is clearly tied to Enable and whether the autosave states read as one scope. MapShare success complements B2.02. Reusable operation and persistence compositions are deferred to Level 2.",
+                  "name": "Deferred · Reusable operation and persistence compositions remain for Level 2.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Review gate · Review whether the error is clearly tied to Enable and whether the autosave states read as one scope. MapShare success complements B2.02. Reusable operation and persistence compositions are deferred to Level 2."
+                      "content": "Deferred · Reusable operation and persistence compositions remain for Level 2."
                     }
                   }
                 }
