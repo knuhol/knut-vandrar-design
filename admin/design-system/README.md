@@ -26,7 +26,7 @@ The final Phase A Pencil file has SHA-256 `afaea90bf643a95baf5be1b41972b8fffda76
 
 ## Phase B review convention
 
-Every review frame has a **Review only** block identifying the component boundary, component and parent responsibilities, and the current approval gate. Cyan corners mark the exact footprint of an isolated master variant or a linked instance. Grey corners identify a local comparison and sit clear of its visible edges. Feedback-only showcases have no reusable master boundary.
+Every review frame has a **Review only** block identifying the component boundary, component and parent responsibilities, and the current approval gate. Enclose each complete review unit in one continuous 1 px dashed outline using the existing light selection-indicator colour, with 8 px of review-only clearance on every side. An action-group outline encloses all its buttons across every wrapped row. Keep headings, surfaces and other showcase context outside the outline unless they belong to a separately identified review unit. Feedback-only showcases have no reusable boundary.
 
 Name which slots and spacing the component owns. Identify the surrounding headings, surfaces, messages, spacing and arrangements that the parent supplies. State which decisions are open, which rules are already approved, and which compositions belong to a later batch or level. Keep all review notes and markers outside the reusable definitions and their instances.
 
