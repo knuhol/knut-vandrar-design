@@ -70230,6 +70230,2306 @@
               ]
             }
           ]
+        },
+        {
+          "type": "frame",
+          "id": "sRcG5",
+          "x": 5056,
+          "y": 0,
+          "name": "B2 · EditorActionGroup [Batch 2 · pending]",
+          "width": 1080,
+          "fill": "$surface",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 32,
+          "clip": true,
+          "children": [
+            {
+              "id": "Kd6az",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "KV-74 / Phase B / Level 1 / Batch 2 / Owner review",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "KV-74 / Phase B / Level 1 / Batch 2 / Owner review"
+                }
+              }
+            },
+            {
+              "id": "biNMM",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "B2 · EditorActionGroup",
+              "variant": {
+                "role": "title"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "z2hPXI": {
+                  "content": "B2 · EditorActionGroup"
+                }
+              }
+            },
+            {
+              "id": "RNbd9",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Organises ordered commands on their parent surface. Use the same group when space requires a second row.",
+              "variant": {
+                "role": "body"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "hcias": {
+                  "content": "Organises ordered commands on their parent surface. Use the same group when space requires a second row."
+                }
+              }
+            },
+            {
+              "type": "frame",
+              "id": "MLvYY",
+              "name": "Isolation · review only",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": "$space-12",
+              "children": [
+                {
+                  "id": "mTgKX",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Isolated master variants    ·    Corner marks show the component boundary",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "Isolated master variants    ·    Corner marks show the component boundary"
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "BXmq0",
+                  "name": "Variant captions · outside components",
+                  "width": "fill_container",
+                  "gap": 32,
+                  "padding": [
+                    0,
+                    12
+                  ],
+                  "children": [
+                    {
+                      "id": "Tkq2t",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Inline commands",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Inline commands"
+                        }
+                      }
+                    },
+                    {
+                      "id": "lcXDE",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Commands on separate rows",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Commands on separate rows"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Rri05",
+                  "name": "Boundary annotations and masters",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "padding": 12,
+                  "children": [
+                    {
+                      "type": "variants",
+                      "id": "Y8uNrC",
+                      "name": "EditorActionGroup [B · Level 1 · proposed]",
+                      "metadata": {
+                        "type": "design-system",
+                        "classification": "B",
+                        "level": 1,
+                        "batch": 1,
+                        "approval": "pending",
+                        "exportName": "EditorActionGroup"
+                      },
+                      "width": "fill_container",
+                      "gap": 32,
+                      "reusable": {
+                        "layout": [
+                          "inline",
+                          "stacked"
+                        ]
+                      },
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "nnyx0",
+                          "name": "inline",
+                          "width": "fill_container",
+                          "reusable": {
+                            "layout": "inline"
+                          },
+                          "gap": 2,
+                          "padding": [
+                            0,
+                            -5
+                          ],
+                          "slot": [
+                            "RSydl"
+                          ],
+                          "children": [
+                            {
+                              "id": "lRiPD",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Save",
+                              "variant": {
+                                "tone": "primary",
+                                "state": "rest",
+                                "size": "standard"
+                              },
+                              "descendants": {
+                                "FvrBC": {
+                                  "enabled": false
+                                },
+                                "mhKpb": {
+                                  "content": "Save"
+                                }
+                              }
+                            },
+                            {
+                              "id": "J8rzZS",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Cancel",
+                              "variant": {
+                                "tone": "ordinary",
+                                "state": "rest",
+                                "size": "standard"
+                              },
+                              "descendants": {
+                                "udvcb": {
+                                  "enabled": false
+                                },
+                                "FT6SR": {
+                                  "content": "Cancel"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "q6dKS3",
+                          "name": "stacked",
+                          "width": "fill_container",
+                          "reusable": {
+                            "layout": "stacked"
+                          },
+                          "layout": "vertical",
+                          "gap": 2,
+                          "padding": -5,
+                          "slot": [
+                            "RSydl"
+                          ],
+                          "children": [
+                            {
+                              "id": "VynLE",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Save",
+                              "variant": {
+                                "tone": "primary",
+                                "state": "rest",
+                                "size": "standard"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "bF0bd": {
+                                  "width": "fill_container"
+                                },
+                                "FvrBC": {
+                                  "enabled": false
+                                },
+                                "mhKpb": {
+                                  "content": "Save"
+                                }
+                              }
+                            },
+                            {
+                              "id": "OHC2M",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Cancel",
+                              "variant": {
+                                "tone": "ordinary",
+                                "state": "rest",
+                                "size": "standard"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "l2sjq": {
+                                  "width": "fill_container"
+                                },
+                                "udvcb": {
+                                  "enabled": false
+                                },
+                                "FT6SR": {
+                                  "content": "Cancel"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "xNT49",
+                      "x": 8,
+                      "y": 8,
+                      "name": "Review overlay · inline",
+                      "layoutPosition": "absolute",
+                      "metadata": {
+                        "type": "review-annotation",
+                        "target": "Y8uNrC",
+                        "variant": "inline"
+                      },
+                      "width": 488,
+                      "height": 66,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "K3viCU",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Boundary corner",
+                          "width": 12,
+                          "height": 2,
+                          "fill": "$selection-mark"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "hsuwC",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Boundary corner",
+                          "width": 2,
+                          "height": 12,
+                          "fill": "$selection-mark"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "wQsZz",
+                          "x": 0,
+                          "y": 64,
+                          "name": "Boundary corner",
+                          "width": 12,
+                          "height": 2,
+                          "fill": "$selection-mark"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "uMULX",
+                          "x": 0,
+                          "y": 54,
+                          "name": "Boundary corner",
+                          "width": 2,
+                          "height": 12,
+                          "fill": "$selection-mark"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "PXbhi",
+                          "x": 476,
+                          "y": 0,
+                          "name": "Boundary corner",
+                          "width": 12,
+                          "height": 2,
+                          "fill": "$selection-mark"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "uvETJ",
+                          "x": 486,
+                          "y": 0,
+                          "name": "Boundary corner",
+                          "width": 2,
+                          "height": 12,
+                          "fill": "$selection-mark"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "RbESB",
+                          "x": 476,
+                          "y": 64,
+                          "name": "Boundary corner",
+                          "width": 12,
+                          "height": 2,
+                          "fill": "$selection-mark"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "pgLb3",
+                          "x": 486,
+                          "y": 54,
+                          "name": "Boundary corner",
+                          "width": 2,
+                          "height": 12,
+                          "fill": "$selection-mark"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "KK1Wt",
+                      "x": 520,
+                      "y": 8,
+                      "name": "Review overlay · stacked",
+                      "layoutPosition": "absolute",
+                      "metadata": {
+                        "type": "review-annotation",
+                        "target": "Y8uNrC",
+                        "variant": "stacked"
+                      },
+                      "width": 488,
+                      "height": 116,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "y18pn",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Boundary corner",
+                          "width": 12,
+                          "height": 2,
+                          "fill": "$selection-mark"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "eznxZ",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Boundary corner",
+                          "width": 2,
+                          "height": 12,
+                          "fill": "$selection-mark"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "boGjb",
+                          "x": 0,
+                          "y": 114,
+                          "name": "Boundary corner",
+                          "width": 12,
+                          "height": 2,
+                          "fill": "$selection-mark"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "M4TrAl",
+                          "x": 0,
+                          "y": 104,
+                          "name": "Boundary corner",
+                          "width": 2,
+                          "height": 12,
+                          "fill": "$selection-mark"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "ryFnp",
+                          "x": 476,
+                          "y": 0,
+                          "name": "Boundary corner",
+                          "width": 12,
+                          "height": 2,
+                          "fill": "$selection-mark"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "z5Boo",
+                          "x": 486,
+                          "y": 0,
+                          "name": "Boundary corner",
+                          "width": 2,
+                          "height": 12,
+                          "fill": "$selection-mark"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "KICVS",
+                          "x": 476,
+                          "y": 114,
+                          "name": "Boundary corner",
+                          "width": 12,
+                          "height": 2,
+                          "fill": "$selection-mark"
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "X8brUs",
+                          "x": 486,
+                          "y": 104,
+                          "name": "Boundary corner",
+                          "width": 2,
+                          "height": 12,
+                          "fill": "$selection-mark"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "BfaEs",
+              "name": "Anatomy · review annotations",
+              "width": "fill_container",
+              "gap": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "PNo6O",
+                  "name": "Required slot",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": "$space-4",
+                  "children": [
+                    {
+                      "id": "B9DDB",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Required slot",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Required slot"
+                        }
+                      }
+                    },
+                    {
+                      "id": "tW3L2",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "One or more ordered approved Button atoms. Each keeps its role, state, accessible name and target.",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "One or more ordered approved Button atoms. Each keeps its role, state, accessible name and target."
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "WxtHh",
+                  "name": "Optional content",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": "$space-4",
+                  "children": [
+                    {
+                      "id": "nXtda",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Optional content",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Optional content"
+                        }
+                      }
+                    },
+                    {
+                      "id": "RgcxT",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Additional sibling actions use the same slot. Explanations, progress and scoped feedback are owned by the surrounding context.",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Additional sibling actions use the same slot. Explanations, progress and scoped feedback are owned by the surrounding context."
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "gVlMJ",
+              "name": "Anatomy · review annotations",
+              "width": "fill_container",
+              "gap": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "haBtg",
+                  "name": "Group owns",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": "$space-4",
+                  "children": [
+                    {
+                      "id": "jgWqn",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Group owns",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Group owns"
+                        }
+                      }
+                    },
+                    {
+                      "id": "m2ZHj",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Proposed 12 px between visible button edges. The group accounts for the atoms’ focus clearance. Buttons keep their 128 px standard minimum. Wrap whole buttons before labels break or padding shrinks. A lone button fills its narrow row.",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Proposed 12 px between visible button edges. The group accounts for the atoms’ focus clearance. Buttons keep their 128 px standard minimum. Wrap whole buttons before labels break or padding shrinks. A lone button fills its narrow row."
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "qeFH8",
+                  "name": "Parent owns",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": "$space-4",
+                  "children": [
+                    {
+                      "id": "kr3e6",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Parent owns",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Parent owns"
+                        }
+                      }
+                    },
+                    {
+                      "id": "ewf6k",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Action order, priority and availability, outer alignment, width and reflow trigger. The parent also owns focus policy, confirmation and operation state.",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Action order, priority and availability, outer alignment, width and reflow trigger. The parent also owns focus policy, confirmation and operation state."
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "MdXZ6",
+              "name": "Anatomy · review annotations",
+              "width": "fill_container",
+              "gap": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "YZBPt",
+                  "name": "Pencil variants",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": "$space-4",
+                  "children": [
+                    {
+                      "id": "HHoV1",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Pencil variants",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Pencil variants"
+                        }
+                      }
+                    },
+                    {
+                      "id": "fkcJT",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Inline and stacked references demonstrate the two endpoints. Pencil uses explicit layouts because its frames do not wrap automatically.",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Inline and stacked references demonstrate the two endpoints. Pencil uses explicit layouts because its frames do not wrap automatically."
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ZrAFC",
+                  "name": "Owner decision",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": "$space-4",
+                  "children": [
+                    {
+                      "id": "Dr0cA",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Owner decision",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Owner decision"
+                        }
+                      }
+                    },
+                    {
+                      "id": "QMGvJ",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Compare 8 and 12 px spacing and compact vs distributed placement. The group has no surface, stroke, shadow or elevation.",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Compare 8 and 12 px spacing and compact vs distributed placement. The group has no surface, stroke, shadow or elevation."
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "V3btJ",
+          "x": 6240,
+          "y": 0,
+          "name": "B2.01 · Action order and placement [Batch 2 · pending]",
+          "width": 1200,
+          "fill": "$surface",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 32,
+          "clip": true,
+          "children": [
+            {
+              "id": "Pwgmv",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "KV-74 / Level 1 / Batch 2 / Corners mark the linked action group",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "KV-74 / Level 1 / Batch 2 / Corners mark the linked action group"
+                }
+              }
+            },
+            {
+              "id": "orDC3",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "B2.01 · Action order and placement",
+              "variant": {
+                "role": "title"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "z2hPXI": {
+                  "content": "B2.01 · Action order and placement"
+                }
+              }
+            },
+            {
+              "id": "T6r6y7",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Compare placement with the same commands and the same reading and keyboard order. Dialog and save containers are context only.",
+              "variant": {
+                "role": "body"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "hcias": {
+                  "content": "Compare placement with the same commands and the same reading and keyboard order. Dialog and save containers are context only."
+                }
+              }
+            },
+            {
+              "type": "frame",
+              "id": "m0GzP",
+              "name": "Same destructive confirmation, two alignments",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "szwlt",
+                  "name": "A · Compact cluster",
+                  "width": "fill_container",
+                  "fill": "$group-surface",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "gap": "$space-16",
+                  "padding": "$space-24",
+                  "children": [
+                    {
+                      "id": "yyUbq",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "A · Compact cluster",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "A · Compact cluster"
+                        }
+                      }
+                    },
+                    {
+                      "id": "R3Xt8",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Revoke “Route import”?",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Revoke “Route import”?"
+                        }
+                      }
+                    },
+                    {
+                      "id": "k2WPS",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Revoking this credential ends its access immediately.",
+                      "variant": {
+                        "role": "body"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "hcias": {
+                          "content": "Revoking this credential ends its access immediately."
+                        }
+                      }
+                    },
+                    {
+                      "id": "xeMEe",
+                      "type": "ref",
+                      "ref": "Y8uNrC",
+                      "variant": {
+                        "layout": "inline"
+                      },
+                      "width": "fill_container",
+                      "name": "EditorActionGroup · Revoke credential / Cancel",
+                      "descendants": {
+                        "lRiPD": {
+                          "id": "Jaohj",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Revoke credential",
+                          "variant": {
+                            "tone": "destructive",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "ZDk1J": {
+                              "enabled": false
+                            },
+                            "Jrvz5": {
+                              "content": "Revoke credential"
+                            }
+                          }
+                        },
+                        "J8rzZS": {
+                          "id": "aOZS4",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Cancel",
+                          "variant": {
+                            "tone": "ordinary",
+                            "state": "focus",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "VhUES": {
+                              "enabled": false
+                            },
+                            "gJ6YD": {
+                              "content": "Cancel"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Dh4b8",
+                  "name": "B · Distributed across the dialog",
+                  "width": "fill_container",
+                  "fill": "$group-surface",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "gap": "$space-16",
+                  "padding": "$space-24",
+                  "children": [
+                    {
+                      "id": "M1jGky",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "B · Distributed across the dialog",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "B · Distributed across the dialog"
+                        }
+                      }
+                    },
+                    {
+                      "id": "D5p3m",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Revoke “Route import”?",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Revoke “Route import”?"
+                        }
+                      }
+                    },
+                    {
+                      "id": "SQGaQ",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Revoking this credential ends its access immediately.",
+                      "variant": {
+                        "role": "body"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "hcias": {
+                          "content": "Revoking this credential ends its access immediately."
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "cPg5q",
+                      "name": "Distributed local placement",
+                      "width": "fill_container",
+                      "gap": 24,
+                      "padding": [
+                        0,
+                        -5
+                      ],
+                      "justifyContent": "space_between",
+                      "children": [
+                        {
+                          "id": "NvBT9",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Revoke credential",
+                          "variant": {
+                            "tone": "destructive",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "ZDk1J": {
+                              "enabled": false
+                            },
+                            "Jrvz5": {
+                              "content": "Revoke credential"
+                            }
+                          }
+                        },
+                        {
+                          "id": "p6IDH",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Cancel",
+                          "variant": {
+                            "tone": "ordinary",
+                            "state": "focus",
+                            "size": "standard"
+                          },
+                          "descendants": {
+                            "VhUES": {
+                              "enabled": false
+                            },
+                            "gJ6YD": {
+                              "content": "Cancel"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "K8Nc4",
+              "name": "Comparable commands and shape of reflow",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "SjFsK",
+                  "name": "Gallery photo actions",
+                  "width": "fill_container",
+                  "stroke": "$panel-outline-hike",
+                  "strokeWidth": "$hairline",
+                  "strokeAlignment": "inner",
+                  "fill": "$panel-hike",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "aQvRK",
+                      "name": "Entity leading edge",
+                      "width": "fill_container",
+                      "stroke": "$entity-hike",
+                      "strokeWidth": {
+                        "left": 4
+                      },
+                      "strokeAlignment": "inner",
+                      "cornerRadius": "$corner",
+                      "layout": "vertical",
+                      "gap": "$space-16",
+                      "padding": "$space-24",
+                      "children": [
+                        {
+                          "id": "cocyL",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Gallery photo",
+                          "variant": {
+                            "role": "panel"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "e5V4aR": {
+                              "content": "Gallery photo"
+                            }
+                          }
+                        },
+                        {
+                          "id": "PFDc9",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Comparable commands · 8 px between visible edges",
+                          "variant": {
+                            "role": "meta"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "W8BkX5": {
+                              "content": "Comparable commands · 8 px between visible edges"
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "HAvNY",
+                          "name": "Local 8 px comparison",
+                          "width": "fill_container",
+                          "gap": -2,
+                          "padding": [
+                            0,
+                            -5
+                          ],
+                          "children": [
+                            {
+                              "id": "QGUap",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Move earlier",
+                              "variant": {
+                                "tone": "ordinary",
+                                "state": "rest",
+                                "size": "standard"
+                              },
+                              "descendants": {
+                                "udvcb": {
+                                  "enabled": false
+                                },
+                                "FT6SR": {
+                                  "content": "Move earlier"
+                                }
+                              }
+                            },
+                            {
+                              "id": "SOZfq",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Move later",
+                              "variant": {
+                                "tone": "ordinary",
+                                "state": "rest",
+                                "size": "standard"
+                              },
+                              "descendants": {
+                                "udvcb": {
+                                  "enabled": false
+                                },
+                                "FT6SR": {
+                                  "content": "Move later"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "GV6mo",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Same commands · 12 px between visible edges",
+                          "variant": {
+                            "role": "meta"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "W8BkX5": {
+                              "content": "Same commands · 12 px between visible edges"
+                            }
+                          }
+                        },
+                        {
+                          "id": "j9RkC0",
+                          "type": "ref",
+                          "ref": "Y8uNrC",
+                          "name": "EditorActionGroup · Move earlier / Move later",
+                          "variant": {
+                            "layout": "inline"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "lRiPD": {
+                              "id": "yBv4R",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Move earlier",
+                              "variant": {
+                                "tone": "ordinary",
+                                "state": "rest",
+                                "size": "standard"
+                              },
+                              "descendants": {
+                                "udvcb": {
+                                  "enabled": false
+                                },
+                                "FT6SR": {
+                                  "content": "Move earlier"
+                                }
+                              }
+                            },
+                            "J8rzZS": {
+                              "id": "tEjre",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Move later",
+                              "variant": {
+                                "tone": "ordinary",
+                                "state": "rest",
+                                "size": "standard"
+                              },
+                              "descendants": {
+                                "udvcb": {
+                                  "enabled": false
+                                },
+                                "FT6SR": {
+                                  "content": "Move later"
+                                }
+                              }
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "xF1Qn",
+                  "name": "Narrow gallery photo",
+                  "width": 328,
+                  "stroke": "$panel-outline-hike",
+                  "strokeWidth": "$hairline",
+                  "strokeAlignment": "inner",
+                  "fill": "$panel-hike",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "pJ15y",
+                      "name": "Entity leading edge",
+                      "width": "fill_container",
+                      "stroke": "$entity-hike",
+                      "strokeWidth": {
+                        "left": 4
+                      },
+                      "strokeAlignment": "inner",
+                      "cornerRadius": "$corner",
+                      "layout": "vertical",
+                      "gap": "$space-16",
+                      "padding": "$space-24",
+                      "children": [
+                        {
+                          "id": "Qo81T",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Gallery photo",
+                          "variant": {
+                            "role": "panel"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "e5V4aR": {
+                              "content": "Gallery photo"
+                            }
+                          }
+                        },
+                        {
+                          "id": "EqbTx",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "280 px available · preserve command order",
+                          "variant": {
+                            "role": "meta"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "W8BkX5": {
+                              "content": "280 px available · preserve command order"
+                            }
+                          }
+                        },
+                        {
+                          "id": "qKsRy",
+                          "type": "ref",
+                          "ref": "Y8uNrC",
+                          "variant": {
+                            "layout": "stacked"
+                          },
+                          "width": "fill_container",
+                          "name": "EditorActionGroup · Download original / Set as cover",
+                          "descendants": {
+                            "VynLE": {
+                              "id": "F6Ijq",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Download original",
+                              "variant": {
+                                "tone": "ordinary",
+                                "state": "rest",
+                                "size": "standard"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "l2sjq": {
+                                  "width": "fill_container"
+                                },
+                                "udvcb": {
+                                  "enabled": false
+                                },
+                                "FT6SR": {
+                                  "content": "Download original"
+                                }
+                              }
+                            },
+                            "OHC2M": {
+                              "id": "ElZmr",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Set as cover",
+                              "variant": {
+                                "tone": "meaningful",
+                                "state": "rest",
+                                "size": "standard"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "kAUvj": {
+                                  "width": "fill_container"
+                                },
+                                "B3szK": {
+                                  "enabled": false
+                                },
+                                "K98UC": {
+                                  "content": "Set as cover"
+                                }
+                              }
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "WaXkW",
+              "name": "Credential creation excerpt",
+              "width": "fill_container",
+              "fill": "$group-surface",
+              "cornerRadius": "$corner",
+              "layout": "vertical",
+              "gap": "$space-16",
+              "padding": "$space-24",
+              "children": [
+                {
+                  "id": "Dv8OH",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Create credential",
+                  "variant": {
+                    "role": "panel"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "e5V4aR": {
+                      "content": "Create credential"
+                    }
+                  }
+                },
+                {
+                  "id": "OkTti",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Route import · Read hikes",
+                  "variant": {
+                    "role": "body"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "hcias": {
+                      "content": "Route import · Read hikes"
+                    }
+                  }
+                },
+                {
+                  "id": "urB5d",
+                  "type": "ref",
+                  "ref": "Y8uNrC",
+                  "variant": {
+                    "layout": "inline"
+                  },
+                  "width": "fill_container",
+                  "name": "EditorActionGroup · Create credential / Cancel",
+                  "descendants": {
+                    "lRiPD": {
+                      "id": "p9pz37",
+                      "type": "ref",
+                      "ref": "RSydl",
+                      "name": "Create credential",
+                      "variant": {
+                        "tone": "primary",
+                        "state": "rest",
+                        "size": "standard"
+                      },
+                      "descendants": {
+                        "FvrBC": {
+                          "enabled": false
+                        },
+                        "mhKpb": {
+                          "content": "Create credential"
+                        }
+                      }
+                    },
+                    "J8rzZS": {
+                      "id": "SzOPi",
+                      "type": "ref",
+                      "ref": "RSydl",
+                      "name": "Cancel",
+                      "variant": {
+                        "tone": "ordinary",
+                        "state": "rest",
+                        "size": "standard"
+                      },
+                      "descendants": {
+                        "udvcb": {
+                          "enabled": false
+                        },
+                        "FT6SR": {
+                          "content": "Cancel"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "cmJkT",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Review · Choose a default gap and whether destructive confirmations benefit from separation. Keep initial focus on Cancel in both examples.",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "Review · Choose a default gap and whether destructive confirmations benefit from separation. Keep initial focus on Cancel in both examples."
+                }
+              }
+            },
+            {
+              "type": "frame",
+              "id": "T5jfM",
+              "x": 52,
+              "y": 932,
+              "name": "Review overlay · linked action group footprint",
+              "layoutPosition": "absolute",
+              "metadata": {
+                "type": "review-annotation",
+                "target": "urB5d",
+                "scope": "showcase only"
+              },
+              "width": 1096,
+              "height": 66,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "h4z2qN",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Boundary corner",
+                  "width": 12,
+                  "height": 2,
+                  "fill": "$selection-mark"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "beLy3",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Boundary corner",
+                  "width": 2,
+                  "height": 12,
+                  "fill": "$selection-mark"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "hLwsK",
+                  "x": 0,
+                  "y": 64,
+                  "name": "Boundary corner",
+                  "width": 12,
+                  "height": 2,
+                  "fill": "$selection-mark"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "wj26X",
+                  "x": 0,
+                  "y": 54,
+                  "name": "Boundary corner",
+                  "width": 2,
+                  "height": 12,
+                  "fill": "$selection-mark"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "a6aEd9",
+                  "x": 1084,
+                  "y": 0,
+                  "name": "Boundary corner",
+                  "width": 12,
+                  "height": 2,
+                  "fill": "$selection-mark"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "dRKnA",
+                  "x": 1094,
+                  "y": 0,
+                  "name": "Boundary corner",
+                  "width": 2,
+                  "height": 12,
+                  "fill": "$selection-mark"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "tAaY4",
+                  "x": 1084,
+                  "y": 64,
+                  "name": "Boundary corner",
+                  "width": 12,
+                  "height": 2,
+                  "fill": "$selection-mark"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "C9PJtB",
+                  "x": 1094,
+                  "y": 54,
+                  "name": "Boundary corner",
+                  "width": 2,
+                  "height": 12,
+                  "fill": "$selection-mark"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "NCuxR",
+          "x": 6240,
+          "y": 1230,
+          "name": "B2.02 · Scoped feedback [Batch 2 · pending]",
+          "width": 1200,
+          "fill": "$surface",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 32,
+          "clip": true,
+          "children": [
+            {
+              "id": "QE9ma",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "KV-74 / Phase B / Level 1 / Batch 2 / Owner review",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "KV-74 / Phase B / Level 1 / Batch 2 / Owner review"
+                }
+              }
+            },
+            {
+              "id": "Gg6I8",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "B2.02 · Scoped feedback",
+              "variant": {
+                "role": "title"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "z2hPXI": {
+                  "content": "B2.02 · Scoped feedback"
+                }
+              }
+            },
+            {
+              "id": "p3oGO",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "The test keeps its action footprint and allows retry through the same command. Compare where the explanation is read.",
+              "variant": {
+                "role": "body"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "hcias": {
+                  "content": "The test keeps its action footprint and allows retry through the same command. Compare where the explanation is read."
+                }
+              }
+            },
+            {
+              "type": "frame",
+              "id": "P7IRko",
+              "name": "Test connection lifecycle",
+              "width": "fill_container",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "oI9LR",
+                  "name": "Not tested",
+                  "width": "fill_container",
+                  "stroke": "$panel-outline-garmin",
+                  "strokeWidth": "$hairline",
+                  "strokeAlignment": "inner",
+                  "fill": "$panel-garmin",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "tjeex",
+                      "name": "Entity leading edge",
+                      "width": "fill_container",
+                      "stroke": "$entity-garmin",
+                      "strokeWidth": {
+                        "left": 4
+                      },
+                      "strokeAlignment": "inner",
+                      "cornerRadius": "$corner",
+                      "layout": "vertical",
+                      "gap": "$space-16",
+                      "padding": "$space-24",
+                      "children": [
+                        {
+                          "id": "FYqkS",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Not tested",
+                          "variant": {
+                            "role": "panel"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "e5V4aR": {
+                              "content": "Not tested"
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "vOV1p",
+                          "name": "Visible button alignment",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "padding": [
+                            0,
+                            -5
+                          ],
+                          "children": [
+                            {
+                              "id": "L3jcW",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Test MapShare connection",
+                              "variant": {
+                                "tone": "ordinary",
+                                "state": "idle with pending label",
+                                "size": "standard"
+                              },
+                              "width": 298,
+                              "descendants": {
+                                "CF3z4": {
+                                  "width": "fill_container"
+                                },
+                                "hOx77": {
+                                  "enabled": false
+                                },
+                                "bnBHH": {
+                                  "content": "Test MapShare connection"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "ltFHZ",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "The saved connection has not been tested.",
+                          "variant": {
+                            "role": "meta"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "W8BkX5": {
+                              "content": "The saved connection has not been tested."
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Etfvc",
+                  "name": "Testing",
+                  "width": "fill_container",
+                  "stroke": "$panel-outline-garmin",
+                  "strokeWidth": "$hairline",
+                  "strokeAlignment": "inner",
+                  "fill": "$panel-garmin",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "l8Szg",
+                      "name": "Entity leading edge",
+                      "width": "fill_container",
+                      "stroke": "$entity-garmin",
+                      "strokeWidth": {
+                        "left": 4
+                      },
+                      "strokeAlignment": "inner",
+                      "cornerRadius": "$corner",
+                      "layout": "vertical",
+                      "gap": "$space-16",
+                      "padding": "$space-24",
+                      "children": [
+                        {
+                          "id": "xP04V",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Testing",
+                          "variant": {
+                            "role": "panel"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "e5V4aR": {
+                              "content": "Testing"
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "eQIEe",
+                          "name": "Visible button alignment",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "padding": [
+                            0,
+                            -5
+                          ],
+                          "children": [
+                            {
+                              "id": "yGexE",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Testing connection…",
+                              "variant": {
+                                "tone": "ordinary",
+                                "state": "pending",
+                                "size": "standard"
+                              },
+                              "width": 298,
+                              "descendants": {
+                                "RNFBX": {
+                                  "width": "fill_container"
+                                },
+                                "Bj64Y": {
+                                  "content": "Testing connection…"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "BEWPh",
+                  "name": "Failed · retry available",
+                  "width": "fill_container",
+                  "stroke": "$panel-outline-garmin",
+                  "strokeWidth": "$hairline",
+                  "strokeAlignment": "inner",
+                  "fill": "$panel-garmin",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ia8Oo",
+                      "name": "Entity leading edge",
+                      "width": "fill_container",
+                      "stroke": "$entity-garmin",
+                      "strokeWidth": {
+                        "left": 4
+                      },
+                      "strokeAlignment": "inner",
+                      "cornerRadius": "$corner",
+                      "layout": "vertical",
+                      "gap": "$space-16",
+                      "padding": "$space-24",
+                      "children": [
+                        {
+                          "id": "UQjFv",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Failed · retry available",
+                          "variant": {
+                            "role": "panel"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "e5V4aR": {
+                              "content": "Failed · retry available"
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "HX1em",
+                          "name": "Visible button alignment",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "padding": [
+                            0,
+                            -5
+                          ],
+                          "children": [
+                            {
+                              "id": "rYiKP",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Test MapShare connection",
+                              "variant": {
+                                "tone": "ordinary",
+                                "state": "idle with pending label",
+                                "size": "standard"
+                              },
+                              "width": 298,
+                              "descendants": {
+                                "CF3z4": {
+                                  "width": "fill_container"
+                                },
+                                "hOx77": {
+                                  "enabled": false
+                                },
+                                "bnBHH": {
+                                  "content": "Test MapShare connection"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "E9o8R",
+                          "type": "ref",
+                          "ref": "W6F6kQ",
+                          "name": "Could not test the saved connection.",
+                          "variant": {
+                            "severity": "error"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "CKaeg": {
+                              "content": "Could not test the saved connection.",
+                              "width": "fill_container",
+                              "textGrowth": "fixed-width"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "HPhdH",
+              "name": "Placement alternatives with identical feedback",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Y9ar9",
+                  "name": "A · Feedback before the command",
+                  "width": "fill_container",
+                  "stroke": "$panel-outline-garmin",
+                  "strokeWidth": "$hairline",
+                  "strokeAlignment": "inner",
+                  "fill": "$panel-garmin",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "FUFKn",
+                      "name": "Entity leading edge",
+                      "width": "fill_container",
+                      "stroke": "$entity-garmin",
+                      "strokeWidth": {
+                        "left": 4
+                      },
+                      "strokeAlignment": "inner",
+                      "cornerRadius": "$corner",
+                      "layout": "vertical",
+                      "gap": "$space-16",
+                      "padding": "$space-24",
+                      "children": [
+                        {
+                          "id": "LF0vP",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "A · Feedback before the command",
+                          "variant": {
+                            "role": "panel"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "e5V4aR": {
+                              "content": "A · Feedback before the command"
+                            }
+                          }
+                        },
+                        {
+                          "id": "JWjdl",
+                          "type": "ref",
+                          "ref": "W6F6kQ",
+                          "name": "Could not test the saved connection.",
+                          "variant": {
+                            "severity": "error"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "CKaeg": {
+                              "content": "Could not test the saved connection.",
+                              "width": "fill_container",
+                              "textGrowth": "fixed-width"
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "sgOJJ",
+                          "name": "Visible button alignment",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "padding": [
+                            0,
+                            -5
+                          ],
+                          "children": [
+                            {
+                              "id": "ANNw6",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Test MapShare connection",
+                              "variant": {
+                                "tone": "ordinary",
+                                "state": "idle with pending label",
+                                "size": "standard"
+                              },
+                              "width": 298,
+                              "descendants": {
+                                "CF3z4": {
+                                  "width": "fill_container"
+                                },
+                                "hOx77": {
+                                  "enabled": false
+                                },
+                                "bnBHH": {
+                                  "content": "Test MapShare connection"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "P686M",
+                  "name": "B · Feedback after the command",
+                  "width": "fill_container",
+                  "stroke": "$panel-outline-garmin",
+                  "strokeWidth": "$hairline",
+                  "strokeAlignment": "inner",
+                  "fill": "$panel-garmin",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "oihxa",
+                      "name": "Entity leading edge",
+                      "width": "fill_container",
+                      "stroke": "$entity-garmin",
+                      "strokeWidth": {
+                        "left": 4
+                      },
+                      "strokeAlignment": "inner",
+                      "cornerRadius": "$corner",
+                      "layout": "vertical",
+                      "gap": "$space-16",
+                      "padding": "$space-24",
+                      "children": [
+                        {
+                          "id": "m9fohJ",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "B · Feedback after the command",
+                          "variant": {
+                            "role": "panel"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "e5V4aR": {
+                              "content": "B · Feedback after the command"
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "jbqAI",
+                          "name": "Visible button alignment",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "padding": [
+                            0,
+                            -5
+                          ],
+                          "children": [
+                            {
+                              "id": "JVXm1",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Test MapShare connection",
+                              "variant": {
+                                "tone": "ordinary",
+                                "state": "idle with pending label",
+                                "size": "standard"
+                              },
+                              "width": 298,
+                              "descendants": {
+                                "CF3z4": {
+                                  "width": "fill_container"
+                                },
+                                "hOx77": {
+                                  "enabled": false
+                                },
+                                "bnBHH": {
+                                  "content": "Test MapShare connection"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "LtSU4",
+                          "type": "ref",
+                          "ref": "W6F6kQ",
+                          "name": "Could not test the saved connection.",
+                          "variant": {
+                            "severity": "error"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "CKaeg": {
+                              "content": "Could not test the saved connection.",
+                              "width": "fill_container",
+                              "textGrowth": "fixed-width"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "tLquG",
+              "name": "Autosave · overnight stay status excerpts",
+              "width": "fill_container",
+              "fill": "$group-surface",
+              "cornerRadius": "$corner",
+              "layout": "vertical",
+              "gap": "$space-16",
+              "padding": "$space-24",
+              "children": [
+                {
+                  "id": "DBmQP",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "Overnight stay · autosave",
+                  "variant": {
+                    "role": "panel"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "e5V4aR": {
+                      "content": "Overnight stay · autosave"
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "vOgw9",
+                  "name": "Separate autosave moments",
+                  "width": "fill_container",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "uuRVb",
+                      "name": "Saved",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "id": "Q3jpr",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Saved",
+                          "variant": {
+                            "role": "meta"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "W8BkX5": {
+                              "content": "Saved"
+                            }
+                          }
+                        },
+                        {
+                          "id": "VAs9O",
+                          "type": "ref",
+                          "ref": "W6F6kQ",
+                          "name": "Saved",
+                          "variant": {
+                            "severity": "success"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "C2ml4L": {
+                              "content": "Saved",
+                              "width": "fill_container",
+                              "textGrowth": "fixed-width"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "pJ4Z5",
+                      "name": "Pending",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "id": "HFPNz",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Pending",
+                          "variant": {
+                            "role": "meta"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "W8BkX5": {
+                              "content": "Pending"
+                            }
+                          }
+                        },
+                        {
+                          "id": "w8wAqU",
+                          "type": "ref",
+                          "ref": "W6F6kQ",
+                          "name": "Saving…",
+                          "variant": {
+                            "severity": "info"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "c4v04": {
+                              "content": "Saving…",
+                              "width": "fill_container",
+                              "textGrowth": "fixed-width"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "KEY1i",
+                      "name": "Failed",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "id": "M5Xm1",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "Failed",
+                          "variant": {
+                            "role": "meta"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "W8BkX5": {
+                              "content": "Failed"
+                            }
+                          }
+                        },
+                        {
+                          "id": "wsPnq",
+                          "type": "ref",
+                          "ref": "W6F6kQ",
+                          "name": "Could not save your changes.",
+                          "variant": {
+                            "severity": "error"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "CKaeg": {
+                              "content": "Could not save your changes.",
+                              "width": "fill_container",
+                              "textGrowth": "fixed-width"
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "GKaH4",
+                          "name": "Visible button alignment",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "padding": [
+                            0,
+                            -5
+                          ],
+                          "children": [
+                            {
+                              "id": "qYc39",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Retry",
+                              "variant": {
+                                "tone": "primary",
+                                "state": "rest",
+                                "size": "standard"
+                              },
+                              "descendants": {
+                                "FvrBC": {
+                                  "enabled": false
+                                },
+                                "mhKpb": {
+                                  "content": "Retry"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "Z71g9N",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Review · Keep failure close to the originating action. Pending has no invented percent. Explicit retry during autosave failure stays local to the failed operation.",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "Review · Keep failure close to the originating action. Pending has no invented percent. Explicit retry during autosave failure stays local to the failed operation."
+                }
+              }
+            }
+          ]
         }
       ]
     }
