@@ -58,6 +58,19 @@ The owner closed Batch 3 after investigating readiness at checkpoint `e0ad8be`. 
 - Stage completion without a saved route template is unavailable. A single-stage hike and the overnight cutoff illustrate inapplicability. Carry the independent reasons and existing interaction constraints into the consuming-surface reviews.
 - Header, section index and scoped feedback placement are later consuming-composition work. An investigation can close with zero new components. Introduce a reusable abstraction only when it earns its own contract.
 
+## Phase B · Level 1 · Batch 4
+
+The relationship panel study keeps the existing single-record link and multiple-record disclosure. The complete reusable panel remains a Level 2 candidate pending review of the record link and expanded relationship collection.
+
+- Use a 320 px fixed width or fluid full width. Align the entity icon with the heading and use secondary text for the record count.
+- Use an 8 px record inset measured from the panel boundary and an equal gap between record links. The 4 px leading accent sits inside the panel boundary. Record links now use 6 px horizontal padding. Preserve the existing vertical padding for each context.
+- Allow one optional approved badge per record. The consumer supplies it and the panel owns its placement and spacing. Keep entity-specific business rules in consuming views.
+- Apply 3% white over the resting surface of the hovered summary or record link independently. Static panel headings have no hover treatment.
+
+**Deferred to Phase C.** Refine the Route templates directory while preserving its structure. Replace Owner metadata with a standalone Template owner badge using the Tabler crown. Badge colour is undecided. Investigate Current selection and remove it only where it is confirmed redundant. The generic relationship panel does not determine ownership or selection.
+
+**Coverage to carry forward.** Breadcrumbs need an approved inline link treatment that preserves link semantics, focus and wrapping. The Tab atom has a separately authorised Phase A review gate. Tab groups await approval of that atom. Headers and workspace navigation remain in scope for their consuming reviews. Audit coverage before final Phase B acceptance.
+
 ## Earlier application and Field references
 
 The remaining inventory, measurements and screenshots document the earlier synchronization and the separate Field workspace. The synchronization baseline is application revision `ec99a2d6eca14db69c29eb0fbe142f6459a63884` from `knut/kv-48-translation-management-audit-and-workflow`. The owner-approved Locations directory remains the reference for listing density and relationship interactions. [Admin UI guidelines](https://github.com/knuhol/knut-vandrar/blob/ec99a2d6eca14db69c29eb0fbe142f6459a63884/docs/admin-ui.md)

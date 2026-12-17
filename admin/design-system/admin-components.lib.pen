@@ -78993,6 +78993,36 @@
                   "content": "Breadcrumb link styling also lacks a dedicated approved Pencil atom. Preserve the existing route and link behaviour. Any new link atom requires owner approval for Phase A."
                 }
               }
+            },
+            {
+              "id": "lqyV9",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Phase C · Route templates directory retains its structure. Refine pixels only. Owner becomes a standalone Template owner badge with the Tabler crown; colour is pending. Remove Current selection only where its redundancy is confirmed.",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "Phase C · Route templates directory retains its structure. Refine pixels only. Owner becomes a standalone Template owner badge with the Tabler crown; colour is pending. Remove Current selection only where its redundancy is confirmed."
+                }
+              }
+            },
+            {
+              "id": "RUJuo",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Coverage gate · Breadcrumbs, headers and navigation remain in scope. Audit missing primitives and blocked consumers before final Phase B acceptance.",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "Coverage gate · Breadcrumbs, headers and navigation remain in scope. Audit missing primitives and blocked consumers before final Phase B acceptance."
+                }
+              }
             }
           ]
         },
@@ -79121,14 +79151,14 @@
                   "id": "G2IhxE",
                   "type": "ref",
                   "ref": "AazWk",
-                  "name": "Review gate · Review the existing structure with approved tints, accents, type, spacing and interaction styling. The complete panel is a Level 2 candidate, pending the B5 record-link and relationship collection contracts.",
+                  "name": "Review gate · Verify heading alignment, 8 px record inset and gap, 320 px fixed width and one optional approved badge per record. The complete reusable panel remains a Level 2 candidate pending B5 link and collection contracts.",
                   "variant": {
                     "role": "meta"
                   },
                   "width": "fill_container",
                   "descendants": {
                     "W8BkX5": {
-                      "content": "Review gate · Review the existing structure with approved tints, accents, type, spacing and interaction styling. The complete panel is a Level 2 candidate, pending the B5 record-link and relationship collection contracts."
+                      "content": "Review gate · Verify heading alignment, 8 px record inset and gap, 320 px fixed width and one optional approved badge per record. The complete reusable panel remains a Level 2 candidate pending B5 link and collection contracts."
                     }
                   }
                 }
@@ -79200,7 +79230,7 @@
                         "mode": "single",
                         "entity": "Hike"
                       },
-                      "width": "fill_container",
+                      "width": 320,
                       "stroke": "$panel-outline-hike",
                       "strokeWidth": 1,
                       "strokeAlignment": "inner",
@@ -79220,13 +79250,8 @@
                           "strokeAlignment": "inner",
                           "cornerRadius": "$corner",
                           "layout": "vertical",
-                          "gap": 4,
-                          "padding": [
-                            8,
-                            8,
-                            8,
-                            12
-                          ],
+                          "gap": 8,
+                          "padding": 8,
                           "children": [
                             {
                               "type": "frame",
@@ -79237,19 +79262,33 @@
                               "gap": 8,
                               "padding": [
                                 0,
-                                4
+                                6
                               ],
-                              "alignItems": "center",
                               "children": [
                                 {
-                                  "id": "YTgGQ",
-                                  "type": "ref",
-                                  "ref": "Imx1x",
-                                  "name": "Entity icon",
-                                  "variant": {
-                                    "meaning": "Hike",
-                                    "size": "detail"
-                                  }
+                                  "type": "frame",
+                                  "id": "gIqeO",
+                                  "name": "Icon aligned with heading line",
+                                  "width": 20,
+                                  "layout": "vertical",
+                                  "padding": [
+                                    3,
+                                    0,
+                                    0,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "YTgGQ",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Entity icon",
+                                      "variant": {
+                                        "meaning": "Hike",
+                                        "size": "detail"
+                                      }
+                                    }
+                                  ]
                                 },
                                 {
                                   "type": "frame",
@@ -79306,7 +79345,10 @@
                               },
                               "cornerRadius": "$corner",
                               "gap": 8,
-                              "padding": 4,
+                              "padding": [
+                                4,
+                                6
+                              ],
                               "alignItems": "center",
                               "children": [
                                 {
@@ -79322,6 +79364,15 @@
                                     "hcias": {
                                       "content": "Bohusleden"
                                     }
+                                  }
+                                },
+                                {
+                                  "id": "llhdM",
+                                  "type": "ref",
+                                  "ref": "VksmB",
+                                  "name": "Consumer-supplied Draft badge",
+                                  "variant": {
+                                    "published": "false"
                                   }
                                 },
                                 {
@@ -79354,7 +79405,7 @@
                         "mode": "single",
                         "entity": "Route template"
                       },
-                      "width": "fill_container",
+                      "width": 320,
                       "stroke": "$panel-outline-template",
                       "strokeWidth": 1,
                       "strokeAlignment": "inner",
@@ -79374,13 +79425,8 @@
                           "strokeAlignment": "inner",
                           "cornerRadius": "$corner",
                           "layout": "vertical",
-                          "gap": 4,
-                          "padding": [
-                            8,
-                            8,
-                            8,
-                            12
-                          ],
+                          "gap": 8,
+                          "padding": 8,
                           "children": [
                             {
                               "type": "frame",
@@ -79391,19 +79437,33 @@
                               "gap": 8,
                               "padding": [
                                 0,
-                                4
+                                6
                               ],
-                              "alignItems": "center",
                               "children": [
                                 {
-                                  "id": "juWzJ",
-                                  "type": "ref",
-                                  "ref": "Imx1x",
-                                  "name": "Entity icon",
-                                  "variant": {
-                                    "meaning": "Route template",
-                                    "size": "detail"
-                                  }
+                                  "type": "frame",
+                                  "id": "Ufsjd",
+                                  "name": "Icon aligned with heading line",
+                                  "width": 20,
+                                  "layout": "vertical",
+                                  "padding": [
+                                    3,
+                                    0,
+                                    0,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "juWzJ",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Entity icon",
+                                      "variant": {
+                                        "meaning": "Route template",
+                                        "size": "detail"
+                                      }
+                                    }
+                                  ]
                                 },
                                 {
                                   "type": "frame",
@@ -79460,7 +79520,10 @@
                               },
                               "cornerRadius": "$corner",
                               "gap": 8,
-                              "padding": 4,
+                              "padding": [
+                                4,
+                                6
+                              ],
                               "alignItems": "center",
                               "children": [
                                 {
@@ -79569,7 +79632,7 @@
                         "mode": "closed",
                         "entity": "Hike"
                       },
-                      "width": "fill_container",
+                      "width": 320,
                       "stroke": "$panel-outline-hike",
                       "strokeWidth": 1,
                       "strokeAlignment": "inner",
@@ -79589,13 +79652,8 @@
                           "strokeAlignment": "inner",
                           "cornerRadius": "$corner",
                           "layout": "vertical",
-                          "gap": 4,
-                          "padding": [
-                            8,
-                            8,
-                            8,
-                            12
-                          ],
+                          "gap": 8,
+                          "padding": 8,
                           "children": [
                             {
                               "type": "frame",
@@ -79604,18 +79662,35 @@
                               "width": "fill_container",
                               "cornerRadius": "$corner",
                               "gap": 8,
-                              "padding": 4,
-                              "alignItems": "center",
+                              "padding": [
+                                4,
+                                6
+                              ],
                               "children": [
                                 {
-                                  "id": "Y44qn",
-                                  "type": "ref",
-                                  "ref": "Imx1x",
-                                  "name": "Entity icon",
-                                  "variant": {
-                                    "meaning": "Hike",
-                                    "size": "detail"
-                                  }
+                                  "type": "frame",
+                                  "id": "p1TOS",
+                                  "name": "Icon aligned with heading line",
+                                  "width": 20,
+                                  "layout": "vertical",
+                                  "padding": [
+                                    3,
+                                    0,
+                                    0,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "Y44qn",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Entity icon",
+                                      "variant": {
+                                        "meaning": "Hike",
+                                        "size": "detail"
+                                      }
+                                    }
+                                  ]
                                 },
                                 {
                                   "type": "frame",
@@ -79652,26 +79727,42 @@
                                       "width": "fill_container",
                                       "descendants": {
                                         "hcias": {
-                                          "content": "2 hikes"
+                                          "content": "2 hikes",
+                                          "fill": "$ink-secondary"
                                         }
                                       }
                                     }
                                   ]
                                 },
                                 {
-                                  "id": "mnF8P",
-                                  "type": "ref",
-                                  "ref": "Imx1x",
-                                  "name": "Disclosure direction",
-                                  "variant": {
-                                    "meaning": "Open relation",
-                                    "size": "detail"
-                                  },
-                                  "descendants": {
-                                    "G7F1t": {
-                                      "stroke": "$ink-secondary"
+                                  "type": "frame",
+                                  "id": "qDCAY",
+                                  "name": "Disclosure cue alignment",
+                                  "width": 20,
+                                  "layout": "vertical",
+                                  "padding": [
+                                    18,
+                                    0,
+                                    0,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "mnF8P",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Disclosure direction",
+                                      "variant": {
+                                        "meaning": "Open relation",
+                                        "size": "detail"
+                                      },
+                                      "descendants": {
+                                        "G7F1t": {
+                                          "stroke": "$ink-secondary"
+                                        }
+                                      }
                                     }
-                                  }
+                                  ]
                                 }
                               ]
                             }
@@ -79688,7 +79779,7 @@
                         "mode": "single",
                         "entity": "Route template"
                       },
-                      "width": "fill_container",
+                      "width": 320,
                       "stroke": "$panel-outline-template",
                       "strokeWidth": 1,
                       "strokeAlignment": "inner",
@@ -79708,13 +79799,8 @@
                           "strokeAlignment": "inner",
                           "cornerRadius": "$corner",
                           "layout": "vertical",
-                          "gap": 4,
-                          "padding": [
-                            8,
-                            8,
-                            8,
-                            12
-                          ],
+                          "gap": 8,
+                          "padding": 8,
                           "children": [
                             {
                               "type": "frame",
@@ -79725,19 +79811,33 @@
                               "gap": 8,
                               "padding": [
                                 0,
-                                4
+                                6
                               ],
-                              "alignItems": "center",
                               "children": [
                                 {
-                                  "id": "BJskj",
-                                  "type": "ref",
-                                  "ref": "Imx1x",
-                                  "name": "Entity icon",
-                                  "variant": {
-                                    "meaning": "Route template",
-                                    "size": "detail"
-                                  }
+                                  "type": "frame",
+                                  "id": "uKiAQ",
+                                  "name": "Icon aligned with heading line",
+                                  "width": 20,
+                                  "layout": "vertical",
+                                  "padding": [
+                                    3,
+                                    0,
+                                    0,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "BJskj",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Entity icon",
+                                      "variant": {
+                                        "meaning": "Route template",
+                                        "size": "detail"
+                                      }
+                                    }
+                                  ]
                                 },
                                 {
                                   "type": "frame",
@@ -79794,7 +79894,10 @@
                               },
                               "cornerRadius": "$corner",
                               "gap": 8,
-                              "padding": 4,
+                              "padding": [
+                                4,
+                                6
+                              ],
                               "alignItems": "center",
                               "children": [
                                 {
@@ -79903,7 +80006,7 @@
                         "mode": "open",
                         "entity": "Hike"
                       },
-                      "width": "fill_container",
+                      "width": 320,
                       "stroke": "$panel-outline-hike",
                       "strokeWidth": 1,
                       "strokeAlignment": "inner",
@@ -79923,13 +80026,8 @@
                           "strokeAlignment": "inner",
                           "cornerRadius": "$corner",
                           "layout": "vertical",
-                          "gap": 4,
-                          "padding": [
-                            8,
-                            8,
-                            8,
-                            12
-                          ],
+                          "gap": 8,
+                          "padding": 8,
                           "children": [
                             {
                               "type": "frame",
@@ -79958,18 +80056,35 @@
                               },
                               "cornerRadius": "$corner",
                               "gap": 8,
-                              "padding": 4,
-                              "alignItems": "center",
+                              "padding": [
+                                4,
+                                6
+                              ],
                               "children": [
                                 {
-                                  "id": "T8Wqh",
-                                  "type": "ref",
-                                  "ref": "Imx1x",
-                                  "name": "Entity icon",
-                                  "variant": {
-                                    "meaning": "Hike",
-                                    "size": "detail"
-                                  }
+                                  "type": "frame",
+                                  "id": "pEsgW",
+                                  "name": "Icon aligned with heading line",
+                                  "width": 20,
+                                  "layout": "vertical",
+                                  "padding": [
+                                    3,
+                                    0,
+                                    0,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "T8Wqh",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Entity icon",
+                                      "variant": {
+                                        "meaning": "Hike",
+                                        "size": "detail"
+                                      }
+                                    }
+                                  ]
                                 },
                                 {
                                   "type": "frame",
@@ -80006,26 +80121,42 @@
                                       "width": "fill_container",
                                       "descendants": {
                                         "hcias": {
-                                          "content": "2 hikes"
+                                          "content": "2 hikes",
+                                          "fill": "$ink-secondary"
                                         }
                                       }
                                     }
                                   ]
                                 },
                                 {
-                                  "id": "ZeFoK",
-                                  "type": "ref",
-                                  "ref": "Imx1x",
-                                  "name": "Disclosure direction",
-                                  "variant": {
-                                    "meaning": "Open section",
-                                    "size": "detail"
-                                  },
-                                  "descendants": {
-                                    "MZY1Q": {
-                                      "stroke": "$ink-secondary"
+                                  "type": "frame",
+                                  "id": "M9OFNQ",
+                                  "name": "Disclosure cue alignment",
+                                  "width": 20,
+                                  "layout": "vertical",
+                                  "padding": [
+                                    18,
+                                    0,
+                                    0,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "ZeFoK",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Disclosure direction",
+                                      "variant": {
+                                        "meaning": "Open section",
+                                        "size": "detail"
+                                      },
+                                      "descendants": {
+                                        "MZY1Q": {
+                                          "stroke": "$ink-secondary"
+                                        }
+                                      }
                                     }
-                                  }
+                                  ]
                                 }
                               ]
                             },
@@ -80056,7 +80187,10 @@
                               },
                               "cornerRadius": "$corner",
                               "gap": 8,
-                              "padding": 4,
+                              "padding": [
+                                4,
+                                6
+                              ],
                               "alignItems": "center",
                               "children": [
                                 {
@@ -80118,7 +80252,10 @@
                               },
                               "cornerRadius": "$corner",
                               "gap": 8,
-                              "padding": 4,
+                              "padding": [
+                                4,
+                                6
+                              ],
                               "alignItems": "center",
                               "children": [
                                 {
@@ -80166,7 +80303,7 @@
                         "mode": "single",
                         "entity": "Route template"
                       },
-                      "width": "fill_container",
+                      "width": 320,
                       "stroke": "$panel-outline-template",
                       "strokeWidth": 1,
                       "strokeAlignment": "inner",
@@ -80186,13 +80323,8 @@
                           "strokeAlignment": "inner",
                           "cornerRadius": "$corner",
                           "layout": "vertical",
-                          "gap": 4,
-                          "padding": [
-                            8,
-                            8,
-                            8,
-                            12
-                          ],
+                          "gap": 8,
+                          "padding": 8,
                           "children": [
                             {
                               "type": "frame",
@@ -80203,19 +80335,33 @@
                               "gap": 8,
                               "padding": [
                                 0,
-                                4
+                                6
                               ],
-                              "alignItems": "center",
                               "children": [
                                 {
-                                  "id": "ISaBe",
-                                  "type": "ref",
-                                  "ref": "Imx1x",
-                                  "name": "Entity icon",
-                                  "variant": {
-                                    "meaning": "Route template",
-                                    "size": "detail"
-                                  }
+                                  "type": "frame",
+                                  "id": "PDMIm",
+                                  "name": "Icon aligned with heading line",
+                                  "width": 20,
+                                  "layout": "vertical",
+                                  "padding": [
+                                    3,
+                                    0,
+                                    0,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "ISaBe",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Entity icon",
+                                      "variant": {
+                                        "meaning": "Route template",
+                                        "size": "detail"
+                                      }
+                                    }
+                                  ]
                                 },
                                 {
                                   "type": "frame",
@@ -80272,7 +80418,10 @@
                               },
                               "cornerRadius": "$corner",
                               "gap": 8,
-                              "padding": 4,
+                              "padding": [
+                                4,
+                                6
+                              ],
                               "alignItems": "center",
                               "children": [
                                 {
@@ -80319,14 +80468,14 @@
               "id": "B8Lw0y",
               "type": "ref",
               "ref": "AazWk",
-              "name": "Application baseline · Locations current implementation and existing expanded reference A3.05. Only the expanded summary shows pointer hover.",
+              "name": "Desktop · 320 px fixed panels. Draft demonstrates the optional consumer badge. The open summary shows hover; its links are at rest.",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "Application baseline · Locations current implementation and existing expanded reference A3.05. Only the expanded summary shows pointer hover."
+                  "content": "Desktop · 320 px fixed panels. Draft demonstrates the optional consumer badge. The open summary shows hover; its links are at rest."
                 }
               }
             },
@@ -80345,8 +80494,8 @@
                 ],
                 "padding": 8
               },
-              "width": 438,
-              "height": 98,
+              "width": 336,
+              "height": 110,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -80357,7 +80506,7 @@
             {
               "type": "rectangle",
               "id": "hXYnD",
-              "x": 874,
+              "x": 772,
               "y": 440,
               "name": "Review outline · Relationship panel · Linked route template",
               "layoutPosition": "absolute",
@@ -80369,8 +80518,8 @@
                 ],
                 "padding": 8
               },
-              "width": 438,
-              "height": 98,
+              "width": 336,
+              "height": 102,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -80382,7 +80531,7 @@
               "type": "rectangle",
               "id": "kpDgP",
               "x": 432,
-              "y": 590,
+              "y": 602,
               "name": "Review outline · Relationship panel · Linked hikes",
               "layoutPosition": "absolute",
               "metadata": {
@@ -80393,7 +80542,7 @@
                 ],
                 "padding": 8
               },
-              "width": 438,
+              "width": 336,
               "height": 96,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
@@ -80405,8 +80554,8 @@
             {
               "type": "rectangle",
               "id": "DMQcI",
-              "x": 874,
-              "y": 590,
+              "x": 772,
+              "y": 602,
               "name": "Review outline · Relationship panel · Linked route template",
               "layoutPosition": "absolute",
               "metadata": {
@@ -80417,8 +80566,8 @@
                 ],
                 "padding": 8
               },
-              "width": 438,
-              "height": 98,
+              "width": 336,
+              "height": 102,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -80430,7 +80579,7 @@
               "type": "rectangle",
               "id": "yvlHX",
               "x": 432,
-              "y": 740,
+              "y": 756,
               "name": "Review outline · Relationship panel · Linked hikes",
               "layoutPosition": "absolute",
               "metadata": {
@@ -80441,8 +80590,8 @@
                 ],
                 "padding": 8
               },
-              "width": 438,
-              "height": 176,
+              "width": 336,
+              "height": 184,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -80453,8 +80602,8 @@
             {
               "type": "rectangle",
               "id": "VjTIl",
-              "x": 874,
-              "y": 740,
+              "x": 772,
+              "y": 756,
               "name": "Review outline · Relationship panel · Linked route template",
               "layoutPosition": "absolute",
               "metadata": {
@@ -80465,8 +80614,8 @@
                 ],
                 "padding": 8
               },
-              "width": 438,
-              "height": 98,
+              "width": 336,
+              "height": 102,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -80680,7 +80829,7 @@
                         "mode": "single",
                         "entity": "Trail"
                       },
-                      "width": "fill_container",
+                      "width": 320,
                       "stroke": "$panel-outline-trail",
                       "strokeWidth": 1,
                       "strokeAlignment": "inner",
@@ -80700,13 +80849,8 @@
                           "strokeAlignment": "inner",
                           "cornerRadius": "$corner",
                           "layout": "vertical",
-                          "gap": 4,
-                          "padding": [
-                            8,
-                            8,
-                            8,
-                            12
-                          ],
+                          "gap": 8,
+                          "padding": 8,
                           "children": [
                             {
                               "type": "frame",
@@ -80717,19 +80861,33 @@
                               "gap": 8,
                               "padding": [
                                 0,
-                                4
+                                6
                               ],
-                              "alignItems": "center",
                               "children": [
                                 {
-                                  "id": "WUNAZ",
-                                  "type": "ref",
-                                  "ref": "Imx1x",
-                                  "name": "Entity icon",
-                                  "variant": {
-                                    "meaning": "Trail",
-                                    "size": "detail"
-                                  }
+                                  "type": "frame",
+                                  "id": "fGFSH",
+                                  "name": "Icon aligned with heading line",
+                                  "width": 20,
+                                  "layout": "vertical",
+                                  "padding": [
+                                    3,
+                                    0,
+                                    0,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "WUNAZ",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Entity icon",
+                                      "variant": {
+                                        "meaning": "Trail",
+                                        "size": "detail"
+                                      }
+                                    }
+                                  ]
                                 },
                                 {
                                   "type": "frame",
@@ -80786,7 +80944,10 @@
                               },
                               "cornerRadius": "$corner",
                               "gap": 8,
-                              "padding": 4,
+                              "padding": [
+                                4,
+                                6
+                              ],
                               "alignItems": "center",
                               "children": [
                                 {
@@ -80859,7 +81020,7 @@
                         "mode": "single",
                         "entity": "Hike"
                       },
-                      "width": "fill_container",
+                      "width": 320,
                       "stroke": "$panel-outline-hike",
                       "strokeWidth": 1,
                       "strokeAlignment": "inner",
@@ -80879,13 +81040,8 @@
                           "strokeAlignment": "inner",
                           "cornerRadius": "$corner",
                           "layout": "vertical",
-                          "gap": 4,
-                          "padding": [
-                            8,
-                            8,
-                            8,
-                            12
-                          ],
+                          "gap": 8,
+                          "padding": 8,
                           "children": [
                             {
                               "type": "frame",
@@ -80896,19 +81052,33 @@
                               "gap": 8,
                               "padding": [
                                 0,
-                                4
+                                6
                               ],
-                              "alignItems": "center",
                               "children": [
                                 {
-                                  "id": "q8qKq",
-                                  "type": "ref",
-                                  "ref": "Imx1x",
-                                  "name": "Entity icon",
-                                  "variant": {
-                                    "meaning": "Hike",
-                                    "size": "detail"
-                                  }
+                                  "type": "frame",
+                                  "id": "az0qc",
+                                  "name": "Icon aligned with heading line",
+                                  "width": 20,
+                                  "layout": "vertical",
+                                  "padding": [
+                                    3,
+                                    0,
+                                    0,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "q8qKq",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Entity icon",
+                                      "variant": {
+                                        "meaning": "Hike",
+                                        "size": "detail"
+                                      }
+                                    }
+                                  ]
                                 },
                                 {
                                   "type": "frame",
@@ -80965,7 +81135,10 @@
                               },
                               "cornerRadius": "$corner",
                               "gap": 8,
-                              "padding": 4,
+                              "padding": [
+                                4,
+                                6
+                              ],
                               "alignItems": "center",
                               "children": [
                                 {
@@ -81125,13 +81298,8 @@
                           "strokeAlignment": "inner",
                           "cornerRadius": "$corner",
                           "layout": "vertical",
-                          "gap": 4,
-                          "padding": [
-                            8,
-                            8,
-                            8,
-                            12
-                          ],
+                          "gap": 8,
+                          "padding": 8,
                           "children": [
                             {
                               "type": "frame",
@@ -81140,18 +81308,35 @@
                               "width": "fill_container",
                               "cornerRadius": "$corner",
                               "gap": 8,
-                              "padding": 4,
-                              "alignItems": "center",
+                              "padding": [
+                                4,
+                                6
+                              ],
                               "children": [
                                 {
-                                  "id": "BveVj",
-                                  "type": "ref",
-                                  "ref": "Imx1x",
-                                  "name": "Entity icon",
-                                  "variant": {
-                                    "meaning": "Hike",
-                                    "size": "detail"
-                                  }
+                                  "type": "frame",
+                                  "id": "XlXRh",
+                                  "name": "Icon aligned with heading line",
+                                  "width": 20,
+                                  "layout": "vertical",
+                                  "padding": [
+                                    3,
+                                    0,
+                                    0,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "BveVj",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Entity icon",
+                                      "variant": {
+                                        "meaning": "Hike",
+                                        "size": "detail"
+                                      }
+                                    }
+                                  ]
                                 },
                                 {
                                   "type": "frame",
@@ -81188,26 +81373,42 @@
                                       "width": "fill_container",
                                       "descendants": {
                                         "hcias": {
-                                          "content": "2 hikes"
+                                          "content": "2 hikes",
+                                          "fill": "$ink-secondary"
                                         }
                                       }
                                     }
                                   ]
                                 },
                                 {
-                                  "id": "t1Bdn",
-                                  "type": "ref",
-                                  "ref": "Imx1x",
-                                  "name": "Disclosure direction",
-                                  "variant": {
-                                    "meaning": "Open relation",
-                                    "size": "detail"
-                                  },
-                                  "descendants": {
-                                    "G7F1t": {
-                                      "stroke": "$ink-secondary"
+                                  "type": "frame",
+                                  "id": "gWCie",
+                                  "name": "Disclosure cue alignment",
+                                  "width": 20,
+                                  "layout": "vertical",
+                                  "padding": [
+                                    18,
+                                    0,
+                                    0,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "t1Bdn",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Disclosure direction",
+                                      "variant": {
+                                        "meaning": "Open relation",
+                                        "size": "detail"
+                                      },
+                                      "descendants": {
+                                        "G7F1t": {
+                                          "stroke": "$ink-secondary"
+                                        }
+                                      }
                                     }
-                                  }
+                                  ]
                                 }
                               ]
                             }
@@ -81244,13 +81445,8 @@
                           "strokeAlignment": "inner",
                           "cornerRadius": "$corner",
                           "layout": "vertical",
-                          "gap": 4,
-                          "padding": [
-                            8,
-                            8,
-                            8,
-                            12
-                          ],
+                          "gap": 8,
+                          "padding": 8,
                           "children": [
                             {
                               "type": "frame",
@@ -81261,19 +81457,33 @@
                               "gap": 8,
                               "padding": [
                                 0,
-                                4
+                                6
                               ],
-                              "alignItems": "center",
                               "children": [
                                 {
-                                  "id": "cZrug",
-                                  "type": "ref",
-                                  "ref": "Imx1x",
-                                  "name": "Entity icon",
-                                  "variant": {
-                                    "meaning": "Route template",
-                                    "size": "detail"
-                                  }
+                                  "type": "frame",
+                                  "id": "Zeg9K",
+                                  "name": "Icon aligned with heading line",
+                                  "width": 20,
+                                  "layout": "vertical",
+                                  "padding": [
+                                    3,
+                                    0,
+                                    0,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "cZrug",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Entity icon",
+                                      "variant": {
+                                        "meaning": "Route template",
+                                        "size": "detail"
+                                      }
+                                    }
+                                  ]
                                 },
                                 {
                                   "type": "frame",
@@ -81332,7 +81542,7 @@
                               "gap": 8,
                               "padding": [
                                 10,
-                                4
+                                6
                               ],
                               "alignItems": "center",
                               "children": [
@@ -81459,13 +81669,8 @@
                           "strokeAlignment": "inner",
                           "cornerRadius": "$corner",
                           "layout": "vertical",
-                          "gap": 4,
-                          "padding": [
-                            8,
-                            8,
-                            8,
-                            12
-                          ],
+                          "gap": 8,
+                          "padding": 8,
                           "children": [
                             {
                               "type": "frame",
@@ -81474,18 +81679,35 @@
                               "width": "fill_container",
                               "cornerRadius": "$corner",
                               "gap": 8,
-                              "padding": 4,
-                              "alignItems": "center",
+                              "padding": [
+                                4,
+                                6
+                              ],
                               "children": [
                                 {
-                                  "id": "eVIUC",
-                                  "type": "ref",
-                                  "ref": "Imx1x",
-                                  "name": "Entity icon",
-                                  "variant": {
-                                    "meaning": "Hike",
-                                    "size": "detail"
-                                  }
+                                  "type": "frame",
+                                  "id": "erBpu",
+                                  "name": "Icon aligned with heading line",
+                                  "width": 20,
+                                  "layout": "vertical",
+                                  "padding": [
+                                    3,
+                                    0,
+                                    0,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "eVIUC",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Entity icon",
+                                      "variant": {
+                                        "meaning": "Hike",
+                                        "size": "detail"
+                                      }
+                                    }
+                                  ]
                                 },
                                 {
                                   "type": "frame",
@@ -81522,26 +81744,42 @@
                                       "width": "fill_container",
                                       "descendants": {
                                         "hcias": {
-                                          "content": "2 hikes"
+                                          "content": "2 hikes",
+                                          "fill": "$ink-secondary"
                                         }
                                       }
                                     }
                                   ]
                                 },
                                 {
-                                  "id": "B5H0it",
-                                  "type": "ref",
-                                  "ref": "Imx1x",
-                                  "name": "Disclosure direction",
-                                  "variant": {
-                                    "meaning": "Open section",
-                                    "size": "detail"
-                                  },
-                                  "descendants": {
-                                    "MZY1Q": {
-                                      "stroke": "$ink-secondary"
+                                  "type": "frame",
+                                  "id": "GyPSJ",
+                                  "name": "Disclosure cue alignment",
+                                  "width": 20,
+                                  "layout": "vertical",
+                                  "padding": [
+                                    18,
+                                    0,
+                                    0,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "B5H0it",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Disclosure direction",
+                                      "variant": {
+                                        "meaning": "Open section",
+                                        "size": "detail"
+                                      },
+                                      "descendants": {
+                                        "MZY1Q": {
+                                          "stroke": "$ink-secondary"
+                                        }
+                                      }
                                     }
-                                  }
+                                  ]
                                 }
                               ]
                             },
@@ -81574,7 +81812,7 @@
                               "gap": 8,
                               "padding": [
                                 10,
-                                4
+                                6
                               ],
                               "alignItems": "center",
                               "children": [
@@ -81615,31 +81853,53 @@
                               "id": "M8OjP",
                               "name": "Independent record link · Southbound",
                               "width": "fill_container",
-                              "fill": {
-                                "type": "gradient",
-                                "gradientType": "linear",
-                                "enabled": true,
-                                "opacity": 0.03,
-                                "rotation": 0,
-                                "size": {
-                                  "height": 1
-                                },
-                                "colors": [
-                                  {
-                                    "color": "$ink-primary",
-                                    "position": 0
+                              "fill": [
+                                {
+                                  "type": "gradient",
+                                  "gradientType": "linear",
+                                  "enabled": true,
+                                  "opacity": 0.03,
+                                  "rotation": 0,
+                                  "size": {
+                                    "height": 1
                                   },
-                                  {
-                                    "color": "$ink-primary",
-                                    "position": 1
-                                  }
-                                ]
-                              },
+                                  "colors": [
+                                    {
+                                      "color": "$ink-primary",
+                                      "position": 0
+                                    },
+                                    {
+                                      "color": "$ink-primary",
+                                      "position": 1
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "gradient",
+                                  "gradientType": "linear",
+                                  "enabled": true,
+                                  "opacity": 0.03,
+                                  "rotation": 0,
+                                  "size": {
+                                    "height": 1
+                                  },
+                                  "colors": [
+                                    {
+                                      "color": "$overlay-white",
+                                      "position": 0
+                                    },
+                                    {
+                                      "color": "$overlay-white",
+                                      "position": 1
+                                    }
+                                  ]
+                                }
+                              ],
                               "cornerRadius": "$corner",
                               "gap": 8,
                               "padding": [
                                 10,
-                                4
+                                6
                               ],
                               "alignItems": "center",
                               "children": [
@@ -81708,13 +81968,8 @@
                           "strokeAlignment": "inner",
                           "cornerRadius": "$corner",
                           "layout": "vertical",
-                          "gap": 4,
-                          "padding": [
-                            8,
-                            8,
-                            8,
-                            12
-                          ],
+                          "gap": 8,
+                          "padding": 8,
                           "children": [
                             {
                               "type": "frame",
@@ -81725,19 +81980,33 @@
                               "gap": 8,
                               "padding": [
                                 0,
-                                4
+                                6
                               ],
-                              "alignItems": "center",
                               "children": [
                                 {
-                                  "id": "x338l",
-                                  "type": "ref",
-                                  "ref": "Imx1x",
-                                  "name": "Entity icon",
-                                  "variant": {
-                                    "meaning": "Route template",
-                                    "size": "detail"
-                                  }
+                                  "type": "frame",
+                                  "id": "b6bcs",
+                                  "name": "Icon aligned with heading line",
+                                  "width": 20,
+                                  "layout": "vertical",
+                                  "padding": [
+                                    3,
+                                    0,
+                                    0,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "x338l",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Entity icon",
+                                      "variant": {
+                                        "meaning": "Route template",
+                                        "size": "detail"
+                                      }
+                                    }
+                                  ]
                                 },
                                 {
                                   "type": "frame",
@@ -81796,7 +82065,7 @@
                               "gap": 8,
                               "padding": [
                                 10,
-                                4
+                                6
                               ],
                               "alignItems": "center",
                               "children": [
@@ -81908,13 +82177,8 @@
                           "strokeAlignment": "inner",
                           "cornerRadius": "$corner",
                           "layout": "vertical",
-                          "gap": 4,
-                          "padding": [
-                            8,
-                            8,
-                            8,
-                            12
-                          ],
+                          "gap": 8,
+                          "padding": 8,
                           "children": [
                             {
                               "type": "frame",
@@ -81925,19 +82189,33 @@
                               "gap": 8,
                               "padding": [
                                 0,
-                                4
+                                6
                               ],
-                              "alignItems": "center",
                               "children": [
                                 {
-                                  "id": "R6ACK7",
-                                  "type": "ref",
-                                  "ref": "Imx1x",
-                                  "name": "Entity icon",
-                                  "variant": {
-                                    "meaning": "Trail",
-                                    "size": "detail"
-                                  }
+                                  "type": "frame",
+                                  "id": "Jpm2Z",
+                                  "name": "Icon aligned with heading line",
+                                  "width": 20,
+                                  "layout": "vertical",
+                                  "padding": [
+                                    3,
+                                    0,
+                                    0,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "R6ACK7",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Entity icon",
+                                      "variant": {
+                                        "meaning": "Trail",
+                                        "size": "detail"
+                                      }
+                                    }
+                                  ]
                                 },
                                 {
                                   "type": "frame",
@@ -81996,7 +82274,7 @@
                               "gap": 8,
                               "padding": [
                                 10,
-                                4
+                                6
                               ],
                               "alignItems": "center",
                               "children": [
@@ -82090,13 +82368,8 @@
                           "strokeAlignment": "inner",
                           "cornerRadius": "$corner",
                           "layout": "vertical",
-                          "gap": 4,
-                          "padding": [
-                            8,
-                            8,
-                            8,
-                            12
-                          ],
+                          "gap": 8,
+                          "padding": 8,
                           "children": [
                             {
                               "type": "frame",
@@ -82107,19 +82380,33 @@
                               "gap": 8,
                               "padding": [
                                 0,
-                                4
+                                6
                               ],
-                              "alignItems": "center",
                               "children": [
                                 {
-                                  "id": "lXiP3",
-                                  "type": "ref",
-                                  "ref": "Imx1x",
-                                  "name": "Entity icon",
-                                  "variant": {
-                                    "meaning": "Hike",
-                                    "size": "detail"
-                                  }
+                                  "type": "frame",
+                                  "id": "AJeeE",
+                                  "name": "Icon aligned with heading line",
+                                  "width": 20,
+                                  "layout": "vertical",
+                                  "padding": [
+                                    3,
+                                    0,
+                                    0,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "lXiP3",
+                                      "type": "ref",
+                                      "ref": "Imx1x",
+                                      "name": "Entity icon",
+                                      "variant": {
+                                        "meaning": "Hike",
+                                        "size": "detail"
+                                      }
+                                    }
+                                  ]
                                 },
                                 {
                                   "type": "frame",
@@ -82178,7 +82465,7 @@
                               "gap": 8,
                               "padding": [
                                 10,
-                                4
+                                6
                               ],
                               "alignItems": "center",
                               "children": [
@@ -82251,14 +82538,14 @@
               "id": "uqFmZ",
               "type": "ref",
               "ref": "AazWk",
-              "name": "Existing behaviour retained · zero stays plain where shown. Large open collections keep their search, scrolling and paging. The approved focus ring marks one direct link.",
+              "name": "Narrow · fluid panels fill each track. Southbound shows link hover. The separate Linked hike panel shows keyboard focus on its direct link.",
               "variant": {
                 "role": "meta"
               },
               "width": "fill_container",
               "descendants": {
                 "W8BkX5": {
-                  "content": "Existing behaviour retained · zero stays plain where shown. Large open collections keep their search, scrolling and paging. The approved focus ring marks one direct link."
+                  "content": "Narrow · fluid panels fill each track. Southbound shows link hover. The separate Linked hike panel shows keyboard focus on its direct link."
                 }
               }
             },
@@ -82277,8 +82564,8 @@
                 ],
                 "padding": 8
               },
-              "width": 438,
-              "height": 98,
+              "width": 336,
+              "height": 102,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -82289,7 +82576,7 @@
             {
               "type": "rectangle",
               "id": "ofrc3",
-              "x": 874,
+              "x": 772,
               "y": 414,
               "name": "Review outline · Relationship panel · Linked hike",
               "layoutPosition": "absolute",
@@ -82301,8 +82588,8 @@
                 ],
                 "padding": 8
               },
-              "width": 438,
-              "height": 98,
+              "width": 336,
+              "height": 102,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -82314,7 +82601,7 @@
               "type": "rectangle",
               "id": "O2C5B",
               "x": 48,
-              "y": 694,
+              "y": 698,
               "name": "Review outline · Relationship panel · Linked hikes",
               "layoutPosition": "absolute",
               "metadata": {
@@ -82338,7 +82625,7 @@
               "type": "rectangle",
               "id": "e9A3h",
               "x": 48,
-              "y": 790,
+              "y": 794,
               "name": "Review outline · Relationship panel · Linked route template",
               "layoutPosition": "absolute",
               "metadata": {
@@ -82350,7 +82637,7 @@
                 "padding": 8
               },
               "width": 348,
-              "height": 110,
+              "height": 114,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -82362,7 +82649,7 @@
               "type": "rectangle",
               "id": "I7k2l",
               "x": 452,
-              "y": 694,
+              "y": 698,
               "name": "Review outline · Relationship panel · Linked hikes",
               "layoutPosition": "absolute",
               "metadata": {
@@ -82374,7 +82661,7 @@
                 "padding": 8
               },
               "width": 348,
-              "height": 200,
+              "height": 208,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -82386,7 +82673,7 @@
               "type": "rectangle",
               "id": "L8MQkf",
               "x": 452,
-              "y": 894,
+              "y": 906,
               "name": "Review outline · Relationship panel · Linked route template",
               "layoutPosition": "absolute",
               "metadata": {
@@ -82398,7 +82685,7 @@
                 "padding": 8
               },
               "width": 348,
-              "height": 110,
+              "height": 114,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -82410,7 +82697,7 @@
               "type": "rectangle",
               "id": "q5KLwk",
               "x": 856,
-              "y": 652,
+              "y": 656,
               "name": "Review outline · Relationship panel · Linked trail",
               "layoutPosition": "absolute",
               "metadata": {
@@ -82422,7 +82709,7 @@
                 "padding": 8
               },
               "width": 348,
-              "height": 110,
+              "height": 114,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -82434,7 +82721,7 @@
               "type": "rectangle",
               "id": "v9mE3b",
               "x": 856,
-              "y": 762,
+              "y": 770,
               "name": "Review outline · Relationship panel · Linked hike",
               "layoutPosition": "absolute",
               "metadata": {
@@ -82446,7 +82733,7 @@
                 "padding": 8
               },
               "width": 348,
-              "height": 110,
+              "height": 114,
               "stroke": "$selection-mark",
               "strokeWidth": 1,
               "strokeDash": [
@@ -82457,8 +82744,8 @@
             {
               "type": "rectangle",
               "id": "bCcK8",
-              "x": 874,
-              "y": 806,
+              "x": 870,
+              "y": 818,
               "name": "Existing link keyboard focus",
               "layoutPosition": "absolute",
               "metadata": {
@@ -82466,7 +82753,7 @@
                 "scope": "contextual focus state",
                 "focusTarget": "OQJiA"
               },
-              "width": 316,
+              "width": 320,
               "height": 52,
               "stroke": "$focus",
               "strokeWidth": "$focus-width",
