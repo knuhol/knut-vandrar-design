@@ -62711,6 +62711,3733 @@
           ]
         }
       ]
+    },
+    {
+      "type": "page",
+      "id": "NoC2c",
+      "name": "B · Level 1",
+      "children": [
+        {
+          "type": "frame",
+          "id": "gqdk6",
+          "x": 0,
+          "y": 0,
+          "name": "B1.01 · Label beside or above [pending owner review]",
+          "width": 960,
+          "fill": "$surface",
+          "layout": "vertical",
+          "gap": "$space-24",
+          "padding": "$space-32",
+          "clip": true,
+          "children": [
+            {
+              "id": "lDVRK",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "KV-74   /   B · Level 1   /   Batch 1   /   Pending review",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "KV-74   /   B · Level 1   /   Batch 1   /   Pending review"
+                }
+              }
+            },
+            {
+              "id": "WUQVQ",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Label beside or above",
+              "variant": {
+                "role": "title"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "z2hPXI": {
+                  "content": "Label beside or above"
+                }
+              }
+            },
+            {
+              "id": "W3dotU",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "The same credential fields in a 384 px track. Compare the first scan, then the space left for each value.",
+              "variant": {
+                "role": "body"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "hcias": {
+                  "content": "The same credential fields in a 384 px track. Compare the first scan, then the space left for each value."
+                }
+              }
+            },
+            {
+              "type": "frame",
+              "id": "lWLhg",
+              "name": "Comparison",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "iZB0v",
+                  "name": "Alternative A · Aligned labels",
+                  "width": 436,
+                  "layout": "vertical",
+                  "gap": "$space-12",
+                  "children": [
+                    {
+                      "id": "uBDbe",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Alternative A",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Alternative A"
+                        }
+                      }
+                    },
+                    {
+                      "id": "xH39U",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Aligned labels",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Aligned labels"
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "T8Y9W",
+                      "name": "API access · credential fields",
+                      "width": 432,
+                      "fill": "$group-surface",
+                      "cornerRadius": "$corner",
+                      "layout": "vertical",
+                      "gap": "$space-16",
+                      "padding": "$space-24",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "MSAtO",
+                          "name": "Field · Credential name",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": "$space-4",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "k0U77",
+                              "name": "Label and control",
+                              "width": "fill_container",
+                              "gap": "$space-12",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "BJYLB",
+                                  "name": "Label track",
+                                  "width": 150,
+                                  "layout": "vertical",
+                                  "padding": [
+                                    12,
+                                    0,
+                                    0,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "VMLYj",
+                                      "type": "ref",
+                                      "ref": "tvnoy",
+                                      "name": "Credential name",
+                                      "variant": {
+                                        "state": "required"
+                                      },
+                                      "descendants": {
+                                        "K5Nkdm": {
+                                          "content": "Credential name"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "i1yOe",
+                                  "name": "Control and descriptions",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": "$space-4",
+                                  "children": [
+                                    {
+                                      "id": "Vdjdj",
+                                      "type": "ref",
+                                      "ref": "JvpSE",
+                                      "name": "Credential name · rest",
+                                      "variant": {
+                                        "kind": "text",
+                                        "state": "rest",
+                                        "requirement": "required"
+                                      },
+                                      "descendants": {
+                                        "DPysw": {
+                                          "content": "Route import"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Z5rdp",
+                          "name": "Field · Expiry date (optional)",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": "$space-4",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "NSMPB",
+                              "name": "Label and control",
+                              "width": "fill_container",
+                              "gap": "$space-12",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "xS8QT",
+                                  "name": "Label track",
+                                  "width": 150,
+                                  "layout": "vertical",
+                                  "padding": [
+                                    12,
+                                    0,
+                                    0,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "B3sK3n",
+                                      "type": "ref",
+                                      "ref": "tvnoy",
+                                      "name": "Expiry date (optional)",
+                                      "variant": {
+                                        "state": "optional"
+                                      },
+                                      "descendants": {
+                                        "XfhPi": {
+                                          "content": "Expiry date\n(optional)"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "NREDp",
+                                  "name": "Control and descriptions",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": "$space-4",
+                                  "children": [
+                                    {
+                                      "id": "jlJUc",
+                                      "type": "ref",
+                                      "ref": "JvpSE",
+                                      "name": "Expiry date (optional) · rest",
+                                      "variant": {
+                                        "kind": "date",
+                                        "state": "rest",
+                                        "requirement": "optional"
+                                      },
+                                      "descendants": {
+                                        "WWkBv": {
+                                          "content": "2027-01-31"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "AXAAN",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "The values share a vertical starting point.",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "The values share a vertical starting point."
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "c3ys00",
+                  "name": "Alternative B · Stacked labels",
+                  "width": 436,
+                  "layout": "vertical",
+                  "gap": "$space-12",
+                  "children": [
+                    {
+                      "id": "FuxcL",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Alternative B",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Alternative B"
+                        }
+                      }
+                    },
+                    {
+                      "id": "pbU0G",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Stacked labels",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Stacked labels"
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "hRMjg",
+                      "name": "API access · credential fields",
+                      "width": 432,
+                      "fill": "$group-surface",
+                      "cornerRadius": "$corner",
+                      "layout": "vertical",
+                      "gap": "$space-16",
+                      "padding": "$space-24",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "unkuM",
+                          "name": "Field · Credential name",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": "$space-4",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "n0V7K",
+                              "name": "Label and control",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": "$space-4",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "z81XN",
+                                  "name": "Label track",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "id": "sZqED",
+                                      "type": "ref",
+                                      "ref": "tvnoy",
+                                      "name": "Credential name",
+                                      "variant": {
+                                        "state": "required"
+                                      },
+                                      "descendants": {
+                                        "K5Nkdm": {
+                                          "content": "Credential name"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "vgKoS",
+                                  "name": "Control and descriptions",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": "$space-4",
+                                  "children": [
+                                    {
+                                      "id": "jpUju",
+                                      "type": "ref",
+                                      "ref": "JvpSE",
+                                      "name": "Credential name · rest",
+                                      "variant": {
+                                        "kind": "text",
+                                        "state": "rest",
+                                        "requirement": "required"
+                                      },
+                                      "descendants": {
+                                        "DPysw": {
+                                          "content": "Route import"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "anzxV",
+                          "name": "Field · Expiry date (optional)",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": "$space-4",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "WqmnW",
+                              "name": "Label and control",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": "$space-4",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "VWiBo",
+                                  "name": "Label track",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "id": "B13XD",
+                                      "type": "ref",
+                                      "ref": "tvnoy",
+                                      "name": "Expiry date (optional)",
+                                      "variant": {
+                                        "state": "optional"
+                                      },
+                                      "descendants": {
+                                        "XfhPi": {
+                                          "content": "Expiry date (optional)"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "cFI9K",
+                                  "name": "Control and descriptions",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": "$space-4",
+                                  "children": [
+                                    {
+                                      "id": "XkPr1",
+                                      "type": "ref",
+                                      "ref": "JvpSE",
+                                      "name": "Expiry date (optional) · rest",
+                                      "variant": {
+                                        "kind": "date",
+                                        "state": "rest",
+                                        "requirement": "optional"
+                                      },
+                                      "descendants": {
+                                        "WWkBv": {
+                                          "content": "2027-01-31"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "HpXZt",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "The control keeps the full track.",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "The control keeps the full track."
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "jdg8p",
+              "name": "Responsive check · same credential at 288 px",
+              "width": "fill_container",
+              "gap": "$space-32",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "zarRS",
+                  "name": "Narrow credential",
+                  "width": 336,
+                  "fill": "$group-surface",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "gap": "$space-16",
+                  "padding": "$space-24",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "nkgf6",
+                      "name": "Field · Credential name",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": "$space-4",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "d8TFp",
+                          "name": "Label and control",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": "$space-4",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "GHIXW",
+                              "name": "Label track",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "children": [
+                                {
+                                  "id": "e3ENaI",
+                                  "type": "ref",
+                                  "ref": "tvnoy",
+                                  "name": "Credential name",
+                                  "variant": {
+                                    "state": "required"
+                                  },
+                                  "descendants": {
+                                    "K5Nkdm": {
+                                      "content": "Credential name"
+                                    }
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "nR4ud",
+                              "name": "Control and descriptions",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": "$space-4",
+                              "children": [
+                                {
+                                  "id": "XnRMV",
+                                  "type": "ref",
+                                  "ref": "JvpSE",
+                                  "name": "Credential name · rest",
+                                  "variant": {
+                                    "kind": "text",
+                                    "state": "rest",
+                                    "requirement": "required"
+                                  },
+                                  "descendants": {
+                                    "DPysw": {
+                                      "content": "Route import"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "opZRv",
+                      "name": "Field · Expiry date (optional)",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": "$space-4",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "at5nB",
+                          "name": "Label and control",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": "$space-4",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "RbCmb",
+                              "name": "Label track",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "children": [
+                                {
+                                  "id": "UIcyA",
+                                  "type": "ref",
+                                  "ref": "tvnoy",
+                                  "name": "Expiry date (optional)",
+                                  "variant": {
+                                    "state": "optional"
+                                  },
+                                  "descendants": {
+                                    "XfhPi": {
+                                      "content": "Expiry date (optional)"
+                                    }
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "IpWNC",
+                              "name": "Control and descriptions",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": "$space-4",
+                              "children": [
+                                {
+                                  "id": "ESOA3",
+                                  "type": "ref",
+                                  "ref": "JvpSE",
+                                  "name": "Expiry date (optional) · rest",
+                                  "variant": {
+                                    "kind": "date",
+                                    "state": "rest",
+                                    "requirement": "optional"
+                                  },
+                                  "descendants": {
+                                    "WWkBv": {
+                                      "content": "2027-01-31"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "UwuHy",
+                  "name": "Narrow track caption",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": "$space-8",
+                  "children": [
+                    {
+                      "id": "QPJCE",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "288 px available",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "288 px available"
+                        }
+                      }
+                    },
+                    {
+                      "id": "xX24z",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Both labels move above their controls together. The date still has room for its calendar.",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Both labels move above their controls together. The date still has room for its calendar."
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "WBvQj",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Review choice   ·   Keep aligned labels where the contents fit. Stack the whole group when a label or accessory would crowd a value.",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "Review choice   ·   Keep aligned labels where the contents fit. Stack the whole group when a label or accessory would crowd a value."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "qCR06",
+          "x": 1240,
+          "y": 0,
+          "name": "B1.02 · Whole-field widths [pending owner review]",
+          "width": 1080,
+          "fill": "$surface",
+          "layout": "vertical",
+          "gap": "$space-24",
+          "padding": "$space-32",
+          "clip": true,
+          "children": [
+            {
+              "id": "ettVG",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "KV-74   /   B · Level 1   /   Batch 1   /   Pending review",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "KV-74   /   B · Level 1   /   Batch 1   /   Pending review"
+                }
+              }
+            },
+            {
+              "id": "FQtga",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Whole-field widths",
+              "variant": {
+                "role": "title"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "z2hPXI": {
+                  "content": "Whole-field widths"
+                }
+              }
+            },
+            {
+              "id": "Nae3p",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Each measurement includes the label, control, indicator and messages. The atom fills the space its wrapper gives it.",
+              "variant": {
+                "role": "body"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "hcias": {
+                  "content": "Each measurement includes the label, control, indicator and messages. The atom fills the space its wrapper gives it."
+                }
+              }
+            },
+            {
+              "type": "frame",
+              "id": "O7xks4",
+              "name": "Short-value width comparison",
+              "width": "fill_container",
+              "fill": "$group-surface",
+              "cornerRadius": "$corner",
+              "layout": "vertical",
+              "gap": "$space-16",
+              "padding": "$space-24",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "rn8BE",
+                  "name": "128, 192 and 256 px",
+                  "width": "fill_container",
+                  "gap": 32,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "zoJBL",
+                      "name": "128 px · complete field",
+                      "width": 128,
+                      "layout": "vertical",
+                      "gap": "$space-16",
+                      "children": [
+                        {
+                          "id": "kLVhH",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "128 px",
+                          "variant": {
+                            "role": "panel"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "e5V4aR": {
+                              "content": "128 px"
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "UJv1T",
+                          "name": "Field · Distance (km)",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": "$space-4",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "Qmmdx",
+                              "name": "Label and control",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": "$space-4",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "b1zY6",
+                                  "name": "Label track",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "id": "F6OmG",
+                                      "type": "ref",
+                                      "ref": "tvnoy",
+                                      "name": "Distance (km)",
+                                      "variant": {
+                                        "state": "optional"
+                                      },
+                                      "descendants": {
+                                        "XfhPi": {
+                                          "content": "Distance (km)"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "Q76dEL",
+                                  "name": "Control and descriptions",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": "$space-4",
+                                  "children": [
+                                    {
+                                      "id": "I3X5WY",
+                                      "type": "ref",
+                                      "ref": "JvpSE",
+                                      "name": "Distance (km) · rest",
+                                      "variant": {
+                                        "kind": "number",
+                                        "state": "rest",
+                                        "requirement": "optional"
+                                      },
+                                      "descendants": {
+                                        "uM5gj": {
+                                          "content": "18.5"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "nCHYf",
+                      "name": "192 px · complete field",
+                      "width": 192,
+                      "layout": "vertical",
+                      "gap": "$space-16",
+                      "children": [
+                        {
+                          "id": "UK1X8",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "192 px",
+                          "variant": {
+                            "role": "panel"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "e5V4aR": {
+                              "content": "192 px"
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "mULs8",
+                          "name": "Field · Distance (km)",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": "$space-4",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "b166CI",
+                              "name": "Label and control",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": "$space-4",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "b5HujB",
+                                  "name": "Label track",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "id": "OSGwI",
+                                      "type": "ref",
+                                      "ref": "tvnoy",
+                                      "name": "Distance (km)",
+                                      "variant": {
+                                        "state": "optional"
+                                      },
+                                      "descendants": {
+                                        "XfhPi": {
+                                          "content": "Distance (km)"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "WoFbY",
+                                  "name": "Control and descriptions",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": "$space-4",
+                                  "children": [
+                                    {
+                                      "id": "e30Fg6",
+                                      "type": "ref",
+                                      "ref": "JvpSE",
+                                      "name": "Distance (km) · rest",
+                                      "variant": {
+                                        "kind": "number",
+                                        "state": "rest",
+                                        "requirement": "optional"
+                                      },
+                                      "descendants": {
+                                        "uM5gj": {
+                                          "content": "18.5"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Oq0Ix",
+                          "name": "Field · Expiry date (optional)",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": "$space-4",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "Gjs1y",
+                              "name": "Label and control",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": "$space-4",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "Xg8sM",
+                                  "name": "Label track",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "id": "fgBE3",
+                                      "type": "ref",
+                                      "ref": "tvnoy",
+                                      "name": "Expiry date (optional)",
+                                      "variant": {
+                                        "state": "optional"
+                                      },
+                                      "descendants": {
+                                        "XfhPi": {
+                                          "content": "Expiry date (optional)"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "OKFoi",
+                                  "name": "Control and descriptions",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": "$space-4",
+                                  "children": [
+                                    {
+                                      "id": "F0HBdj",
+                                      "type": "ref",
+                                      "ref": "JvpSE",
+                                      "name": "Expiry date (optional) · rest",
+                                      "variant": {
+                                        "kind": "date",
+                                        "state": "rest",
+                                        "requirement": "optional"
+                                      },
+                                      "descendants": {
+                                        "WWkBv": {
+                                          "content": "2027-01-31"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "KkLVW",
+                          "name": "Field · Credential name",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": "$space-4",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "o11pmW",
+                              "name": "Label and control",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": "$space-4",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "qTi9p",
+                                  "name": "Label track",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "id": "xZkyB",
+                                      "type": "ref",
+                                      "ref": "tvnoy",
+                                      "name": "Credential name",
+                                      "variant": {
+                                        "state": "required"
+                                      },
+                                      "descendants": {
+                                        "K5Nkdm": {
+                                          "content": "Credential name"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "ujZn0",
+                                  "name": "Control and descriptions",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": "$space-4",
+                                  "children": [
+                                    {
+                                      "id": "O4bNYc",
+                                      "type": "ref",
+                                      "ref": "JvpSE",
+                                      "name": "Credential name · rest",
+                                      "variant": {
+                                        "kind": "text",
+                                        "state": "rest",
+                                        "requirement": "required"
+                                      },
+                                      "descendants": {
+                                        "DPysw": {
+                                          "content": "Route import"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "k89Rzd",
+                      "name": "256 px · complete field",
+                      "width": 256,
+                      "layout": "vertical",
+                      "gap": "$space-16",
+                      "children": [
+                        {
+                          "id": "N06pO",
+                          "type": "ref",
+                          "ref": "AazWk",
+                          "name": "256 px",
+                          "variant": {
+                            "role": "panel"
+                          },
+                          "width": "fill_container",
+                          "descendants": {
+                            "e5V4aR": {
+                              "content": "256 px"
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "RjoL9",
+                          "name": "Field · Distance (km)",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": "$space-4",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "nWTlH",
+                              "name": "Label and control",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": "$space-4",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "qupVI",
+                                  "name": "Label track",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "id": "HhVyG",
+                                      "type": "ref",
+                                      "ref": "tvnoy",
+                                      "name": "Distance (km)",
+                                      "variant": {
+                                        "state": "optional"
+                                      },
+                                      "descendants": {
+                                        "XfhPi": {
+                                          "content": "Distance (km)"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "pI0zJ",
+                                  "name": "Control and descriptions",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": "$space-4",
+                                  "children": [
+                                    {
+                                      "id": "taNjw",
+                                      "type": "ref",
+                                      "ref": "JvpSE",
+                                      "name": "Distance (km) · rest",
+                                      "variant": {
+                                        "kind": "number",
+                                        "state": "rest",
+                                        "requirement": "optional"
+                                      },
+                                      "descendants": {
+                                        "uM5gj": {
+                                          "content": "18.5"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "YZaNT",
+                          "name": "Field · Expiry date (optional)",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": "$space-4",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "phEJY",
+                              "name": "Label and control",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": "$space-4",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "Jsx7m",
+                                  "name": "Label track",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "id": "YcotK",
+                                      "type": "ref",
+                                      "ref": "tvnoy",
+                                      "name": "Expiry date (optional)",
+                                      "variant": {
+                                        "state": "optional"
+                                      },
+                                      "descendants": {
+                                        "XfhPi": {
+                                          "content": "Expiry date (optional)"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "BM4wD",
+                                  "name": "Control and descriptions",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": "$space-4",
+                                  "children": [
+                                    {
+                                      "id": "M4wR6",
+                                      "type": "ref",
+                                      "ref": "JvpSE",
+                                      "name": "Expiry date (optional) · rest",
+                                      "variant": {
+                                        "kind": "date",
+                                        "state": "rest",
+                                        "requirement": "optional"
+                                      },
+                                      "descendants": {
+                                        "WWkBv": {
+                                          "content": "2027-01-31"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "cZ4Up",
+                          "name": "Field · Credential name",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": "$space-4",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "kdSf0",
+                              "name": "Label and control",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": "$space-4",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "WS7Qg",
+                                  "name": "Label track",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "id": "wG0KE",
+                                      "type": "ref",
+                                      "ref": "tvnoy",
+                                      "name": "Credential name",
+                                      "variant": {
+                                        "state": "required"
+                                      },
+                                      "descendants": {
+                                        "K5Nkdm": {
+                                          "content": "Credential name"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "ylegt",
+                                  "name": "Control and descriptions",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": "$space-4",
+                                  "children": [
+                                    {
+                                      "id": "NsLGn",
+                                      "type": "ref",
+                                      "ref": "JvpSE",
+                                      "name": "Credential name · rest",
+                                      "variant": {
+                                        "kind": "text",
+                                        "state": "rest",
+                                        "requirement": "required"
+                                      },
+                                      "descendants": {
+                                        "DPysw": {
+                                          "content": "Route import"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "sjewS",
+                  "type": "ref",
+                  "ref": "AazWk",
+                  "name": "128 px fits a short metric. At 192 px the date and calendar fit together. At 256 px the same values gain room, with no additional function.",
+                  "variant": {
+                    "role": "meta"
+                  },
+                  "width": "fill_container",
+                  "descendants": {
+                    "W8BkX5": {
+                      "content": "128 px fits a short metric. Both the date and credential name work at 192 and 256 px. The larger track also fits ordinary text, but a long select still needs more room."
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "LeKqI",
+              "name": "Tag properties · select comparison",
+              "width": "fill_container",
+              "stroke": "$panel-outline-tag",
+              "strokeWidth": "$hairline",
+              "strokeAlignment": "inner",
+              "fill": "$panel-tag",
+              "cornerRadius": "$corner",
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "QFcy3",
+                  "name": "Entity leading edge",
+                  "width": "fill_container",
+                  "stroke": "$entity-tag",
+                  "strokeWidth": {
+                    "left": 4
+                  },
+                  "strokeAlignment": "inner",
+                  "cornerRadius": "$corner",
+                  "layout": "vertical",
+                  "gap": "$space-16",
+                  "padding": "$space-24",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "IzhCf",
+                      "name": "384 px and fluid",
+                      "width": "fill_container",
+                      "gap": 32,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "uTgpB",
+                          "name": "384 px · complete field",
+                          "width": 384,
+                          "layout": "vertical",
+                          "gap": "$space-12",
+                          "children": [
+                            {
+                              "id": "k9ire",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "384 px",
+                              "variant": {
+                                "role": "panel"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "e5V4aR": {
+                                  "content": "384 px"
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "inaHK",
+                              "name": "Field · Group",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": "$space-4",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "Yv1c5",
+                                  "name": "Label and control",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": "$space-4",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "H56ieu",
+                                      "name": "Label track",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "children": [
+                                        {
+                                          "id": "MyBPD",
+                                          "type": "ref",
+                                          "ref": "tvnoy",
+                                          "name": "Group",
+                                          "variant": {
+                                            "state": "optional"
+                                          },
+                                          "descendants": {
+                                            "XfhPi": {
+                                              "content": "Group"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "yPzn9",
+                                      "name": "Control and descriptions",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": "$space-4",
+                                      "children": [
+                                        {
+                                          "id": "qaLzV",
+                                          "type": "ref",
+                                          "ref": "CbgSU",
+                                          "name": "Group · rest",
+                                          "variant": {
+                                            "kind": "select",
+                                            "state": "rest",
+                                            "requirement": "optional"
+                                          },
+                                          "descendants": {
+                                            "Q7BXaF": {
+                                              "content": "Mountain huts and shelters"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "PfSZB",
+                          "name": "Fluid · complete field",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": "$space-12",
+                          "children": [
+                            {
+                              "id": "EqmIH",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "Fluid",
+                              "variant": {
+                                "role": "panel"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "e5V4aR": {
+                                  "content": "Fluid"
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "nAlaL",
+                              "name": "Field · Group",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": "$space-4",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "kjqJk",
+                                  "name": "Label and control",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": "$space-4",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "e2peq9",
+                                      "name": "Label track",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "children": [
+                                        {
+                                          "id": "woccD",
+                                          "type": "ref",
+                                          "ref": "tvnoy",
+                                          "name": "Group",
+                                          "variant": {
+                                            "state": "optional"
+                                          },
+                                          "descendants": {
+                                            "XfhPi": {
+                                              "content": "Group"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "v2jqy",
+                                      "name": "Control and descriptions",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": "$space-4",
+                                      "children": [
+                                        {
+                                          "id": "CbyI7",
+                                          "type": "ref",
+                                          "ref": "CbgSU",
+                                          "name": "Group · rest",
+                                          "variant": {
+                                            "kind": "select",
+                                            "state": "rest",
+                                            "requirement": "optional"
+                                          },
+                                          "descendants": {
+                                            "Q7BXaF": {
+                                              "content": "Mountain huts and shelters"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "b8S16e",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Candidate set   ·   384 px for ordinary fields, 192 px for short values in a compact panel, fluid for long content or less space. Treat 128 and 256 px as comparisons.",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "Candidate set   ·   384 px for ordinary fields, 192 px for short values in a compact panel, fluid for long content or less space. Treat 128 and 256 px as comparisons."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Yl9Tu",
+          "x": 0,
+          "y": 1090,
+          "name": "B1.03 · A narrow field in recovery [pending owner review]",
+          "width": 816,
+          "fill": "$surface",
+          "layout": "vertical",
+          "gap": "$space-24",
+          "padding": "$space-32",
+          "clip": true,
+          "children": [
+            {
+              "id": "wmF0P",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "KV-74   /   B · Level 1   /   Batch 1   /   Pending review",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "KV-74   /   B · Level 1   /   Batch 1   /   Pending review"
+                }
+              }
+            },
+            {
+              "id": "Tmxpa",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "A narrow field in recovery",
+              "variant": {
+                "role": "title"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "z2hPXI": {
+                  "content": "A narrow field in recovery"
+                }
+              }
+            },
+            {
+              "id": "Hsgir",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Device tracking interval uses an integer and a separate unit. Compare the same 288 px field before and after a rejected value.",
+              "variant": {
+                "role": "body"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "hcias": {
+                  "content": "Device tracking interval uses an integer and a separate unit. Compare the same 288 px field before and after a rejected value."
+                }
+              }
+            },
+            {
+              "type": "frame",
+              "id": "CmOsH",
+              "name": "Valid and invalid interval",
+              "width": "fill_container",
+              "gap": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "w57UXH",
+                  "name": "Garmin inReach · Editable",
+                  "width": 352,
+                  "layout": "vertical",
+                  "gap": "$space-12",
+                  "children": [
+                    {
+                      "id": "m1QJF",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Garmin inReach",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Garmin inReach"
+                        }
+                      }
+                    },
+                    {
+                      "id": "cwDg0",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Editable",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Editable"
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "tDskK",
+                      "name": "Tracking settings",
+                      "width": 336,
+                      "stroke": "$panel-outline-garmin",
+                      "strokeWidth": "$hairline",
+                      "strokeAlignment": "inner",
+                      "fill": "$panel-garmin",
+                      "cornerRadius": "$corner",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "k4VN8v",
+                          "name": "Entity leading edge",
+                          "width": "fill_container",
+                          "stroke": "$entity-garmin",
+                          "strokeWidth": {
+                            "left": 4
+                          },
+                          "strokeAlignment": "inner",
+                          "cornerRadius": "$corner",
+                          "layout": "vertical",
+                          "gap": "$space-16",
+                          "padding": "$space-24",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "bjN4C",
+                              "name": "Field · Device tracking interval",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": "$space-4",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "rU9U4",
+                                  "name": "Label and control",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": "$space-4",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "T9Emn",
+                                      "name": "Label track",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "children": [
+                                        {
+                                          "id": "E8zk6",
+                                          "type": "ref",
+                                          "ref": "tvnoy",
+                                          "name": "Device tracking interval",
+                                          "variant": {
+                                            "state": "required"
+                                          },
+                                          "descendants": {
+                                            "K5Nkdm": {
+                                              "content": "Device tracking interval"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "oYI6E",
+                                      "name": "Control and descriptions",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": "$space-4",
+                                      "children": [
+                                        {
+                                          "type": "frame",
+                                          "id": "KFl6A",
+                                          "name": "Number and unit",
+                                          "width": "fill_container",
+                                          "gap": "$space-8",
+                                          "alignItems": "center",
+                                          "children": [
+                                            {
+                                              "id": "OAmDB",
+                                              "type": "ref",
+                                              "ref": "JvpSE",
+                                              "name": "Device tracking interval · rest",
+                                              "variant": {
+                                                "kind": "number",
+                                                "state": "rest",
+                                                "requirement": "required"
+                                              },
+                                              "descendants": {
+                                                "qCKVB": {
+                                                  "stroke": "$required-garmin"
+                                                },
+                                                "U1C63": {
+                                                  "content": "10"
+                                                }
+                                              }
+                                            },
+                                            {
+                                              "type": "frame",
+                                              "id": "Ib9Zg",
+                                              "name": "Unit",
+                                              "width": 36,
+                                              "layout": "vertical",
+                                              "children": [
+                                                {
+                                                  "id": "nR5yM",
+                                                  "type": "ref",
+                                                  "ref": "AazWk",
+                                                  "name": "min",
+                                                  "variant": {
+                                                    "role": "body"
+                                                  },
+                                                  "width": "fill_container",
+                                                  "descendants": {
+                                                    "hcias": {
+                                                      "content": "min"
+                                                    }
+                                                  }
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "id": "t2EsO",
+                                          "type": "ref",
+                                          "ref": "bSEhk",
+                                          "name": "Match the tracking interval set on your Garmin device.",
+                                          "variant": {
+                                            "tone": "help"
+                                          },
+                                          "descendants": {
+                                            "h258Du": {
+                                              "content": "Match the tracking interval set on your Garmin device."
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "NN7ta",
+                  "name": "Garmin inReach · After validation",
+                  "width": 352,
+                  "layout": "vertical",
+                  "gap": "$space-12",
+                  "children": [
+                    {
+                      "id": "UBFMF",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Garmin inReach",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Garmin inReach"
+                        }
+                      }
+                    },
+                    {
+                      "id": "OZg7v",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "After validation",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "After validation"
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "x9VjCI",
+                      "name": "Tracking settings",
+                      "width": 336,
+                      "stroke": "$panel-outline-garmin",
+                      "strokeWidth": "$hairline",
+                      "strokeAlignment": "inner",
+                      "fill": "$panel-garmin",
+                      "cornerRadius": "$corner",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "x2TAi",
+                          "name": "Entity leading edge",
+                          "width": "fill_container",
+                          "stroke": "$entity-garmin",
+                          "strokeWidth": {
+                            "left": 4
+                          },
+                          "strokeAlignment": "inner",
+                          "cornerRadius": "$corner",
+                          "layout": "vertical",
+                          "gap": "$space-16",
+                          "padding": "$space-24",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "EzZK7",
+                              "name": "Field · Device tracking interval",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": "$space-4",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "uccpM",
+                                  "name": "Label and control",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": "$space-4",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "GIb9o",
+                                      "name": "Label track",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "children": [
+                                        {
+                                          "id": "FGhbx",
+                                          "type": "ref",
+                                          "ref": "tvnoy",
+                                          "name": "Device tracking interval",
+                                          "variant": {
+                                            "state": "required"
+                                          },
+                                          "descendants": {
+                                            "K5Nkdm": {
+                                              "content": "Device tracking interval"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "Q35Uz",
+                                      "name": "Control and descriptions",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": "$space-4",
+                                      "children": [
+                                        {
+                                          "type": "frame",
+                                          "id": "HqdlR",
+                                          "name": "Number and unit",
+                                          "width": "fill_container",
+                                          "gap": "$space-8",
+                                          "alignItems": "center",
+                                          "children": [
+                                            {
+                                              "id": "f2err",
+                                              "type": "ref",
+                                              "ref": "JvpSE",
+                                              "name": "Device tracking interval · focused-invalid",
+                                              "variant": {
+                                                "kind": "number",
+                                                "state": "focused-invalid",
+                                                "requirement": "required"
+                                              },
+                                              "descendants": {
+                                                "cEw2n": {
+                                                  "content": "0"
+                                                }
+                                              }
+                                            },
+                                            {
+                                              "type": "frame",
+                                              "id": "rq6BF",
+                                              "name": "Unit",
+                                              "width": 36,
+                                              "layout": "vertical",
+                                              "children": [
+                                                {
+                                                  "id": "NOZIw",
+                                                  "type": "ref",
+                                                  "ref": "AazWk",
+                                                  "name": "min",
+                                                  "variant": {
+                                                    "role": "body"
+                                                  },
+                                                  "width": "fill_container",
+                                                  "descendants": {
+                                                    "hcias": {
+                                                      "content": "min"
+                                                    }
+                                                  }
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "id": "CeiT1",
+                                          "type": "ref",
+                                          "ref": "bSEhk",
+                                          "name": "Enter a value of 1 or more.",
+                                          "variant": {
+                                            "tone": "error"
+                                          },
+                                          "descendants": {
+                                            "sa51i": {
+                                              "content": "Enter a value of 1 or more."
+                                            }
+                                          }
+                                        },
+                                        {
+                                          "id": "CsaLg",
+                                          "type": "ref",
+                                          "ref": "bSEhk",
+                                          "name": "Match the tracking interval set on your Garmin device.",
+                                          "variant": {
+                                            "tone": "help"
+                                          },
+                                          "descendants": {
+                                            "h258Du": {
+                                              "content": "Match the tracking interval set on your Garmin device."
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "KMVEW",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Review choice   ·   Keep the correction first and the device guidance immediately below it. The input keeps the entered value and its unit.",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "Review choice   ·   Keep the correction first and the device guidance immediately below it. The input keeps the entered value and its unit."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "S0BoVC",
+          "x": 1240,
+          "y": 1090,
+          "name": "B1.04 · Language and long text [pending owner review]",
+          "width": 1080,
+          "fill": "$surface",
+          "layout": "vertical",
+          "gap": "$space-24",
+          "padding": "$space-32",
+          "clip": true,
+          "children": [
+            {
+              "id": "F7jXLW",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "KV-74   /   B · Level 1   /   Batch 1   /   Pending review",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "KV-74   /   B · Level 1   /   Batch 1   /   Pending review"
+                }
+              }
+            },
+            {
+              "id": "fZLpR",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Language and long text",
+              "variant": {
+                "role": "title"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "z2hPXI": {
+                  "content": "Language and long text"
+                }
+              }
+            },
+            {
+              "id": "l8Lky",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Compare two field excerpts at desktop and narrow widths. The Czech source flag stays beside its label. Shared instructions use the available line length.",
+              "variant": {
+                "role": "body"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "hcias": {
+                  "content": "Compare two field excerpts at desktop and narrow widths. The Czech source flag stays beside its label. Shared instructions use the available line length."
+                }
+              }
+            },
+            {
+              "type": "frame",
+              "id": "nPq35",
+              "name": "Wide and narrow forms",
+              "width": "fill_container",
+              "gap": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ihv4o",
+                  "name": "Available space · Desktop · 504 px available",
+                  "width": 552,
+                  "layout": "vertical",
+                  "gap": "$space-12",
+                  "children": [
+                    {
+                      "id": "BKufe",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Available space",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Available space"
+                        }
+                      }
+                    },
+                    {
+                      "id": "kPknD",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Desktop · 504 px available",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Desktop · 504 px available"
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "AePlZ",
+                      "name": "Tag details · source excerpt",
+                      "width": "fill_container",
+                      "stroke": "$panel-outline-tag",
+                      "strokeWidth": "$hairline",
+                      "strokeAlignment": "inner",
+                      "fill": "$panel-tag",
+                      "cornerRadius": "$corner",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "NBCPY",
+                          "name": "Entity leading edge",
+                          "width": "fill_container",
+                          "stroke": "$entity-tag",
+                          "strokeWidth": {
+                            "left": 4
+                          },
+                          "strokeAlignment": "inner",
+                          "cornerRadius": "$corner",
+                          "layout": "vertical",
+                          "gap": "$space-16",
+                          "padding": "$space-24",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "nPYwx",
+                              "name": "Field · Name",
+                              "width": 384,
+                              "layout": "vertical",
+                              "gap": "$space-4",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "S72Sv",
+                                  "name": "Label and control",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": "$space-4",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "OrksP",
+                                      "name": "Label track",
+                                      "width": "fill_container",
+                                      "gap": "$space-8",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "id": "xoBMf",
+                                          "type": "ref",
+                                          "ref": "I2Hvz",
+                                          "name": "CS · language",
+                                          "variant": {
+                                            "locale": "cs"
+                                          }
+                                        },
+                                        {
+                                          "id": "I95H9n",
+                                          "type": "ref",
+                                          "ref": "tvnoy",
+                                          "name": "Name",
+                                          "variant": {
+                                            "state": "required"
+                                          },
+                                          "descendants": {
+                                            "K5Nkdm": {
+                                              "content": "Name"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "vZXKG",
+                                      "name": "Control and descriptions",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": "$space-4",
+                                      "children": [
+                                        {
+                                          "id": "y0sUoz",
+                                          "type": "ref",
+                                          "ref": "JvpSE",
+                                          "name": "Name · rest",
+                                          "variant": {
+                                            "kind": "text",
+                                            "state": "rest",
+                                            "requirement": "required"
+                                          },
+                                          "descendants": {
+                                            "EDZOc": {
+                                              "stroke": "$required-tag"
+                                            },
+                                            "DPysw": {
+                                              "content": "Dřevěné přístřešky"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "rWn3U",
+                              "name": "Field · Group",
+                              "width": 384,
+                              "layout": "vertical",
+                              "gap": "$space-4",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "hMOjw",
+                                  "name": "Label and control",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": "$space-4",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "QPRFO",
+                                      "name": "Label track",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "children": [
+                                        {
+                                          "id": "BmPh2",
+                                          "type": "ref",
+                                          "ref": "tvnoy",
+                                          "name": "Group",
+                                          "variant": {
+                                            "state": "optional"
+                                          },
+                                          "descendants": {
+                                            "XfhPi": {
+                                              "content": "Group"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "NBhmD",
+                                      "name": "Control and descriptions",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": "$space-4",
+                                      "children": [
+                                        {
+                                          "id": "RtyVv",
+                                          "type": "ref",
+                                          "ref": "CbgSU",
+                                          "name": "Group · rest",
+                                          "variant": {
+                                            "kind": "select",
+                                            "state": "rest",
+                                            "requirement": "optional"
+                                          },
+                                          "descendants": {
+                                            "Q7BXaF": {
+                                              "content": "Huts and shelters"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "u7F6CA",
+                      "name": "Translation configuration · shared settings excerpt",
+                      "width": "fill_container",
+                      "fill": "$group-surface",
+                      "cornerRadius": "$corner",
+                      "layout": "vertical",
+                      "gap": "$space-16",
+                      "padding": "$space-24",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "TxF5G",
+                          "name": "Field · Shared instructions",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": "$space-4",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "gkoBX",
+                              "name": "Label and control",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": "$space-4",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "ShRmo",
+                                  "name": "Label track",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "id": "M9IVp",
+                                      "type": "ref",
+                                      "ref": "tvnoy",
+                                      "name": "Shared instructions",
+                                      "variant": {
+                                        "state": "optional"
+                                      },
+                                      "descendants": {
+                                        "XfhPi": {
+                                          "content": "Shared instructions"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "eeayB",
+                                  "name": "Control and descriptions",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": "$space-4",
+                                  "children": [
+                                    {
+                                      "id": "OXxnR",
+                                      "type": "ref",
+                                      "ref": "JvpSE",
+                                      "name": "Shared instructions · rest",
+                                      "variant": {
+                                        "kind": "multiline",
+                                        "state": "rest",
+                                        "requirement": "optional"
+                                      },
+                                      "descendants": {
+                                        "JUwPT": {
+                                          "content": "Keep Swedish place names, including Åre and Grövelsjön."
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "fLhTb",
+                  "name": "Available space · Narrow · 304 px available",
+                  "width": 352,
+                  "layout": "vertical",
+                  "gap": "$space-12",
+                  "children": [
+                    {
+                      "id": "ilhMC",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Available space",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Available space"
+                        }
+                      }
+                    },
+                    {
+                      "id": "ilPm8",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Narrow · 304 px available",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Narrow · 304 px available"
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "bTaA3",
+                      "name": "Tag details · source excerpt",
+                      "width": "fill_container",
+                      "stroke": "$panel-outline-tag",
+                      "strokeWidth": "$hairline",
+                      "strokeAlignment": "inner",
+                      "fill": "$panel-tag",
+                      "cornerRadius": "$corner",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "OijSs",
+                          "name": "Entity leading edge",
+                          "width": "fill_container",
+                          "stroke": "$entity-tag",
+                          "strokeWidth": {
+                            "left": 4
+                          },
+                          "strokeAlignment": "inner",
+                          "cornerRadius": "$corner",
+                          "layout": "vertical",
+                          "gap": "$space-16",
+                          "padding": "$space-24",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "XZ3Ix",
+                              "name": "Field · Name",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": "$space-4",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "YZvLy",
+                                  "name": "Label and control",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": "$space-4",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "Pr3xW",
+                                      "name": "Label track",
+                                      "width": "fill_container",
+                                      "gap": "$space-8",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "id": "KnnFZ",
+                                          "type": "ref",
+                                          "ref": "I2Hvz",
+                                          "name": "CS · language",
+                                          "variant": {
+                                            "locale": "cs"
+                                          }
+                                        },
+                                        {
+                                          "id": "PQ4P2",
+                                          "type": "ref",
+                                          "ref": "tvnoy",
+                                          "name": "Name",
+                                          "variant": {
+                                            "state": "required"
+                                          },
+                                          "descendants": {
+                                            "K5Nkdm": {
+                                              "content": "Name"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "J4UBBu",
+                                      "name": "Control and descriptions",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": "$space-4",
+                                      "children": [
+                                        {
+                                          "id": "SCukO",
+                                          "type": "ref",
+                                          "ref": "JvpSE",
+                                          "name": "Name · rest",
+                                          "variant": {
+                                            "kind": "text",
+                                            "state": "rest",
+                                            "requirement": "required"
+                                          },
+                                          "descendants": {
+                                            "EDZOc": {
+                                              "stroke": "$required-tag"
+                                            },
+                                            "DPysw": {
+                                              "content": "Dřevěné přístřešky"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "hlffl",
+                              "name": "Field · Group",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": "$space-4",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "xyztr",
+                                  "name": "Label and control",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": "$space-4",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "mmcEm",
+                                      "name": "Label track",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "children": [
+                                        {
+                                          "id": "v812WS",
+                                          "type": "ref",
+                                          "ref": "tvnoy",
+                                          "name": "Group",
+                                          "variant": {
+                                            "state": "optional"
+                                          },
+                                          "descendants": {
+                                            "XfhPi": {
+                                              "content": "Group"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "u9eSG",
+                                      "name": "Control and descriptions",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": "$space-4",
+                                      "children": [
+                                        {
+                                          "id": "a6wMW",
+                                          "type": "ref",
+                                          "ref": "CbgSU",
+                                          "name": "Group · rest",
+                                          "variant": {
+                                            "kind": "select",
+                                            "state": "rest",
+                                            "requirement": "optional"
+                                          },
+                                          "descendants": {
+                                            "Q7BXaF": {
+                                              "content": "Huts and shelters"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "oWXoy",
+                      "name": "Translation configuration · shared settings excerpt",
+                      "width": "fill_container",
+                      "fill": "$group-surface",
+                      "cornerRadius": "$corner",
+                      "layout": "vertical",
+                      "gap": "$space-16",
+                      "padding": "$space-24",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "zRaj6",
+                          "name": "Field · Shared instructions",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": "$space-4",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "vRegF",
+                              "name": "Label and control",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": "$space-4",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "d3WbMW",
+                                  "name": "Label track",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "children": [
+                                    {
+                                      "id": "owUN5",
+                                      "type": "ref",
+                                      "ref": "tvnoy",
+                                      "name": "Shared instructions",
+                                      "variant": {
+                                        "state": "optional"
+                                      },
+                                      "descendants": {
+                                        "XfhPi": {
+                                          "content": "Shared instructions"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "qyp36",
+                                  "name": "Control and descriptions",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": "$space-4",
+                                  "children": [
+                                    {
+                                      "id": "d9bPu",
+                                      "type": "ref",
+                                      "ref": "JvpSE",
+                                      "name": "Shared instructions · rest",
+                                      "variant": {
+                                        "kind": "multiline",
+                                        "state": "rest",
+                                        "requirement": "optional"
+                                      },
+                                      "descendants": {
+                                        "JUwPT": {
+                                          "content": "Keep Swedish place names, including Åre and Grövelsjön."
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "VAaNn",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Review choice   ·   Keep ordinary fields on one panel track. Give prose the remaining width. Review the managed translation controls separately in batch 6.",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "Review choice   ·   Keep ordinary fields on one panel track. Give prose the remaining width. Review the managed translation controls separately in batch 6."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "jabDM",
+          "x": 0,
+          "y": 2070,
+          "name": "B1.05 · Grouping related choices [pending owner review]",
+          "width": 1152,
+          "fill": "$surface",
+          "layout": "vertical",
+          "gap": "$space-24",
+          "padding": "$space-32",
+          "clip": true,
+          "children": [
+            {
+              "id": "VWScH",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "KV-74   /   B · Level 1   /   Batch 1   /   Pending review",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "KV-74   /   B · Level 1   /   Batch 1   /   Pending review"
+                }
+              }
+            },
+            {
+              "id": "y0lvL4",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Grouping related choices",
+              "variant": {
+                "role": "title"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "z2hPXI": {
+                  "content": "Grouping related choices"
+                }
+              }
+            },
+            {
+              "id": "Lq89Z",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "The same grant is active in both examples. Write access keeps Read hikes checked and unavailable for removal.",
+              "variant": {
+                "role": "body"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "hcias": {
+                  "content": "The same grant is active in both examples. Write access keeps Read hikes checked and unavailable for removal."
+                }
+              }
+            },
+            {
+              "type": "frame",
+              "id": "R99mJ",
+              "name": "Stack or split the writes",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Txmc9",
+                  "name": "Alternative A · One reading column",
+                  "width": 532,
+                  "layout": "vertical",
+                  "gap": "$space-12",
+                  "children": [
+                    {
+                      "id": "lRRaO",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Alternative A",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Alternative A"
+                        }
+                      }
+                    },
+                    {
+                      "id": "O366l",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "One reading column",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "One reading column"
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "xWgm4",
+                      "name": "Credential permissions",
+                      "width": "fill_container",
+                      "fill": "$group-surface",
+                      "cornerRadius": "$corner",
+                      "layout": "vertical",
+                      "gap": "$space-16",
+                      "padding": "$space-24",
+                      "children": [
+                        {
+                          "id": "V0ovQd",
+                          "type": "ref",
+                          "ref": "tvnoy",
+                          "name": "Permissions",
+                          "variant": {
+                            "state": "required"
+                          },
+                          "descendants": {
+                            "K5Nkdm": {
+                              "content": "Permissions"
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "J0UQa",
+                          "name": "Read permission with its prerequisite",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": "$space-4",
+                          "children": [
+                            {
+                              "id": "whlQs",
+                              "type": "ref",
+                              "ref": "MEu9B",
+                              "name": "Read hikes",
+                              "variant": {
+                                "value": "on",
+                                "state": "disabled"
+                              },
+                              "descendants": {
+                                "T2Rih": {
+                                  "content": "Read hikes"
+                                }
+                              }
+                            },
+                            {
+                              "id": "wyesD",
+                              "type": "ref",
+                              "ref": "bSEhk",
+                              "name": "Required for write permissions.",
+                              "variant": {
+                                "tone": "help"
+                              },
+                              "descendants": {
+                                "h258Du": {
+                                  "content": "Required for write permissions."
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "b9KtK1",
+                          "type": "ref",
+                          "ref": "MEu9B",
+                          "name": "Write draft hikes",
+                          "variant": {
+                            "value": "on",
+                            "state": "rest"
+                          },
+                          "descendants": {
+                            "qKIZK": {
+                              "content": "Write draft hikes"
+                            }
+                          }
+                        },
+                        {
+                          "id": "Ug1ds",
+                          "type": "ref",
+                          "ref": "MEu9B",
+                          "name": "Write published hikes",
+                          "variant": {
+                            "value": "off",
+                            "state": "rest"
+                          },
+                          "descendants": {
+                            "lEAw1": {
+                              "content": "Write published hikes"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "N7kWw",
+                  "name": "Alternative B · Write options side by side",
+                  "width": 532,
+                  "layout": "vertical",
+                  "gap": "$space-12",
+                  "children": [
+                    {
+                      "id": "FD1AC",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Alternative B",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "Alternative B"
+                        }
+                      }
+                    },
+                    {
+                      "id": "N8Qql",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Write options side by side",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Write options side by side"
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "t3kSvl",
+                      "name": "Credential permissions",
+                      "width": "fill_container",
+                      "fill": "$group-surface",
+                      "cornerRadius": "$corner",
+                      "layout": "vertical",
+                      "gap": "$space-16",
+                      "padding": "$space-24",
+                      "children": [
+                        {
+                          "id": "ETkDp",
+                          "type": "ref",
+                          "ref": "tvnoy",
+                          "name": "Permissions",
+                          "variant": {
+                            "state": "required"
+                          },
+                          "descendants": {
+                            "K5Nkdm": {
+                              "content": "Permissions"
+                            }
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "SyLlI",
+                          "name": "Read permission with its prerequisite",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": "$space-4",
+                          "children": [
+                            {
+                              "id": "aQeoD",
+                              "type": "ref",
+                              "ref": "MEu9B",
+                              "name": "Read hikes",
+                              "variant": {
+                                "value": "on",
+                                "state": "disabled"
+                              },
+                              "descendants": {
+                                "T2Rih": {
+                                  "content": "Read hikes"
+                                }
+                              }
+                            },
+                            {
+                              "id": "wIsXg",
+                              "type": "ref",
+                              "ref": "bSEhk",
+                              "name": "Required for write permissions.",
+                              "variant": {
+                                "tone": "help"
+                              },
+                              "descendants": {
+                                "h258Du": {
+                                  "content": "Required for write permissions."
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "zqzyu",
+                          "name": "Independent write permissions",
+                          "width": "fill_container",
+                          "gap": 16,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "E5Hqp",
+                              "name": "Draft permission track",
+                              "width": 220,
+                              "layout": "vertical",
+                              "children": [
+                                {
+                                  "id": "rMoPZ",
+                                  "type": "ref",
+                                  "ref": "MEu9B",
+                                  "name": "Write draft hikes",
+                                  "variant": {
+                                    "value": "on",
+                                    "state": "rest"
+                                  },
+                                  "descendants": {
+                                    "qKIZK": {
+                                      "content": "Write draft hikes"
+                                    }
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "L7XQr",
+                              "type": "ref",
+                              "ref": "MEu9B",
+                              "name": "Write published hikes",
+                              "variant": {
+                                "value": "off",
+                                "state": "rest"
+                              },
+                              "descendants": {
+                                "lEAw1": {
+                                  "content": "Write published hikes"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "QyhuR",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Review choice   ·   One column keeps the prerequisite next to Read and preserves the same order at narrow widths. Both write permissions remain independently selectable.",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "Review choice   ·   One column keeps the prerequisite next to Read and preserves the same order at narrow widths. Both write permissions remain independently selectable."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "PRK9a",
+          "x": 1240,
+          "y": 2070,
+          "name": "B1.06 · Reading a saved value [pending owner review]",
+          "width": 1080,
+          "fill": "$surface",
+          "layout": "vertical",
+          "gap": "$space-24",
+          "padding": "$space-32",
+          "clip": true,
+          "children": [
+            {
+              "id": "QTPBY",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "KV-74   /   B · Level 1   /   Batch 1   /   Pending review",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "KV-74   /   B · Level 1   /   Batch 1   /   Pending review"
+                }
+              }
+            },
+            {
+              "id": "ZVH88",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Reading a saved value",
+              "variant": {
+                "role": "title"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "z2hPXI": {
+                  "content": "Reading a saved value"
+                }
+              }
+            },
+            {
+              "id": "s9xFC",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Credential details use plain label–value pairs. A configuration that cannot currently be edited keeps its control and its existing value.",
+              "variant": {
+                "role": "body"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "hcias": {
+                  "content": "Credential details use plain label–value pairs. A configuration that cannot currently be edited keeps its control and its existing value."
+                }
+              }
+            },
+            {
+              "type": "frame",
+              "id": "ChkUG",
+              "name": "Saved credential at two widths",
+              "width": "fill_container",
+              "gap": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "p0k3O1",
+                  "name": "API access · Aligned · desktop",
+                  "width": 552,
+                  "layout": "vertical",
+                  "gap": "$space-12",
+                  "children": [
+                    {
+                      "id": "NR6nb",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "API access",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "API access"
+                        }
+                      }
+                    },
+                    {
+                      "id": "SRRCi",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Aligned · desktop",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Aligned · desktop"
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "n8PlQ8",
+                      "name": "Saved credential details",
+                      "width": "fill_container",
+                      "fill": "$group-surface",
+                      "cornerRadius": "$corner",
+                      "layout": "vertical",
+                      "gap": "$space-16",
+                      "padding": "$space-24",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "HHMrW",
+                          "name": "Saved field · Last used",
+                          "width": "fill_container",
+                          "gap": "$space-16",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "y0Z7C",
+                              "name": "Term",
+                              "width": 144,
+                              "layout": "vertical",
+                              "children": [
+                                {
+                                  "id": "w0JLY",
+                                  "type": "ref",
+                                  "ref": "AazWk",
+                                  "name": "Last used",
+                                  "variant": {
+                                    "role": "body"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "hcias": {
+                                      "content": "Last used"
+                                    }
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "dbRCK",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "Never used",
+                              "variant": {
+                                "role": "body"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "hcias": {
+                                  "content": "Never used"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "m9iDbM",
+                          "name": "Saved field · Expires",
+                          "width": "fill_container",
+                          "gap": "$space-16",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "wEWjR",
+                              "name": "Term",
+                              "width": 144,
+                              "layout": "vertical",
+                              "children": [
+                                {
+                                  "id": "w3gKl",
+                                  "type": "ref",
+                                  "ref": "AazWk",
+                                  "name": "Expires",
+                                  "variant": {
+                                    "role": "body"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "hcias": {
+                                      "content": "Expires"
+                                    }
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "TsIr1",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "No expiry",
+                              "variant": {
+                                "role": "body"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "hcias": {
+                                  "content": "No expiry"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "occ29",
+                      "name": "Access log · expanded event excerpt",
+                      "width": "fill_container",
+                      "fill": "$group-surface",
+                      "cornerRadius": "$corner",
+                      "layout": "vertical",
+                      "gap": "$space-16",
+                      "padding": "$space-24",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "kD7nF",
+                          "name": "Saved field · Request ID",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": "$space-4",
+                          "children": [
+                            {
+                              "id": "Bg8vW",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "Request ID",
+                              "variant": {
+                                "role": "body"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "hcias": {
+                                  "content": "Request ID"
+                                }
+                              }
+                            },
+                            {
+                              "id": "k7mlx",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "675ad23a-c440-4e8d-ae23-31fd61e15406",
+                              "variant": {
+                                "role": "technical"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "DopLA": {
+                                  "content": "675ad23a-c440-4e8d-ae23-31fd61e15406"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "GcEDV",
+                  "name": "API access · Stacked · narrow",
+                  "width": 336,
+                  "layout": "vertical",
+                  "gap": "$space-12",
+                  "children": [
+                    {
+                      "id": "bOfaw",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "API access",
+                      "variant": {
+                        "role": "meta"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "W8BkX5": {
+                          "content": "API access"
+                        }
+                      }
+                    },
+                    {
+                      "id": "EoSKH",
+                      "type": "ref",
+                      "ref": "AazWk",
+                      "name": "Stacked · narrow",
+                      "variant": {
+                        "role": "panel"
+                      },
+                      "width": "fill_container",
+                      "descendants": {
+                        "e5V4aR": {
+                          "content": "Stacked · narrow"
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "nKe73",
+                      "name": "Saved credential details",
+                      "width": "fill_container",
+                      "fill": "$group-surface",
+                      "cornerRadius": "$corner",
+                      "layout": "vertical",
+                      "gap": "$space-16",
+                      "padding": "$space-24",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "vrUMu",
+                          "name": "Saved field · Last used",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": "$space-4",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "ReI6o",
+                              "name": "Term",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "children": [
+                                {
+                                  "id": "xUszs",
+                                  "type": "ref",
+                                  "ref": "AazWk",
+                                  "name": "Last used",
+                                  "variant": {
+                                    "role": "body"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "hcias": {
+                                      "content": "Last used"
+                                    }
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "Jjtnq",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "Never used",
+                              "variant": {
+                                "role": "body"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "hcias": {
+                                  "content": "Never used"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "gyDd6",
+                          "name": "Saved field · Expires",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": "$space-4",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "iY98E",
+                              "name": "Term",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "children": [
+                                {
+                                  "id": "sRUif",
+                                  "type": "ref",
+                                  "ref": "AazWk",
+                                  "name": "Expires",
+                                  "variant": {
+                                    "role": "body"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "hcias": {
+                                      "content": "Expires"
+                                    }
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "id": "kAzU9",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "No expiry",
+                              "variant": {
+                                "role": "body"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "hcias": {
+                                  "content": "No expiry"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "OjDxt",
+                      "name": "Access log · expanded event excerpt",
+                      "width": "fill_container",
+                      "fill": "$group-surface",
+                      "cornerRadius": "$corner",
+                      "layout": "vertical",
+                      "gap": "$space-16",
+                      "padding": "$space-24",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "mY72P",
+                          "name": "Saved field · Request ID",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": "$space-4",
+                          "children": [
+                            {
+                              "id": "Q7Vif",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "Request ID",
+                              "variant": {
+                                "role": "body"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "hcias": {
+                                  "content": "Request ID"
+                                }
+                              }
+                            },
+                            {
+                              "id": "F47LEQ",
+                              "type": "ref",
+                              "ref": "AazWk",
+                              "name": "675ad23a-c440-4e8d-ae23-31fd61e15406",
+                              "variant": {
+                                "role": "technical"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "DopLA": {
+                                  "content": "675ad23a-c440-4e8d-ae23-31fd61e15406"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "e8Bkd",
+              "name": "Active translation configuration · settings excerpt",
+              "width": "fill_container",
+              "fill": "$group-surface",
+              "cornerRadius": "$corner",
+              "layout": "vertical",
+              "gap": "$space-16",
+              "padding": "$space-24",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "OjJ8p",
+                  "name": "Field · Configuration name",
+                  "width": 384,
+                  "layout": "vertical",
+                  "gap": "$space-4",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ZACkf",
+                      "name": "Label and control",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": "$space-4",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "D500Z",
+                          "name": "Label track",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "id": "TX9as",
+                              "type": "ref",
+                              "ref": "tvnoy",
+                              "name": "Configuration name",
+                              "variant": {
+                                "state": "disabled"
+                              },
+                              "descendants": {
+                                "KL51y": {
+                                  "content": "Configuration name"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "xNde8",
+                          "name": "Control and descriptions",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": "$space-4",
+                          "children": [
+                            {
+                              "id": "o4Xrj",
+                              "type": "ref",
+                              "ref": "JvpSE",
+                              "name": "Configuration name · disabled",
+                              "variant": {
+                                "kind": "text",
+                                "state": "disabled",
+                                "requirement": "required"
+                              },
+                              "descendants": {
+                                "Vx7tQ": {
+                                  "content": "Nordic field notes"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "P02RC3",
+              "type": "ref",
+              "ref": "AazWk",
+              "name": "Keep the saved meaning explicit. Let identifiers wrap in reading order. An active translation configuration retains the application's editing restriction.",
+              "variant": {
+                "role": "meta"
+              },
+              "width": "fill_container",
+              "descendants": {
+                "W8BkX5": {
+                  "content": "Keep the saved meaning explicit. Let identifiers wrap in reading order. An active translation configuration retains the application's editing restriction."
+                }
+              }
+            }
+          ]
+        }
+      ]
     }
   ],
   "variables": {
