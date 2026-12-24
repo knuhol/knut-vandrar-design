@@ -1,6 +1,6 @@
 # KV-74 Phase B review plan
 
-**Status** · Plan approved on 17 December 2026. Level 1 Batch 4 is accepted and closed after the final spacing corrections. Batch 5 requires separate owner authorisation.
+**Status** · Level 1 Batch 4 is accepted and closed. The owner authorised Batch 5, which is prepared for manual review. Its proposals and workflow evidence are indexed at B5.00 in the canonical Pencil library. Batch 6 remains gated.
 
 Phase B establishes reusable Standard Admin compositions. The approved **Foundations** and **A · Atomic components** pages in [the canonical library](admin-components.lib.pen) are binding. [Foundations notes](foundations.md) and [KV-74 owner decisions](https://linear.app/knutvandrar/issue/KV-74/reconcile-and-consolidate-the-pencil-design-system) supply the governing context. Reconcile the existing Admin visual structure with the approved rules and verify behaviour against the owning code. Structural changes and new abstractions require concrete justification and explicit owner approval. The inventory below was checked against application revision `9053e0603040`.
 
@@ -43,6 +43,8 @@ An investigation can close with zero new reusable components. Obtain manual owne
 **B4 · Similar-tag validation disposition.** The match-link and adjacent-action arrangement is excluded from reusable relationship component review. Keep its existing Tags and tag-group workflows and carry them to Phase C for contextual review.
 
 Before presenting a composition, inspect its implementation and all consumers. Inventory actual states, layouts, metadata and adjacent components. Include a representative specimen for each meaningful usage and measure height, padding and alignment across comparable states. Correct inconsistencies that the accepted rules already resolve. Identify genuine design choices separately for owner review.
+
+**B5 · Owner review.** Review DirectoryRow, ExpandableRecord, PageNavigation and AppliedListOptions as independent Level 1 contracts. B5.05 and B5.06 record consuming workflows, existing relationship reuse and retrieval boundaries. See the [Batch 5 evidence and contracts](README.md#phase-b--level-1--batch-5) for exact Pencil IDs and source distinctions.
 
 ### Whole-field width
 
