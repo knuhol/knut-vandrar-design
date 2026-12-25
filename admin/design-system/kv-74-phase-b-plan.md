@@ -68,9 +68,9 @@ The four independent Batch 5 responsibilities are recovered in **T**, **P**, **U
 
 **Batch T closure.** The [Table contract](README.md#phase-b--level-1--batch-t), T.00–T.04 and T.90–T.94 record the accepted design and the verified 8 px correction. Batch P starts with finite paging. Applied options and scoped read/recovery retain a separate review gate.
 
-**Batch P · finite paging accepted.** The [pager contract and saved evidence](README.md#phase-b--level-1--batch-p--finite-paging) start at P.00. The owner accepted R7 after standardising the range copy, Per page label and equal Previous/Next faces. P.01–P.03 show Access log, ordered collections and Processing. P.90–P.91 contain the source and adverse verification. Applied options and the read/recovery contract require the separate P review before adoption.
+**Batch P · finite paging accepted.** The [pager contract and saved evidence](README.md#phase-b--level-1--batch-p--finite-paging) start at P.00. The owner accepted R7 after standardising the range copy, Per page label and equal Previous/Next faces. P.01–P.03 show Access log, ordered collections and Processing. P.90–P.91 contain the source and adverse verification.
 
-**Batch P · applied options and scoped read/recovery prepared for review.** The [component contract and review locations](README.md#phase-b--level-1--batch-p--applied-options-and-read-recovery) start at P.04. R8 proposes one Level 1 `AppliedOptions` master built with the approved Button atom and Foundations typography. O5 uses the established initial loader, inline feedback and compact recovery layout at existing read scopes. The options dialog stays in J. E starts after this review gate.
+**Batch P closed.** The owner accepted the [applied options and scoped read/recovery review](README.md#phase-b--level-1--batch-p--applied-options-and-read-recovery) at `3def04b` without changes. R8 defines the accepted Level 1 `AppliedOptions`. O5 uses the established initial loader, inline feedback and compact recovery layout at existing read scopes. The options dialog stays in J. The owner authorised continuing with E.
 
 | Batch and dependencies | Scope and approved directions | Showcases and acceptance boundary for independent verification |
 | --- | --- | --- |

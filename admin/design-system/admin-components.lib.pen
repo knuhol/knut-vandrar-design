@@ -178008,14 +178008,14 @@
             {
               "type": "variants",
               "id": "t3hko",
-              "name": "AppliedOptions [B · Level 1 · Batch P · proposed]",
+              "name": "AppliedOptions [B · Level 1 · Batch P · accepted]",
               "metadata": {
                 "type": "design-system",
                 "classification": "B",
                 "level": 1,
                 "batch": "P",
                 "slice": "R8",
-                "approval": "proposal",
+                "approval": "accepted",
                 "exportName": "AppliedOptions"
               },
               "width": "fill_container",

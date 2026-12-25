@@ -176,11 +176,11 @@ Open **B · Level 1 → P.00** (`s8q7rY`) in the [canonical Pencil library](admi
 
 **Accepted.** The owner approved finite paging subject to the final wording and equal-size corrections. The saved library passed independent verification after those corrections, including all 21 visible range and page-size labels. All 18 review outlines retain 8 px clearance on every side. The master resolves only approved Button and Select atoms. Native comparison found no changes to the accepted Batch T specimens. Application interaction and accessibility remain separate verification.
 
-Finite paging is closed. Applied options, reset and scoped read/recovery retain their separate recovery-plan review. Append and Save and advance keep their existing owners. [Approved A6 direction](../../admin-ui-review.md#a6--finding-a-page-or-the-next-item) · [Access log source](https://github.com/knuhol/knut-vandrar/blob/d30a5bc92a69e39c4cbe7a076ebcab8d67994e12/frontend/src/app/admin/ui/ApiAccess/AccessLog.tsx#L187-L215) · [OrderedTable source](https://github.com/knuhol/knut-vandrar/blob/d30a5bc92a69e39c4cbe7a076ebcab8d67994e12/frontend/src/app/admin/ui/OrderedTable/OrderedTable.tsx#L152-L193) · [Processing source](https://github.com/knuhol/knut-vandrar/blob/d30a5bc92a69e39c4cbe7a076ebcab8d67994e12/frontend/src/app/admin/ui/TranslationProcessing/TranslationProcessing.tsx#L464-L502)
+Finite paging is closed. Append and Save and advance keep their existing owners. [Approved A6 direction](../../admin-ui-review.md#a6--finding-a-page-or-the-next-item) · [Access log source](https://github.com/knuhol/knut-vandrar/blob/d30a5bc92a69e39c4cbe7a076ebcab8d67994e12/frontend/src/app/admin/ui/ApiAccess/AccessLog.tsx#L187-L215) · [OrderedTable source](https://github.com/knuhol/knut-vandrar/blob/d30a5bc92a69e39c4cbe7a076ebcab8d67994e12/frontend/src/app/admin/ui/OrderedTable/OrderedTable.tsx#L152-L193) · [Processing source](https://github.com/knuhol/knut-vandrar/blob/d30a5bc92a69e39c4cbe7a076ebcab8d67994e12/frontend/src/app/admin/ui/TranslationProcessing/TranslationProcessing.tsx#L464-L502)
 
 ## Phase B · Level 1 · Batch P · Applied options and read recovery
 
-Open **B · Level 1 → P.04** (`aXq0o`) in the [canonical Pencil library](admin-components.lib.pen). The dashed outline identifies the complete proposed `AppliedOptions` (`t3hko`). Only the applied summary and its reset action are reusable here.
+Open **B · Level 1 → P.04** (`aXq0o`) in the [canonical Pencil library](admin-components.lib.pen). The dashed outline in the preserved review identifies the complete accepted `AppliedOptions` (`t3hko`), containing the applied summary and its Reset action.
 
 | Responsibility | AppliedOptions | Caller |
 | --- | --- | --- |
@@ -198,7 +198,7 @@ Open **B · Level 1 → P.04** (`aXq0o`) in the [canonical Pencil library](admin
 
 **Independent saved-design checks passed.** All 14 linked units have one 1 px dashed outline with 8 px review clearance. The Reset faces measure 100 × 40 px with an 8 px visible gap in both arrangements. Wrapped status rows have a 4 px gap. The compact error specimens preserve the 8 px inset and action gap, including the full Retry focus area. The comparison found the earlier approved boards unchanged.
 
-**Pending owner review.** Confirm the compact summary and the proposal to show active values alone while a new Access log result count is unknown. The proposal preserves all read and reset behaviour. Browser accessibility and interaction checks belong to implementation.
+**Accepted and closed.** The owner approved the applied options and scoped read recovery review at `3def04b` without changes. Show active values immediately and include the result count once it is known. A confirmed zero shows “0 results”. Browser accessibility and interaction checks belong to implementation.
 
 [AppliedOptions source](https://github.com/knuhol/knut-vandrar/blob/d30a5bc92a69e39c4cbe7a076ebcab8d67994e12/frontend/src/app/admin/ui/EntityList/ListOptions/ListOptions.tsx#L250-L278) · [Locations source](https://github.com/knuhol/knut-vandrar/blob/d30a5bc92a69e39c4cbe7a076ebcab8d67994e12/frontend/src/app/admin/ui/Locations/Locations.tsx#L22-L65) · [Access log source](https://github.com/knuhol/knut-vandrar/blob/d30a5bc92a69e39c4cbe7a076ebcab8d67994e12/frontend/src/app/admin/ui/ApiAccess/AccessLog.tsx#L109-L220) · [Read coverage and owner decisions](kv-74-recovery/patterns.md)
 
