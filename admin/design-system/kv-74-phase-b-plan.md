@@ -1,6 +1,6 @@
 # KV-74 Phase B review plan
 
-**Status** · Level 1 Batch 4 is accepted and closed. The owner requested compact table geometry and a review of informational key–value treatments in Batch 5. The corrected tables are indexed at B5.00 in the canonical Pencil library for manual review. Batch 6 remains gated.
+**Status** · Phase B is suspended pending the separate architecture and completeness audit. Batch 4 remains accepted. Batch 5 is under preservation and awaits owner review. Batch 6 remains gated.
 
 Phase B establishes reusable Standard Admin compositions. The approved **Foundations** and **A · Atomic components** pages in [the canonical library](admin-components.lib.pen) are binding. [Foundations notes](foundations.md) and [KV-74 owner decisions](https://linear.app/knutvandrar/issue/KV-74/reconcile-and-consolidate-the-pencil-design-system) supply the governing context. Reconcile the existing Admin visual structure with the approved rules and verify behaviour against the owning code. Structural changes and new abstractions require concrete justification and explicit owner approval. The inventory below was checked against application revision `9053e0603040`.
 
@@ -44,7 +44,7 @@ An investigation can close with zero new reusable components. Obtain manual owne
 
 Before presenting a composition, inspect its implementation and all consumers. Inventory actual states, layouts, metadata and adjacent components. Include a representative specimen for each meaningful usage and measure height, padding and alignment across comparable states. Correct inconsistencies that the accepted rules already resolve. Identify genuine design choices separately for owner review.
 
-**B5 · Owner review.** Review Table and TableCell as Level 1 contracts. Rows, headers and disclosure cues are internal table structures. Evaluate cell variants inside complete, populated tables. Keep paging, filters and feature-specific arrangements in their consuming context. Review the aligned and stacked informational treatments on B5.07. Read-only form fields retain the Batch 1 contract. See the [Batch 5 evidence and contracts](README.md#phase-b--level-1--batch-5) for the canonical Pencil IDs and retained discovery findings.
+**B5 · Preservation.** Table and TableCell retain their provisional Level 1 classifications for the audit. B5.00 indexes the saved correction work, and B5.07 records the approved responsive two-column information treatment. The Batch 1 read-only form contract stays in force. See the [Batch 5 decision record](README.md#phase-b--level-1--batch-5) for approved visual rules, corrected specimens and outstanding items.
 
 ### Whole-field width
 

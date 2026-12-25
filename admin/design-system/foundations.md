@@ -13,7 +13,7 @@ Preserve the two archived files as the record of the original acceptance. The st
 
 ## Reading and orientation
 
-Design for one editor who benefits from large type, distinct functional areas and predictable cues. Keep labels short, use sentence case, retain prerequisites and recovery instructions, and show important information where it applies. Pair colour with a recognisable icon, word or shape. Preserve relevant unavailable actions and sections. Explain a non-obvious restriction beside the affected item. Use consistent reading order as layouts stack.
+Design for one editor who benefits from large type, distinct functional areas and predictable cues. Keep labels short, use sentence case, retain prerequisites and recovery instructions, and show important information where it applies. Pair colour with a recognisable icon, word or shape. Preserve relevant unavailable actions and sections. Explain a non-obvious restriction beside the affected item. Use consistent reading order as layouts stack. Use middle dots only between visible items on the same rendered line. Omit the separator at a line break and at either end of a line, including when adjacent items are absent.
 
 | Role | Family | Size / line height |
 | --- | --- | --- |
