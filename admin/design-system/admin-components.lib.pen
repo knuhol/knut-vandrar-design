@@ -62715,7 +62715,7 @@
           "id": "LQtGy",
           "x": 7580,
           "y": 0,
-          "name": "A · Tertiary Button [proposed · scoped Phase A review]",
+          "name": "A · Tertiary Button [accepted]",
           "width": 880,
           "fill": "$overlay",
           "layout": "vertical",
@@ -63375,14 +63375,14 @@
             {
               "type": "text",
               "id": "u05s2x",
-              "name": "Owner review · Approve this atom before Table links to it.",
+              "name": "Accepted Phase A extension",
               "width": "fill_container",
               "fill": "$ink-secondary",
               "fontFamily": "$font-admin",
               "fontSize": "$font-meta",
               "fontWeight": "$weight-normal",
               "lineHeight": "$leading-meta",
-              "content": "Owner review · Approve this atom before Table links to it.",
+              "content": "Accepted Phase A extension. Table uses the matching icon states.",
               "textGrowth": "fixed-width"
             }
           ]
@@ -63392,7 +63392,7 @@
           "id": "v3N9lQ",
           "x": 8600,
           "y": 0,
-          "name": "A · Tertiary Button source [proposed]",
+          "name": "A · Tertiary Button source [accepted]",
           "width": 610,
           "fill": "$overlay",
           "layout": "vertical",
@@ -63428,11 +63428,11 @@
             {
               "type": "variants",
               "id": "qH2cT",
-              "name": "TertiaryButton [A · proposed]",
+              "name": "TertiaryButton [A · accepted]",
               "metadata": {
                 "type": "design-system",
                 "classification": "A",
-                "approval": "pending",
+                "approval": "accepted",
                 "exportName": "TertiaryButton",
                 "batch": "T extension"
               },
@@ -138031,13 +138031,13 @@
             {
               "type": "variants",
               "id": "gPnJj",
-              "name": "Table [B · Level 1 · Batch T · proposed]",
+              "name": "Table [B · Level 1 · Batch T · accepted]",
               "metadata": {
                 "type": "design-system",
                 "classification": "B",
                 "level": 1,
-                "batch": 5,
-                "approval": "pending",
+                "batch": "T",
+                "approval": "accepted",
                 "exportName": "Table"
               },
               "width": "fill_container",
@@ -144760,14 +144760,15 @@
                                 {
                                   "type": "frame",
                                   "id": "GsUug",
-                                  "name": "Shared cell tracks",
+                                  "name": "Main row content and linked entity section",
                                   "metadata": {
                                     "type": "t-tracks",
                                     "stacked": true
                                   },
                                   "width": "fill_container",
                                   "layout": "vertical",
-                                  "gap": "$space-4",
+                                  "gap": "$space-8",
+                                  "padding": "$space-8",
                                   "alignItems": "center",
                                   "children": [
                                     {
@@ -144781,7 +144782,6 @@
                                       "width": "fill_container",
                                       "layout": "vertical",
                                       "gap": "$space-8",
-                                      "padding": "$space-8",
                                       "children": [
                                         {
                                           "type": "frame",
@@ -144960,7 +144960,6 @@
                                       "width": "fill_container",
                                       "layout": "vertical",
                                       "gap": "$space-8",
-                                      "padding": "$space-8",
                                       "children": [
                                         {
                                           "type": "frame",
@@ -145087,14 +145086,15 @@
                                 {
                                   "type": "frame",
                                   "id": "u8sey",
-                                  "name": "Shared cell tracks",
+                                  "name": "Main row content and linked entity section",
                                   "metadata": {
                                     "type": "t-tracks",
                                     "stacked": true
                                   },
                                   "width": "fill_container",
                                   "layout": "vertical",
-                                  "gap": "$space-4",
+                                  "gap": "$space-8",
+                                  "padding": "$space-8",
                                   "alignItems": "center",
                                   "children": [
                                     {
@@ -145108,7 +145108,6 @@
                                       "width": "fill_container",
                                       "layout": "vertical",
                                       "gap": "$space-8",
-                                      "padding": "$space-8",
                                       "children": [
                                         {
                                           "type": "frame",
@@ -145339,7 +145338,6 @@
                                       "width": "fill_container",
                                       "layout": "vertical",
                                       "gap": "$space-8",
-                                      "padding": "$space-8",
                                       "children": [
                                         {
                                           "type": "frame",
@@ -145450,7 +145448,7 @@
                         "target": "gP67o"
                       },
                       "width": 376,
-                      "height": 688,
+                      "height": 664,
                       "stroke": "$selection-mark",
                       "strokeWidth": 1,
                       "strokeDash": [
@@ -149131,19 +149129,14 @@
                                             {
                                               "id": "nU9Rs",
                                               "type": "ref",
-                                              "ref": "v7KrAC",
+                                              "ref": "qH2cT",
                                               "name": "Move to position",
                                               "variant": {
-                                                "tone": "ordinary",
-                                                "state": "rest"
+                                                "state": "default",
+                                                "presentation": "icon"
                                               },
                                               "descendants": {
-                                                "wJff7": {
-                                                  "fill": [],
-                                                  "stroke": [],
-                                                  "strokeWidth": 0
-                                                },
-                                                "vNtI9": {
+                                                "Dfj4f": {
                                                   "type": "path",
                                                   "id": "J0FrNo",
                                                   "name": "Move to position · Tabler arrows",
@@ -149166,19 +149159,14 @@
                                             {
                                               "id": "L0VF8",
                                               "type": "ref",
-                                              "ref": "v7KrAC",
+                                              "ref": "qH2cT",
                                               "name": "Row actions",
                                               "variant": {
-                                                "tone": "ordinary",
-                                                "state": "rest"
+                                                "state": "default",
+                                                "presentation": "icon"
                                               },
                                               "descendants": {
-                                                "wJff7": {
-                                                  "fill": [],
-                                                  "stroke": [],
-                                                  "strokeWidth": 0
-                                                },
-                                                "vNtI9": {
+                                                "Dfj4f": {
                                                   "type": "path",
                                                   "id": "h45BGg",
                                                   "name": "Row actions · Tabler dots",
@@ -149913,19 +149901,14 @@
                                             {
                                               "id": "rGV3V",
                                               "type": "ref",
-                                              "ref": "v7KrAC",
+                                              "ref": "qH2cT",
                                               "name": "Move to position",
                                               "variant": {
-                                                "tone": "ordinary",
-                                                "state": "rest"
+                                                "state": "default",
+                                                "presentation": "icon"
                                               },
                                               "descendants": {
-                                                "wJff7": {
-                                                  "fill": [],
-                                                  "stroke": [],
-                                                  "strokeWidth": 0
-                                                },
-                                                "vNtI9": {
+                                                "Dfj4f": {
                                                   "type": "path",
                                                   "id": "p79tXq",
                                                   "name": "Move to position · Tabler arrows",
@@ -149948,19 +149931,14 @@
                                             {
                                               "id": "qE0O1",
                                               "type": "ref",
-                                              "ref": "v7KrAC",
+                                              "ref": "qH2cT",
                                               "name": "Row actions",
                                               "variant": {
-                                                "tone": "ordinary",
-                                                "state": "rest"
+                                                "state": "default",
+                                                "presentation": "icon"
                                               },
                                               "descendants": {
-                                                "wJff7": {
-                                                  "fill": [],
-                                                  "stroke": [],
-                                                  "strokeWidth": 0
-                                                },
-                                                "vNtI9": {
+                                                "Dfj4f": {
                                                   "type": "path",
                                                   "id": "JFko1",
                                                   "name": "Row actions · Tabler dots",
@@ -150722,19 +150700,14 @@
                                             {
                                               "id": "KRvex",
                                               "type": "ref",
-                                              "ref": "v7KrAC",
+                                              "ref": "qH2cT",
                                               "name": "Move to position",
                                               "variant": {
-                                                "tone": "ordinary",
-                                                "state": "rest"
+                                                "state": "default",
+                                                "presentation": "icon"
                                               },
                                               "descendants": {
-                                                "wJff7": {
-                                                  "fill": [],
-                                                  "stroke": [],
-                                                  "strokeWidth": 0
-                                                },
-                                                "vNtI9": {
+                                                "Dfj4f": {
                                                   "type": "path",
                                                   "id": "pcdtK",
                                                   "name": "Move to position · Tabler arrows",
@@ -150757,19 +150730,14 @@
                                             {
                                               "id": "fV3Ac",
                                               "type": "ref",
-                                              "ref": "v7KrAC",
+                                              "ref": "qH2cT",
                                               "name": "Row actions",
                                               "variant": {
-                                                "tone": "ordinary",
-                                                "state": "rest"
+                                                "state": "default",
+                                                "presentation": "icon"
                                               },
                                               "descendants": {
-                                                "wJff7": {
-                                                  "fill": [],
-                                                  "stroke": [],
-                                                  "strokeWidth": 0
-                                                },
-                                                "vNtI9": {
+                                                "Dfj4f": {
                                                   "type": "path",
                                                   "id": "YWw0w",
                                                   "name": "Row actions · Tabler dots",
@@ -151123,19 +151091,14 @@
                                                 {
                                                   "id": "k0O40j",
                                                   "type": "ref",
-                                                  "ref": "v7KrAC",
+                                                  "ref": "qH2cT",
                                                   "name": "Move to position",
                                                   "variant": {
-                                                    "tone": "ordinary",
-                                                    "state": "rest"
+                                                    "state": "default",
+                                                    "presentation": "icon"
                                                   },
                                                   "descendants": {
-                                                    "wJff7": {
-                                                      "fill": [],
-                                                      "stroke": [],
-                                                      "strokeWidth": 0
-                                                    },
-                                                    "vNtI9": {
+                                                    "Dfj4f": {
                                                       "type": "path",
                                                       "id": "J3oCSE",
                                                       "name": "Move to position · Tabler arrows",
@@ -151158,19 +151121,14 @@
                                                 {
                                                   "id": "QQke9",
                                                   "type": "ref",
-                                                  "ref": "v7KrAC",
+                                                  "ref": "qH2cT",
                                                   "name": "Row actions",
                                                   "variant": {
-                                                    "tone": "ordinary",
-                                                    "state": "rest"
+                                                    "state": "default",
+                                                    "presentation": "icon"
                                                   },
                                                   "descendants": {
-                                                    "wJff7": {
-                                                      "fill": [],
-                                                      "stroke": [],
-                                                      "strokeWidth": 0
-                                                    },
-                                                    "vNtI9": {
+                                                    "Dfj4f": {
                                                       "type": "path",
                                                       "id": "pOC6f",
                                                       "name": "Row actions · Tabler dots",
@@ -151665,19 +151623,14 @@
                                                 {
                                                   "id": "mSwOb",
                                                   "type": "ref",
-                                                  "ref": "v7KrAC",
+                                                  "ref": "qH2cT",
                                                   "name": "Move to position",
                                                   "variant": {
-                                                    "tone": "ordinary",
-                                                    "state": "rest"
+                                                    "state": "default",
+                                                    "presentation": "icon"
                                                   },
                                                   "descendants": {
-                                                    "wJff7": {
-                                                      "fill": [],
-                                                      "stroke": [],
-                                                      "strokeWidth": 0
-                                                    },
-                                                    "vNtI9": {
+                                                    "Dfj4f": {
                                                       "type": "path",
                                                       "id": "AQruC",
                                                       "name": "Move to position · Tabler arrows",
@@ -151700,19 +151653,14 @@
                                                 {
                                                   "id": "v19JYJ",
                                                   "type": "ref",
-                                                  "ref": "v7KrAC",
+                                                  "ref": "qH2cT",
                                                   "name": "Row actions",
                                                   "variant": {
-                                                    "tone": "ordinary",
-                                                    "state": "rest"
+                                                    "state": "default",
+                                                    "presentation": "icon"
                                                   },
                                                   "descendants": {
-                                                    "wJff7": {
-                                                      "fill": [],
-                                                      "stroke": [],
-                                                      "strokeWidth": 0
-                                                    },
-                                                    "vNtI9": {
+                                                    "Dfj4f": {
                                                       "type": "path",
                                                       "id": "gZRnt",
                                                       "name": "Row actions · Tabler dots",
@@ -152240,19 +152188,14 @@
                                                 {
                                                   "id": "N0dyJP",
                                                   "type": "ref",
-                                                  "ref": "v7KrAC",
+                                                  "ref": "qH2cT",
                                                   "name": "Move to position",
                                                   "variant": {
-                                                    "tone": "ordinary",
-                                                    "state": "rest"
+                                                    "state": "default",
+                                                    "presentation": "icon"
                                                   },
                                                   "descendants": {
-                                                    "wJff7": {
-                                                      "fill": [],
-                                                      "stroke": [],
-                                                      "strokeWidth": 0
-                                                    },
-                                                    "vNtI9": {
+                                                    "Dfj4f": {
                                                       "type": "path",
                                                       "id": "r3r8qI",
                                                       "name": "Move to position · Tabler arrows",
@@ -152275,19 +152218,14 @@
                                                 {
                                                   "id": "w4mKr4",
                                                   "type": "ref",
-                                                  "ref": "v7KrAC",
+                                                  "ref": "qH2cT",
                                                   "name": "Row actions",
                                                   "variant": {
-                                                    "tone": "ordinary",
-                                                    "state": "rest"
+                                                    "state": "default",
+                                                    "presentation": "icon"
                                                   },
                                                   "descendants": {
-                                                    "wJff7": {
-                                                      "fill": [],
-                                                      "stroke": [],
-                                                      "strokeWidth": 0
-                                                    },
-                                                    "vNtI9": {
+                                                    "Dfj4f": {
                                                       "type": "path",
                                                       "id": "PKXru",
                                                       "name": "Row actions · Tabler dots",
@@ -160143,14 +160081,15 @@
                                 {
                                   "type": "frame",
                                   "id": "agiUn",
-                                  "name": "Shared cell tracks",
+                                  "name": "Main row content and linked entity section",
                                   "metadata": {
                                     "type": "t-tracks",
                                     "stacked": true
                                   },
                                   "width": "fill_container",
                                   "layout": "vertical",
-                                  "gap": "$space-4",
+                                  "gap": "$space-8",
+                                  "padding": "$space-8",
                                   "alignItems": "center",
                                   "children": [
                                     {
@@ -160164,7 +160103,6 @@
                                       "width": "fill_container",
                                       "layout": "vertical",
                                       "gap": "$space-8",
-                                      "padding": "$space-8",
                                       "children": [
                                         {
                                           "type": "frame",
@@ -160341,7 +160279,6 @@
                                       "width": "fill_container",
                                       "layout": "vertical",
                                       "gap": "$space-8",
-                                      "padding": "$space-8",
                                       "children": [
                                         {
                                           "type": "frame",
@@ -160753,14 +160690,15 @@
                                 {
                                   "type": "frame",
                                   "id": "m18yF",
-                                  "name": "Shared cell tracks",
+                                  "name": "Main row content and linked entity section",
                                   "metadata": {
                                     "type": "t-tracks",
                                     "stacked": true
                                   },
                                   "width": "fill_container",
                                   "layout": "vertical",
-                                  "gap": "$space-4",
+                                  "gap": "$space-8",
+                                  "padding": "$space-8",
                                   "alignItems": "center",
                                   "children": [
                                     {
@@ -160774,7 +160712,6 @@
                                       "width": "fill_container",
                                       "layout": "vertical",
                                       "gap": "$space-8",
-                                      "padding": "$space-8",
                                       "children": [
                                         {
                                           "type": "frame",
@@ -160951,7 +160888,6 @@
                                       "width": "fill_container",
                                       "layout": "vertical",
                                       "gap": "$space-8",
-                                      "padding": "$space-8",
                                       "children": [
                                         {
                                           "type": "frame",
@@ -161371,14 +161307,15 @@
                                 {
                                   "type": "frame",
                                   "id": "a0AIw",
-                                  "name": "Shared cell tracks",
+                                  "name": "Main row content and linked entity section",
                                   "metadata": {
                                     "type": "t-tracks",
                                     "stacked": true
                                   },
                                   "width": "fill_container",
                                   "layout": "vertical",
-                                  "gap": "$space-4",
+                                  "gap": "$space-8",
+                                  "padding": "$space-8",
                                   "alignItems": "center",
                                   "children": [
                                     {
@@ -161392,7 +161329,6 @@
                                       "width": "fill_container",
                                       "layout": "vertical",
                                       "gap": "$space-8",
-                                      "padding": "$space-8",
                                       "children": [
                                         {
                                           "type": "frame",
@@ -161569,7 +161505,6 @@
                                       "width": "fill_container",
                                       "layout": "vertical",
                                       "gap": "$space-8",
-                                      "padding": "$space-8",
                                       "children": [
                                         {
                                           "type": "frame",
@@ -164948,19 +164883,14 @@
                                             {
                                               "id": "Tcq9w",
                                               "type": "ref",
-                                              "ref": "v7KrAC",
+                                              "ref": "qH2cT",
                                               "name": "Row actions",
                                               "variant": {
-                                                "tone": "ordinary",
-                                                "state": "rest"
+                                                "state": "default",
+                                                "presentation": "icon"
                                               },
                                               "descendants": {
-                                                "wJff7": {
-                                                  "fill": [],
-                                                  "stroke": [],
-                                                  "strokeWidth": 0
-                                                },
-                                                "vNtI9": {
+                                                "Dfj4f": {
                                                   "type": "path",
                                                   "id": "jrpSc",
                                                   "name": "Row actions · Tabler dots",
@@ -165247,19 +165177,14 @@
                                             {
                                               "id": "K1CZx",
                                               "type": "ref",
-                                              "ref": "v7KrAC",
+                                              "ref": "qH2cT",
                                               "name": "Row actions",
                                               "variant": {
-                                                "tone": "ordinary",
-                                                "state": "rest"
+                                                "state": "default",
+                                                "presentation": "icon"
                                               },
                                               "descendants": {
-                                                "wJff7": {
-                                                  "fill": [],
-                                                  "stroke": [],
-                                                  "strokeWidth": 0
-                                                },
-                                                "vNtI9": {
+                                                "Dfj4f": {
                                                   "type": "path",
                                                   "id": "or5Op",
                                                   "name": "Row actions · Tabler dots",
@@ -165747,19 +165672,14 @@
                                             {
                                               "id": "o0Spo",
                                               "type": "ref",
-                                              "ref": "v7KrAC",
+                                              "ref": "qH2cT",
                                               "name": "Row actions",
                                               "variant": {
-                                                "tone": "ordinary",
-                                                "state": "rest"
+                                                "state": "default",
+                                                "presentation": "icon"
                                               },
                                               "descendants": {
-                                                "wJff7": {
-                                                  "fill": [],
-                                                  "stroke": [],
-                                                  "strokeWidth": 0
-                                                },
-                                                "vNtI9": {
+                                                "Dfj4f": {
                                                   "type": "path",
                                                   "id": "Nj87f",
                                                   "name": "Row actions · Tabler dots",
@@ -166025,19 +165945,14 @@
                                             {
                                               "id": "adi6j",
                                               "type": "ref",
-                                              "ref": "v7KrAC",
+                                              "ref": "qH2cT",
                                               "name": "Row actions",
                                               "variant": {
-                                                "tone": "ordinary",
-                                                "state": "rest"
+                                                "state": "default",
+                                                "presentation": "icon"
                                               },
                                               "descendants": {
-                                                "wJff7": {
-                                                  "fill": [],
-                                                  "stroke": [],
-                                                  "strokeWidth": 0
-                                                },
-                                                "vNtI9": {
+                                                "Dfj4f": {
                                                   "type": "path",
                                                   "id": "WgWT1",
                                                   "name": "Row actions · Tabler dots",
@@ -166525,19 +166440,14 @@
                                             {
                                               "id": "DR9j0",
                                               "type": "ref",
-                                              "ref": "v7KrAC",
+                                              "ref": "qH2cT",
                                               "name": "Row actions",
                                               "variant": {
-                                                "tone": "ordinary",
-                                                "state": "rest"
+                                                "state": "default",
+                                                "presentation": "icon"
                                               },
                                               "descendants": {
-                                                "wJff7": {
-                                                  "fill": [],
-                                                  "stroke": [],
-                                                  "strokeWidth": 0
-                                                },
-                                                "vNtI9": {
+                                                "Dfj4f": {
                                                   "type": "path",
                                                   "id": "oFdF5",
                                                   "name": "Row actions · Tabler dots",
@@ -166803,19 +166713,14 @@
                                             {
                                               "id": "tKenJ",
                                               "type": "ref",
-                                              "ref": "v7KrAC",
+                                              "ref": "qH2cT",
                                               "name": "Row actions",
                                               "variant": {
-                                                "tone": "ordinary",
-                                                "state": "rest"
+                                                "state": "default",
+                                                "presentation": "icon"
                                               },
                                               "descendants": {
-                                                "wJff7": {
-                                                  "fill": [],
-                                                  "stroke": [],
-                                                  "strokeWidth": 0
-                                                },
-                                                "vNtI9": {
+                                                "Dfj4f": {
                                                   "type": "path",
                                                   "id": "xZtZT",
                                                   "name": "Row actions · Tabler dots",
