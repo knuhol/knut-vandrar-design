@@ -4,6 +4,8 @@
 
 The [canonical Pencil library](admin-components.lib.pen) contains the approved **Foundations** and **A · Atomic components** pages. Read the [Foundations rules](foundations.md) for the visual language. The owner accepted and closed Phase A on 17 December 2026. [Linear acceptance record](https://linear.app/knutvandrar/issue/KV-74/reconcile-and-consolidate-the-pencil-design-system#comment-f903b411-9b08-4b01-a072-4001204cff37)
 
+**KV-74 scope.** Start from the established application. Preserve working hierarchy, compactness, arrangements, functionality and workflows. Choose the smallest change that addresses the issue. Distinguish unchanged reuse, adoption of approved theme and tokens, geometry or responsive corrections, and architectural consolidation with unchanged presentation. A new component can preserve the existing layout. Reserve substantive visual redesign for a demonstrated deficiency, a provisional design or an explicit owner rejection. Additional redesign requires owner approval. Reclassification leaves all approved visual decisions and exceptions intact. See [KV-74, especially C4 and the scope clarification](https://linear.app/knutvandrar/issue/KV-74/reconcile-and-consolidate-the-pencil-design-system).
+
 ## Approved atomic components
 
 Open page `siBxy` for the masters and specimens. The five master frames hold 26 native variant sets. Each set has an adjacent component contract and application mapping.
@@ -18,9 +20,9 @@ Open page `siBxy` for the masters and specimens. The five master frames hold 26 
 
 **Input sizing.** Input atoms fill the available container. This applies when a consumer inserts the master and when its parent resizes. Phase B owns field widths, label placement and labelled-field composition.
 
-**Button examples.** The desktop sizing frame `c9EJo` and narrow wrapping frame `PhhKR` demonstrate the approved capabilities. Standard desktop buttons start at 128 px, expand to fit their labels and stay 48 px high. A narrow row gives its buttons equal widths, wraps whole buttons and lets a single button fill the row. Group composition, spacing, alignment, action hierarchy and destructive-action placement require Phase B design and approval.
+**Button examples.** The desktop sizing frame `c9EJo` and narrow wrapping frame `PhhKR` demonstrate the approved capabilities. See [Foundations](foundations.md#commands) for button sizing and [Batch 2](#phase-b--level-1--batch-2) for the accepted group behaviour, including the exception for a wrapped destructive action.
 
-**Readiness.** Frame `W04WPx` contains the nine individual badges. Phase B owns their composition with warning messages.
+**Readiness.** Frame `W04WPx` contains the nine individual badges. See the [Batch 3 decision](#phase-b--level-1--batch-3) and [Foundations](foundations.md#status-and-feedback) for the distinction between standalone badges and separate feedback.
 
 The final Phase A Pencil file has SHA-256 `afaea90bf643a95baf5be1b41972b8fffda761f1fa5707d5e11f97cf3df378cd`. The [original Foundations snapshot](kv-74-foundations-approved.pen) and its [23-page PDF](kv-74-foundations-approved.pdf) preserve the earlier acceptance. The [24-page Foundations PDF](kv-74-foundations.pdf) records the later interaction and progress extensions. Export future PDFs only on explicit owner request.
 
@@ -62,7 +64,7 @@ The owner closed Batch 3 after investigating readiness at checkpoint `e0ad8be`. 
 
 ## Phase B · Level 1 · Batch 4
 
-The owner accepted the B4 designs and authorised closure with the final RelationshipPanel and Breadcrumbs spacing corrections. The accepted masters and specimens are on **B · Level 1**. B4.09 preserves the overflow comparison as decision evidence. Batch 5 requires separate authorisation.
+The owner accepted the B4 designs and authorised closure with the final RelationshipPanel and Breadcrumbs spacing corrections. The accepted masters and specimens are on **B · Level 1**. B4.09 preserves the overflow comparison as decision evidence. Batch 5 requires separate authorisation. The [Batch 5 preservation record](#phase-b--level-1--batch-5) contains the subsequent relationship spacing corrections.
 
 The complete relationship panel is Level 1. It keeps the existing single-record link and multiple-record disclosure. The link, summary and owned result presentation stay internal. B5 still owns independent directory and collection questions where meaningful reuse is demonstrated.
 
@@ -92,7 +94,7 @@ The mobile index owns one full-width 1 px bottom stroke, rendered using the neut
 
 **Breadcrumbs.** B4.02 compares the single-line and wrapped trails side by side. The trail uses one 8 px horizontal gap between intrinsic-width labels and the visible chevron. Trim chevrons to their stroke bounds so icon whitespace adds no extra gap. Wrapped rows retain the 4 px vertical gap and the trail grows with its content.
 
-**SurfaceLayout.** Pencil board B4.07 contains the Level 1 master, isolated surfaces and linked specimens. The required zero-based `level` resolves to workspace (0, `$canvas`, `#0D0D0D`), content (1, `$shell`, `#121212`), panel (2, `$surface`, `#15191B`) or raised surface (3, `$group-surface`, `#191919`). The required `children` accepts one or more arbitrary siblings, including other SurfaceLayout instances. Surface levels are independent of component dependency levels.
+**SurfaceLayout.** Pencil board B4.07 contains the Level 1 master (`mFlOG`), isolated surfaces and linked specimens. The required zero-based `level` resolves to workspace (0, `$canvas`, `#0D0D0D`), content (1, `$shell`, `#121212`), panel (2, `$surface`, `#15191B`) or raised surface (3, `$group-surface`, `#191919`). The required `children` accepts one or more arbitrary siblings, including other SurfaceLayout instances. Surface levels are independent of component dependency levels.
 
 - Use the proposed 16 px token for every internal inset and both grid gaps. Padding and gaps have no separate consumer overrides. SurfaceLayout owns the background and grid. The consumer supplies child content, order and available space. Children own their styling and behaviour.
 - In the workspace specimen, Breadcrumbs and main content sit on separate level 1 sibling surfaces inside level 0. Breadcrumbs inherits the content surface and uses its existing linked master.
