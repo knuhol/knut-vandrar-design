@@ -110,9 +110,42 @@ B4.03 shows the canonical Level 1 TabStrip. The strip owns internal tab layout, 
 - The parent owns associated content. Place its content-level SurfaceLayout immediately below the strip with zero gap, an intentional exception for this connection. The selected tab face and the rounded content wrapper share `$shell`. The strip leaves the corner-token clearance at the start of the row so the selected face can meet the content surface beyond its curved corner.
 - The prior WorkspaceTabs and proposed standalone Tab are superseded. Phase C can adopt TabStrip throughout Admin when authorised.
 
+## Phase B · Level 1 · Batch T
+
+The complete-table foundation is prepared for manual owner acceptance. In the [canonical Pencil library](admin-components.lib.pen), open **B · Level 1 → T.00 · Table · Level 1** (`UFk4p`). The one active Table master is `gPnJj` in **T.90** (`gfCcd`). Its rows, cell treatments, track layouts and informational pairs are internal. No TableCell, row or feature-specific master is required.
+
+### Table contract
+
+| Responsibility | Table | Consumer |
+| --- | --- | --- |
+| Content and associations | Align header and row tracks. Support column labels and row identification in columns and stacked layouts. Keep each disclosure associated with its detail. | Supply ordered columns, rows, labels, meaningful record keys and ordinary text or generic content. Preserve the applicable native table, list, link or disclosure semantics and accessible names. |
+| Cells and width | Lay out text, first-line identity, optional supporting content and generic controls in shared tracks. Carry relevant labels into stacked rows. Preserve the focus clearance inside the cell inset. | Supply the column proportions and the available width. Choose the existing reflow points where a consumer has established behaviour. Supply optional icon, flag or cover, inline states and independent controls. |
+| Interaction and detail | Support optional row actions and expandable details. Keep summary geometry stable as detail appears. Allow more than one open record to render independently. | Supply native destinations and actions, open state and cardinality, selection, editing, validation, order, save and retry behaviour. Access log retains one open event. History details retain their independent state. |
+| Nested information | Render informational label/value pairs as a supported internal layout inside detail or in the Table’s information presentation. | Supply the visible labels, values and prose or technical roles. Keep read-only forms in the accepted Batch 1 contract. |
+
+Use the approved 64 px row minimum, 8 px visible cell inset and internal content spacing, and 4 px gaps between tracks and ordinary rows. Centre tracks vertically. Allow content to enlarge the row. Preserve actual link targets, the muted navigation chevron 8 px after the title, first-line icon and flag alignment, the 72 × 56 px Hike cover footprint and the same footprint for the missing-cover fallback. A separator belongs between two items that share a rendered line.
+
+Use the same raised surface through the summary and detail, with no gap at the join and 24 px desktop or 16 px narrow leading detail inset. The internal informational table uses continuous `$overlay` and `$shell` columns, a 4 px outer radius, flush rows and columns, and 8 px cell padding. Use the approved 152 px desktop and 124 px narrow label tracks in the Access log reference. Keep secondary labels, primary prose and primary monospace technical values. Long values wrap in the available track.
+
+### Pencil review and verification
+
+| Owner review frame | Evidence |
+| --- | --- |
+| **T.00** `UFk4p` | Direct master instances with ordinary text at 800 and 360 px. |
+| **T.01** `G2eUkt` | Matched stage records in plain, linked, editable, ordered and expandable tables. Linked and editable specimens keep the master’s header and records structure while replacing individual content slots. The same summary is shown open and closed. |
+| **T.02** `A6exc` | Hike covers and fallback, long linked names, separate relationship navigation, and three Page locales at desktop and narrow widths. |
+| **T.03** `degnG` | The same Access events at 897 and 360 px, with the approved two-column informational treatment. |
+| **T.04** `r1D2gY` | Fixed field assignments and stages with existing inline controls, inline Unsaved on an edited stage and separate action targets. |
+
+**Verification references.** **T.91** `nXa0X` checks two independent History expansions and the nested Retry target. **T.92** `i1qzd` checks Access log at 895, 896 and 897 px of actual table width. **T.93** `i6lF2` checks Hike relationship layouts around 512/832 px and the metadata track at 223/224/225 px. **T.94** `H6IIMc` checks the stage order custom track at 383/384/385 px and the Pages and assignment layouts around the 600 px viewport transition. Widths come from the [pinned application evidence](kv-74-recovery/evidence.md#responsive-and-interaction-evidence). The review covers shared table geometry and internal content treatments. Paging, ordering mechanics, collection layouts and feature-specific arrangements retain their own gates. The translation-job layouts remain Phase C references.
+
+**Independent saved-design check.** The reviewer reopened the saved library, resolved the cover and language flags, and passed the corrected visuals and component links. The linked and editable stage tables both measure 580 × 246 px with the inherited records frame. The 897 px Access log summary retains its 72 px height when details open. All 18 review outlines have 8 px clearance on every side. The visible B5 specimens match the preservation checkpoint in resolved content, styling and geometry. Runtime behaviour is subject to separate application verification.
+
+**Inherited contrast.** The approved Failed badge text measures 4.16:1 against the raised row. The approved Trail heading measures 3.59:1 against its tinted surface. Both colour pairs are preserved.
+
 ## Phase B · Level 1 · Batch 5
 
-**Preservation checkpoint.** Phase B is suspended pending the separate architecture and completeness audit. Batch 5 acceptance remains open. Start at **B · Level 1 → B5.00** (`yAUOE`) in the [canonical Pencil library](admin-components.lib.pen). The two proposed masters remain on **B5.90** (`QAK9K`). Their current Level 1 classification is provisional. Dashed outlines identify review boundaries and their 8 px clearance is a review annotation.
+**Preservation checkpoint.** Batch 5 as a whole remains unaccepted. The preserved [revision `f8dc30a`](https://github.com/knuhol/knut-vandrar-design/commit/f8dc30aa093f4246f5e1ebc9a11607ea51aa7cd6) contains the original B5.00 review and B5.90 provisional sources. The library retains B5.01–.07 as historical specimens. Batch T uses the Table source and consolidates the former TableCell presentations as private structure.
 
 ### Approved visual decisions
 
@@ -138,7 +171,7 @@ B4.03 shows the canonical Level 1 TabStrip. The strip owns internal tab layout, 
 | **B5.06** `jRpbP` | Search and retained results, initial load, empty, no-match, and request failure. |
 | **B5.07** `so8Bd` | The approved two-column informational treatment with matched desktop and mobile examples. The earlier unapproved comparison remains in Git history. |
 
-The corrections are saved for preservation and await owner review. The mobile translation hierarchy and informational treatment are approved visual decisions. The corrected desktop translation reference and other rendering corrections are preserved as specimens. Architectural classification, any consolidation of reference frames, and Batch 5 completion are outstanding matters for the separate audit. Batch 4.09’s relationship overflow comparison remains a prior open decision.
+The mobile translation hierarchy and informational treatment are approved visual decisions. The desktop translation reference and other rendering corrections are preserved as specimens. The [approved recovery plan](kv-74-phase-b-plan.md) governs classification and subsequent batches. Batch 4.09’s relationship overflow comparison remains a prior open decision.
 
 Verification uses the saved Pencil geometry and visual specimens, with current Admin source as the behavior and chevron reference. The original owner decisions and existing functional contracts remain the basis for caller behavior. [KV-74 owner decisions](https://linear.app/knutvandrar/issue/KV-74/reconcile-and-consolidate-the-pencil-design-system)
 
