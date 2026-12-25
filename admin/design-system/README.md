@@ -202,6 +202,31 @@ Open **B · Level 1 → P.04** (`aXq0o`) in the [canonical Pencil library](admin
 
 [AppliedOptions source](https://github.com/knuhol/knut-vandrar/blob/d30a5bc92a69e39c4cbe7a076ebcab8d67994e12/frontend/src/app/admin/ui/EntityList/ListOptions/ListOptions.tsx#L250-L278) · [Locations source](https://github.com/knuhol/knut-vandrar/blob/d30a5bc92a69e39c4cbe7a076ebcab8d67994e12/frontend/src/app/admin/ui/Locations/Locations.tsx#L22-L65) · [Access log source](https://github.com/knuhol/knut-vandrar/blob/d30a5bc92a69e39c4cbe7a076ebcab8d67994e12/frontend/src/app/admin/ui/ApiAccess/AccessLog.tsx#L109-L220) · [Read coverage and owner decisions](kv-74-recovery/patterns.md)
 
+## Phase B · Level 1 · Batch E · Entry and anchored primitives
+
+Open **B · Level 1 → E.00** (`aHeqv`) in the [canonical Pencil library](admin-components.lib.pen). The two proposed Level 1 components have no required B-level children.
+
+| Component | Owned presentation | Consumer responsibilities |
+| --- | --- | --- |
+| `EditingTextField` (`r85J4d`) | Required approved TextField. Optional circular language adornment and inline Markdown preview. Keep the input mounted. Leave 8 px between the visible input and the approved preview button. It toggles rendered content below itself. Respect caller row bounds as content grows. A trim-only acknowledgement preserves the focused text buffer and caret until blur. | Supply value, allowed mode, row bounds, language, accessible label and field state. The surrounding editor owns its label layout, language selection, comparisons, validation and persistence. Managed multilingual field composition belongs to H. |
+| `AnchoredPopover` (`MCnhf`) | Required anchor reference and arbitrary content region. The overlay surface fits the viewport and scrolls inside its allocated bounds. Keep the established overlay token and corner radius. | Supply the existing position, viewport clearance and width cap, trigger, content, opening and dismissal policy, and focus placement and return. Translation retains its status anchor, 4 px offset, 12 px viewport margin and 352 px cap. Wand retains its field/readout/heading anchor, 8 px gap, 16 px viewport margin and 374 px cap. It can move above its anchor. Their commands, state, permission rules and inner content belong to their consumers. |
+
+| Pencil board | Scope |
+| --- | --- |
+| **E.00** `aHeqv` | Plain multiline, closed and open Markdown, and a focused short field with a language flag. The preview keeps the editor visible. |
+| **E.01** `B0r6Su` | Isolated overlay, Translation beneath its status trigger and Wand above a constrained input. The popup content is usage evidence for H. |
+| **E.02** `wc1V9` | Numeric blank, valid zero, partial input and units. Stage completion date-only and Include time, stay offset choices, nonexistent time and unavailable zone. |
+| **E.03** `dRhq5` | Months, rating and credential permissions in context. The existing query field retains Clear and scoped read recovery. |
+| **E.90** `Y6N9aq` | Sources and adverse evidence for narrow Markdown, popup scrolling, keyboard return, width caps, month fit, otherwise empty/unrated states and locked or masked controls. |
+
+The scalar, month, rating, choice and query specimens preserve the distinct existing controls. The 44 px month controls have 4 px gaps. Seven fit at 332 px of usable width and six fit at 331 px. Months retain unspecified, enabled empty and selected states. Ratings retain half-step values, zero, N/A and unrated. A credential write grant selects and locks Read hikes and keeps the reason beside that option. Existing dialog, date parsing, time-zone resolution, search and save behaviour remain with their current owners.
+
+**Independent saved-design checks passed.** The reviewer reopened the corrected Pencil file, inspected the responsive and interaction specimens, and measured nine complete 1 px dashed outlines with 8 px clearance. The narrow Markdown input grows with its content and retains its 8 px visible gap to the preview button. The 360 px Translation example keeps a 336 × 236 px shell while scrolling. The 360 px Wand example uses a 328 px shell, with its 374 px cap demonstrated at 406 px. Both stage completion input faces measure 328 × 48 px. All 110 pre-E frames matched the post-P baseline.
+
+**Review status.** The text editor and popover surface are pending owner acceptance. The inherited inline field-help error colour `#DF2638` measures 3.99:1 against the content surface `#121212` at 18 px regular. Batch E uses the established field validation token. Live interaction and accessibility checks belong to application implementation.
+
+[Entry and anchor decisions](kv-74-recovery/decisions.md) · [EditingTextField](https://github.com/knuhol/knut-vandrar/blob/ae667238d862552d6c065038ec35934c31a1036e/frontend/src/app/admin/ui/EditingTextField/EditingTextField.tsx) · [DateTimeField](https://github.com/knuhol/knut-vandrar/blob/ae667238d862552d6c065038ec35934c31a1036e/frontend/src/app/admin/ui/DateTimeField.tsx) · [TranslationPopover](https://github.com/knuhol/knut-vandrar/blob/ae667238d862552d6c065038ec35934c31a1036e/frontend/src/app/admin/ui/TranslationPopover/TranslationPopover.tsx) · [WandSourcePopover](https://github.com/knuhol/knut-vandrar/blob/ae667238d862552d6c065038ec35934c31a1036e/frontend/src/app/admin/ui/WandSourcePopover/WandSourcePopover.tsx)
+
 ## Phase B · Level 1 · Batch 5
 
 **Preservation checkpoint.** Batch 5 as a whole remains unaccepted. The preserved [revision `f8dc30a`](https://github.com/knuhol/knut-vandrar-design/commit/f8dc30aa093f4246f5e1ebc9a11607ea51aa7cd6) contains the original B5.00 review and B5.90 provisional sources. The library retains B5.01–.07 as historical specimens. Batch T uses the Table source and consolidates the former TableCell presentations as private structure.
