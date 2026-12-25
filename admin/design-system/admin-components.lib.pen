@@ -168849,13 +168849,13 @@
             {
               "type": "variants",
               "id": "G1OBWO",
-              "name": "EditorTablePagination [B · Level 1 · Batch P · proposed]",
+              "name": "EditorTablePagination [B · Level 1 · Batch P · accepted]",
               "metadata": {
                 "type": "design-system",
                 "classification": "B",
                 "level": 1,
                 "batch": "P",
-                "approval": "pending",
+                "approval": "accepted",
                 "exportName": "EditorTablePagination"
               },
               "width": "fill_container",
@@ -168887,7 +168887,7 @@
                     {
                       "type": "text",
                       "id": "z9ARD",
-                      "name": "1–12 of 59 results",
+                      "name": "Visible page range",
                       "metadata": {
                         "type": "p-range"
                       },
@@ -168896,12 +168896,12 @@
                       "fontSize": "$font-meta",
                       "fontWeight": "$weight-normal",
                       "lineHeight": "$leading-meta",
-                      "content": "1–12 of 59 results"
+                      "content": "Showing 1–12 of 59"
                     },
                     {
                       "type": "frame",
                       "id": "purWi",
-                      "name": "Items per page",
+                      "name": "Per page",
                       "metadata": {
                         "type": "p-size-group"
                       },
@@ -168911,13 +168911,13 @@
                         {
                           "type": "text",
                           "id": "TAXd0",
-                          "name": "Items per page",
+                          "name": "Per page",
                           "fill": "$ink-secondary",
                           "fontFamily": "$font-admin",
                           "fontSize": "$font-meta",
                           "fontWeight": "$weight-normal",
                           "lineHeight": "$leading-meta",
-                          "content": "Items per page"
+                          "content": "Per page"
                         },
                         {
                           "id": "PGtn0",
@@ -168958,7 +168958,11 @@
                             "size": "inline",
                             "state": "disabled"
                           },
+                          "width": 104,
                           "descendants": {
+                            "ZUOIK": {
+                              "width": 94
+                            },
                             "KBDdZ": {
                               "enabled": false
                             },
@@ -168980,7 +168984,11 @@
                             "size": "inline",
                             "state": "rest"
                           },
+                          "width": 104,
                           "descendants": {
+                            "nwDh1": {
+                              "width": 94
+                            },
                             "uljDu": {
                               "enabled": false
                             },
@@ -169024,7 +169032,7 @@
                         {
                           "type": "text",
                           "id": "CyM3N",
-                          "name": "1–12 of 59 results",
+                          "name": "Visible page range",
                           "metadata": {
                             "type": "p-range"
                           },
@@ -169033,12 +169041,12 @@
                           "fontSize": "$font-meta",
                           "fontWeight": "$weight-normal",
                           "lineHeight": "$leading-meta",
-                          "content": "1–12 of 59 results"
+                          "content": "Showing 1–12 of 59"
                         },
                         {
                           "type": "frame",
                           "id": "H3K3xu",
-                          "name": "Items per page",
+                          "name": "Per page",
                           "metadata": {
                             "type": "p-size-group"
                           },
@@ -169048,13 +169056,13 @@
                             {
                               "type": "text",
                               "id": "W2u1Qk",
-                              "name": "Items per page",
+                              "name": "Per page",
                               "fill": "$ink-secondary",
                               "fontFamily": "$font-admin",
                               "fontSize": "$font-meta",
                               "fontWeight": "$weight-normal",
                               "lineHeight": "$leading-meta",
-                              "content": "Items per page"
+                              "content": "Per page"
                             },
                             {
                               "id": "Btsjk",
@@ -169161,7 +169169,7 @@
                     {
                       "type": "text",
                       "id": "du7SY",
-                      "name": "1–12 of 59 results",
+                      "name": "Visible page range",
                       "metadata": {
                         "type": "p-range"
                       },
@@ -169170,12 +169178,12 @@
                       "fontSize": "$font-meta",
                       "fontWeight": "$weight-normal",
                       "lineHeight": "$leading-meta",
-                      "content": "1–12 of 59 results"
+                      "content": "Showing 1–12 of 59"
                     },
                     {
                       "type": "frame",
                       "id": "MWYar",
-                      "name": "Items per page",
+                      "name": "Per page",
                       "metadata": {
                         "type": "p-size-group"
                       },
@@ -169185,13 +169193,13 @@
                         {
                           "type": "text",
                           "id": "tznUc",
-                          "name": "Items per page",
+                          "name": "Per page",
                           "fill": "$ink-secondary",
                           "fontFamily": "$font-admin",
                           "fontSize": "$font-meta",
                           "fontWeight": "$weight-normal",
                           "lineHeight": "$leading-meta",
-                          "content": "Items per page"
+                          "content": "Per page"
                         },
                         {
                           "id": "v1cD6",
@@ -169402,7 +169410,7 @@
                       "width": 720,
                       "descendants": {
                         "z9ARD": {
-                          "content": "1–12 of 59 results"
+                          "content": "Showing 1–12 of 59"
                         },
                         "PGtn0": {
                           "id": "ALpXP",
@@ -169422,7 +169430,7 @@
                           }
                         },
                         "LGKTW": {
-                          "id": "nMzHp",
+                          "id": "daNOl",
                           "type": "ref",
                           "ref": "RSydl",
                           "name": "Previous",
@@ -169431,7 +169439,11 @@
                             "size": "inline",
                             "state": "disabled"
                           },
+                          "width": 104,
                           "descendants": {
+                            "ZUOIK": {
+                              "width": 94
+                            },
                             "KBDdZ": {
                               "enabled": false
                             },
@@ -169444,7 +169456,7 @@
                           }
                         },
                         "v2626": {
-                          "id": "FbUg1",
+                          "id": "oasFB",
                           "type": "ref",
                           "ref": "RSydl",
                           "name": "Next",
@@ -169453,7 +169465,11 @@
                             "size": "inline",
                             "state": "rest"
                           },
+                          "width": 104,
                           "descendants": {
+                            "nwDh1": {
+                              "width": 94
+                            },
                             "uljDu": {
                               "enabled": false
                             },
@@ -169537,7 +169553,7 @@
                           "width": 450,
                           "descendants": {
                             "CyM3N": {
-                              "content": "13–24 of 59 results"
+                              "content": "Showing 13–24 of 59"
                             },
                             "Btsjk": {
                               "id": "t0s6qm",
@@ -169557,7 +169573,7 @@
                               }
                             },
                             "uhEFh": {
-                              "id": "RXqyd",
+                              "id": "V68DIO",
                               "type": "ref",
                               "ref": "RSydl",
                               "name": "Previous",
@@ -169583,7 +169599,7 @@
                               }
                             },
                             "qOhS5": {
-                              "id": "bPBZm",
+                              "id": "Q27TcY",
                               "type": "ref",
                               "ref": "RSydl",
                               "name": "Next",
@@ -169673,7 +169689,7 @@
                           "width": 360,
                           "descendants": {
                             "du7SY": {
-                              "content": "49–59 of 59 results"
+                              "content": "Showing 49–59 of 59"
                             },
                             "v1cD6": {
                               "id": "Quk5X",
@@ -169693,7 +169709,7 @@
                               }
                             },
                             "bvRRR": {
-                              "id": "A9RLWZ",
+                              "id": "rrQDy",
                               "type": "ref",
                               "ref": "RSydl",
                               "name": "Previous",
@@ -169719,7 +169735,7 @@
                               }
                             },
                             "Cq9SU": {
-                              "id": "g2D0K",
+                              "id": "U5eU9W",
                               "type": "ref",
                               "ref": "RSydl",
                               "name": "Next",
@@ -169817,7 +169833,7 @@
                               "width": 1
                             },
                             "LGKTW": {
-                              "id": "F2v6eL",
+                              "id": "NFcg4",
                               "type": "ref",
                               "ref": "RSydl",
                               "name": "Previous",
@@ -169826,7 +169842,11 @@
                                 "size": "inline",
                                 "state": "disabled"
                               },
+                              "width": 104,
                               "descendants": {
+                                "ZUOIK": {
+                                  "width": 94
+                                },
                                 "KBDdZ": {
                                   "enabled": false
                                 },
@@ -169839,7 +169859,7 @@
                               }
                             },
                             "v2626": {
-                              "id": "fMSby",
+                              "id": "nS3tb",
                               "type": "ref",
                               "ref": "RSydl",
                               "name": "Next",
@@ -169848,7 +169868,11 @@
                                 "size": "inline",
                                 "state": "rest"
                               },
+                              "width": 104,
                               "descendants": {
+                                "nwDh1": {
+                                  "width": 94
+                                },
                                 "uljDu": {
                                   "enabled": false
                                 },
@@ -169873,7 +169897,7 @@
                             "type": "p-outline",
                             "target": "t5IOg"
                           },
-                          "width": 190,
+                          "width": 222,
                           "height": 66,
                           "stroke": "$selection-mark",
                           "strokeWidth": 1,
@@ -170728,7 +170752,7 @@
                           "width": "fit_content",
                           "descendants": {
                             "z9ARD": {
-                              "content": "25–36 of 59 results"
+                              "content": "Showing 25–36 of 59"
                             },
                             "PGtn0": {
                               "id": "AgthR",
@@ -170748,7 +170772,7 @@
                               }
                             },
                             "LGKTW": {
-                              "id": "n2cen",
+                              "id": "p3tZ2",
                               "type": "ref",
                               "ref": "RSydl",
                               "name": "Previous",
@@ -170757,7 +170781,11 @@
                                 "size": "inline",
                                 "state": "rest"
                               },
+                              "width": 104,
                               "descendants": {
+                                "nwDh1": {
+                                  "width": 94
+                                },
                                 "uljDu": {
                                   "enabled": false
                                 },
@@ -170770,7 +170798,7 @@
                               }
                             },
                             "v2626": {
-                              "id": "w3Bl8u",
+                              "id": "FnAEQ",
                               "type": "ref",
                               "ref": "RSydl",
                               "name": "Next",
@@ -170779,7 +170807,11 @@
                                 "size": "inline",
                                 "state": "rest"
                               },
+                              "width": 104,
                               "descendants": {
+                                "nwDh1": {
+                                  "width": 94
+                                },
                                 "uljDu": {
                                   "enabled": false
                                 },
@@ -170796,7 +170828,7 @@
                         {
                           "type": "rectangle",
                           "id": "c8pOMp",
-                          "x": 306,
+                          "x": 311,
                           "y": -8,
                           "name": "Review outline · complete EditorTablePagination",
                           "layoutPosition": "absolute",
@@ -170804,7 +170836,7 @@
                             "type": "p-outline",
                             "target": "WzMVl"
                           },
-                          "width": 599,
+                          "width": 594,
                           "height": 74,
                           "stroke": "$selection-mark",
                           "strokeWidth": 1,
@@ -170879,7 +170911,7 @@
                           "width": "fit_content",
                           "descendants": {
                             "z9ARD": {
-                              "content": "21–40 of 59 results"
+                              "content": "Showing 21–40 of 59"
                             },
                             "PGtn0": {
                               "id": "e3rOj",
@@ -170899,7 +170931,7 @@
                               }
                             },
                             "LGKTW": {
-                              "id": "o3akfQ",
+                              "id": "wqRts",
                               "type": "ref",
                               "ref": "RSydl",
                               "name": "Previous",
@@ -170908,7 +170940,11 @@
                                 "size": "inline",
                                 "state": "rest"
                               },
+                              "width": 104,
                               "descendants": {
+                                "nwDh1": {
+                                  "width": 94
+                                },
                                 "uljDu": {
                                   "enabled": false
                                 },
@@ -170921,7 +170957,7 @@
                               }
                             },
                             "v2626": {
-                              "id": "SSVd5",
+                              "id": "t2wm1V",
                               "type": "ref",
                               "ref": "RSydl",
                               "name": "Next",
@@ -170930,7 +170966,11 @@
                                 "size": "inline",
                                 "state": "rest"
                               },
+                              "width": 104,
                               "descendants": {
+                                "nwDh1": {
+                                  "width": 94
+                                },
                                 "uljDu": {
                                   "enabled": false
                                 },
@@ -170947,7 +170987,7 @@
                         {
                           "type": "rectangle",
                           "id": "yVrMy",
-                          "x": 6,
+                          "x": 11,
                           "y": -8,
                           "name": "Review outline · complete EditorTablePagination",
                           "layoutPosition": "absolute",
@@ -170955,7 +170995,7 @@
                             "type": "p-outline",
                             "target": "VhCUu"
                           },
-                          "width": 598,
+                          "width": 593,
                           "height": 74,
                           "stroke": "$selection-mark",
                           "strokeWidth": 1,
@@ -171253,7 +171293,7 @@
                               "alignItems": "end",
                               "descendants": {
                                 "du7SY": {
-                                  "content": "41–59 of 59 results"
+                                  "content": "Showing 41–59 of 59"
                                 },
                                 "v1cD6": {
                                   "id": "N9xBNi",
@@ -171273,7 +171313,7 @@
                                   }
                                 },
                                 "bvRRR": {
-                                  "id": "CXDgo",
+                                  "id": "CsZti",
                                   "type": "ref",
                                   "ref": "RSydl",
                                   "name": "Previous",
@@ -171299,7 +171339,7 @@
                                   }
                                 },
                                 "Cq9SU": {
-                                  "id": "JmD0s",
+                                  "id": "brWCi",
                                   "type": "ref",
                                   "ref": "RSydl",
                                   "name": "Next",
@@ -171394,7 +171434,7 @@
                       "width": "fit_content",
                       "descendants": {
                         "z9ARD": {
-                          "content": "25–36 of 59 results"
+                          "content": "Showing 25–36 of 59"
                         },
                         "PGtn0": {
                           "id": "t6HFtK",
@@ -171414,7 +171454,7 @@
                           }
                         },
                         "LGKTW": {
-                          "id": "tTJ1S",
+                          "id": "KmxeE",
                           "type": "ref",
                           "ref": "RSydl",
                           "name": "Previous",
@@ -171423,7 +171463,11 @@
                             "size": "inline",
                             "state": "disabled"
                           },
+                          "width": 104,
                           "descendants": {
+                            "ZUOIK": {
+                              "width": 94
+                            },
                             "KBDdZ": {
                               "enabled": false
                             },
@@ -171436,7 +171480,7 @@
                           }
                         },
                         "v2626": {
-                          "id": "XU7hc",
+                          "id": "fnbtl",
                           "type": "ref",
                           "ref": "RSydl",
                           "name": "Next",
@@ -171445,7 +171489,11 @@
                             "size": "inline",
                             "state": "disabled"
                           },
+                          "width": 104,
                           "descendants": {
+                            "ZUOIK": {
+                              "width": 94
+                            },
                             "KBDdZ": {
                               "enabled": false
                             },
@@ -171462,7 +171510,7 @@
                     {
                       "type": "rectangle",
                       "id": "nwjE6",
-                      "x": 129,
+                      "x": 134,
                       "y": -8,
                       "name": "Review outline · complete EditorTablePagination",
                       "layoutPosition": "absolute",
@@ -171470,7 +171518,7 @@
                         "type": "p-outline",
                         "target": "K4RH7u"
                       },
-                      "width": 599,
+                      "width": 594,
                       "height": 74,
                       "stroke": "$selection-mark",
                       "strokeWidth": 1,
@@ -173359,7 +173407,7 @@
                                   "width": "fit_content",
                                   "descendants": {
                                     "z9ARD": {
-                                      "content": "Positions 1–12 of 26"
+                                      "content": "Showing 1–12 of 26"
                                     },
                                     "PGtn0": {
                                       "id": "GpRj8",
@@ -173379,7 +173427,7 @@
                                       }
                                     },
                                     "LGKTW": {
-                                      "id": "D8gEV",
+                                      "id": "iVy04",
                                       "type": "ref",
                                       "ref": "RSydl",
                                       "name": "Previous",
@@ -173388,7 +173436,11 @@
                                         "size": "inline",
                                         "state": "disabled"
                                       },
+                                      "width": 104,
                                       "descendants": {
+                                        "ZUOIK": {
+                                          "width": 94
+                                        },
                                         "KBDdZ": {
                                           "enabled": false
                                         },
@@ -173401,7 +173453,7 @@
                                       }
                                     },
                                     "v2626": {
-                                      "id": "vHPfY",
+                                      "id": "IoYyH",
                                       "type": "ref",
                                       "ref": "RSydl",
                                       "name": "Next",
@@ -173410,7 +173462,11 @@
                                         "size": "inline",
                                         "state": "rest"
                                       },
+                                      "width": 104,
                                       "descendants": {
+                                        "nwDh1": {
+                                          "width": 94
+                                        },
                                         "uljDu": {
                                           "enabled": false
                                         },
@@ -173427,7 +173483,7 @@
                                 {
                                   "type": "rectangle",
                                   "id": "C8OqW",
-                                  "x": 448,
+                                  "x": 471,
                                   "y": -8,
                                   "name": "Review outline · complete EditorTablePagination",
                                   "layoutPosition": "absolute",
@@ -173435,7 +173491,7 @@
                                     "type": "p-outline",
                                     "target": "dtEXz"
                                   },
-                                  "width": 600,
+                                  "width": 577,
                                   "height": 74,
                                   "stroke": "$selection-mark",
                                   "strokeWidth": 1,
@@ -173954,7 +174010,7 @@
                                   "width": 1
                                 },
                                 "bvRRR": {
-                                  "id": "ttuMh",
+                                  "id": "YmaT7",
                                   "type": "ref",
                                   "ref": "RSydl",
                                   "name": "Previous",
@@ -173980,7 +174036,7 @@
                                   }
                                 },
                                 "Cq9SU": {
-                                  "id": "rONMx",
+                                  "id": "ZrNlx",
                                   "type": "ref",
                                   "ref": "RSydl",
                                   "name": "Next",
@@ -174108,7 +174164,7 @@
                               "width": 528,
                               "descendants": {
                                 "CyM3N": {
-                                  "content": "Positions 1–9 of 26"
+                                  "content": "Showing 1–9 of 26"
                                 },
                                 "Btsjk": {
                                   "id": "WjUYg",
@@ -174128,7 +174184,7 @@
                                   }
                                 },
                                 "uhEFh": {
-                                  "id": "uvREv",
+                                  "id": "MmwmV",
                                   "type": "ref",
                                   "ref": "RSydl",
                                   "name": "Previous",
@@ -174154,7 +174210,7 @@
                                   }
                                 },
                                 "qOhS5": {
-                                  "id": "BYGhH",
+                                  "id": "F2B2gB",
                                   "type": "ref",
                                   "ref": "RSydl",
                                   "name": "Next",
@@ -174510,7 +174566,7 @@
                                   "width": 1
                                 },
                                 "LGKTW": {
-                                  "id": "Btd4B",
+                                  "id": "oZ2uR",
                                   "type": "ref",
                                   "ref": "RSydl",
                                   "name": "Previous",
@@ -174519,7 +174575,11 @@
                                     "size": "inline",
                                     "state": "rest"
                                   },
+                                  "width": 104,
                                   "descendants": {
+                                    "nwDh1": {
+                                      "width": 94
+                                    },
                                     "uljDu": {
                                       "enabled": false
                                     },
@@ -174532,7 +174592,7 @@
                                   }
                                 },
                                 "v2626": {
-                                  "id": "T3lo6",
+                                  "id": "mFBZB",
                                   "type": "ref",
                                   "ref": "RSydl",
                                   "name": "Next",
@@ -174541,7 +174601,11 @@
                                     "size": "inline",
                                     "state": "rest"
                                   },
+                                  "width": 104,
                                   "descendants": {
+                                    "nwDh1": {
+                                      "width": 94
+                                    },
                                     "uljDu": {
                                       "enabled": false
                                     },
@@ -174558,7 +174622,7 @@
                             {
                               "type": "rectangle",
                               "id": "iD4no",
-                              "x": 428,
+                              "x": 396,
                               "y": -8,
                               "name": "Review outline · complete EditorTablePagination",
                               "layoutPosition": "absolute",
@@ -174566,7 +174630,7 @@
                                 "type": "p-outline",
                                 "target": "Y1FT0B"
                               },
-                              "width": 190,
+                              "width": 222,
                               "height": 66,
                               "stroke": "$selection-mark",
                               "strokeWidth": 1,
@@ -174652,7 +174716,7 @@
                                   "width": 1
                                 },
                                 "LGKTW": {
-                                  "id": "WK0KL",
+                                  "id": "f4Kdg",
                                   "type": "ref",
                                   "ref": "RSydl",
                                   "name": "Previous",
@@ -174661,7 +174725,11 @@
                                     "size": "inline",
                                     "state": "rest"
                                   },
+                                  "width": 104,
                                   "descendants": {
+                                    "nwDh1": {
+                                      "width": 94
+                                    },
                                     "uljDu": {
                                       "enabled": false
                                     },
@@ -174674,7 +174742,7 @@
                                   }
                                 },
                                 "v2626": {
-                                  "id": "vSNPO",
+                                  "id": "QnSSk",
                                   "type": "ref",
                                   "ref": "RSydl",
                                   "name": "Next",
@@ -174683,7 +174751,11 @@
                                     "size": "inline",
                                     "state": "disabled"
                                   },
+                                  "width": 104,
                                   "descendants": {
+                                    "ZUOIK": {
+                                      "width": 94
+                                    },
                                     "KBDdZ": {
                                       "enabled": false
                                     },
@@ -174700,7 +174772,7 @@
                             {
                               "type": "rectangle",
                               "id": "YEJqh",
-                              "x": 226,
+                              "x": 194,
                               "y": -8,
                               "name": "Review outline · complete EditorTablePagination",
                               "layoutPosition": "absolute",
@@ -174708,7 +174780,7 @@
                                 "type": "p-outline",
                                 "target": "PExim"
                               },
-                              "width": 190,
+                              "width": 222,
                               "height": 66,
                               "stroke": "$selection-mark",
                               "strokeWidth": 1,
@@ -175127,7 +175199,7 @@
                                                   "width": 1
                                                 },
                                                 "LGKTW": {
-                                                  "id": "t6lVQZ",
+                                                  "id": "x4K6t",
                                                   "type": "ref",
                                                   "ref": "RSydl",
                                                   "name": "Previous",
@@ -175136,7 +175208,11 @@
                                                     "size": "inline",
                                                     "state": "disabled"
                                                   },
+                                                  "width": 104,
                                                   "descendants": {
+                                                    "ZUOIK": {
+                                                      "width": 94
+                                                    },
                                                     "KBDdZ": {
                                                       "enabled": false
                                                     },
@@ -175149,7 +175225,7 @@
                                                   }
                                                 },
                                                 "v2626": {
-                                                  "id": "ftbZh",
+                                                  "id": "S33qH",
                                                   "type": "ref",
                                                   "ref": "RSydl",
                                                   "name": "Next",
@@ -175158,7 +175234,11 @@
                                                     "size": "inline",
                                                     "state": "rest"
                                                   },
+                                                  "width": 104,
                                                   "descendants": {
+                                                    "nwDh1": {
+                                                      "width": 94
+                                                    },
                                                     "uljDu": {
                                                       "enabled": false
                                                     },
@@ -175175,7 +175255,7 @@
                                             {
                                               "type": "rectangle",
                                               "id": "plNTf",
-                                              "x": 578,
+                                              "x": 546,
                                               "y": -8,
                                               "name": "Review outline · complete EditorTablePagination",
                                               "layoutPosition": "absolute",
@@ -175183,7 +175263,7 @@
                                                 "type": "p-outline",
                                                 "target": "GJDXw"
                                               },
-                                              "width": 190,
+                                              "width": 222,
                                               "height": 66,
                                               "stroke": "$selection-mark",
                                               "strokeWidth": 1,
@@ -175518,7 +175598,7 @@
                                                   "width": 1
                                                 },
                                                 "LGKTW": {
-                                                  "id": "GDwyY",
+                                                  "id": "Jc1Qj",
                                                   "type": "ref",
                                                   "ref": "RSydl",
                                                   "name": "Previous",
@@ -175527,7 +175607,11 @@
                                                     "size": "inline",
                                                     "state": "rest"
                                                   },
+                                                  "width": 104,
                                                   "descendants": {
+                                                    "nwDh1": {
+                                                      "width": 94
+                                                    },
                                                     "uljDu": {
                                                       "enabled": false
                                                     },
@@ -175540,7 +175624,7 @@
                                                   }
                                                 },
                                                 "v2626": {
-                                                  "id": "Pm6M8",
+                                                  "id": "y2m2Oz",
                                                   "type": "ref",
                                                   "ref": "RSydl",
                                                   "name": "Next",
@@ -175549,7 +175633,11 @@
                                                     "size": "inline",
                                                     "state": "disabled"
                                                   },
+                                                  "width": 104,
                                                   "descendants": {
+                                                    "ZUOIK": {
+                                                      "width": 94
+                                                    },
                                                     "KBDdZ": {
                                                       "enabled": false
                                                     },
@@ -175566,7 +175654,7 @@
                                             {
                                               "type": "rectangle",
                                               "id": "g7b99O",
-                                              "x": 578,
+                                              "x": 546,
                                               "y": -8,
                                               "name": "Review outline · complete EditorTablePagination",
                                               "layoutPosition": "absolute",
@@ -175574,7 +175662,7 @@
                                                 "type": "p-outline",
                                                 "target": "G63Vhy"
                                               },
-                                              "width": 190,
+                                              "width": 222,
                                               "height": 66,
                                               "stroke": "$selection-mark",
                                               "strokeWidth": 1,
@@ -175620,7 +175708,7 @@
                                   "width": 1
                                 },
                                 "LGKTW": {
-                                  "id": "Y3oYN",
+                                  "id": "n0bLxS",
                                   "type": "ref",
                                   "ref": "RSydl",
                                   "name": "Previous",
@@ -175629,7 +175717,11 @@
                                     "size": "inline",
                                     "state": "rest"
                                   },
+                                  "width": 104,
                                   "descendants": {
+                                    "nwDh1": {
+                                      "width": 94
+                                    },
                                     "uljDu": {
                                       "enabled": false
                                     },
@@ -175642,7 +175734,7 @@
                                   }
                                 },
                                 "v2626": {
-                                  "id": "TZOnd",
+                                  "id": "pTKpI",
                                   "type": "ref",
                                   "ref": "RSydl",
                                   "name": "Next",
@@ -175651,7 +175743,11 @@
                                     "size": "inline",
                                     "state": "rest"
                                   },
+                                  "width": 104,
                                   "descendants": {
+                                    "nwDh1": {
+                                      "width": 94
+                                    },
                                     "uljDu": {
                                       "enabled": false
                                     },
@@ -175668,7 +175764,7 @@
                             {
                               "type": "rectangle",
                               "id": "dIDMH",
-                              "x": 610,
+                              "x": 578,
                               "y": -8,
                               "name": "Review outline · complete EditorTablePagination",
                               "layoutPosition": "absolute",
@@ -175676,7 +175772,7 @@
                                 "type": "p-outline",
                                 "target": "cXG8d"
                               },
-                              "width": 190,
+                              "width": 222,
                               "height": 66,
                               "stroke": "$selection-mark",
                               "strokeWidth": 1,
@@ -176100,7 +176196,7 @@
                                                   "width": 1
                                                 },
                                                 "bvRRR": {
-                                                  "id": "CspKW",
+                                                  "id": "Frtvk",
                                                   "type": "ref",
                                                   "ref": "RSydl",
                                                   "name": "Previous",
@@ -176126,7 +176222,7 @@
                                                   }
                                                 },
                                                 "Cq9SU": {
-                                                  "id": "tYxKN",
+                                                  "id": "RZQqL",
                                                   "type": "ref",
                                                   "ref": "RSydl",
                                                   "name": "Next",
@@ -176394,7 +176490,7 @@
                                   "width": 1
                                 },
                                 "bvRRR": {
-                                  "id": "Z94gX",
+                                  "id": "pAiU3",
                                   "type": "ref",
                                   "ref": "RSydl",
                                   "name": "Previous",
@@ -176420,7 +176516,7 @@
                                   }
                                 },
                                 "Cq9SU": {
-                                  "id": "dmb2k",
+                                  "id": "DCEY3",
                                   "type": "ref",
                                   "ref": "RSydl",
                                   "name": "Next",
@@ -176555,22 +176651,22 @@
                 {
                   "type": "frame",
                   "id": "bcBSv",
-                  "name": "Showcase · 565 px · wraps",
-                  "width": 565,
+                  "name": "Showcase · 560 px · wraps",
+                  "width": 560,
                   "layout": "vertical",
                   "gap": "$space-16",
                   "children": [
                     {
                       "type": "text",
                       "id": "Hr7SH",
-                      "name": "565 px · wraps",
+                      "name": "560 px · wraps",
                       "width": "fill_container",
                       "fill": "$ink-primary",
                       "fontFamily": "$font-admin",
                       "fontSize": "$font-panel",
                       "fontWeight": "$weight-medium",
                       "lineHeight": "$leading-panel",
-                      "content": "565 px · wraps",
+                      "content": "560 px · wraps",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -176584,14 +176680,14 @@
                           "id": "UwSID",
                           "type": "ref",
                           "ref": "G1OBWO",
-                          "name": "565 px · wraps",
+                          "name": "560 px · wraps",
                           "variant": {
                             "layout": "grouped"
                           },
-                          "width": 565,
+                          "width": 560,
                           "descendants": {
                             "CyM3N": {
-                              "content": "1–12 of 59 results"
+                              "content": "Showing 1–12 of 59"
                             },
                             "Btsjk": {
                               "id": "TBsmT",
@@ -176611,7 +176707,7 @@
                               }
                             },
                             "uhEFh": {
-                              "id": "u8zi4",
+                              "id": "zqfvr",
                               "type": "ref",
                               "ref": "RSydl",
                               "name": "Previous",
@@ -176637,7 +176733,7 @@
                               }
                             },
                             "qOhS5": {
-                              "id": "jNtSQ",
+                              "id": "ho5Tg",
                               "type": "ref",
                               "ref": "RSydl",
                               "name": "Next",
@@ -176671,22 +176767,22 @@
                 {
                   "type": "frame",
                   "id": "w2ZLrL",
-                  "name": "Showcase · 566 px · fits inline",
-                  "width": 566,
+                  "name": "Showcase · 561 px · fits inline",
+                  "width": 561,
                   "layout": "vertical",
                   "gap": "$space-16",
                   "children": [
                     {
                       "type": "text",
                       "id": "K5fNz",
-                      "name": "566 px · fits inline",
+                      "name": "561 px · fits inline",
                       "width": "fill_container",
                       "fill": "$ink-primary",
                       "fontFamily": "$font-admin",
                       "fontSize": "$font-panel",
                       "fontWeight": "$weight-medium",
                       "lineHeight": "$leading-panel",
-                      "content": "566 px · fits inline",
+                      "content": "561 px · fits inline",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -176700,14 +176796,14 @@
                           "id": "SOgcM",
                           "type": "ref",
                           "ref": "G1OBWO",
-                          "name": "566 px · fits inline",
+                          "name": "561 px · fits inline",
                           "variant": {
                             "layout": "inline"
                           },
-                          "width": 566,
+                          "width": 561,
                           "descendants": {
                             "z9ARD": {
-                              "content": "1–12 of 59 results"
+                              "content": "Showing 1–12 of 59"
                             },
                             "PGtn0": {
                               "id": "F400m4",
@@ -176727,7 +176823,7 @@
                               }
                             },
                             "LGKTW": {
-                              "id": "j3xhy",
+                              "id": "OphRf",
                               "type": "ref",
                               "ref": "RSydl",
                               "name": "Previous",
@@ -176736,7 +176832,11 @@
                                 "size": "inline",
                                 "state": "disabled"
                               },
+                              "width": 104,
                               "descendants": {
+                                "ZUOIK": {
+                                  "width": 94
+                                },
                                 "KBDdZ": {
                                   "enabled": false
                                 },
@@ -176749,7 +176849,7 @@
                               }
                             },
                             "v2626": {
-                              "id": "GJpW2",
+                              "id": "J5nTS",
                               "type": "ref",
                               "ref": "RSydl",
                               "name": "Next",
@@ -176758,7 +176858,11 @@
                                 "size": "inline",
                                 "state": "rest"
                               },
+                              "width": 104,
                               "descendants": {
+                                "nwDh1": {
+                                  "width": 94
+                                },
                                 "uljDu": {
                                   "enabled": false
                                 },
@@ -176788,22 +176892,22 @@
                 {
                   "type": "frame",
                   "id": "xzxgI",
-                  "name": "Showcase · 383 px · stacks",
-                  "width": 383,
+                  "name": "Showcase · 346 px · stacks",
+                  "width": 346,
                   "layout": "vertical",
                   "gap": "$space-16",
                   "children": [
                     {
                       "type": "text",
                       "id": "Rhfku",
-                      "name": "383 px · stacks",
+                      "name": "346 px · stacks",
                       "width": "fill_container",
                       "fill": "$ink-primary",
                       "fontFamily": "$font-admin",
                       "fontSize": "$font-panel",
                       "fontWeight": "$weight-medium",
                       "lineHeight": "$leading-panel",
-                      "content": "383 px · stacks",
+                      "content": "346 px · stacks",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -176817,14 +176921,14 @@
                           "id": "UU5Mh",
                           "type": "ref",
                           "ref": "G1OBWO",
-                          "name": "383 px · stacks",
+                          "name": "346 px · stacks",
                           "variant": {
                             "layout": "stacked"
                           },
-                          "width": 383,
+                          "width": 346,
                           "descendants": {
                             "du7SY": {
-                              "content": "1–12 of 59 results"
+                              "content": "Showing 1–12 of 59"
                             },
                             "v1cD6": {
                               "id": "bXT2D",
@@ -176844,7 +176948,7 @@
                               }
                             },
                             "bvRRR": {
-                              "id": "vVuL1",
+                              "id": "CoMG3",
                               "type": "ref",
                               "ref": "RSydl",
                               "name": "Previous",
@@ -176870,7 +176974,7 @@
                               }
                             },
                             "Cq9SU": {
-                              "id": "JoZqp",
+                              "id": "DLfJ6",
                               "type": "ref",
                               "ref": "RSydl",
                               "name": "Next",
@@ -176904,22 +177008,22 @@
                 {
                   "type": "frame",
                   "id": "VX91a",
-                  "name": "Showcase · 384 px · keeps details together",
-                  "width": 384,
+                  "name": "Showcase · 347 px · keeps details together",
+                  "width": 347,
                   "layout": "vertical",
                   "gap": "$space-16",
                   "children": [
                     {
                       "type": "text",
                       "id": "y3dWc",
-                      "name": "384 px · keeps details together",
+                      "name": "347 px · keeps details together",
                       "width": "fill_container",
                       "fill": "$ink-primary",
                       "fontFamily": "$font-admin",
                       "fontSize": "$font-panel",
                       "fontWeight": "$weight-medium",
                       "lineHeight": "$leading-panel",
-                      "content": "384 px · keeps details together",
+                      "content": "347 px · keeps details together",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -176933,14 +177037,14 @@
                           "id": "NuJLB",
                           "type": "ref",
                           "ref": "G1OBWO",
-                          "name": "384 px · keeps details together",
+                          "name": "347 px · keeps details together",
                           "variant": {
                             "layout": "grouped"
                           },
-                          "width": 384,
+                          "width": 347,
                           "descendants": {
                             "CyM3N": {
-                              "content": "1–12 of 59 results"
+                              "content": "Showing 1–12 of 59"
                             },
                             "Btsjk": {
                               "id": "L4EUDJ",
@@ -176960,7 +177064,7 @@
                               }
                             },
                             "uhEFh": {
-                              "id": "PkyTe",
+                              "id": "Y11cQ2",
                               "type": "ref",
                               "ref": "RSydl",
                               "name": "Previous",
@@ -176986,7 +177090,7 @@
                               }
                             },
                             "qOhS5": {
-                              "id": "SSlwZ",
+                              "id": "bvdXJ",
                               "type": "ref",
                               "ref": "RSydl",
                               "name": "Next",
@@ -177065,7 +177169,7 @@
                           "width": 566,
                           "descendants": {
                             "CyM3N": {
-                              "content": "1001–1050 of 12438 results"
+                              "content": "Showing 1001–1050 of 12438"
                             },
                             "Btsjk": {
                               "id": "bBgTJ",
@@ -177085,7 +177189,7 @@
                               }
                             },
                             "uhEFh": {
-                              "id": "z5ttgz",
+                              "id": "Q7phAg",
                               "type": "ref",
                               "ref": "RSydl",
                               "name": "Previous",
@@ -177111,7 +177215,7 @@
                               }
                             },
                             "qOhS5": {
-                              "id": "wm223",
+                              "id": "qZQ2T",
                               "type": "ref",
                               "ref": "RSydl",
                               "name": "Next",
@@ -177181,14 +177285,14 @@
                           "width": "fit_content",
                           "descendants": {
                             "z9ARD": {
-                              "content": "21–40 of 59 results"
+                              "content": "Showing 21–40 of 59"
                             },
                             "purWi": {
                               "enabled": false,
                               "width": 1
                             },
                             "LGKTW": {
-                              "id": "F30CcR",
+                              "id": "v1nR36",
                               "type": "ref",
                               "ref": "RSydl",
                               "name": "Previous",
@@ -177197,7 +177301,11 @@
                                 "size": "inline",
                                 "state": "focus"
                               },
+                              "width": 104,
                               "descendants": {
+                                "F5dDB": {
+                                  "width": 94
+                                },
                                 "vjn7m": {
                                   "enabled": false
                                 },
@@ -177210,7 +177318,7 @@
                               }
                             },
                             "v2626": {
-                              "id": "WScfk",
+                              "id": "TQCc6",
                               "type": "ref",
                               "ref": "RSydl",
                               "name": "Next",
@@ -177219,7 +177327,11 @@
                                 "size": "inline",
                                 "state": "rest"
                               },
+                              "width": 104,
                               "descendants": {
+                                "nwDh1": {
+                                  "width": 94
+                                },
                                 "uljDu": {
                                   "enabled": false
                                 },
@@ -177274,7 +177386,7 @@
                               }
                             },
                             "LGKTW": {
-                              "id": "m4akR",
+                              "id": "avGg5",
                               "type": "ref",
                               "ref": "RSydl",
                               "name": "Previous",
@@ -177283,7 +177395,11 @@
                                 "size": "inline",
                                 "state": "rest"
                               },
+                              "width": 104,
                               "descendants": {
+                                "nwDh1": {
+                                  "width": 94
+                                },
                                 "uljDu": {
                                   "enabled": false
                                 },
@@ -177296,7 +177412,7 @@
                               }
                             },
                             "v2626": {
-                              "id": "zci5x",
+                              "id": "Gng7i",
                               "type": "ref",
                               "ref": "RSydl",
                               "name": "Next",
@@ -177305,7 +177421,11 @@
                                 "size": "inline",
                                 "state": "rest"
                               },
+                              "width": 104,
                               "descendants": {
+                                "nwDh1": {
+                                  "width": 94
+                                },
                                 "uljDu": {
                                   "enabled": false
                                 },
@@ -177384,7 +177504,7 @@
                           "width": 348,
                           "descendants": {
                             "du7SY": {
-                              "content": "25–36 of 59 results"
+                              "content": "Showing 25–36 of 59"
                             },
                             "v1cD6": {
                               "id": "BIh36",
@@ -177404,7 +177524,7 @@
                               }
                             },
                             "bvRRR": {
-                              "id": "ymDic",
+                              "id": "TAkG6",
                               "type": "ref",
                               "ref": "RSydl",
                               "name": "Previous",
@@ -177430,7 +177550,7 @@
                               }
                             },
                             "Cq9SU": {
-                              "id": "PaoDv",
+                              "id": "bgrSY",
                               "type": "ref",
                               "ref": "RSydl",
                               "name": "Next",
@@ -177562,7 +177682,7 @@
                           "width": 412,
                           "descendants": {
                             "du7SY": {
-                              "content": "0–0 of 0 results"
+                              "content": "Showing 0–0 of 0"
                             },
                             "v1cD6": {
                               "id": "P4TmOT",
@@ -177582,7 +177702,7 @@
                               }
                             },
                             "bvRRR": {
-                              "id": "zHr1P",
+                              "id": "e5vQkL",
                               "type": "ref",
                               "ref": "RSydl",
                               "name": "Previous",
@@ -177608,7 +177728,7 @@
                               }
                             },
                             "Cq9SU": {
-                              "id": "dO8tX",
+                              "id": "BAQUW",
                               "type": "ref",
                               "ref": "RSydl",
                               "name": "Next",
@@ -177687,7 +177807,7 @@
                           "width": 520,
                           "descendants": {
                             "CyM3N": {
-                              "content": "Positions 13–17 of 17"
+                              "content": "Showing 13–17 of 17"
                             },
                             "Btsjk": {
                               "id": "cq9gH",
@@ -177707,7 +177827,7 @@
                               }
                             },
                             "uhEFh": {
-                              "id": "T28Ck",
+                              "id": "fPCep",
                               "type": "ref",
                               "ref": "RSydl",
                               "name": "Previous",
@@ -177733,7 +177853,7 @@
                               }
                             },
                             "qOhS5": {
-                              "id": "zIumF",
+                              "id": "OXcal",
                               "type": "ref",
                               "ref": "RSydl",
                               "name": "Next",
