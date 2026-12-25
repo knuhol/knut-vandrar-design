@@ -178,6 +178,30 @@ Open **B · Level 1 → P.00** (`s8q7rY`) in the [canonical Pencil library](admi
 
 Finite paging is closed. Applied options, reset and scoped read/recovery retain their separate recovery-plan review. Append and Save and advance keep their existing owners. [Approved A6 direction](../../admin-ui-review.md#a6--finding-a-page-or-the-next-item) · [Access log source](https://github.com/knuhol/knut-vandrar/blob/d30a5bc92a69e39c4cbe7a076ebcab8d67994e12/frontend/src/app/admin/ui/ApiAccess/AccessLog.tsx#L187-L215) · [OrderedTable source](https://github.com/knuhol/knut-vandrar/blob/d30a5bc92a69e39c4cbe7a076ebcab8d67994e12/frontend/src/app/admin/ui/OrderedTable/OrderedTable.tsx#L152-L193) · [Processing source](https://github.com/knuhol/knut-vandrar/blob/d30a5bc92a69e39c4cbe7a076ebcab8d67994e12/frontend/src/app/admin/ui/TranslationProcessing/TranslationProcessing.tsx#L464-L502)
 
+## Phase B · Level 1 · Batch P · Applied options and read recovery
+
+Open **B · Level 1 → P.04** (`aXq0o`) in the [canonical Pencil library](admin-components.lib.pen). The dashed outline identifies the complete proposed `AppliedOptions` (`t3hko`). Only the applied summary and its reset action are reusable here.
+
+| Responsibility | AppliedOptions | Caller |
+| --- | --- | --- |
+| Active options | Render the active values and confirmed count, when available, as one status. Use “1 result” or “N results”, including “0 results” after a confirmed zero. When there are no active values, omit the entire summary. | Supply ordered values, confirmed count and Reset. Locations counts its filtered loaded records. Access log counts the matching query. A pre-response fallback zero does not represent a confirmed result. |
+| Reset and layout | Use one approved 40 px neutral outlined Reset list button. Keep it adjacent to the text at wide widths and below when the group no longer fits. Use 8 px to the visible button edge and 4 px between status lines. Keep focus clearance. Middle dots join values on the same line. Wrap long values without clipping. | Position the summary and own filter defaults, count availability, fetch identity, persistence and page reset. Edits update local options immediately. Each caller retains its existing read timing. Dismissal keeps changes. Persisted page restoration closes and resets. A reversed date range suspends the read and disables Done. |
+
+**Scoped reads.** Reuse the approved initial loader and inline status. Preserve compact read recovery with an 8 px inset, 8 px message-to-action gap, and the linked neutral small Retry button on a 40 px face. The caller places the feedback at the failed scope and supplies the existing retry. For invalid dates, the list uses the approved error Alert without Retry. Its softened title measures 9.70:1 on the inset surface and preserves the existing validation copy. The initial Admin page gate owns its loading and aggregate failure display. A same-query refresh and its failure keep available data. A new query can load or fail while it has no rows. A valid settled empty response owns its empty or no-match copy. A batch read can fail inside one open history entry while neighbouring entries remain usable. Search owns its existing query, Clear and Retry. Session reauthentication stays with the shell, and write feedback and the options dialog keep their own review gates.
+
+| Pencil location | Review evidence |
+| --- | --- |
+| **P.04** `aXq0o` | Isolated wide and narrow component and consumer contract. |
+| **P.05** `R5uyYj` | Locations and Access log with populated, unfiltered empty, filtered zero and invalid-date cases. Approved relationship panels and paging appear as context. |
+| **P.06** `l6pZXQ` | Retained and new-query reads, initial loading, a failed Search query and an independent History batch error. |
+| **P.92** `QDRoz` | Source, 507/508 px fit threshold for the measured English example, long text at 360 px, delayed and reduced-motion loading, aggregate read failure and the session boundary. |
+
+**Independent saved-design checks passed.** All 14 linked units have one 1 px dashed outline with 8 px review clearance. The Reset faces measure 100 × 40 px with an 8 px visible gap in both arrangements. Wrapped status rows have a 4 px gap. The compact error specimens preserve the 8 px inset and action gap, including the full Retry focus area. The comparison found the earlier approved boards unchanged.
+
+**Pending owner review.** Confirm the compact summary and the proposal to show active values alone while a new Access log result count is unknown. The proposal preserves all read and reset behaviour. Browser accessibility and interaction checks belong to implementation.
+
+[AppliedOptions source](https://github.com/knuhol/knut-vandrar/blob/d30a5bc92a69e39c4cbe7a076ebcab8d67994e12/frontend/src/app/admin/ui/EntityList/ListOptions/ListOptions.tsx#L250-L278) · [Locations source](https://github.com/knuhol/knut-vandrar/blob/d30a5bc92a69e39c4cbe7a076ebcab8d67994e12/frontend/src/app/admin/ui/Locations/Locations.tsx#L22-L65) · [Access log source](https://github.com/knuhol/knut-vandrar/blob/d30a5bc92a69e39c4cbe7a076ebcab8d67994e12/frontend/src/app/admin/ui/ApiAccess/AccessLog.tsx#L109-L220) · [Read coverage and owner decisions](kv-74-recovery/patterns.md)
+
 ## Phase B · Level 1 · Batch 5
 
 **Preservation checkpoint.** Batch 5 as a whole remains unaccepted. The preserved [revision `f8dc30a`](https://github.com/knuhol/knut-vandrar-design/commit/f8dc30aa093f4246f5e1ebc9a11607ea51aa7cd6) contains the original B5.00 review and B5.90 provisional sources. The library retains B5.01–.07 as historical specimens. Batch T uses the Table source and consolidates the former TableCell presentations as private structure.
