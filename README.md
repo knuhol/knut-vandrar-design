@@ -37,6 +37,18 @@ The admin reference contains the original library snapshot, and KV-48 contains i
 
 See [AGENTS.md](AGENTS.md) for the design and review conventions.
 
+### Batch design verification
+
+Use this workflow for design-system batches, including KV-74 and future KV-78 work. Keep functional approvals in Linear, visual approvals and contracts in Pencil, and scope and sequencing in the applicable execution plan.
+
+1. **Planning readiness.** The planner identifies supported consumers and states, parent/child geometry ownership, real dependency edges, accepted decisions, and the smallest needed change. Specify representative and adverse cases, exclusions and how acceptance will be tested. An independent reviewer checks the actual evidence and scope before execution.
+2. **Design execution.** The separately authorized designer stays inside the verified scope, preserves working hierarchy and workflows, and uses accepted library components and tokens. Escalate a missing supported interface or a different dependency before expanding scope.
+3. **Independent saved-design verification.** The reviewer inspects the exact saved revision in Pencil with resolved assets. Check state and variant coverage, actual rendered bounds, padding, spacing, row heights, alignment, typography, density, long content, overflow, desktop and narrow reflow, component links and overrides. Compare required interaction and business behaviour with its owning source. Record measured values and evidence against specific nodes. A nominal property, screenshot without a resolved asset or completed checklist cannot establish a pass.
+4. **Correction and recheck.** The designer corrects objective defects before owner review. The independent reviewer verifies the corrected saved revision and repeats affected checks. Hold any affected specimen that cannot be verified.
+5. **Owner acceptance.** Present verified designs, genuine alternatives, architectural trade-offs and material uncertainties with a recommendation. Keep established decisions and component, level and phase acceptance gates. Record acceptance against the reviewed revision. Separate acceptance from authorization to start the next scope.
+
+Hand reviewed node IDs, measurements, decisions and process lessons to ChatGPT for the separate process documentation. Keep historical audits as evidence. Reuse this workflow without creating a parallel specification or a new verification system.
+
 ## License
 
 GNU Affero General Public License v3.0. See [LICENSE](LICENSE).

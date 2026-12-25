@@ -2,6 +2,8 @@
 
 The owner approved this document organisation and Phase 1 plan. The accepted [KV-74 decisions](https://linear.app/knutvandrar/issue/KV-74/reconcile-and-consolidate-the-pencil-design-system) govern the design. Use the existing library, the approved Locations reference and the application as evidence when reconciling those decisions. The code names below were checked against application revision `9053e0603040`.
 
+**Phase A is closed.** This section records the original handover. For active planning, coverage and Phase C reconstruction use the [remaining execution plan](kv-74-phase-b-plan.md).
+
 ## Handover to the Phase 1 agent
 
 - Work in the `knut-vandrar-design` repository on a new branch based on `admin-ui-consolidation`. This plan was saved in the planning checkout at `admin/design-system/kv-74-plan.md`. Carry the file into the implementation checkout if you create a separate worktree.
@@ -16,10 +18,10 @@ The owner approved this document organisation and Phase 1 plan. The accepted [KV
 | --- | --- | --- |
 | Foundations | `admin/design-system/admin-components.lib.pen`, page **Foundations** | Semantic colours, typography, spacing, theme rules and canonical Tabler icon vocabulary |
 | A | Same library, page **A · Atomic components** | One authoritative master or variant set per approved atomic component, with state and variant specimens grouped by review family |
-| B | Same library, pages **B · Level 1**, **B · Level 2**, and further levels only when needed | Level 1 uses only A. Each higher level may also use accepted B masters from earlier levels. Assign the lowest level that accommodates the approved children. |
+| B | Same library, pages **B · Level 1**, **B · Level 2**, and further levels only when needed | Level 1 has no required B children. Higher levels follow required B dependencies, including typed slots. Private structure and generic content stay inside their owner. See the [dependency rules](kv-74-phase-b-plan.md#scope-approval-and-dependency-rules). |
 | C | `admin/pages/<page-slug>.pen` | One file per Admin page, importing the shared library by relative path. Keep viewport examples and interaction states of that page together. |
 
-Use stable page slugs drawn from the Admin route and view names. For example, use `hikes.pen` for the hike directory, `hike-editor.pen` for the record editor and `api-access.pen` for API access, with its tab states together. Reuse the same design for different IDs on the same page. Confirm the full page inventory from `frontend/src/admin/routes.ts` and `resources.ts` before Phase 3. Keep the existing design files available as references until full acceptance.
+Use stable page slugs drawn from the Admin route and view names. For example, use `hikes.pen` for the hike directory, `hike-editor.pen` for the record editor and `api-access.pen` for API access, with its tab states together. Reuse the same design for different IDs on the same page. Use the [recovery coverage trace](kv-74-phase-b-plan.md#coverage-trace) before scheduling reusable design work. Recheck the page inventory against `frontend/src/admin/routes.ts` and `resources.ts` before Phase 3. Keep the existing design files available as references until full acceptance.
 
 Use visible headings and include the category in the Pencil layer name as a metadata suffix, for example `DraftBadge [A]`, `EditorFieldRow [B · Level 1]` if its child contract qualifies, and `ApiAccess [C]`. Keep the canonical name in the adjacent contract text and use the exact export name in handover. Record the approved props or variants, supported slots and children, interaction states, and source or proposed code path beside the master. Use the document path and node ID to identify a specific master or screen in the handover.
 
