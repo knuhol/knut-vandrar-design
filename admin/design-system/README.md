@@ -237,16 +237,16 @@ The scalar, month, rating, choice and query specimens preserve the distinct exis
 
 ## Phase B · Level 1 · Batch M · Staged and previewed media
 
-Open **B · Level 1 → M.00–M.01** in the [canonical Pencil library](admin-components.lib.pen). Both candidates use atoms and ordinary internal elements. The gallery, logo editor, Hikes directory and route examples provide context.
+Open **B · Level 1 → M.00–M.01** in the [canonical Pencil library](admin-components.lib.pen). The owner accepted the two Level 1 components. Both use atoms and ordinary internal elements. The gallery, logo editor, Hikes directory and route examples provide context.
 
-| Candidate | Owned presentation | Consumer responsibilities |
+| Accepted component | Owned presentation | Consumer responsibilities |
 | --- | --- | --- |
 | `PendingUploadRow` (`VreuL`) | A staged filename in IBM Plex Mono, optional inline validation and one linked compact Button. Use 4 px between filename and error. The filename and validation wrap within their lane. Centre the action face against a single-line filename without validation. Top-align its face with the content block when the filename wraps or validation is present. Leave 8 px between the lane and the visible face. Preserve the Button’s 40 px face and focus clearance in every state. | Supply the file name, validation result, action callback and availability. Gallery uses Remove and ResourceImage uses Cancel. The parent owns the picker, file limits, row placement, preview results, persistence, pending progress and retry. |
 | `ImagePreview` (`X1qWy`) | A passive viewport with aspect-ratio-preserving contain or cover fitting and clipping. It can render a caller-supplied passive fallback. | Supply the source, accessible text, dimensions, fit, and the visibility or fallback policy. The gallery tile owns focus, selection, overlays, caption and commands. The directory owns its link and stable fallback footprint. The logo editor owns staging, confirmation, write results and version-specific preview suppression. |
 
 | Pencil location | Review and verification |
 | --- | --- |
-| **M.00** `j31UEO` | Isolated staged row, Gallery Remove, Logo Cancel, centred single-line rows, top alignment with wrapping or validation, and busy removal. Dashed outlines identify the representative reusable units. |
+| **M.00** `j31UEO` | Isolated staged row, Gallery Remove, Logo Cancel, centred single-line rows, top alignment with wrapping or validation, and busy removal. |
 | **M.01** `D1Uyo` | Isolated contain and crop, selected Gallery thumbnail with independent cover states, Hikes directory fallback and narrow logo controls. Gallery and logo actions use the accepted EditorActionGroup in context. |
 | **M.90** `f2rN6h` | Sources, 297/296 px keyboard-focus probes, a wrapped Gallery action group, interrupted upload and eligible retry, staged replacement and removal, hidden failed logo preview, and route staging evidence. |
 
@@ -254,7 +254,7 @@ Open **B · Level 1 → M.00–M.01** in the [canonical Pencil library](admin-co
 
 **Media commands.** Use the approved 40 px small Button for the media pickers and contextual commands at every width, including stacked groups. The caller retains the native file chooser, help and scoped validation. Use the existing EditorActionGroup with its size-based spacing, wrapping and destructive separation. Gallery uses ordinary Download original, meaningful Set as cover and destructive Delete photo. Saved-image removal is destructive and remains a staged change with its existing consent and save. Removing or cancelling a staged file uses the neutral small Button. Editor saves use the 48 px standard primary Button and its 128 px minimum, including when stacked.
 
-**Badge background study · owner review.** On **A · Atomic components**, open **A · Badge background study** (`WbZ2w`). The study mixes 15% of each badge’s semantic colour into the existing `$overlay` colour, then compares 60%, 75% and 90% opacity on that fill over the photograph. Cover uses `$badge-neutral` and Cover pending uses `$attention` at full opacity for the border, icon and text. Both badges repeat on the same Sylarna and Kloten crops at the same positions and sizes. These three settings are review proposals. Text contrast varies with the photo beneath it. Add an optional background to the existing Badge atom after owner acceptance.
+**Accepted Badge background.** The owner selected option B. The canonical `Badge` atom (`IwUFp`) formalises the existing pill and has a transparent default plus an optional tinted fill. Mix 15% semantic colour into `$overlay` and apply the resulting fill at 75% opacity. Border, icon and text use the same semantic token at full opacity. Both photo overlays in M.01 link to the atom. The accepted display is **A · Atomic components → A · Badge backgrounds** (`WbZ2w`). Text contrast depends on the photograph. The light Sylarna crop measured below 4.5:1 for both labels at the selected opacity.
 
 **Scoped progress.** The active request’s file index is an ordinal. Show it with the existing indeterminate save treatment. An acknowledged upload leaves the staged list. A validation rejection remains inline and is excluded from subsequent upload attempts. A transport interruption leaves the current and unattempted eligible files staged. Existing Save photos retries that remaining work. Saved files and acknowledged order are retained. The separate measurable-progress review stays in Batch S.
 

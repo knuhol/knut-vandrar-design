@@ -68031,6 +68031,167 @@
                   ]
                 }
               ]
+            },
+            {
+              "type": "frame",
+              "id": "kt0pN",
+              "name": "Badge · accepted contract",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "g9MQa",
+                  "name": "Badge",
+                  "width": "fill_container",
+                  "fill": "$ink-primary",
+                  "fontFamily": "$font-admin",
+                  "fontSize": "$font-panel",
+                  "fontWeight": "$weight-medium",
+                  "lineHeight": "$leading-panel",
+                  "content": "Badge",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "Fvi5R",
+                  "name": "One semantic token for the border, icon and label. Default transparent. Photo fill uses 15% semantic tint over the overlay colour at 75% opacity.",
+                  "width": "fill_container",
+                  "fill": "$ink-secondary",
+                  "fontFamily": "$font-admin",
+                  "fontSize": "$font-meta",
+                  "fontWeight": "$weight-normal",
+                  "lineHeight": "$leading-meta",
+                  "content": "One semantic token for the border, icon and label. Default transparent. Photo fill uses 15% semantic tint over the overlay colour at 75% opacity.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "variants",
+                  "id": "IwUFp",
+                  "name": "Badge [A]",
+                  "metadata": {
+                    "type": "badge-atom",
+                    "defaultBackground": "transparent",
+                    "optionalBackground": {
+                      "base": "$overlay",
+                      "semanticTint": 15,
+                      "opacity": 75
+                    }
+                  },
+                  "layout": "vertical",
+                  "gap": 8,
+                  "reusable": {
+                    "background": [
+                      "transparent",
+                      "tinted"
+                    ]
+                  },
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "JSjLJ",
+                      "name": "transparent",
+                      "stroke": "$badge-neutral",
+                      "strokeWidth": "$hairline",
+                      "strokeAlignment": "inner",
+                      "cornerRadius": "$badge-radius",
+                      "reusable": {
+                        "background": "transparent"
+                      },
+                      "gap": "$badge-content-gap",
+                      "layoutIncludeStroke": true,
+                      "padding": [
+                        "$badge-padding-y",
+                        "$badge-padding-x"
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "path",
+                          "id": "yXzn6",
+                          "name": "Badge icon",
+                          "width": 20,
+                          "height": 20,
+                          "stroke": "$badge-neutral",
+                          "strokeWidth": "$stroke-detail",
+                          "strokeLinecap": "round",
+                          "strokeLinejoin": "round",
+                          "geometry": "M15 8h0.01m-4.01 13h-5a3 3 0 0 1-3-3v-12a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v5.5m-18 4.5l5-5c0.928-0.893 2.072-0.893 3 0l2 2m4.8 7.817l-2.172 1.138a0.392 0.392 0 0 1-0.568-0.41l0.415-2.411-1.757-1.707a0.389 0.389 0 0 1 0.217-0.665l2.428-0.352 1.086-2.193a0.392 0.392 0 0 1 0.702 0l1.086 2.193 2.428 0.352a0.39 0.39 0 0 1 0.217 0.665l-1.757 1.707 0.414 2.41a0.39 0.39 0 0 1-0.567 0.411l-2.172-1.138",
+                          "viewBox": [
+                            0,
+                            0,
+                            24,
+                            24
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "b6x8f",
+                          "name": "Badge label",
+                          "fill": "$badge-neutral",
+                          "fontFamily": "$font-admin",
+                          "fontSize": "$font-body",
+                          "fontWeight": "$weight-normal",
+                          "lineHeight": "$leading-body",
+                          "content": "Cover"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "DaJb0",
+                      "name": "tinted",
+                      "stroke": "$badge-neutral",
+                      "strokeWidth": "$hairline",
+                      "strokeAlignment": "inner",
+                      "fill": "#2B3235BF",
+                      "cornerRadius": "$badge-radius",
+                      "reusable": {
+                        "background": "tinted"
+                      },
+                      "gap": "$badge-content-gap",
+                      "layoutIncludeStroke": true,
+                      "padding": [
+                        "$badge-padding-y",
+                        "$badge-padding-x"
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "path",
+                          "id": "q1Sq5i",
+                          "name": "Badge icon",
+                          "width": 20,
+                          "height": 20,
+                          "stroke": "$badge-neutral",
+                          "strokeWidth": "$stroke-detail",
+                          "strokeLinecap": "round",
+                          "strokeLinejoin": "round",
+                          "geometry": "M15 8h0.01m-4.01 13h-5a3 3 0 0 1-3-3v-12a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v5.5m-18 4.5l5-5c0.928-0.893 2.072-0.893 3 0l2 2m4.8 7.817l-2.172 1.138a0.392 0.392 0 0 1-0.568-0.41l0.415-2.411-1.757-1.707a0.389 0.389 0 0 1 0.217-0.665l2.428-0.352 1.086-2.193a0.392 0.392 0 0 1 0.702 0l1.086 2.193 2.428 0.352a0.39 0.39 0 0 1 0.217 0.665l-1.757 1.707 0.414 2.41a0.39 0.39 0 0 1-0.567 0.411l-2.172-1.138",
+                          "viewBox": [
+                            0,
+                            0,
+                            24,
+                            24
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "kUhqY",
+                          "name": "Badge label",
+                          "fill": "$badge-neutral",
+                          "fontFamily": "$font-admin",
+                          "fontSize": "$font-body",
+                          "fontWeight": "$weight-normal",
+                          "lineHeight": "$leading-body",
+                          "content": "Cover"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -75400,17 +75561,12 @@
           "id": "WbZ2w",
           "x": 2688,
           "y": 6900,
-          "name": "A · Badge background study [owner review]",
+          "name": "A · Badge backgrounds [accepted]",
           "metadata": {
-            "type": "badge-background-review",
-            "base": "$overlay",
+            "type": "badge-background-accepted",
+            "choice": "B",
             "semanticTint": 15,
-            "treatment": "tinted solid fill alpha only",
-            "options": [
-              60,
-              75,
-              90
-            ]
+            "opacity": 75
           },
           "width": 784,
           "fill": "$overlay",
@@ -75420,7 +75576,7 @@
           "children": [
             {
               "type": "text",
-              "id": "YDiBq",
+              "id": "dcIA5",
               "name": "KV-74 / Phase A refinement / Batch M",
               "width": "fill_container",
               "fill": "$ink-secondary",
@@ -75433,7 +75589,7 @@
             },
             {
               "type": "text",
-              "id": "CInNS",
+              "id": "EgMww",
               "name": "Badge backgrounds over photos",
               "width": "fill_container",
               "fill": "$ink-primary",
@@ -75446,95 +75602,20 @@
             },
             {
               "type": "text",
-              "id": "S10ROU",
-              "name": "The same badge and crop repeat in every column. Only the background changes.",
+              "id": "G5Olc",
+              "name": "Approved fill: 15% semantic tint in the dark base at 75% opacity.",
               "width": "fill_container",
               "fill": "$ink-secondary",
               "fontFamily": "$font-admin",
               "fontSize": "$font-meta",
               "fontWeight": "$weight-normal",
               "lineHeight": "$leading-meta",
-              "content": "Each fill uses a 15% semantic tint. Only background opacity changes.",
+              "content": "Approved fill: 15% semantic tint in the dark base at 75% opacity.",
               "textGrowth": "fixed-width"
             },
             {
               "type": "frame",
-              "id": "Le2vC",
-              "name": "Study alternatives",
-              "width": "fill_container",
-              "gap": 24,
-              "children": [
-                {
-                  "type": "frame",
-                  "id": "u1BqW",
-                  "name": "Option A",
-                  "width": 224,
-                  "layout": "vertical",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "qM1mp",
-                      "name": "A · 6% tint",
-                      "width": "fill_container",
-                      "fill": "$ink-primary",
-                      "fontFamily": "$font-admin",
-                      "fontSize": "$font-panel",
-                      "fontWeight": "$weight-medium",
-                      "lineHeight": "$leading-panel",
-                      "content": "A · 60% opacity",
-                      "textGrowth": "fixed-width"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "ing0s",
-                  "name": "Option B",
-                  "width": 224,
-                  "layout": "vertical",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "wfaRF",
-                      "name": "B · 10% tint",
-                      "width": "fill_container",
-                      "fill": "$ink-primary",
-                      "fontFamily": "$font-admin",
-                      "fontSize": "$font-panel",
-                      "fontWeight": "$weight-medium",
-                      "lineHeight": "$leading-panel",
-                      "content": "B · 75% opacity",
-                      "textGrowth": "fixed-width"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "XCU3p",
-                  "name": "Option C",
-                  "width": 224,
-                  "layout": "vertical",
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "JlayW",
-                      "name": "C · 14% tint",
-                      "width": "fill_container",
-                      "fill": "$ink-primary",
-                      "fontFamily": "$font-admin",
-                      "fontSize": "$font-panel",
-                      "fontWeight": "$weight-medium",
-                      "lineHeight": "$leading-panel",
-                      "content": "C · 90% opacity",
-                      "textGrowth": "fixed-width"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "frame",
-              "id": "sGw6Y",
+              "id": "pC8of",
               "name": "Light crop · Sylarna",
               "width": "fill_container",
               "layout": "vertical",
@@ -75542,7 +75623,7 @@
               "children": [
                 {
                   "type": "text",
-                  "id": "s1jqp",
+                  "id": "D3ZqZ",
                   "name": "Light crop · Sylarna",
                   "width": "fill_container",
                   "fill": "$ink-primary",
@@ -75555,545 +75636,110 @@
                 },
                 {
                   "type": "frame",
-                  "id": "kVobj",
-                  "name": "light cover",
+                  "id": "mf7cU",
+                  "name": "Approved Sylarna overlays",
                   "width": "fill_container",
                   "gap": 24,
                   "children": [
                     {
                       "type": "frame",
-                      "id": "LTTqe",
-                      "name": "Option A",
-                      "width": 224,
-                      "layout": "vertical",
+                      "id": "z9kSC",
+                      "name": "Sylarna · Cover",
+                      "width": 184,
+                      "height": 80,
+                      "cornerRadius": "$corner",
+                      "layout": "none",
+                      "clip": true,
                       "children": [
                         {
-                          "type": "frame",
-                          "id": "U7Yga",
-                          "name": "A · Sylarna · cover",
+                          "type": "rectangle",
+                          "id": "i1NTlJ",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Sylarna",
+                          "layoutPosition": "absolute",
                           "width": 184,
-                          "height": 80,
-                          "cornerRadius": "$corner",
-                          "layout": "none",
-                          "clip": true,
-                          "children": [
-                            {
-                              "type": "rectangle",
-                              "id": "KPcNN",
-                              "x": 0,
-                              "y": 0,
-                              "name": "Sylarna",
-                              "layoutPosition": "absolute",
-                              "width": 184,
-                              "height": 138,
-                              "fill": {
-                                "type": "image",
-                                "enabled": true,
-                                "url": "../../assets/photos/public/jamtland-triangle-1.webp",
-                                "mode": "cover"
-                              }
+                          "height": 138,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "../../assets/photos/public/jamtland-triangle-1.webp",
+                            "mode": "cover"
+                          }
+                        },
+                        {
+                          "id": "E49NP5",
+                          "type": "ref",
+                          "ref": "IwUFp",
+                          "name": "Cover",
+                          "variant": {
+                            "background": "tinted"
+                          },
+                          "x": 4,
+                          "y": 4,
+                          "layoutPosition": "absolute",
+                          "stroke": "$badge-neutral",
+                          "fill": "#2B3235BF",
+                          "descendants": {
+                            "q1Sq5i": {
+                              "stroke": "$badge-neutral"
                             },
-                            {
-                              "type": "frame",
-                              "id": "w1APct",
-                              "x": 4,
-                              "y": 4,
-                              "name": "Cover",
-                              "layoutPosition": "absolute",
-                              "stroke": "$badge-neutral",
-                              "strokeWidth": "$hairline",
-                              "strokeAlignment": "inner",
-                              "fill": "#2B323599",
-                              "cornerRadius": "$badge-radius",
-                              "gap": "$badge-content-gap",
-                              "layoutIncludeStroke": true,
-                              "padding": [
-                                "$badge-padding-y",
-                                "$badge-padding-x"
-                              ],
-                              "alignItems": "center",
-                              "children": [
-                                {
-                                  "type": "path",
-                                  "id": "a3Zahs",
-                                  "name": "IconPhotoStar",
-                                  "width": 20,
-                                  "height": 20,
-                                  "stroke": "$badge-neutral",
-                                  "strokeWidth": "$stroke-detail",
-                                  "strokeLinecap": "round",
-                                  "strokeLinejoin": "round",
-                                  "geometry": "M15 8h0.01m-4.01 13h-5a3 3 0 0 1-3-3v-12a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v5.5m-18 4.5l5-5c0.928-0.893 2.072-0.893 3 0l2 2m4.8 7.817l-2.172 1.138a0.392 0.392 0 0 1-0.568-0.41l0.415-2.411-1.757-1.707a0.389 0.389 0 0 1 0.217-0.665l2.428-0.352 1.086-2.193a0.392 0.392 0 0 1 0.702 0l1.086 2.193 2.428 0.352a0.39 0.39 0 0 1 0.217 0.665l-1.757 1.707 0.414 2.41a0.39 0.39 0 0 1-0.567 0.411l-2.172-1.138",
-                                  "viewBox": [
-                                    0,
-                                    0,
-                                    24,
-                                    24
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "id": "n3uzK",
-                                  "name": "Cover",
-                                  "fill": "$badge-neutral",
-                                  "fontFamily": "$font-admin",
-                                  "fontSize": "$font-body",
-                                  "fontWeight": "$weight-normal",
-                                  "lineHeight": "$leading-body",
-                                  "content": "Cover"
-                                }
-                              ]
+                            "kUhqY": {
+                              "content": "Cover",
+                              "fill": "$badge-neutral"
                             }
-                          ]
+                          }
                         }
                       ]
                     },
                     {
                       "type": "frame",
-                      "id": "ICJMZ",
-                      "name": "Option B",
-                      "width": 224,
-                      "layout": "vertical",
+                      "id": "WB6ip",
+                      "name": "Sylarna · Cover pending",
+                      "width": 184,
+                      "height": 80,
+                      "cornerRadius": "$corner",
+                      "layout": "none",
+                      "clip": true,
                       "children": [
                         {
-                          "type": "frame",
-                          "id": "z9kSC",
-                          "name": "B · Sylarna · cover",
+                          "type": "rectangle",
+                          "id": "RhKjf",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Sylarna",
+                          "layoutPosition": "absolute",
                           "width": 184,
-                          "height": 80,
-                          "cornerRadius": "$corner",
-                          "layout": "none",
-                          "clip": true,
-                          "children": [
-                            {
-                              "type": "rectangle",
-                              "id": "i1NTlJ",
-                              "x": 0,
-                              "y": 0,
-                              "name": "Sylarna",
-                              "layoutPosition": "absolute",
-                              "width": 184,
-                              "height": 138,
-                              "fill": {
-                                "type": "image",
-                                "enabled": true,
-                                "url": "../../assets/photos/public/jamtland-triangle-1.webp",
-                                "mode": "cover"
-                              }
-                            },
-                            {
-                              "type": "frame",
-                              "id": "E49NP5",
-                              "x": 4,
-                              "y": 4,
-                              "name": "Cover",
-                              "layoutPosition": "absolute",
-                              "stroke": "$badge-neutral",
-                              "strokeWidth": "$hairline",
-                              "strokeAlignment": "inner",
-                              "fill": "#2B3235BF",
-                              "cornerRadius": "$badge-radius",
-                              "gap": "$badge-content-gap",
-                              "layoutIncludeStroke": true,
-                              "padding": [
-                                "$badge-padding-y",
-                                "$badge-padding-x"
-                              ],
-                              "alignItems": "center",
-                              "children": [
-                                {
-                                  "type": "path",
-                                  "id": "UFlbk",
-                                  "name": "IconPhotoStar",
-                                  "width": 20,
-                                  "height": 20,
-                                  "stroke": "$badge-neutral",
-                                  "strokeWidth": "$stroke-detail",
-                                  "strokeLinecap": "round",
-                                  "strokeLinejoin": "round",
-                                  "geometry": "M15 8h0.01m-4.01 13h-5a3 3 0 0 1-3-3v-12a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v5.5m-18 4.5l5-5c0.928-0.893 2.072-0.893 3 0l2 2m4.8 7.817l-2.172 1.138a0.392 0.392 0 0 1-0.568-0.41l0.415-2.411-1.757-1.707a0.389 0.389 0 0 1 0.217-0.665l2.428-0.352 1.086-2.193a0.392 0.392 0 0 1 0.702 0l1.086 2.193 2.428 0.352a0.39 0.39 0 0 1 0.217 0.665l-1.757 1.707 0.414 2.41a0.39 0.39 0 0 1-0.567 0.411l-2.172-1.138",
-                                  "viewBox": [
-                                    0,
-                                    0,
-                                    24,
-                                    24
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "id": "VxKTe",
-                                  "name": "Cover",
-                                  "fill": "$badge-neutral",
-                                  "fontFamily": "$font-admin",
-                                  "fontSize": "$font-body",
-                                  "fontWeight": "$weight-normal",
-                                  "lineHeight": "$leading-body",
-                                  "content": "Cover"
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "frame",
-                      "id": "u3AoV",
-                      "name": "Option C",
-                      "width": 224,
-                      "layout": "vertical",
-                      "children": [
+                          "height": 138,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "../../assets/photos/public/jamtland-triangle-1.webp",
+                            "mode": "cover"
+                          }
+                        },
                         {
-                          "type": "frame",
-                          "id": "jCa9E",
-                          "name": "C · Sylarna · cover",
-                          "width": 184,
-                          "height": 80,
-                          "cornerRadius": "$corner",
-                          "layout": "none",
-                          "clip": true,
-                          "children": [
-                            {
-                              "type": "rectangle",
-                              "id": "R0U2mr",
-                              "x": 0,
-                              "y": 0,
-                              "name": "Sylarna",
-                              "layoutPosition": "absolute",
-                              "width": 184,
-                              "height": 138,
-                              "fill": {
-                                "type": "image",
-                                "enabled": true,
-                                "url": "../../assets/photos/public/jamtland-triangle-1.webp",
-                                "mode": "cover"
-                              }
+                          "id": "z9Fcu",
+                          "type": "ref",
+                          "ref": "IwUFp",
+                          "name": "Cover pending",
+                          "variant": {
+                            "background": "tinted"
+                          },
+                          "x": 4,
+                          "y": 4,
+                          "layoutPosition": "absolute",
+                          "stroke": "$attention",
+                          "fill": "#37321BBF",
+                          "descendants": {
+                            "q1Sq5i": {
+                              "stroke": "$attention"
                             },
-                            {
-                              "type": "frame",
-                              "id": "XVNE9",
-                              "x": 4,
-                              "y": 4,
-                              "name": "Cover",
-                              "layoutPosition": "absolute",
-                              "stroke": "$badge-neutral",
-                              "strokeWidth": "$hairline",
-                              "strokeAlignment": "inner",
-                              "fill": "#2B3235E6",
-                              "cornerRadius": "$badge-radius",
-                              "gap": "$badge-content-gap",
-                              "layoutIncludeStroke": true,
-                              "padding": [
-                                "$badge-padding-y",
-                                "$badge-padding-x"
-                              ],
-                              "alignItems": "center",
-                              "children": [
-                                {
-                                  "type": "path",
-                                  "id": "hHbtV",
-                                  "name": "IconPhotoStar",
-                                  "width": 20,
-                                  "height": 20,
-                                  "stroke": "$badge-neutral",
-                                  "strokeWidth": "$stroke-detail",
-                                  "strokeLinecap": "round",
-                                  "strokeLinejoin": "round",
-                                  "geometry": "M15 8h0.01m-4.01 13h-5a3 3 0 0 1-3-3v-12a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v5.5m-18 4.5l5-5c0.928-0.893 2.072-0.893 3 0l2 2m4.8 7.817l-2.172 1.138a0.392 0.392 0 0 1-0.568-0.41l0.415-2.411-1.757-1.707a0.389 0.389 0 0 1 0.217-0.665l2.428-0.352 1.086-2.193a0.392 0.392 0 0 1 0.702 0l1.086 2.193 2.428 0.352a0.39 0.39 0 0 1 0.217 0.665l-1.757 1.707 0.414 2.41a0.39 0.39 0 0 1-0.567 0.411l-2.172-1.138",
-                                  "viewBox": [
-                                    0,
-                                    0,
-                                    24,
-                                    24
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "id": "fFlLr",
-                                  "name": "Cover",
-                                  "fill": "$badge-neutral",
-                                  "fontFamily": "$font-admin",
-                                  "fontSize": "$font-body",
-                                  "fontWeight": "$weight-normal",
-                                  "lineHeight": "$leading-body",
-                                  "content": "Cover"
-                                }
-                              ]
+                            "kUhqY": {
+                              "content": "Cover pending",
+                              "fill": "$attention"
                             }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "qyIUW",
-                  "name": "light pending",
-                  "width": "fill_container",
-                  "gap": 24,
-                  "children": [
-                    {
-                      "type": "frame",
-                      "id": "T3qhK",
-                      "name": "Option A",
-                      "width": 224,
-                      "layout": "vertical",
-                      "children": [
-                        {
-                          "type": "frame",
-                          "id": "QntNx",
-                          "name": "A · Sylarna · pending",
-                          "width": 184,
-                          "height": 80,
-                          "cornerRadius": "$corner",
-                          "layout": "none",
-                          "clip": true,
-                          "children": [
-                            {
-                              "type": "rectangle",
-                              "id": "CgnGO",
-                              "x": 0,
-                              "y": 0,
-                              "name": "Sylarna",
-                              "layoutPosition": "absolute",
-                              "width": 184,
-                              "height": 138,
-                              "fill": {
-                                "type": "image",
-                                "enabled": true,
-                                "url": "../../assets/photos/public/jamtland-triangle-1.webp",
-                                "mode": "cover"
-                              }
-                            },
-                            {
-                              "type": "frame",
-                              "id": "pIbE9",
-                              "x": 4,
-                              "y": 4,
-                              "name": "Cover pending",
-                              "layoutPosition": "absolute",
-                              "stroke": "$attention",
-                              "strokeWidth": "$hairline",
-                              "strokeAlignment": "inner",
-                              "fill": "#37321B99",
-                              "cornerRadius": "$badge-radius",
-                              "gap": "$badge-content-gap",
-                              "layoutIncludeStroke": true,
-                              "padding": [
-                                "$badge-padding-y",
-                                "$badge-padding-x"
-                              ],
-                              "alignItems": "center",
-                              "children": [
-                                {
-                                  "type": "path",
-                                  "id": "ebFou",
-                                  "name": "IconPhotoStar",
-                                  "width": 20,
-                                  "height": 20,
-                                  "stroke": "$attention",
-                                  "strokeWidth": "$stroke-detail",
-                                  "strokeLinecap": "round",
-                                  "strokeLinejoin": "round",
-                                  "geometry": "M15 8h0.01m-4.01 13h-5a3 3 0 0 1-3-3v-12a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v5.5m-18 4.5l5-5c0.928-0.893 2.072-0.893 3 0l2 2m4.8 7.817l-2.172 1.138a0.392 0.392 0 0 1-0.568-0.41l0.415-2.411-1.757-1.707a0.389 0.389 0 0 1 0.217-0.665l2.428-0.352 1.086-2.193a0.392 0.392 0 0 1 0.702 0l1.086 2.193 2.428 0.352a0.39 0.39 0 0 1 0.217 0.665l-1.757 1.707 0.414 2.41a0.39 0.39 0 0 1-0.567 0.411l-2.172-1.138",
-                                  "viewBox": [
-                                    0,
-                                    0,
-                                    24,
-                                    24
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "id": "XdSm2",
-                                  "name": "Cover",
-                                  "fill": "$attention",
-                                  "fontFamily": "$font-admin",
-                                  "fontSize": "$font-body",
-                                  "fontWeight": "$weight-normal",
-                                  "lineHeight": "$leading-body",
-                                  "content": "Cover pending"
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "frame",
-                      "id": "R5cEz",
-                      "name": "Option B",
-                      "width": 224,
-                      "layout": "vertical",
-                      "children": [
-                        {
-                          "type": "frame",
-                          "id": "WB6ip",
-                          "name": "B · Sylarna · pending",
-                          "width": 184,
-                          "height": 80,
-                          "cornerRadius": "$corner",
-                          "layout": "none",
-                          "clip": true,
-                          "children": [
-                            {
-                              "type": "rectangle",
-                              "id": "RhKjf",
-                              "x": 0,
-                              "y": 0,
-                              "name": "Sylarna",
-                              "layoutPosition": "absolute",
-                              "width": 184,
-                              "height": 138,
-                              "fill": {
-                                "type": "image",
-                                "enabled": true,
-                                "url": "../../assets/photos/public/jamtland-triangle-1.webp",
-                                "mode": "cover"
-                              }
-                            },
-                            {
-                              "type": "frame",
-                              "id": "z9Fcu",
-                              "x": 4,
-                              "y": 4,
-                              "name": "Cover pending",
-                              "layoutPosition": "absolute",
-                              "stroke": "$attention",
-                              "strokeWidth": "$hairline",
-                              "strokeAlignment": "inner",
-                              "fill": "#37321BBF",
-                              "cornerRadius": "$badge-radius",
-                              "gap": "$badge-content-gap",
-                              "layoutIncludeStroke": true,
-                              "padding": [
-                                "$badge-padding-y",
-                                "$badge-padding-x"
-                              ],
-                              "alignItems": "center",
-                              "children": [
-                                {
-                                  "type": "path",
-                                  "id": "rGN3K",
-                                  "name": "IconPhotoStar",
-                                  "width": 20,
-                                  "height": 20,
-                                  "stroke": "$attention",
-                                  "strokeWidth": "$stroke-detail",
-                                  "strokeLinecap": "round",
-                                  "strokeLinejoin": "round",
-                                  "geometry": "M15 8h0.01m-4.01 13h-5a3 3 0 0 1-3-3v-12a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v5.5m-18 4.5l5-5c0.928-0.893 2.072-0.893 3 0l2 2m4.8 7.817l-2.172 1.138a0.392 0.392 0 0 1-0.568-0.41l0.415-2.411-1.757-1.707a0.389 0.389 0 0 1 0.217-0.665l2.428-0.352 1.086-2.193a0.392 0.392 0 0 1 0.702 0l1.086 2.193 2.428 0.352a0.39 0.39 0 0 1 0.217 0.665l-1.757 1.707 0.414 2.41a0.39 0.39 0 0 1-0.567 0.411l-2.172-1.138",
-                                  "viewBox": [
-                                    0,
-                                    0,
-                                    24,
-                                    24
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "id": "iR9XA",
-                                  "name": "Cover",
-                                  "fill": "$attention",
-                                  "fontFamily": "$font-admin",
-                                  "fontSize": "$font-body",
-                                  "fontWeight": "$weight-normal",
-                                  "lineHeight": "$leading-body",
-                                  "content": "Cover pending"
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "frame",
-                      "id": "sZSjr",
-                      "name": "Option C",
-                      "width": 224,
-                      "layout": "vertical",
-                      "children": [
-                        {
-                          "type": "frame",
-                          "id": "wiZW7",
-                          "name": "C · Sylarna · pending",
-                          "width": 184,
-                          "height": 80,
-                          "cornerRadius": "$corner",
-                          "layout": "none",
-                          "clip": true,
-                          "children": [
-                            {
-                              "type": "rectangle",
-                              "id": "sEgwi",
-                              "x": 0,
-                              "y": 0,
-                              "name": "Sylarna",
-                              "layoutPosition": "absolute",
-                              "width": 184,
-                              "height": 138,
-                              "fill": {
-                                "type": "image",
-                                "enabled": true,
-                                "url": "../../assets/photos/public/jamtland-triangle-1.webp",
-                                "mode": "cover"
-                              }
-                            },
-                            {
-                              "type": "frame",
-                              "id": "XlP0B",
-                              "x": 4,
-                              "y": 4,
-                              "name": "Cover pending",
-                              "layoutPosition": "absolute",
-                              "stroke": "$attention",
-                              "strokeWidth": "$hairline",
-                              "strokeAlignment": "inner",
-                              "fill": "#37321BE6",
-                              "cornerRadius": "$badge-radius",
-                              "gap": "$badge-content-gap",
-                              "layoutIncludeStroke": true,
-                              "padding": [
-                                "$badge-padding-y",
-                                "$badge-padding-x"
-                              ],
-                              "alignItems": "center",
-                              "children": [
-                                {
-                                  "type": "path",
-                                  "id": "Tki9v",
-                                  "name": "IconPhotoStar",
-                                  "width": 20,
-                                  "height": 20,
-                                  "stroke": "$attention",
-                                  "strokeWidth": "$stroke-detail",
-                                  "strokeLinecap": "round",
-                                  "strokeLinejoin": "round",
-                                  "geometry": "M15 8h0.01m-4.01 13h-5a3 3 0 0 1-3-3v-12a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v5.5m-18 4.5l5-5c0.928-0.893 2.072-0.893 3 0l2 2m4.8 7.817l-2.172 1.138a0.392 0.392 0 0 1-0.568-0.41l0.415-2.411-1.757-1.707a0.389 0.389 0 0 1 0.217-0.665l2.428-0.352 1.086-2.193a0.392 0.392 0 0 1 0.702 0l1.086 2.193 2.428 0.352a0.39 0.39 0 0 1 0.217 0.665l-1.757 1.707 0.414 2.41a0.39 0.39 0 0 1-0.567 0.411l-2.172-1.138",
-                                  "viewBox": [
-                                    0,
-                                    0,
-                                    24,
-                                    24
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "id": "rLJFy",
-                                  "name": "Cover",
-                                  "fill": "$attention",
-                                  "fontFamily": "$font-admin",
-                                  "fontSize": "$font-body",
-                                  "fontWeight": "$weight-normal",
-                                  "lineHeight": "$leading-body",
-                                  "content": "Cover pending"
-                                }
-                              ]
-                            }
-                          ]
+                          }
                         }
                       ]
                     }
@@ -76103,7 +75749,7 @@
             },
             {
               "type": "frame",
-              "id": "qy3b5",
+              "id": "i2MwMC",
               "name": "Dark crop · Kloten",
               "width": "fill_container",
               "layout": "vertical",
@@ -76111,7 +75757,7 @@
               "children": [
                 {
                   "type": "text",
-                  "id": "j4dny",
+                  "id": "kxPaZ",
                   "name": "Dark crop · Kloten",
                   "width": "fill_container",
                   "fill": "$ink-primary",
@@ -76124,547 +75770,183 @@
                 },
                 {
                   "type": "frame",
-                  "id": "cA5D9",
-                  "name": "dark cover",
+                  "id": "E645e",
+                  "name": "Approved Kloten overlays",
                   "width": "fill_container",
                   "gap": 24,
                   "children": [
                     {
                       "type": "frame",
-                      "id": "yFNxl",
-                      "name": "Option A",
-                      "width": 224,
-                      "layout": "vertical",
+                      "id": "xGAzN",
+                      "name": "Kloten · Cover",
+                      "width": 184,
+                      "height": 80,
+                      "cornerRadius": "$corner",
+                      "layout": "none",
+                      "clip": true,
                       "children": [
                         {
-                          "type": "frame",
-                          "id": "iHtQg",
-                          "name": "A · Kloten · cover",
+                          "type": "rectangle",
+                          "id": "H1aBe",
+                          "x": 0,
+                          "y": -29,
+                          "name": "Kloten",
+                          "layoutPosition": "absolute",
                           "width": 184,
-                          "height": 80,
-                          "cornerRadius": "$corner",
-                          "layout": "none",
-                          "clip": true,
-                          "children": [
-                            {
-                              "type": "rectangle",
-                              "id": "wRZy9",
-                              "x": 0,
-                              "y": -29,
-                              "name": "Kloten",
-                              "layoutPosition": "absolute",
-                              "width": 184,
-                              "height": 138,
-                              "fill": {
-                                "type": "image",
-                                "enabled": true,
-                                "url": "../../assets/photos/public/bruksleden-0.webp",
-                                "mode": "cover"
-                              }
+                          "height": 138,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "../../assets/photos/public/bruksleden-0.webp",
+                            "mode": "cover"
+                          }
+                        },
+                        {
+                          "id": "GBJIe",
+                          "type": "ref",
+                          "ref": "IwUFp",
+                          "name": "Cover",
+                          "variant": {
+                            "background": "tinted"
+                          },
+                          "x": 4,
+                          "y": 4,
+                          "layoutPosition": "absolute",
+                          "stroke": "$badge-neutral",
+                          "fill": "#2B3235BF",
+                          "descendants": {
+                            "q1Sq5i": {
+                              "stroke": "$badge-neutral"
                             },
-                            {
-                              "type": "frame",
-                              "id": "pNc4R",
-                              "x": 4,
-                              "y": 4,
-                              "name": "Cover",
-                              "layoutPosition": "absolute",
-                              "stroke": "$badge-neutral",
-                              "strokeWidth": "$hairline",
-                              "strokeAlignment": "inner",
-                              "fill": "#2B323599",
-                              "cornerRadius": "$badge-radius",
-                              "gap": "$badge-content-gap",
-                              "layoutIncludeStroke": true,
-                              "padding": [
-                                "$badge-padding-y",
-                                "$badge-padding-x"
-                              ],
-                              "alignItems": "center",
-                              "children": [
-                                {
-                                  "type": "path",
-                                  "id": "VanO7",
-                                  "name": "IconPhotoStar",
-                                  "width": 20,
-                                  "height": 20,
-                                  "stroke": "$badge-neutral",
-                                  "strokeWidth": "$stroke-detail",
-                                  "strokeLinecap": "round",
-                                  "strokeLinejoin": "round",
-                                  "geometry": "M15 8h0.01m-4.01 13h-5a3 3 0 0 1-3-3v-12a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v5.5m-18 4.5l5-5c0.928-0.893 2.072-0.893 3 0l2 2m4.8 7.817l-2.172 1.138a0.392 0.392 0 0 1-0.568-0.41l0.415-2.411-1.757-1.707a0.389 0.389 0 0 1 0.217-0.665l2.428-0.352 1.086-2.193a0.392 0.392 0 0 1 0.702 0l1.086 2.193 2.428 0.352a0.39 0.39 0 0 1 0.217 0.665l-1.757 1.707 0.414 2.41a0.39 0.39 0 0 1-0.567 0.411l-2.172-1.138",
-                                  "viewBox": [
-                                    0,
-                                    0,
-                                    24,
-                                    24
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "id": "dziWh",
-                                  "name": "Cover",
-                                  "fill": "$badge-neutral",
-                                  "fontFamily": "$font-admin",
-                                  "fontSize": "$font-body",
-                                  "fontWeight": "$weight-normal",
-                                  "lineHeight": "$leading-body",
-                                  "content": "Cover"
-                                }
-                              ]
+                            "kUhqY": {
+                              "content": "Cover",
+                              "fill": "$badge-neutral"
                             }
-                          ]
+                          }
                         }
                       ]
                     },
                     {
                       "type": "frame",
-                      "id": "QGIEr",
-                      "name": "Option B",
-                      "width": 224,
-                      "layout": "vertical",
+                      "id": "a8j0Ft",
+                      "name": "Kloten · Cover pending",
+                      "width": 184,
+                      "height": 80,
+                      "cornerRadius": "$corner",
+                      "layout": "none",
+                      "clip": true,
                       "children": [
                         {
-                          "type": "frame",
-                          "id": "xGAzN",
-                          "name": "B · Kloten · cover",
+                          "type": "rectangle",
+                          "id": "E2FnN",
+                          "x": 0,
+                          "y": -29,
+                          "name": "Kloten",
+                          "layoutPosition": "absolute",
                           "width": 184,
-                          "height": 80,
-                          "cornerRadius": "$corner",
-                          "layout": "none",
-                          "clip": true,
-                          "children": [
-                            {
-                              "type": "rectangle",
-                              "id": "H1aBe",
-                              "x": 0,
-                              "y": -29,
-                              "name": "Kloten",
-                              "layoutPosition": "absolute",
-                              "width": 184,
-                              "height": 138,
-                              "fill": {
-                                "type": "image",
-                                "enabled": true,
-                                "url": "../../assets/photos/public/bruksleden-0.webp",
-                                "mode": "cover"
-                              }
-                            },
-                            {
-                              "type": "frame",
-                              "id": "GBJIe",
-                              "x": 4,
-                              "y": 4,
-                              "name": "Cover",
-                              "layoutPosition": "absolute",
-                              "stroke": "$badge-neutral",
-                              "strokeWidth": "$hairline",
-                              "strokeAlignment": "inner",
-                              "fill": "#2B3235BF",
-                              "cornerRadius": "$badge-radius",
-                              "gap": "$badge-content-gap",
-                              "layoutIncludeStroke": true,
-                              "padding": [
-                                "$badge-padding-y",
-                                "$badge-padding-x"
-                              ],
-                              "alignItems": "center",
-                              "children": [
-                                {
-                                  "type": "path",
-                                  "id": "sI1sR",
-                                  "name": "IconPhotoStar",
-                                  "width": 20,
-                                  "height": 20,
-                                  "stroke": "$badge-neutral",
-                                  "strokeWidth": "$stroke-detail",
-                                  "strokeLinecap": "round",
-                                  "strokeLinejoin": "round",
-                                  "geometry": "M15 8h0.01m-4.01 13h-5a3 3 0 0 1-3-3v-12a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v5.5m-18 4.5l5-5c0.928-0.893 2.072-0.893 3 0l2 2m4.8 7.817l-2.172 1.138a0.392 0.392 0 0 1-0.568-0.41l0.415-2.411-1.757-1.707a0.389 0.389 0 0 1 0.217-0.665l2.428-0.352 1.086-2.193a0.392 0.392 0 0 1 0.702 0l1.086 2.193 2.428 0.352a0.39 0.39 0 0 1 0.217 0.665l-1.757 1.707 0.414 2.41a0.39 0.39 0 0 1-0.567 0.411l-2.172-1.138",
-                                  "viewBox": [
-                                    0,
-                                    0,
-                                    24,
-                                    24
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "id": "kQ0kz",
-                                  "name": "Cover",
-                                  "fill": "$badge-neutral",
-                                  "fontFamily": "$font-admin",
-                                  "fontSize": "$font-body",
-                                  "fontWeight": "$weight-normal",
-                                  "lineHeight": "$leading-body",
-                                  "content": "Cover"
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "frame",
-                      "id": "Mrmjs",
-                      "name": "Option C",
-                      "width": 224,
-                      "layout": "vertical",
-                      "children": [
+                          "height": 138,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "../../assets/photos/public/bruksleden-0.webp",
+                            "mode": "cover"
+                          }
+                        },
                         {
-                          "type": "frame",
-                          "id": "pfpx6",
-                          "name": "C · Kloten · cover",
-                          "width": 184,
-                          "height": 80,
-                          "cornerRadius": "$corner",
-                          "layout": "none",
-                          "clip": true,
-                          "children": [
-                            {
-                              "type": "rectangle",
-                              "id": "f8ssL",
-                              "x": 0,
-                              "y": -29,
-                              "name": "Kloten",
-                              "layoutPosition": "absolute",
-                              "width": 184,
-                              "height": 138,
-                              "fill": {
-                                "type": "image",
-                                "enabled": true,
-                                "url": "../../assets/photos/public/bruksleden-0.webp",
-                                "mode": "cover"
-                              }
+                          "id": "UbQph",
+                          "type": "ref",
+                          "ref": "IwUFp",
+                          "name": "Cover pending",
+                          "variant": {
+                            "background": "tinted"
+                          },
+                          "x": 4,
+                          "y": 4,
+                          "layoutPosition": "absolute",
+                          "stroke": "$attention",
+                          "fill": "#37321BBF",
+                          "descendants": {
+                            "q1Sq5i": {
+                              "stroke": "$attention"
                             },
-                            {
-                              "type": "frame",
-                              "id": "VkuKX",
-                              "x": 4,
-                              "y": 4,
-                              "name": "Cover",
-                              "layoutPosition": "absolute",
-                              "stroke": "$badge-neutral",
-                              "strokeWidth": "$hairline",
-                              "strokeAlignment": "inner",
-                              "fill": "#2B3235E6",
-                              "cornerRadius": "$badge-radius",
-                              "gap": "$badge-content-gap",
-                              "layoutIncludeStroke": true,
-                              "padding": [
-                                "$badge-padding-y",
-                                "$badge-padding-x"
-                              ],
-                              "alignItems": "center",
-                              "children": [
-                                {
-                                  "type": "path",
-                                  "id": "N8A3Q",
-                                  "name": "IconPhotoStar",
-                                  "width": 20,
-                                  "height": 20,
-                                  "stroke": "$badge-neutral",
-                                  "strokeWidth": "$stroke-detail",
-                                  "strokeLinecap": "round",
-                                  "strokeLinejoin": "round",
-                                  "geometry": "M15 8h0.01m-4.01 13h-5a3 3 0 0 1-3-3v-12a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v5.5m-18 4.5l5-5c0.928-0.893 2.072-0.893 3 0l2 2m4.8 7.817l-2.172 1.138a0.392 0.392 0 0 1-0.568-0.41l0.415-2.411-1.757-1.707a0.389 0.389 0 0 1 0.217-0.665l2.428-0.352 1.086-2.193a0.392 0.392 0 0 1 0.702 0l1.086 2.193 2.428 0.352a0.39 0.39 0 0 1 0.217 0.665l-1.757 1.707 0.414 2.41a0.39 0.39 0 0 1-0.567 0.411l-2.172-1.138",
-                                  "viewBox": [
-                                    0,
-                                    0,
-                                    24,
-                                    24
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "id": "d5Tm4k",
-                                  "name": "Cover",
-                                  "fill": "$badge-neutral",
-                                  "fontFamily": "$font-admin",
-                                  "fontSize": "$font-body",
-                                  "fontWeight": "$weight-normal",
-                                  "lineHeight": "$leading-body",
-                                  "content": "Cover"
-                                }
-                              ]
+                            "kUhqY": {
+                              "content": "Cover pending",
+                              "fill": "$attention"
                             }
-                          ]
+                          }
                         }
                       ]
                     }
                   ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "qHAAO",
+              "name": "Default on ordinary surfaces",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "MaCra",
+                  "name": "Default on ordinary surfaces",
+                  "width": "fill_container",
+                  "fill": "$ink-primary",
+                  "fontFamily": "$font-admin",
+                  "fontSize": "$font-panel",
+                  "fontWeight": "$weight-medium",
+                  "lineHeight": "$leading-panel",
+                  "content": "Default on ordinary surfaces",
+                  "textGrowth": "fixed-width"
                 },
                 {
                   "type": "frame",
-                  "id": "f8L31",
-                  "name": "dark pending",
+                  "id": "IjSun",
+                  "name": "Transparent badges",
                   "width": "fill_container",
-                  "gap": 24,
+                  "gap": 8,
+                  "alignItems": "center",
                   "children": [
                     {
-                      "type": "frame",
-                      "id": "aQfj3",
-                      "name": "Option A",
-                      "width": 224,
-                      "layout": "vertical",
-                      "children": [
-                        {
-                          "type": "frame",
-                          "id": "TrsLy",
-                          "name": "A · Kloten · pending",
-                          "width": 184,
-                          "height": 80,
-                          "cornerRadius": "$corner",
-                          "layout": "none",
-                          "clip": true,
-                          "children": [
-                            {
-                              "type": "rectangle",
-                              "id": "iKLru",
-                              "x": 0,
-                              "y": -29,
-                              "name": "Kloten",
-                              "layoutPosition": "absolute",
-                              "width": 184,
-                              "height": 138,
-                              "fill": {
-                                "type": "image",
-                                "enabled": true,
-                                "url": "../../assets/photos/public/bruksleden-0.webp",
-                                "mode": "cover"
-                              }
-                            },
-                            {
-                              "type": "frame",
-                              "id": "g7NWlI",
-                              "x": 4,
-                              "y": 4,
-                              "name": "Cover pending",
-                              "layoutPosition": "absolute",
-                              "stroke": "$attention",
-                              "strokeWidth": "$hairline",
-                              "strokeAlignment": "inner",
-                              "fill": "#37321B99",
-                              "cornerRadius": "$badge-radius",
-                              "gap": "$badge-content-gap",
-                              "layoutIncludeStroke": true,
-                              "padding": [
-                                "$badge-padding-y",
-                                "$badge-padding-x"
-                              ],
-                              "alignItems": "center",
-                              "children": [
-                                {
-                                  "type": "path",
-                                  "id": "L8bCUo",
-                                  "name": "IconPhotoStar",
-                                  "width": 20,
-                                  "height": 20,
-                                  "stroke": "$attention",
-                                  "strokeWidth": "$stroke-detail",
-                                  "strokeLinecap": "round",
-                                  "strokeLinejoin": "round",
-                                  "geometry": "M15 8h0.01m-4.01 13h-5a3 3 0 0 1-3-3v-12a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v5.5m-18 4.5l5-5c0.928-0.893 2.072-0.893 3 0l2 2m4.8 7.817l-2.172 1.138a0.392 0.392 0 0 1-0.568-0.41l0.415-2.411-1.757-1.707a0.389 0.389 0 0 1 0.217-0.665l2.428-0.352 1.086-2.193a0.392 0.392 0 0 1 0.702 0l1.086 2.193 2.428 0.352a0.39 0.39 0 0 1 0.217 0.665l-1.757 1.707 0.414 2.41a0.39 0.39 0 0 1-0.567 0.411l-2.172-1.138",
-                                  "viewBox": [
-                                    0,
-                                    0,
-                                    24,
-                                    24
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "id": "lkw3M",
-                                  "name": "Cover",
-                                  "fill": "$attention",
-                                  "fontFamily": "$font-admin",
-                                  "fontSize": "$font-body",
-                                  "fontWeight": "$weight-normal",
-                                  "lineHeight": "$leading-body",
-                                  "content": "Cover pending"
-                                }
-                              ]
-                            }
-                          ]
+                      "id": "q9zWu",
+                      "type": "ref",
+                      "ref": "IwUFp",
+                      "name": "Cover",
+                      "variant": {
+                        "background": "transparent"
+                      },
+                      "stroke": "$badge-neutral",
+                      "descendants": {
+                        "yXzn6": {
+                          "stroke": "$badge-neutral"
+                        },
+                        "b6x8f": {
+                          "content": "Cover",
+                          "fill": "$badge-neutral"
                         }
-                      ]
+                      }
                     },
                     {
-                      "type": "frame",
-                      "id": "q44vCE",
-                      "name": "Option B",
-                      "width": 224,
-                      "layout": "vertical",
-                      "children": [
-                        {
-                          "type": "frame",
-                          "id": "a8j0Ft",
-                          "name": "B · Kloten · pending",
-                          "width": 184,
-                          "height": 80,
-                          "cornerRadius": "$corner",
-                          "layout": "none",
-                          "clip": true,
-                          "children": [
-                            {
-                              "type": "rectangle",
-                              "id": "E2FnN",
-                              "x": 0,
-                              "y": -29,
-                              "name": "Kloten",
-                              "layoutPosition": "absolute",
-                              "width": 184,
-                              "height": 138,
-                              "fill": {
-                                "type": "image",
-                                "enabled": true,
-                                "url": "../../assets/photos/public/bruksleden-0.webp",
-                                "mode": "cover"
-                              }
-                            },
-                            {
-                              "type": "frame",
-                              "id": "UbQph",
-                              "x": 4,
-                              "y": 4,
-                              "name": "Cover pending",
-                              "layoutPosition": "absolute",
-                              "stroke": "$attention",
-                              "strokeWidth": "$hairline",
-                              "strokeAlignment": "inner",
-                              "fill": "#37321BBF",
-                              "cornerRadius": "$badge-radius",
-                              "gap": "$badge-content-gap",
-                              "layoutIncludeStroke": true,
-                              "padding": [
-                                "$badge-padding-y",
-                                "$badge-padding-x"
-                              ],
-                              "alignItems": "center",
-                              "children": [
-                                {
-                                  "type": "path",
-                                  "id": "IMXqa",
-                                  "name": "IconPhotoStar",
-                                  "width": 20,
-                                  "height": 20,
-                                  "stroke": "$attention",
-                                  "strokeWidth": "$stroke-detail",
-                                  "strokeLinecap": "round",
-                                  "strokeLinejoin": "round",
-                                  "geometry": "M15 8h0.01m-4.01 13h-5a3 3 0 0 1-3-3v-12a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v5.5m-18 4.5l5-5c0.928-0.893 2.072-0.893 3 0l2 2m4.8 7.817l-2.172 1.138a0.392 0.392 0 0 1-0.568-0.41l0.415-2.411-1.757-1.707a0.389 0.389 0 0 1 0.217-0.665l2.428-0.352 1.086-2.193a0.392 0.392 0 0 1 0.702 0l1.086 2.193 2.428 0.352a0.39 0.39 0 0 1 0.217 0.665l-1.757 1.707 0.414 2.41a0.39 0.39 0 0 1-0.567 0.411l-2.172-1.138",
-                                  "viewBox": [
-                                    0,
-                                    0,
-                                    24,
-                                    24
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "id": "c5SnC",
-                                  "name": "Cover",
-                                  "fill": "$attention",
-                                  "fontFamily": "$font-admin",
-                                  "fontSize": "$font-body",
-                                  "fontWeight": "$weight-normal",
-                                  "lineHeight": "$leading-body",
-                                  "content": "Cover pending"
-                                }
-                              ]
-                            }
-                          ]
+                      "id": "d0DAiH",
+                      "type": "ref",
+                      "ref": "IwUFp",
+                      "name": "Cover pending",
+                      "variant": {
+                        "background": "transparent"
+                      },
+                      "stroke": "$attention",
+                      "descendants": {
+                        "yXzn6": {
+                          "stroke": "$attention"
+                        },
+                        "b6x8f": {
+                          "content": "Cover pending",
+                          "fill": "$attention"
                         }
-                      ]
-                    },
-                    {
-                      "type": "frame",
-                      "id": "C63N1q",
-                      "name": "Option C",
-                      "width": 224,
-                      "layout": "vertical",
-                      "children": [
-                        {
-                          "type": "frame",
-                          "id": "M510Q",
-                          "name": "C · Kloten · pending",
-                          "width": 184,
-                          "height": 80,
-                          "cornerRadius": "$corner",
-                          "layout": "none",
-                          "clip": true,
-                          "children": [
-                            {
-                              "type": "rectangle",
-                              "id": "n53sYA",
-                              "x": 0,
-                              "y": -29,
-                              "name": "Kloten",
-                              "layoutPosition": "absolute",
-                              "width": 184,
-                              "height": 138,
-                              "fill": {
-                                "type": "image",
-                                "enabled": true,
-                                "url": "../../assets/photos/public/bruksleden-0.webp",
-                                "mode": "cover"
-                              }
-                            },
-                            {
-                              "type": "frame",
-                              "id": "t6xNq",
-                              "x": 4,
-                              "y": 4,
-                              "name": "Cover pending",
-                              "layoutPosition": "absolute",
-                              "stroke": "$attention",
-                              "strokeWidth": "$hairline",
-                              "strokeAlignment": "inner",
-                              "fill": "#37321BE6",
-                              "cornerRadius": "$badge-radius",
-                              "gap": "$badge-content-gap",
-                              "layoutIncludeStroke": true,
-                              "padding": [
-                                "$badge-padding-y",
-                                "$badge-padding-x"
-                              ],
-                              "alignItems": "center",
-                              "children": [
-                                {
-                                  "type": "path",
-                                  "id": "O1O8p",
-                                  "name": "IconPhotoStar",
-                                  "width": 20,
-                                  "height": 20,
-                                  "stroke": "$attention",
-                                  "strokeWidth": "$stroke-detail",
-                                  "strokeLinecap": "round",
-                                  "strokeLinejoin": "round",
-                                  "geometry": "M15 8h0.01m-4.01 13h-5a3 3 0 0 1-3-3v-12a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v5.5m-18 4.5l5-5c0.928-0.893 2.072-0.893 3 0l2 2m4.8 7.817l-2.172 1.138a0.392 0.392 0 0 1-0.568-0.41l0.415-2.411-1.757-1.707a0.389 0.389 0 0 1 0.217-0.665l2.428-0.352 1.086-2.193a0.392 0.392 0 0 1 0.702 0l1.086 2.193 2.428 0.352a0.39 0.39 0 0 1 0.217 0.665l-1.757 1.707 0.414 2.41a0.39 0.39 0 0 1-0.567 0.411l-2.172-1.138",
-                                  "viewBox": [
-                                    0,
-                                    0,
-                                    24,
-                                    24
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "id": "iZeKN",
-                                  "name": "Cover",
-                                  "fill": "$attention",
-                                  "fontFamily": "$font-admin",
-                                  "fontSize": "$font-body",
-                                  "fontWeight": "$weight-normal",
-                                  "lineHeight": "$leading-body",
-                                  "content": "Cover pending"
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
+                      }
                     }
                   ]
                 }
@@ -209277,26 +208559,6 @@
                                   }
                                 }
                               }
-                            },
-                            {
-                              "type": "rectangle",
-                              "id": "m4sipF",
-                              "x": -8,
-                              "y": -8,
-                              "name": "Review outline · complete Staged file · kloten-faluröda-stugan.webp",
-                              "layoutPosition": "absolute",
-                              "metadata": {
-                                "type": "e-review-mark",
-                                "target": "iBq7c"
-                              },
-                              "width": 428,
-                              "height": 66,
-                              "stroke": "$selection-mark",
-                              "strokeWidth": 1,
-                              "strokeDash": [
-                                5,
-                                4
-                              ]
                             }
                           ]
                         },
@@ -209710,26 +208972,6 @@
                                       }
                                     }
                                   }
-                                },
-                                {
-                                  "type": "rectangle",
-                                  "id": "q8xE3",
-                                  "x": -8,
-                                  "y": -8,
-                                  "name": "Review outline · complete Staged file · vinterleden-panoramabild.webp",
-                                  "layoutPosition": "absolute",
-                                  "metadata": {
-                                    "type": "e-review-mark",
-                                    "target": "Xej9E"
-                                  },
-                                  "width": 510,
-                                  "height": 84,
-                                  "stroke": "$selection-mark",
-                                  "strokeWidth": 1,
-                                  "strokeDash": [
-                                    5,
-                                    4
-                                  ]
                                 }
                               ]
                             }
@@ -209974,26 +209216,6 @@
                                       }
                                     }
                                   }
-                                },
-                                {
-                                  "type": "rectangle",
-                                  "id": "YkNTl",
-                                  "x": -8,
-                                  "y": -8,
-                                  "name": "Review outline · complete Staged file · bruksleden-kloten-logo.webp",
-                                  "layoutPosition": "absolute",
-                                  "metadata": {
-                                    "type": "e-review-mark",
-                                    "target": "L49t4"
-                                  },
-                                  "width": 510,
-                                  "height": 66,
-                                  "stroke": "$selection-mark",
-                                  "strokeWidth": 1,
-                                  "strokeDash": [
-                                    5,
-                                    4
-                                  ]
                                 }
                               ]
                             }
@@ -210234,26 +209456,6 @@
                                       }
                                     }
                                   }
-                                },
-                                {
-                                  "type": "rectangle",
-                                  "id": "WXexo",
-                                  "x": -8,
-                                  "y": -8,
-                                  "name": "Review outline · complete Staged file · kopparbergsleden-etapp-02.webp",
-                                  "layoutPosition": "absolute",
-                                  "metadata": {
-                                    "type": "e-review-mark",
-                                    "target": "mDCki"
-                                  },
-                                  "width": 510,
-                                  "height": 66,
-                                  "stroke": "$selection-mark",
-                                  "strokeWidth": 1,
-                                  "strokeDash": [
-                                    5,
-                                    4
-                                  ]
                                 }
                               ]
                             },
@@ -210606,26 +209808,6 @@
                                       }
                                     }
                                   }
-                                },
-                                {
-                                  "type": "rectangle",
-                                  "id": "c2ePS",
-                                  "x": -8,
-                                  "y": -8,
-                                  "name": "Review outline · complete Staged file · kloten-kopparberg-gamla-järnvägsbanken-i-morgonljus.webp",
-                                  "layoutPosition": "absolute",
-                                  "metadata": {
-                                    "type": "e-review-mark",
-                                    "target": "JiLyO"
-                                  },
-                                  "width": 320,
-                                  "height": 130,
-                                  "stroke": "$selection-mark",
-                                  "strokeWidth": 1,
-                                  "strokeDash": [
-                                    5,
-                                    4
-                                  ]
                                 }
                               ]
                             },
@@ -210869,7 +210051,7 @@
             {
               "type": "frame",
               "id": "VreuL",
-              "name": "PendingUploadRow [B · Level 1 · Batch M · proposal]",
+              "name": "PendingUploadRow [B · Level 1 · Batch M · accepted]",
               "metadata": {
                 "type": "m-pending-upload-row",
                 "props": "file name; optional issue; remove label; disabled; caller width"
@@ -210949,7 +210131,7 @@
             {
               "type": "frame",
               "id": "X1qWy",
-              "name": "ImagePreview [B · Level 1 · Batch M · proposal]",
+              "name": "ImagePreview [B · Level 1 · Batch M · accepted]",
               "metadata": {
                 "type": "m-image-preview",
                 "props": "alt; source; caller width and height; contain or cover; optional passive fallback"
@@ -213484,26 +212666,6 @@
                                   }
                                 }
                               }
-                            },
-                            {
-                              "type": "rectangle",
-                              "id": "fuIu4",
-                              "x": -8,
-                              "y": -8,
-                              "name": "Review outline · complete ImagePreview · bruksleden-0",
-                              "layoutPosition": "absolute",
-                              "metadata": {
-                                "type": "e-review-mark",
-                                "target": "q7rAJ"
-                              },
-                              "width": 200,
-                              "height": 126,
-                              "stroke": "$selection-mark",
-                              "strokeWidth": 1,
-                              "strokeDash": [
-                                5,
-                                4
-                              ]
                             }
                           ]
                         },
@@ -213557,26 +212719,6 @@
                                   }
                                 }
                               }
-                            },
-                            {
-                              "type": "rectangle",
-                              "id": "MCzfx",
-                              "x": -8,
-                              "y": -8,
-                              "name": "Review outline · complete ImagePreview · bruksleden-0",
-                              "layoutPosition": "absolute",
-                              "metadata": {
-                                "type": "e-review-mark",
-                                "target": "YQAXJ"
-                              },
-                              "width": 188,
-                              "height": 96,
-                              "stroke": "$selection-mark",
-                              "strokeWidth": 1,
-                              "strokeDash": [
-                                5,
-                                4
-                              ]
                             }
                           ]
                         },
@@ -213792,55 +212934,27 @@
                                       }
                                     },
                                     {
-                                      "type": "frame",
-                                      "id": "IwUFp",
+                                      "id": "v5p7FC",
+                                      "type": "ref",
+                                      "ref": "IwUFp",
+                                      "name": "Cover",
+                                      "variant": {
+                                        "background": "tinted"
+                                      },
                                       "x": 4,
                                       "y": 4,
-                                      "name": "Cover",
                                       "layoutPosition": "absolute",
                                       "stroke": "$badge-neutral",
-                                      "strokeWidth": "$hairline",
-                                      "strokeAlignment": "inner",
-                                      "fill": "$overlay",
-                                      "cornerRadius": "$badge-radius",
-                                      "gap": "$badge-content-gap",
-                                      "layoutIncludeStroke": true,
-                                      "padding": [
-                                        "$badge-padding-y",
-                                        "$badge-padding-x"
-                                      ],
-                                      "alignItems": "center",
-                                      "children": [
-                                        {
-                                          "type": "path",
-                                          "id": "cZU9A",
-                                          "name": "IconPhotoStar",
-                                          "width": 20,
-                                          "height": 20,
-                                          "stroke": "$badge-neutral",
-                                          "strokeWidth": "$stroke-detail",
-                                          "strokeLinecap": "round",
-                                          "strokeLinejoin": "round",
-                                          "geometry": "M15 8h0.01m-4.01 13h-5a3 3 0 0 1-3-3v-12a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v5.5m-18 4.5l5-5c0.928-0.893 2.072-0.893 3 0l2 2m4.8 7.817l-2.172 1.138a0.392 0.392 0 0 1-0.568-0.41l0.415-2.411-1.757-1.707a0.389 0.389 0 0 1 0.217-0.665l2.428-0.352 1.086-2.193a0.392 0.392 0 0 1 0.702 0l1.086 2.193 2.428 0.352a0.39 0.39 0 0 1 0.217 0.665l-1.757 1.707 0.414 2.41a0.39 0.39 0 0 1-0.567 0.411l-2.172-1.138",
-                                          "viewBox": [
-                                            0,
-                                            0,
-                                            24,
-                                            24
-                                          ]
+                                      "fill": "#2B3235BF",
+                                      "descendants": {
+                                        "q1Sq5i": {
+                                          "stroke": "$badge-neutral"
                                         },
-                                        {
-                                          "type": "text",
-                                          "id": "R8FON",
-                                          "name": "Cover",
-                                          "fill": "$badge-neutral",
-                                          "fontFamily": "$font-admin",
-                                          "fontSize": "$font-body",
-                                          "fontWeight": "$weight-normal",
-                                          "lineHeight": "$leading-body",
-                                          "content": "Cover"
+                                        "kUhqY": {
+                                          "content": "Cover",
+                                          "fill": "$badge-neutral"
                                         }
-                                      ]
+                                      }
                                     }
                                   ]
                                 },
@@ -213899,55 +213013,27 @@
                                       }
                                     },
                                     {
-                                      "type": "frame",
                                       "id": "mVRjU",
+                                      "type": "ref",
+                                      "ref": "IwUFp",
+                                      "name": "Cover pending",
+                                      "variant": {
+                                        "background": "tinted"
+                                      },
                                       "x": 4,
                                       "y": 4,
-                                      "name": "Cover pending",
                                       "layoutPosition": "absolute",
-                                      "stroke": "$badge-neutral",
-                                      "strokeWidth": "$hairline",
-                                      "strokeAlignment": "inner",
-                                      "fill": "$overlay",
-                                      "cornerRadius": "$badge-radius",
-                                      "gap": "$badge-content-gap",
-                                      "layoutIncludeStroke": true,
-                                      "padding": [
-                                        "$badge-padding-y",
-                                        "$badge-padding-x"
-                                      ],
-                                      "alignItems": "center",
-                                      "children": [
-                                        {
-                                          "type": "path",
-                                          "id": "xicwZ",
-                                          "name": "IconPhotoStar",
-                                          "width": 20,
-                                          "height": 20,
-                                          "stroke": "$attention",
-                                          "strokeWidth": "$stroke-detail",
-                                          "strokeLinecap": "round",
-                                          "strokeLinejoin": "round",
-                                          "geometry": "M15 8h0.01m-4.01 13h-5a3 3 0 0 1-3-3v-12a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v5.5m-18 4.5l5-5c0.928-0.893 2.072-0.893 3 0l2 2m4.8 7.817l-2.172 1.138a0.392 0.392 0 0 1-0.568-0.41l0.415-2.411-1.757-1.707a0.389 0.389 0 0 1 0.217-0.665l2.428-0.352 1.086-2.193a0.392 0.392 0 0 1 0.702 0l1.086 2.193 2.428 0.352a0.39 0.39 0 0 1 0.217 0.665l-1.757 1.707 0.414 2.41a0.39 0.39 0 0 1-0.567 0.411l-2.172-1.138",
-                                          "viewBox": [
-                                            0,
-                                            0,
-                                            24,
-                                            24
-                                          ]
+                                      "stroke": "$attention",
+                                      "fill": "#37321BBF",
+                                      "descendants": {
+                                        "q1Sq5i": {
+                                          "stroke": "$attention"
                                         },
-                                        {
-                                          "type": "text",
-                                          "id": "z2T8AV",
-                                          "name": "Cover",
-                                          "fill": "$attention",
-                                          "fontFamily": "$font-admin",
-                                          "fontSize": "$font-body",
-                                          "fontWeight": "$weight-normal",
-                                          "lineHeight": "$leading-body",
-                                          "content": "Cover pending"
+                                        "kUhqY": {
+                                          "content": "Cover pending",
+                                          "fill": "$attention"
                                         }
-                                      ]
+                                      }
                                     }
                                   ]
                                 },
@@ -214496,26 +213582,6 @@
                                       ]
                                     }
                                   }
-                                },
-                                {
-                                  "type": "rectangle",
-                                  "id": "HliNV",
-                                  "x": -8,
-                                  "y": -8,
-                                  "name": "Review outline · complete saved logo preview",
-                                  "layoutPosition": "absolute",
-                                  "metadata": {
-                                    "type": "e-review-mark",
-                                    "target": "WffvB"
-                                  },
-                                  "width": 52,
-                                  "height": 52,
-                                  "stroke": "$selection-mark",
-                                  "strokeWidth": 1,
-                                  "strokeDash": [
-                                    5,
-                                    4
-                                  ]
                                 }
                               ]
                             },
