@@ -214093,7 +214093,6 @@
                       "id": "pjw4H",
                       "name": "Section header · Information cards",
                       "width": 1128,
-                      "fill": "#00000000",
                       "cornerRadius": "$corner",
                       "gap": 8,
                       "alignItems": "center",
@@ -214355,7 +214354,6 @@
                                       "stroke": "$persistence-unsaved",
                                       "strokeWidth": 1,
                                       "strokeAlignment": "inner",
-                                      "fill": "#00000000",
                                       "cornerRadius": "$corner",
                                       "gap": 8,
                                       "padding": 8,
@@ -215127,7 +215125,6 @@
                                           "stroke": "$persistence-unsaved",
                                           "strokeWidth": 1,
                                           "strokeAlignment": "inner",
-                                          "fill": "#00000000",
                                           "cornerRadius": "$corner",
                                           "gap": 8,
                                           "padding": 8,
@@ -215189,7 +215186,7 @@
                                                   "id": "KRW25",
                                                   "name": "Check highlighted fields",
                                                   "width": "fill_container",
-                                                  "fill": "$critical",
+                                                  "fill": "$validation-error",
                                                   "fontFamily": "$font-admin",
                                                   "fontSize": "$font-meta",
                                                   "fontWeight": "$weight-normal",
@@ -215467,7 +215464,7 @@
                                           "width": "fill_container",
                                           "descendants": {
                                             "K5Nkdm": {
-                                              "fill": "#E96774",
+                                              "fill": "$validation-error",
                                               "content": "URL",
                                               "width": "fill_container",
                                               "textGrowth": "fixed-width"
@@ -215530,7 +215527,7 @@
                                                   "content": "Please enter a URL.",
                                                   "width": "fill_container",
                                                   "textGrowth": "fixed-width",
-                                                  "fill": "#E96774"
+                                                  "fill": "$validation-error"
                                                 }
                                               }
                                             }
@@ -215621,7 +215618,7 @@
                                       "id": "iMKRu",
                                       "name": "Check highlighted fields",
                                       "width": "fill_container",
-                                      "fill": "$critical",
+                                      "fill": "$validation-error",
                                       "fontFamily": "$font-admin",
                                       "fontSize": "$font-meta",
                                       "fontWeight": "$weight-normal",
@@ -215900,7 +215897,6 @@
                                           "stroke": "$persistence-unsaved",
                                           "strokeWidth": 1,
                                           "strokeAlignment": "inner",
-                                          "fill": "#00000000",
                                           "cornerRadius": "$corner",
                                           "gap": 8,
                                           "padding": 8,
@@ -217422,7 +217418,6 @@
                                           "stroke": "$persistence-unsaved",
                                           "strokeWidth": 1,
                                           "strokeAlignment": "inner",
-                                          "fill": "#00000000",
                                           "cornerRadius": "$corner",
                                           "gap": 8,
                                           "padding": 8,
@@ -218384,7 +218379,6 @@
                                   "stroke": "$persistence-unsaved",
                                   "strokeWidth": 1,
                                   "strokeAlignment": "inner",
-                                  "fill": "#00000000",
                                   "cornerRadius": "$corner",
                                   "gap": 8,
                                   "padding": 8,
@@ -219243,7 +219237,6 @@
                                           "stroke": "$persistence-unsaved",
                                           "strokeWidth": 1,
                                           "strokeAlignment": "inner",
-                                          "fill": "#00000000",
                                           "cornerRadius": "$corner",
                                           "gap": 8,
                                           "padding": 8,
@@ -220070,9 +220063,6 @@
                                           "id": "xUfKa",
                                           "name": "Sylarna mountain station",
                                           "width": "fill_container",
-                                          "stroke": "#00000000",
-                                          "strokeAlignment": "inner",
-                                          "fill": "#00000000",
                                           "cornerRadius": "$corner",
                                           "gap": 8,
                                           "padding": 8,
@@ -223210,9 +223200,6 @@
                               "id": "f3QvM",
                               "name": "Sylarna mountain station",
                               "width": "fill_container",
-                              "stroke": "#00000000",
-                              "strokeAlignment": "inner",
-                              "fill": "#00000000",
                               "cornerRadius": "$corner",
                               "gap": 8,
                               "padding": 8,
@@ -225504,7 +225491,6 @@
                               "stroke": "$persistence-unsaved",
                               "strokeWidth": 1,
                               "strokeAlignment": "inner",
-                              "fill": "#00000000",
                               "cornerRadius": "$corner",
                               "gap": 8,
                               "padding": 8,
@@ -226314,7 +226300,6 @@
                                   "stroke": "$persistence-unsaved",
                                   "strokeWidth": 1,
                                   "strokeAlignment": "inner",
-                                  "fill": "#00000000",
                                   "cornerRadius": "$corner",
                                   "gap": 8,
                                   "padding": 8,
@@ -226376,7 +226361,7 @@
                                           "id": "VOLqF",
                                           "name": "Check highlighted fields",
                                           "width": "fill_container",
-                                          "fill": "$critical",
+                                          "fill": "$validation-error",
                                           "fontFamily": "$font-admin",
                                           "fontSize": "$font-meta",
                                           "fontWeight": "$weight-normal",
@@ -226654,7 +226639,7 @@
                                   "width": "fill_container",
                                   "descendants": {
                                     "K5Nkdm": {
-                                      "fill": "#E96774",
+                                      "fill": "$validation-error",
                                       "content": "URL",
                                       "width": "fill_container",
                                       "textGrowth": "fixed-width"
@@ -226717,7 +226702,7 @@
                                           "content": "Please enter a URL.",
                                           "width": "fill_container",
                                           "textGrowth": "fixed-width",
-                                          "fill": "#E96774"
+                                          "fill": "$validation-error"
                                         }
                                       }
                                     }
