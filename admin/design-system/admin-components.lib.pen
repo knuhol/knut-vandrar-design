@@ -207938,27 +207938,41 @@
                                   "id": "nh2jD",
                                   "name": "File name and optional issue",
                                   "width": 195,
-                                  "layout": "vertical",
-                                  "gap": 4,
                                   "padding": [
                                     5,
-                                    0,
-                                    0,
                                     0
                                   ],
+                                  "alignItems": "center",
                                   "children": [
                                     {
-                                      "type": "text",
-                                      "id": "FFCNj",
-                                      "name": "kloten-faluröda-stugan.webp",
+                                      "type": "frame",
+                                      "id": "FXBu8",
+                                      "name": "Filename and validation",
                                       "width": "fill_container",
-                                      "fill": "$ink-primary",
-                                      "fontFamily": "$font-technical",
-                                      "fontSize": "$font-meta",
-                                      "fontWeight": "$weight-normal",
-                                      "lineHeight": "$leading-meta",
-                                      "content": "kloten-stugan.webp",
-                                      "textGrowth": "fixed-width"
+                                      "layout": "vertical",
+                                      "gap": 4,
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "FFCNj",
+                                          "name": "kloten-faluröda-stugan.webp",
+                                          "width": "fill_container",
+                                          "fill": "$ink-primary",
+                                          "fontFamily": "$font-technical",
+                                          "fontSize": "$font-meta",
+                                          "fontWeight": "$weight-normal",
+                                          "lineHeight": "$leading-meta",
+                                          "content": "kloten-stugan.webp",
+                                          "textGrowth": "fixed-width"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "id": "JX6kN",
+                                      "name": "Command face height reference",
+                                      "width": 0,
+                                      "height": 40
                                     }
                                   ]
                                 },
@@ -208055,7 +208069,7 @@
                           "fontSize": "$font-meta",
                           "fontWeight": "$weight-normal",
                           "lineHeight": "$leading-meta",
-                          "content": "Required filename and removal action. Optional validation sits 4 px under the filename. The action stays aligned to the first line as content wraps. Leave 8 px to the visible button. The caller owns upload, progress and save.",
+                          "content": "Centre a single-line filename and its action. Top-align when the filename wraps or validation appears. Leave 8 px to the visible button and 4 px between the filename and validation. The caller owns upload, progress and save.",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -208126,15 +208140,38 @@
                             {
                               "id": "GKFCC",
                               "type": "ref",
-                              "ref": "xppxy",
+                              "ref": "RSydl",
                               "name": "Upload photos",
                               "variant": {
-                                "state": "optional"
+                                "tone": "ordinary",
+                                "state": "rest",
+                                "size": "inline"
                               },
                               "width": "fit_content",
                               "descendants": {
-                                "o4OER": {
+                                "uljDu": {
+                                  "type": "path",
+                                  "id": "ARlOF",
+                                  "name": "Glyph",
+                                  "width": 20,
+                                  "height": 20,
+                                  "stroke": "$command-neutral",
+                                  "strokeWidth": "$stroke-detail",
+                                  "strokeLinecap": "round",
+                                  "strokeLinejoin": "round",
+                                  "geometry": "M12 5l0 14m-7-7l14 0",
+                                  "viewBox": [
+                                    0,
+                                    0,
+                                    24,
+                                    24
+                                  ]
+                                },
+                                "LlkTl": {
                                   "content": "Upload photos"
+                                },
+                                "T7BlLU": {
+                                  "enabled": false
                                 }
                               }
                             },
@@ -208199,27 +208236,41 @@
                                       "id": "kdCG2",
                                       "name": "File name and optional issue",
                                       "width": 195,
-                                      "layout": "vertical",
-                                      "gap": 4,
                                       "padding": [
                                         5,
-                                        0,
-                                        0,
                                         0
                                       ],
+                                      "alignItems": "center",
                                       "children": [
                                         {
-                                          "type": "text",
-                                          "id": "SMycP",
-                                          "name": "kloten-faluröda-stugan.webp",
+                                          "type": "frame",
+                                          "id": "Lok1o",
+                                          "name": "Filename and validation",
                                           "width": "fill_container",
-                                          "fill": "$ink-primary",
-                                          "fontFamily": "$font-technical",
-                                          "fontSize": "$font-meta",
-                                          "fontWeight": "$weight-normal",
-                                          "lineHeight": "$leading-meta",
-                                          "content": "kloten-stugan.webp",
-                                          "textGrowth": "fixed-width"
+                                          "layout": "vertical",
+                                          "gap": 4,
+                                          "children": [
+                                            {
+                                              "type": "text",
+                                              "id": "SMycP",
+                                              "name": "kloten-faluröda-stugan.webp",
+                                              "width": "fill_container",
+                                              "fill": "$ink-primary",
+                                              "fontFamily": "$font-technical",
+                                              "fontSize": "$font-meta",
+                                              "fontWeight": "$weight-normal",
+                                              "lineHeight": "$leading-meta",
+                                              "content": "kloten-stugan.webp",
+                                              "textGrowth": "fixed-width"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "rectangle",
+                                          "id": "E9zzk",
+                                          "name": "Command face height reference",
+                                          "width": 0,
+                                          "height": 40
                                         }
                                       ]
                                     },
@@ -208272,75 +208323,89 @@
                                       "id": "N2GXDP",
                                       "name": "File name and optional issue",
                                       "width": 314,
-                                      "layout": "vertical",
-                                      "gap": 4,
                                       "padding": [
                                         5,
-                                        0,
-                                        0,
                                         0
                                       ],
+                                      "alignItems": "center",
                                       "children": [
                                         {
-                                          "type": "text",
-                                          "id": "CdDW6",
-                                          "name": "vinterleden-panoramabild.webp",
+                                          "type": "frame",
+                                          "id": "UN231",
+                                          "name": "Filename and validation",
                                           "width": "fill_container",
-                                          "fill": "$ink-primary",
-                                          "fontFamily": "$font-technical",
-                                          "fontSize": "$font-meta",
-                                          "fontWeight": "$weight-normal",
-                                          "lineHeight": "$leading-meta",
-                                          "content": "vinterleden-panoramabild.webp",
-                                          "textGrowth": "fixed-width"
+                                          "layout": "vertical",
+                                          "gap": 4,
+                                          "children": [
+                                            {
+                                              "type": "text",
+                                              "id": "CdDW6",
+                                              "name": "vinterleden-panoramabild.webp",
+                                              "width": "fill_container",
+                                              "fill": "$ink-primary",
+                                              "fontFamily": "$font-technical",
+                                              "fontSize": "$font-meta",
+                                              "fontWeight": "$weight-normal",
+                                              "lineHeight": "$leading-meta",
+                                              "content": "vinterleden-panoramabild.webp",
+                                              "textGrowth": "fixed-width"
+                                            },
+                                            {
+                                              "id": "G8wSd",
+                                              "type": "ref",
+                                              "ref": "W6F6kQ",
+                                              "name": "File validation",
+                                              "variant": {
+                                                "severity": "error"
+                                              },
+                                              "width": "fill_container",
+                                              "alignItems": "start",
+                                              "descendants": {
+                                                "HI22h": {
+                                                  "type": "frame",
+                                                  "id": "FSMtT",
+                                                  "name": "Error icon aligned to the first line",
+                                                  "width": 20,
+                                                  "height": 28,
+                                                  "layout": "vertical",
+                                                  "justifyContent": "center",
+                                                  "alignItems": "center",
+                                                  "children": [
+                                                    {
+                                                      "type": "path",
+                                                      "id": "N7C1U",
+                                                      "name": "Glyph",
+                                                      "width": 20,
+                                                      "height": 20,
+                                                      "stroke": "$critical",
+                                                      "strokeWidth": "$stroke-detail",
+                                                      "strokeLinecap": "round",
+                                                      "strokeLinejoin": "round",
+                                                      "geometry": "M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0m9-4v4m0 4h0.01",
+                                                      "viewBox": [
+                                                        0,
+                                                        0,
+                                                        24,
+                                                        24
+                                                      ]
+                                                    }
+                                                  ]
+                                                },
+                                                "CKaeg": {
+                                                  "content": "Photo exceeds 25 MB",
+                                                  "width": "fill_container",
+                                                  "textGrowth": "fixed-width"
+                                                }
+                                              }
+                                            }
+                                          ]
                                         },
                                         {
-                                          "id": "G8wSd",
-                                          "type": "ref",
-                                          "ref": "W6F6kQ",
-                                          "name": "File validation",
-                                          "variant": {
-                                            "severity": "error"
-                                          },
-                                          "width": "fill_container",
-                                          "alignItems": "start",
-                                          "descendants": {
-                                            "HI22h": {
-                                              "type": "frame",
-                                              "id": "FSMtT",
-                                              "name": "Error icon aligned to the first line",
-                                              "width": 20,
-                                              "height": 28,
-                                              "layout": "vertical",
-                                              "justifyContent": "center",
-                                              "alignItems": "center",
-                                              "children": [
-                                                {
-                                                  "type": "path",
-                                                  "id": "N7C1U",
-                                                  "name": "Glyph",
-                                                  "width": 20,
-                                                  "height": 20,
-                                                  "stroke": "$critical",
-                                                  "strokeWidth": "$stroke-detail",
-                                                  "strokeLinecap": "round",
-                                                  "strokeLinejoin": "round",
-                                                  "geometry": "M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0m9-4v4m0 4h0.01",
-                                                  "viewBox": [
-                                                    0,
-                                                    0,
-                                                    24,
-                                                    24
-                                                  ]
-                                                }
-                                              ]
-                                            },
-                                            "CKaeg": {
-                                              "content": "Photo exceeds 25 MB",
-                                              "width": "fill_container",
-                                              "textGrowth": "fixed-width"
-                                            }
-                                          }
+                                          "type": "rectangle",
+                                          "id": "Hai3R",
+                                          "name": "Command face height reference",
+                                          "width": 0,
+                                          "height": 40
                                         }
                                       ]
                                     },
@@ -208381,7 +208446,7 @@
                                     "target": "Xej9E"
                                   },
                                   "width": 510,
-                                  "height": 79,
+                                  "height": 84,
                                   "stroke": "$selection-mark",
                                   "strokeWidth": 1,
                                   "strokeDash": [
@@ -208483,22 +208548,23 @@
                                 "layout": "inline"
                               },
                               "width": "fill_container",
+                              "gap": -2,
                               "descendants": {
                                 "lRiPD": {
-                                  "id": "fksMY",
+                                  "id": "M6G1pP",
                                   "type": "ref",
                                   "ref": "RSydl",
                                   "name": "Replace image",
                                   "variant": {
                                     "tone": "ordinary",
                                     "state": "rest",
-                                    "size": "standard"
+                                    "size": "inline"
                                   },
                                   "width": "fit_content",
                                   "descendants": {
-                                    "udvcb": {
+                                    "uljDu": {
                                       "type": "path",
-                                      "id": "h4HLM",
+                                      "id": "UEWrF",
                                       "name": "Glyph",
                                       "width": 20,
                                       "height": 20,
@@ -208514,33 +208580,33 @@
                                         24
                                       ]
                                     },
-                                    "FT6SR": {
+                                    "LlkTl": {
                                       "content": "Replace image"
                                     },
-                                    "QdlUV": {
+                                    "T7BlLU": {
                                       "enabled": false
                                     }
                                   }
                                 },
                                 "J8rzZS": {
-                                  "id": "ZMTLn",
+                                  "id": "y68SbI",
                                   "type": "ref",
                                   "ref": "RSydl",
                                   "name": "Remove image",
                                   "variant": {
                                     "tone": "destructive",
                                     "state": "rest",
-                                    "size": "standard"
+                                    "size": "inline"
                                   },
                                   "width": "fit_content",
                                   "descendants": {
-                                    "ZDk1J": {
+                                    "dZR87": {
                                       "enabled": false
                                     },
-                                    "Jrvz5": {
+                                    "y37SZ": {
                                       "content": "Remove image"
                                     },
-                                    "MWNbS": {
+                                    "yCfy5": {
                                       "enabled": false
                                     }
                                   }
@@ -208569,27 +208635,41 @@
                                       "id": "pUGwP",
                                       "name": "File name and optional issue",
                                       "width": 173,
-                                      "layout": "vertical",
-                                      "gap": 4,
                                       "padding": [
                                         5,
-                                        0,
-                                        0,
                                         0
                                       ],
+                                      "alignItems": "center",
                                       "children": [
                                         {
-                                          "type": "text",
-                                          "id": "Y7w2xm",
-                                          "name": "bruksleden-kloten-logo.webp",
+                                          "type": "frame",
+                                          "id": "cJjRh",
+                                          "name": "Filename and validation",
                                           "width": "fill_container",
-                                          "fill": "$ink-primary",
-                                          "fontFamily": "$font-technical",
-                                          "fontSize": "$font-meta",
-                                          "fontWeight": "$weight-normal",
-                                          "lineHeight": "$leading-meta",
-                                          "content": "kloten-logo.webp",
-                                          "textGrowth": "fixed-width"
+                                          "layout": "vertical",
+                                          "gap": 4,
+                                          "children": [
+                                            {
+                                              "type": "text",
+                                              "id": "Y7w2xm",
+                                              "name": "bruksleden-kloten-logo.webp",
+                                              "width": "fill_container",
+                                              "fill": "$ink-primary",
+                                              "fontFamily": "$font-technical",
+                                              "fontSize": "$font-meta",
+                                              "fontWeight": "$weight-normal",
+                                              "lineHeight": "$leading-meta",
+                                              "content": "kloten-logo.webp",
+                                              "textGrowth": "fixed-width"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "rectangle",
+                                          "id": "B2p2U",
+                                          "name": "Command face height reference",
+                                          "width": 0,
+                                          "height": 40
                                         }
                                       ]
                                     },
@@ -208758,15 +208838,38 @@
                             {
                               "id": "uIyo7",
                               "type": "ref",
-                              "ref": "xppxy",
+                              "ref": "RSydl",
                               "name": "Upload photos",
                               "variant": {
-                                "state": "disabled"
+                                "tone": "ordinary",
+                                "state": "disabled",
+                                "size": "inline"
                               },
                               "width": "fit_content",
                               "descendants": {
-                                "drqTx": {
+                                "KBDdZ": {
+                                  "type": "path",
+                                  "id": "vx94a",
+                                  "name": "Glyph",
+                                  "width": 20,
+                                  "height": 20,
+                                  "stroke": "$disabled-neutral",
+                                  "strokeWidth": "$stroke-detail",
+                                  "strokeLinecap": "round",
+                                  "strokeLinejoin": "round",
+                                  "geometry": "M12 5l0 14m-7-7l14 0",
+                                  "viewBox": [
+                                    0,
+                                    0,
+                                    24,
+                                    24
+                                  ]
+                                },
+                                "QsHFF": {
                                   "content": "Upload photos"
+                                },
+                                "AiKid": {
+                                  "enabled": false
                                 }
                               }
                             },
@@ -208792,27 +208895,41 @@
                                       "id": "vXwZE",
                                       "name": "File name and optional issue",
                                       "width": 324,
-                                      "layout": "vertical",
-                                      "gap": 4,
                                       "padding": [
                                         5,
-                                        0,
-                                        0,
                                         0
                                       ],
+                                      "alignItems": "center",
                                       "children": [
                                         {
-                                          "type": "text",
-                                          "id": "kpGNA",
-                                          "name": "kopparbergsleden-etapp-02.webp",
+                                          "type": "frame",
+                                          "id": "CUKV0",
+                                          "name": "Filename and validation",
                                           "width": "fill_container",
-                                          "fill": "$ink-primary",
-                                          "fontFamily": "$font-technical",
-                                          "fontSize": "$font-meta",
-                                          "fontWeight": "$weight-normal",
-                                          "lineHeight": "$leading-meta",
-                                          "content": "kopparbergsleden-etapp-02.webp",
-                                          "textGrowth": "fixed-width"
+                                          "layout": "vertical",
+                                          "gap": 4,
+                                          "children": [
+                                            {
+                                              "type": "text",
+                                              "id": "kpGNA",
+                                              "name": "kopparbergsleden-etapp-02.webp",
+                                              "width": "fill_container",
+                                              "fill": "$ink-primary",
+                                              "fontFamily": "$font-technical",
+                                              "fontSize": "$font-meta",
+                                              "fontWeight": "$weight-normal",
+                                              "lineHeight": "$leading-meta",
+                                              "content": "kopparbergsleden-etapp-02.webp",
+                                              "textGrowth": "fixed-width"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "rectangle",
+                                          "id": "tMAOe",
+                                          "name": "Command face height reference",
+                                          "width": 0,
+                                          "height": 40
                                         }
                                       ]
                                     },
@@ -208885,27 +209002,41 @@
                                       "id": "FZlhX",
                                       "name": "File name and optional issue",
                                       "width": 292,
-                                      "layout": "vertical",
-                                      "gap": 4,
                                       "padding": [
                                         5,
-                                        0,
-                                        0,
                                         0
                                       ],
+                                      "alignItems": "center",
                                       "children": [
                                         {
-                                          "type": "text",
-                                          "id": "r712VE",
-                                          "name": "fäbodleden-vid-uthuset.webp",
+                                          "type": "frame",
+                                          "id": "FQlLZ",
+                                          "name": "Filename and validation",
                                           "width": "fill_container",
-                                          "fill": "$ink-primary",
-                                          "fontFamily": "$font-technical",
-                                          "fontSize": "$font-meta",
-                                          "fontWeight": "$weight-normal",
-                                          "lineHeight": "$leading-meta",
-                                          "content": "fäbodleden-vid-uthuset.webp",
-                                          "textGrowth": "fixed-width"
+                                          "layout": "vertical",
+                                          "gap": 4,
+                                          "children": [
+                                            {
+                                              "type": "text",
+                                              "id": "r712VE",
+                                              "name": "fäbodleden-vid-uthuset.webp",
+                                              "width": "fill_container",
+                                              "fill": "$ink-primary",
+                                              "fontFamily": "$font-technical",
+                                              "fontSize": "$font-meta",
+                                              "fontWeight": "$weight-normal",
+                                              "lineHeight": "$leading-meta",
+                                              "content": "fäbodleden-vid-uthuset.webp",
+                                              "textGrowth": "fixed-width"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "rectangle",
+                                          "id": "iQ5Mw",
+                                          "name": "Command face height reference",
+                                          "width": 0,
+                                          "height": 40
                                         }
                                       ]
                                     },
@@ -209079,15 +209210,38 @@
                             {
                               "id": "pin76",
                               "type": "ref",
-                              "ref": "xppxy",
+                              "ref": "RSydl",
                               "name": "Upload photos",
                               "variant": {
-                                "state": "optional"
+                                "tone": "ordinary",
+                                "state": "rest",
+                                "size": "inline"
                               },
                               "width": "fit_content",
                               "descendants": {
-                                "o4OER": {
+                                "uljDu": {
+                                  "type": "path",
+                                  "id": "G7svxv",
+                                  "name": "Glyph",
+                                  "width": 20,
+                                  "height": 20,
+                                  "stroke": "$command-neutral",
+                                  "strokeWidth": "$stroke-detail",
+                                  "strokeLinecap": "round",
+                                  "strokeLinejoin": "round",
+                                  "geometry": "M12 5l0 14m-7-7l14 0",
+                                  "viewBox": [
+                                    0,
+                                    0,
+                                    24,
+                                    24
+                                  ]
+                                },
+                                "LlkTl": {
                                   "content": "Upload photos"
+                                },
+                                "T7BlLU": {
+                                  "enabled": false
                                 }
                               }
                             },
@@ -209113,27 +209267,41 @@
                                       "id": "aoQPj",
                                       "name": "File name and optional issue",
                                       "width": 202,
-                                      "layout": "vertical",
-                                      "gap": 4,
                                       "padding": [
                                         5,
-                                        0,
-                                        0,
                                         0
                                       ],
+                                      "alignItems": "center",
                                       "children": [
                                         {
-                                          "type": "text",
-                                          "id": "JEzEr",
-                                          "name": "kloten-kopparberg-gamla-järnvägsbanken-i-morgonljus.webp",
+                                          "type": "frame",
+                                          "id": "woZX4",
+                                          "name": "Filename and validation",
                                           "width": "fill_container",
-                                          "fill": "$ink-primary",
-                                          "fontFamily": "$font-technical",
-                                          "fontSize": "$font-meta",
-                                          "fontWeight": "$weight-normal",
-                                          "lineHeight": "$leading-meta",
-                                          "content": "kloten-kopparberg-gamla-järnvägsbanken-i-morgonljus.webp",
-                                          "textGrowth": "fixed-width"
+                                          "layout": "vertical",
+                                          "gap": 4,
+                                          "children": [
+                                            {
+                                              "type": "text",
+                                              "id": "JEzEr",
+                                              "name": "kloten-kopparberg-gamla-järnvägsbanken-i-morgonljus.webp",
+                                              "width": "fill_container",
+                                              "fill": "$ink-primary",
+                                              "fontFamily": "$font-technical",
+                                              "fontSize": "$font-meta",
+                                              "fontWeight": "$weight-normal",
+                                              "lineHeight": "$leading-meta",
+                                              "content": "kloten-kopparberg-gamla-järnvägsbanken-i-morgonljus.webp",
+                                              "textGrowth": "fixed-width"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "rectangle",
+                                          "id": "XkBnn",
+                                          "name": "Command face height reference",
+                                          "width": 0,
+                                          "height": 40
                                         }
                                       ]
                                     },
@@ -209174,7 +209342,7 @@
                                     "target": "JiLyO"
                                   },
                                   "width": 320,
-                                  "height": 125,
+                                  "height": 130,
                                   "stroke": "$selection-mark",
                                   "strokeWidth": 1,
                                   "strokeDash": [
@@ -209206,75 +209374,89 @@
                                       "id": "sZlTW",
                                       "name": "File name and optional issue",
                                       "width": 202,
-                                      "layout": "vertical",
-                                      "gap": 4,
                                       "padding": [
                                         5,
-                                        0,
-                                        0,
                                         0
                                       ],
+                                      "alignItems": "center",
                                       "children": [
                                         {
-                                          "type": "text",
-                                          "id": "nGCFD",
-                                          "name": "vinterleden-panoramabild.webp",
+                                          "type": "frame",
+                                          "id": "wyZY3",
+                                          "name": "Filename and validation",
                                           "width": "fill_container",
-                                          "fill": "$ink-primary",
-                                          "fontFamily": "$font-technical",
-                                          "fontSize": "$font-meta",
-                                          "fontWeight": "$weight-normal",
-                                          "lineHeight": "$leading-meta",
-                                          "content": "vinterleden-panoramabild.webp",
-                                          "textGrowth": "fixed-width"
+                                          "layout": "vertical",
+                                          "gap": 4,
+                                          "children": [
+                                            {
+                                              "type": "text",
+                                              "id": "nGCFD",
+                                              "name": "vinterleden-panoramabild.webp",
+                                              "width": "fill_container",
+                                              "fill": "$ink-primary",
+                                              "fontFamily": "$font-technical",
+                                              "fontSize": "$font-meta",
+                                              "fontWeight": "$weight-normal",
+                                              "lineHeight": "$leading-meta",
+                                              "content": "vinterleden-panoramabild.webp",
+                                              "textGrowth": "fixed-width"
+                                            },
+                                            {
+                                              "id": "G6eOd",
+                                              "type": "ref",
+                                              "ref": "W6F6kQ",
+                                              "name": "File validation",
+                                              "variant": {
+                                                "severity": "error"
+                                              },
+                                              "width": "fill_container",
+                                              "alignItems": "start",
+                                              "descendants": {
+                                                "HI22h": {
+                                                  "type": "frame",
+                                                  "id": "z4wd2M",
+                                                  "name": "Error icon aligned to the first line",
+                                                  "width": 20,
+                                                  "height": 28,
+                                                  "layout": "vertical",
+                                                  "justifyContent": "center",
+                                                  "alignItems": "center",
+                                                  "children": [
+                                                    {
+                                                      "type": "path",
+                                                      "id": "y3hRD",
+                                                      "name": "Glyph",
+                                                      "width": 20,
+                                                      "height": 20,
+                                                      "stroke": "$critical",
+                                                      "strokeWidth": "$stroke-detail",
+                                                      "strokeLinecap": "round",
+                                                      "strokeLinejoin": "round",
+                                                      "geometry": "M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0m9-4v4m0 4h0.01",
+                                                      "viewBox": [
+                                                        0,
+                                                        0,
+                                                        24,
+                                                        24
+                                                      ]
+                                                    }
+                                                  ]
+                                                },
+                                                "CKaeg": {
+                                                  "content": "Photo exceeds 25 MB",
+                                                  "width": "fill_container",
+                                                  "textGrowth": "fixed-width"
+                                                }
+                                              }
+                                            }
+                                          ]
                                         },
                                         {
-                                          "id": "G6eOd",
-                                          "type": "ref",
-                                          "ref": "W6F6kQ",
-                                          "name": "File validation",
-                                          "variant": {
-                                            "severity": "error"
-                                          },
-                                          "width": "fill_container",
-                                          "alignItems": "start",
-                                          "descendants": {
-                                            "HI22h": {
-                                              "type": "frame",
-                                              "id": "z4wd2M",
-                                              "name": "Error icon aligned to the first line",
-                                              "width": 20,
-                                              "height": 28,
-                                              "layout": "vertical",
-                                              "justifyContent": "center",
-                                              "alignItems": "center",
-                                              "children": [
-                                                {
-                                                  "type": "path",
-                                                  "id": "y3hRD",
-                                                  "name": "Glyph",
-                                                  "width": 20,
-                                                  "height": 20,
-                                                  "stroke": "$critical",
-                                                  "strokeWidth": "$stroke-detail",
-                                                  "strokeLinecap": "round",
-                                                  "strokeLinejoin": "round",
-                                                  "geometry": "M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0m9-4v4m0 4h0.01",
-                                                  "viewBox": [
-                                                    0,
-                                                    0,
-                                                    24,
-                                                    24
-                                                  ]
-                                                }
-                                              ]
-                                            },
-                                            "CKaeg": {
-                                              "content": "Photo exceeds 25 MB",
-                                              "width": "fill_container",
-                                              "textGrowth": "fixed-width"
-                                            }
-                                          }
+                                          "type": "rectangle",
+                                          "id": "jPbFq",
+                                          "name": "Command face height reference",
+                                          "width": 0,
+                                          "height": 40
                                         }
                                       ]
                                     },
@@ -209424,27 +209606,41 @@
                   "id": "L7OPm",
                   "name": "File name and optional issue",
                   "width": 195,
-                  "layout": "vertical",
-                  "gap": 4,
                   "padding": [
                     5,
-                    0,
-                    0,
                     0
                   ],
+                  "alignItems": "center",
                   "children": [
                     {
-                      "type": "text",
-                      "id": "xvE0G",
-                      "name": "kloten-faluröda-stugan.webp",
+                      "type": "frame",
+                      "id": "SNxVS",
+                      "name": "Filename and validation",
                       "width": "fill_container",
-                      "fill": "$ink-primary",
-                      "fontFamily": "$font-technical",
-                      "fontSize": "$font-meta",
-                      "fontWeight": "$weight-normal",
-                      "lineHeight": "$leading-meta",
-                      "content": "kloten-stugan.webp",
-                      "textGrowth": "fixed-width"
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "xvE0G",
+                          "name": "kloten-faluröda-stugan.webp",
+                          "width": "fill_container",
+                          "fill": "$ink-primary",
+                          "fontFamily": "$font-technical",
+                          "fontSize": "$font-meta",
+                          "fontWeight": "$weight-normal",
+                          "lineHeight": "$leading-meta",
+                          "content": "kloten-stugan.webp",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "enH1G",
+                      "name": "Command face height reference",
+                      "width": 0,
+                      "height": 40
                     }
                   ]
                 },
@@ -209574,27 +209770,41 @@
                                   "id": "CeySd",
                                   "name": "File name and optional issue",
                                   "width": 292,
-                                  "layout": "vertical",
-                                  "gap": 4,
                                   "padding": [
                                     5,
-                                    0,
-                                    0,
                                     0
                                   ],
+                                  "alignItems": "center",
                                   "children": [
                                     {
-                                      "type": "text",
-                                      "id": "rYhQf",
-                                      "name": "fäbodleden-vid-uthuset.webp",
+                                      "type": "frame",
+                                      "id": "oM3Jf",
+                                      "name": "Filename and validation",
                                       "width": "fill_container",
-                                      "fill": "$ink-primary",
-                                      "fontFamily": "$font-technical",
-                                      "fontSize": "$font-meta",
-                                      "fontWeight": "$weight-normal",
-                                      "lineHeight": "$leading-meta",
-                                      "content": "fäbodleden-vid-uthuset.webp",
-                                      "textGrowth": "fixed-width"
+                                      "layout": "vertical",
+                                      "gap": 4,
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "rYhQf",
+                                          "name": "fäbodleden-vid-uthuset.webp",
+                                          "width": "fill_container",
+                                          "fill": "$ink-primary",
+                                          "fontFamily": "$font-technical",
+                                          "fontSize": "$font-meta",
+                                          "fontWeight": "$weight-normal",
+                                          "lineHeight": "$leading-meta",
+                                          "content": "fäbodleden-vid-uthuset.webp",
+                                          "textGrowth": "fixed-width"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "id": "VwLz0",
+                                      "name": "Command face height reference",
+                                      "width": 0,
+                                      "height": 40
                                     }
                                   ]
                                 },
@@ -209635,75 +209845,89 @@
                                   "id": "QrT7y",
                                   "name": "File name and optional issue",
                                   "width": 314,
-                                  "layout": "vertical",
-                                  "gap": 4,
                                   "padding": [
                                     5,
-                                    0,
-                                    0,
                                     0
                                   ],
+                                  "alignItems": "center",
                                   "children": [
                                     {
-                                      "type": "text",
-                                      "id": "tN1OK",
-                                      "name": "vinterleden-panoramabild.webp",
+                                      "type": "frame",
+                                      "id": "Mum2c",
+                                      "name": "Filename and validation",
                                       "width": "fill_container",
-                                      "fill": "$ink-primary",
-                                      "fontFamily": "$font-technical",
-                                      "fontSize": "$font-meta",
-                                      "fontWeight": "$weight-normal",
-                                      "lineHeight": "$leading-meta",
-                                      "content": "vinterleden-panoramabild.webp",
-                                      "textGrowth": "fixed-width"
+                                      "layout": "vertical",
+                                      "gap": 4,
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "tN1OK",
+                                          "name": "vinterleden-panoramabild.webp",
+                                          "width": "fill_container",
+                                          "fill": "$ink-primary",
+                                          "fontFamily": "$font-technical",
+                                          "fontSize": "$font-meta",
+                                          "fontWeight": "$weight-normal",
+                                          "lineHeight": "$leading-meta",
+                                          "content": "vinterleden-panoramabild.webp",
+                                          "textGrowth": "fixed-width"
+                                        },
+                                        {
+                                          "id": "Sg6Qn",
+                                          "type": "ref",
+                                          "ref": "W6F6kQ",
+                                          "name": "File validation",
+                                          "variant": {
+                                            "severity": "error"
+                                          },
+                                          "width": "fill_container",
+                                          "alignItems": "start",
+                                          "descendants": {
+                                            "HI22h": {
+                                              "type": "frame",
+                                              "id": "azGY7",
+                                              "name": "Error icon aligned to the first line",
+                                              "width": 20,
+                                              "height": 28,
+                                              "layout": "vertical",
+                                              "justifyContent": "center",
+                                              "alignItems": "center",
+                                              "children": [
+                                                {
+                                                  "type": "path",
+                                                  "id": "zw9Ck",
+                                                  "name": "Glyph",
+                                                  "width": 20,
+                                                  "height": 20,
+                                                  "stroke": "$critical",
+                                                  "strokeWidth": "$stroke-detail",
+                                                  "strokeLinecap": "round",
+                                                  "strokeLinejoin": "round",
+                                                  "geometry": "M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0m9-4v4m0 4h0.01",
+                                                  "viewBox": [
+                                                    0,
+                                                    0,
+                                                    24,
+                                                    24
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            "CKaeg": {
+                                              "content": "Photo exceeds 25 MB",
+                                              "width": "fill_container",
+                                              "textGrowth": "fixed-width"
+                                            }
+                                          }
+                                        }
+                                      ]
                                     },
                                     {
-                                      "id": "Sg6Qn",
-                                      "type": "ref",
-                                      "ref": "W6F6kQ",
-                                      "name": "File validation",
-                                      "variant": {
-                                        "severity": "error"
-                                      },
-                                      "width": "fill_container",
-                                      "alignItems": "start",
-                                      "descendants": {
-                                        "HI22h": {
-                                          "type": "frame",
-                                          "id": "azGY7",
-                                          "name": "Error icon aligned to the first line",
-                                          "width": 20,
-                                          "height": 28,
-                                          "layout": "vertical",
-                                          "justifyContent": "center",
-                                          "alignItems": "center",
-                                          "children": [
-                                            {
-                                              "type": "path",
-                                              "id": "zw9Ck",
-                                              "name": "Glyph",
-                                              "width": 20,
-                                              "height": 20,
-                                              "stroke": "$critical",
-                                              "strokeWidth": "$stroke-detail",
-                                              "strokeLinecap": "round",
-                                              "strokeLinejoin": "round",
-                                              "geometry": "M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0m9-4v4m0 4h0.01",
-                                              "viewBox": [
-                                                0,
-                                                0,
-                                                24,
-                                                24
-                                              ]
-                                            }
-                                          ]
-                                        },
-                                        "CKaeg": {
-                                          "content": "Photo exceeds 25 MB",
-                                          "width": "fill_container",
-                                          "textGrowth": "fixed-width"
-                                        }
-                                      }
+                                      "type": "rectangle",
+                                      "id": "czcdR",
+                                      "name": "Command face height reference",
+                                      "width": 0,
+                                      "height": 40
                                     }
                                   ]
                                 },
@@ -209895,27 +210119,41 @@
                                   "id": "edf1w",
                                   "name": "File name and optional issue",
                                   "width": 186,
-                                  "layout": "vertical",
-                                  "gap": 4,
                                   "padding": [
                                     5,
-                                    0,
-                                    0,
                                     0
                                   ],
+                                  "alignItems": "center",
                                   "children": [
                                     {
-                                      "type": "text",
-                                      "id": "YGttR",
-                                      "name": "fäbodleden-vid-uthuset.webp",
+                                      "type": "frame",
+                                      "id": "REYiJ",
+                                      "name": "Filename and validation",
                                       "width": "fill_container",
-                                      "fill": "$ink-primary",
-                                      "fontFamily": "$font-technical",
-                                      "fontSize": "$font-meta",
-                                      "fontWeight": "$weight-normal",
-                                      "lineHeight": "$leading-meta",
-                                      "content": "fäbodleden-vid-uthuset.webp",
-                                      "textGrowth": "fixed-width"
+                                      "layout": "vertical",
+                                      "gap": 4,
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "YGttR",
+                                          "name": "fäbodleden-vid-uthuset.webp",
+                                          "width": "fill_container",
+                                          "fill": "$ink-primary",
+                                          "fontFamily": "$font-technical",
+                                          "fontSize": "$font-meta",
+                                          "fontWeight": "$weight-normal",
+                                          "lineHeight": "$leading-meta",
+                                          "content": "fäbodleden-vid-uthuset.webp",
+                                          "textGrowth": "fixed-width"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "rectangle",
+                                      "id": "sLZbc",
+                                      "name": "Command face height reference",
+                                      "width": 0,
+                                      "height": 40
                                     }
                                   ]
                                 },
@@ -209956,75 +210194,89 @@
                                   "id": "eTymr",
                                   "name": "File name and optional issue",
                                   "width": 186,
-                                  "layout": "vertical",
-                                  "gap": 4,
                                   "padding": [
                                     5,
-                                    0,
-                                    0,
                                     0
                                   ],
+                                  "alignItems": "center",
                                   "children": [
                                     {
-                                      "type": "text",
-                                      "id": "HpqJX",
-                                      "name": "vinterleden-panoramabild.webp",
+                                      "type": "frame",
+                                      "id": "b0GiQv",
+                                      "name": "Filename and validation",
                                       "width": "fill_container",
-                                      "fill": "$ink-primary",
-                                      "fontFamily": "$font-technical",
-                                      "fontSize": "$font-meta",
-                                      "fontWeight": "$weight-normal",
-                                      "lineHeight": "$leading-meta",
-                                      "content": "vinterleden-panoramabild.webp",
-                                      "textGrowth": "fixed-width"
+                                      "layout": "vertical",
+                                      "gap": 4,
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "HpqJX",
+                                          "name": "vinterleden-panoramabild.webp",
+                                          "width": "fill_container",
+                                          "fill": "$ink-primary",
+                                          "fontFamily": "$font-technical",
+                                          "fontSize": "$font-meta",
+                                          "fontWeight": "$weight-normal",
+                                          "lineHeight": "$leading-meta",
+                                          "content": "vinterleden-panoramabild.webp",
+                                          "textGrowth": "fixed-width"
+                                        },
+                                        {
+                                          "id": "BgfUb",
+                                          "type": "ref",
+                                          "ref": "W6F6kQ",
+                                          "name": "File validation",
+                                          "variant": {
+                                            "severity": "error"
+                                          },
+                                          "width": "fill_container",
+                                          "alignItems": "start",
+                                          "descendants": {
+                                            "HI22h": {
+                                              "type": "frame",
+                                              "id": "d2bTb",
+                                              "name": "Error icon aligned to the first line",
+                                              "width": 20,
+                                              "height": 28,
+                                              "layout": "vertical",
+                                              "justifyContent": "center",
+                                              "alignItems": "center",
+                                              "children": [
+                                                {
+                                                  "type": "path",
+                                                  "id": "gmnfV",
+                                                  "name": "Glyph",
+                                                  "width": 20,
+                                                  "height": 20,
+                                                  "stroke": "$critical",
+                                                  "strokeWidth": "$stroke-detail",
+                                                  "strokeLinecap": "round",
+                                                  "strokeLinejoin": "round",
+                                                  "geometry": "M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0m9-4v4m0 4h0.01",
+                                                  "viewBox": [
+                                                    0,
+                                                    0,
+                                                    24,
+                                                    24
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            "CKaeg": {
+                                              "content": "Photo exceeds 25 MB",
+                                              "width": "fill_container",
+                                              "textGrowth": "fixed-width"
+                                            }
+                                          }
+                                        }
+                                      ]
                                     },
                                     {
-                                      "id": "BgfUb",
-                                      "type": "ref",
-                                      "ref": "W6F6kQ",
-                                      "name": "File validation",
-                                      "variant": {
-                                        "severity": "error"
-                                      },
-                                      "width": "fill_container",
-                                      "alignItems": "start",
-                                      "descendants": {
-                                        "HI22h": {
-                                          "type": "frame",
-                                          "id": "d2bTb",
-                                          "name": "Error icon aligned to the first line",
-                                          "width": 20,
-                                          "height": 28,
-                                          "layout": "vertical",
-                                          "justifyContent": "center",
-                                          "alignItems": "center",
-                                          "children": [
-                                            {
-                                              "type": "path",
-                                              "id": "gmnfV",
-                                              "name": "Glyph",
-                                              "width": 20,
-                                              "height": 20,
-                                              "stroke": "$critical",
-                                              "strokeWidth": "$stroke-detail",
-                                              "strokeLinecap": "round",
-                                              "strokeLinejoin": "round",
-                                              "geometry": "M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0m9-4v4m0 4h0.01",
-                                              "viewBox": [
-                                                0,
-                                                0,
-                                                24,
-                                                24
-                                              ]
-                                            }
-                                          ]
-                                        },
-                                        "CKaeg": {
-                                          "content": "Photo exceeds 25 MB",
-                                          "width": "fill_container",
-                                          "textGrowth": "fixed-width"
-                                        }
-                                      }
+                                      "type": "rectangle",
+                                      "id": "BU0DV",
+                                      "name": "Command face height reference",
+                                      "width": 0,
+                                      "height": 40
                                     }
                                   ]
                                 },
@@ -210328,22 +210580,23 @@
                                         "layout": "inline"
                                       },
                                       "width": "fill_container",
+                                      "gap": -2,
                                       "descendants": {
                                         "lRiPD": {
-                                          "id": "UrsA6",
+                                          "id": "GugRo",
                                           "type": "ref",
                                           "ref": "RSydl",
                                           "name": "Replace image",
                                           "variant": {
                                             "tone": "ordinary",
                                             "state": "rest",
-                                            "size": "standard"
+                                            "size": "inline"
                                           },
                                           "width": "fit_content",
                                           "descendants": {
-                                            "udvcb": {
+                                            "uljDu": {
                                               "type": "path",
-                                              "id": "qJrhA",
+                                              "id": "cc4k9",
                                               "name": "Glyph",
                                               "width": 20,
                                               "height": 20,
@@ -210359,33 +210612,33 @@
                                                 24
                                               ]
                                             },
-                                            "FT6SR": {
+                                            "LlkTl": {
                                               "content": "Replace image"
                                             },
-                                            "QdlUV": {
+                                            "T7BlLU": {
                                               "enabled": false
                                             }
                                           }
                                         },
                                         "J8rzZS": {
-                                          "id": "bMZaN",
+                                          "id": "SHtJw",
                                           "type": "ref",
                                           "ref": "RSydl",
                                           "name": "Remove image",
                                           "variant": {
                                             "tone": "destructive",
                                             "state": "rest",
-                                            "size": "standard"
+                                            "size": "inline"
                                           },
                                           "width": "fit_content",
                                           "descendants": {
-                                            "ZDk1J": {
+                                            "dZR87": {
                                               "enabled": false
                                             },
-                                            "Jrvz5": {
+                                            "y37SZ": {
                                               "content": "Remove image"
                                             },
-                                            "MWNbS": {
+                                            "yCfy5": {
                                               "enabled": false
                                             }
                                           }
@@ -210404,27 +210657,41 @@
                                           "id": "DE8IL",
                                           "name": "File name and optional issue",
                                           "width": 292,
-                                          "layout": "vertical",
-                                          "gap": 4,
                                           "padding": [
                                             5,
-                                            0,
-                                            0,
                                             0
                                           ],
+                                          "alignItems": "center",
                                           "children": [
                                             {
-                                              "type": "text",
-                                              "id": "LcDw0",
-                                              "name": "bruksleden-kloten-logo.webp",
+                                              "type": "frame",
+                                              "id": "DCFoq",
+                                              "name": "Filename and validation",
                                               "width": "fill_container",
-                                              "fill": "$ink-primary",
-                                              "fontFamily": "$font-technical",
-                                              "fontSize": "$font-meta",
-                                              "fontWeight": "$weight-normal",
-                                              "lineHeight": "$leading-meta",
-                                              "content": "bruksleden-kloten-logo.webp",
-                                              "textGrowth": "fixed-width"
+                                              "layout": "vertical",
+                                              "gap": 4,
+                                              "children": [
+                                                {
+                                                  "type": "text",
+                                                  "id": "LcDw0",
+                                                  "name": "bruksleden-kloten-logo.webp",
+                                                  "width": "fill_container",
+                                                  "fill": "$ink-primary",
+                                                  "fontFamily": "$font-technical",
+                                                  "fontSize": "$font-meta",
+                                                  "fontWeight": "$weight-normal",
+                                                  "lineHeight": "$leading-meta",
+                                                  "content": "bruksleden-kloten-logo.webp",
+                                                  "textGrowth": "fixed-width"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "rectangle",
+                                              "id": "GlSNO",
+                                              "name": "Command face height reference",
+                                              "width": 0,
+                                              "height": 40
                                             }
                                           ]
                                         },
@@ -210549,25 +210816,26 @@
                                 "layout": "stacked"
                               },
                               "width": "fill_container",
+                              "gap": -2,
                               "descendants": {
                                 "VynLE": {
-                                  "id": "MgAXk",
+                                  "id": "WCy3z",
                                   "type": "ref",
                                   "ref": "RSydl",
                                   "name": "Replace image",
                                   "variant": {
                                     "tone": "ordinary",
                                     "state": "rest",
-                                    "size": "standard"
+                                    "size": "inline"
                                   },
                                   "width": "fill_container",
                                   "descendants": {
-                                    "l2sjq": {
+                                    "nwDh1": {
                                       "width": "fill_container"
                                     },
-                                    "udvcb": {
+                                    "uljDu": {
                                       "type": "path",
-                                      "id": "IwxRu",
+                                      "id": "P2BJv",
                                       "name": "Glyph",
                                       "width": 20,
                                       "height": 20,
@@ -210583,36 +210851,36 @@
                                         24
                                       ]
                                     },
-                                    "FT6SR": {
+                                    "LlkTl": {
                                       "content": "Replace image"
                                     },
-                                    "QdlUV": {
+                                    "T7BlLU": {
                                       "enabled": false
                                     }
                                   }
                                 },
                                 "OHC2M": {
-                                  "id": "x0hxDm",
+                                  "id": "TyU8s",
                                   "type": "ref",
                                   "ref": "RSydl",
                                   "name": "Remove image",
                                   "variant": {
                                     "tone": "destructive",
                                     "state": "rest",
-                                    "size": "standard"
+                                    "size": "inline"
                                   },
                                   "width": "fill_container",
                                   "descendants": {
-                                    "tfuCX": {
+                                    "W0263k": {
                                       "width": "fill_container"
                                     },
-                                    "ZDk1J": {
+                                    "dZR87": {
                                       "enabled": false
                                     },
-                                    "Jrvz5": {
+                                    "y37SZ": {
                                       "content": "Remove image"
                                     },
-                                    "MWNbS": {
+                                    "yCfy5": {
                                       "enabled": false
                                     }
                                   }
@@ -210751,25 +211019,26 @@
                             "layout": "stacked"
                           },
                           "width": "fill_container",
+                          "gap": -2,
                           "descendants": {
                             "VynLE": {
-                              "id": "Mxsvx",
+                              "id": "jBFLq",
                               "type": "ref",
                               "ref": "RSydl",
                               "name": "Replace image",
                               "variant": {
                                 "tone": "ordinary",
                                 "state": "rest",
-                                "size": "standard"
+                                "size": "inline"
                               },
                               "width": "fill_container",
                               "descendants": {
-                                "l2sjq": {
+                                "nwDh1": {
                                   "width": "fill_container"
                                 },
-                                "udvcb": {
+                                "uljDu": {
                                   "type": "path",
-                                  "id": "DsiT4",
+                                  "id": "js9uq",
                                   "name": "Glyph",
                                   "width": 20,
                                   "height": 20,
@@ -210785,36 +211054,36 @@
                                     24
                                   ]
                                 },
-                                "FT6SR": {
+                                "LlkTl": {
                                   "content": "Replace image"
                                 },
-                                "QdlUV": {
+                                "T7BlLU": {
                                   "enabled": false
                                 }
                               }
                             },
                             "OHC2M": {
-                              "id": "u55cv4",
+                              "id": "ezpax",
                               "type": "ref",
                               "ref": "RSydl",
                               "name": "Remove image",
                               "variant": {
                                 "tone": "destructive",
                                 "state": "rest",
-                                "size": "standard"
+                                "size": "inline"
                               },
                               "width": "fill_container",
                               "descendants": {
-                                "tfuCX": {
+                                "W0263k": {
                                   "width": "fill_container"
                                 },
-                                "ZDk1J": {
+                                "dZR87": {
                                   "enabled": false
                                 },
-                                "Jrvz5": {
+                                "y37SZ": {
                                   "content": "Remove image"
                                 },
-                                "MWNbS": {
+                                "yCfy5": {
                                   "enabled": false
                                 }
                               }
@@ -210986,15 +211255,38 @@
                             {
                               "id": "iWLSy",
                               "type": "ref",
-                              "ref": "xppxy",
+                              "ref": "RSydl",
                               "name": "Actual route (GPX or ZIP)",
                               "variant": {
-                                "state": "optional"
+                                "tone": "ordinary",
+                                "state": "rest",
+                                "size": "inline"
                               },
                               "width": "fit_content",
                               "descendants": {
-                                "o4OER": {
+                                "uljDu": {
+                                  "type": "path",
+                                  "id": "dMTiS",
+                                  "name": "Glyph",
+                                  "width": 20,
+                                  "height": 20,
+                                  "stroke": "$command-neutral",
+                                  "strokeWidth": "$stroke-detail",
+                                  "strokeLinecap": "round",
+                                  "strokeLinejoin": "round",
+                                  "geometry": "M12 5l0 14m-7-7l14 0",
+                                  "viewBox": [
+                                    0,
+                                    0,
+                                    24,
+                                    24
+                                  ]
+                                },
+                                "LlkTl": {
                                   "content": "Actual route (GPX or ZIP)"
+                                },
+                                "T7BlLU": {
+                                  "enabled": false
                                 }
                               }
                             },
@@ -211139,15 +211431,38 @@
                         {
                           "id": "ATs9F",
                           "type": "ref",
-                          "ref": "xppxy",
+                          "ref": "RSydl",
                           "name": "inReach tracking (KML)",
                           "variant": {
-                            "state": "invalid"
+                            "tone": "ordinary",
+                            "state": "rest",
+                            "size": "inline"
                           },
                           "width": "fit_content",
                           "descendants": {
-                            "b7DztE": {
+                            "uljDu": {
+                              "type": "path",
+                              "id": "ExGcu",
+                              "name": "Glyph",
+                              "width": 20,
+                              "height": 20,
+                              "stroke": "$command-neutral",
+                              "strokeWidth": "$stroke-detail",
+                              "strokeLinecap": "round",
+                              "strokeLinejoin": "round",
+                              "geometry": "M12 5l0 14m-7-7l14 0",
+                              "viewBox": [
+                                0,
+                                0,
+                                24,
+                                24
+                              ]
+                            },
+                            "LlkTl": {
                               "content": "inReach tracking (KML)"
+                            },
+                            "T7BlLU": {
+                              "enabled": false
                             }
                           }
                         },
@@ -211160,7 +211475,38 @@
                             "severity": "error"
                           },
                           "width": "fill_container",
+                          "alignItems": "start",
                           "descendants": {
+                            "HI22h": {
+                              "type": "frame",
+                              "id": "P2lXl",
+                              "name": "Error icon aligned to the first line",
+                              "width": 20,
+                              "height": 28,
+                              "layout": "vertical",
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "path",
+                                  "id": "WduQA",
+                                  "name": "Glyph",
+                                  "width": 20,
+                                  "height": 20,
+                                  "stroke": "$critical",
+                                  "strokeWidth": "$stroke-detail",
+                                  "strokeLinecap": "round",
+                                  "strokeLinejoin": "round",
+                                  "geometry": "M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0m9-4v4m0 4h0.01",
+                                  "viewBox": [
+                                    0,
+                                    0,
+                                    24,
+                                    24
+                                  ]
+                                }
+                              ]
+                            },
                             "CKaeg": {
                               "content": "Expected a MapShare KML document",
                               "width": "fill_container",
@@ -211234,15 +211580,38 @@
                     {
                       "id": "S9PgUy",
                       "type": "ref",
-                      "ref": "xppxy",
+                      "ref": "RSydl",
                       "name": "Upload GPX or ZIP",
                       "variant": {
-                        "state": "optional"
+                        "tone": "ordinary",
+                        "state": "rest",
+                        "size": "inline"
                       },
                       "width": "fit_content",
                       "descendants": {
-                        "o4OER": {
+                        "uljDu": {
+                          "type": "path",
+                          "id": "noluR",
+                          "name": "Glyph",
+                          "width": 20,
+                          "height": 20,
+                          "stroke": "$command-neutral",
+                          "strokeWidth": "$stroke-detail",
+                          "strokeLinecap": "round",
+                          "strokeLinejoin": "round",
+                          "geometry": "M12 5l0 14m-7-7l14 0",
+                          "viewBox": [
+                            0,
+                            0,
+                            24,
+                            24
+                          ]
+                        },
+                        "LlkTl": {
                           "content": "Upload GPX or ZIP"
+                        },
+                        "T7BlLU": {
+                          "enabled": false
                         }
                       }
                     },
@@ -211262,15 +211631,38 @@
                     {
                       "id": "uDjZs",
                       "type": "ref",
-                      "ref": "xppxy",
+                      "ref": "RSydl",
                       "name": "Add Plotaroute JSON",
                       "variant": {
-                        "state": "optional"
+                        "tone": "ordinary",
+                        "state": "rest",
+                        "size": "inline"
                       },
                       "width": "fit_content",
                       "descendants": {
-                        "o4OER": {
+                        "uljDu": {
+                          "type": "path",
+                          "id": "zC1w2",
+                          "name": "Glyph",
+                          "width": 20,
+                          "height": 20,
+                          "stroke": "$command-neutral",
+                          "strokeWidth": "$stroke-detail",
+                          "strokeLinecap": "round",
+                          "strokeLinejoin": "round",
+                          "geometry": "M12 5l0 14m-7-7l14 0",
+                          "viewBox": [
+                            0,
+                            0,
+                            24,
+                            24
+                          ]
+                        },
+                        "LlkTl": {
                           "content": "Add Plotaroute JSON"
+                        },
+                        "T7BlLU": {
+                          "enabled": false
                         }
                       }
                     },
@@ -211385,27 +211777,41 @@
                               "id": "P1G0X",
                               "name": "File name and optional issue",
                               "width": 195,
-                              "layout": "vertical",
-                              "gap": 4,
                               "padding": [
                                 5,
-                                0,
-                                0,
                                 0
                               ],
+                              "alignItems": "center",
                               "children": [
                                 {
-                                  "type": "text",
-                                  "id": "l08CBg",
-                                  "name": "kloten-stugan.webp",
+                                  "type": "frame",
+                                  "id": "Xwvid",
+                                  "name": "Filename and validation",
                                   "width": "fill_container",
-                                  "fill": "$ink-secondary",
-                                  "fontFamily": "$font-technical",
-                                  "fontSize": "$font-meta",
-                                  "fontWeight": "$weight-normal",
-                                  "lineHeight": "$leading-meta",
-                                  "content": "kloten-stugan.webp",
-                                  "textGrowth": "fixed-width"
+                                  "layout": "vertical",
+                                  "gap": 4,
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "l08CBg",
+                                      "name": "kloten-stugan.webp",
+                                      "width": "fill_container",
+                                      "fill": "$ink-secondary",
+                                      "fontFamily": "$font-technical",
+                                      "fontSize": "$font-meta",
+                                      "fontWeight": "$weight-normal",
+                                      "lineHeight": "$leading-meta",
+                                      "content": "kloten-stugan.webp",
+                                      "textGrowth": "fixed-width"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "id": "b6JbGU",
+                                  "name": "Command face height reference",
+                                  "width": 0,
+                                  "height": 40
                                 }
                               ]
                             },
@@ -211469,27 +211875,41 @@
                               "id": "qC8X5",
                               "name": "File name and optional issue",
                               "width": 194,
-                              "layout": "vertical",
-                              "gap": 4,
                               "padding": [
                                 5,
-                                0,
-                                0,
                                 0
                               ],
+                              "alignItems": "center",
                               "children": [
                                 {
-                                  "type": "text",
-                                  "id": "c1Qapn",
-                                  "name": "kloten-stugan.webp",
+                                  "type": "frame",
+                                  "id": "EQltM",
+                                  "name": "Filename and validation",
                                   "width": "fill_container",
-                                  "fill": "$ink-secondary",
-                                  "fontFamily": "$font-technical",
-                                  "fontSize": "$font-meta",
-                                  "fontWeight": "$weight-normal",
-                                  "lineHeight": "$leading-meta",
-                                  "content": "kloten-stugan.webp",
-                                  "textGrowth": "fixed-width"
+                                  "layout": "vertical",
+                                  "gap": 4,
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "c1Qapn",
+                                      "name": "kloten-stugan.webp",
+                                      "width": "fill_container",
+                                      "fill": "$ink-secondary",
+                                      "fontFamily": "$font-technical",
+                                      "fontSize": "$font-meta",
+                                      "fontWeight": "$weight-normal",
+                                      "lineHeight": "$leading-meta",
+                                      "content": "kloten-stugan.webp",
+                                      "textGrowth": "fixed-width"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "rectangle",
+                                  "id": "ooyY4",
+                                  "name": "Command face height reference",
+                                  "width": 0,
+                                  "height": 40
                                 }
                               ]
                             },
@@ -211577,62 +211997,63 @@
                         "layout": "stacked"
                       },
                       "width": 450,
+                      "gap": -2,
                       "descendants": {
                         "VynLE": {
                           "type": "frame",
-                          "id": "lyVwD",
+                          "id": "DX3SX",
                           "name": "Inline row in linked action group",
                           "width": "fill_container",
-                          "gap": 2,
+                          "gap": -2,
                           "children": [
                             {
-                              "id": "zHcpw",
+                              "id": "ce2Kr",
                               "type": "ref",
                               "ref": "RSydl",
                               "name": "Download original",
                               "variant": {
                                 "tone": "ordinary",
                                 "state": "rest",
-                                "size": "standard"
+                                "size": "inline"
                               },
                               "width": "fill_container",
                               "descendants": {
-                                "l2sjq": {
+                                "nwDh1": {
                                   "width": "fill_container"
                                 },
-                                "udvcb": {
+                                "uljDu": {
                                   "enabled": false
                                 },
-                                "FT6SR": {
+                                "LlkTl": {
                                   "content": "Download original"
                                 },
-                                "QdlUV": {
+                                "T7BlLU": {
                                   "enabled": false
                                 }
                               }
                             },
                             {
-                              "id": "UfxVg",
+                              "id": "U4epL",
                               "type": "ref",
                               "ref": "RSydl",
                               "name": "Set as cover",
                               "variant": {
                                 "tone": "meaningful",
                                 "state": "rest",
-                                "size": "standard"
+                                "size": "inline"
                               },
                               "width": "fill_container",
                               "descendants": {
-                                "kAUvj": {
+                                "NZxj6": {
                                   "width": "fill_container"
                                 },
-                                "B3szK": {
+                                "i7NESS": {
                                   "enabled": false
                                 },
-                                "K98UC": {
+                                "CIPGA": {
                                   "content": "Set as cover"
                                 },
-                                "j1OxZ": {
+                                "dsRYf": {
                                   "enabled": false
                                 }
                               }
@@ -211641,34 +212062,33 @@
                         },
                         "OHC2M": {
                           "type": "frame",
-                          "id": "s6J82B",
+                          "id": "JlDDI",
                           "name": "Wrapped trailing destructive action",
                           "width": "fill_container",
-                          "gap": 2,
                           "justifyContent": "end",
                           "children": [
                             {
-                              "id": "GhRtG",
+                              "id": "fHYAn",
                               "type": "ref",
                               "ref": "RSydl",
                               "name": "Delete photo",
                               "variant": {
                                 "tone": "destructive",
                                 "state": "rest",
-                                "size": "standard"
+                                "size": "inline"
                               },
-                              "width": 229,
+                              "width": 231,
                               "descendants": {
-                                "tfuCX": {
+                                "W0263k": {
                                   "width": "fill_container"
                                 },
-                                "ZDk1J": {
+                                "dZR87": {
                                   "enabled": false
                                 },
-                                "Jrvz5": {
+                                "y37SZ": {
                                   "content": "Delete photo"
                                 },
-                                "MWNbS": {
+                                "yCfy5": {
                                   "enabled": false
                                 }
                               }
@@ -212280,78 +212700,79 @@
                             "layout": "inline"
                           },
                           "width": 616,
+                          "gap": -2,
                           "descendants": {
                             "lRiPD": {
-                              "id": "oAOQB",
+                              "id": "jJkdS",
                               "type": "ref",
                               "ref": "RSydl",
                               "name": "Download original",
                               "variant": {
                                 "tone": "ordinary",
                                 "state": "rest",
-                                "size": "standard"
+                                "size": "inline"
                               },
                               "width": "fit_content",
                               "descendants": {
-                                "udvcb": {
+                                "uljDu": {
                                   "enabled": false
                                 },
-                                "FT6SR": {
+                                "LlkTl": {
                                   "content": "Download original"
                                 },
-                                "QdlUV": {
+                                "T7BlLU": {
                                   "enabled": false
                                 }
                               }
                             },
                             "J8rzZS": {
                               "type": "frame",
-                              "id": "phP5F",
+                              "id": "RilE5",
                               "name": "Meaningful action and required destructive separation",
                               "gap": 22,
                               "children": [
                                 {
-                                  "id": "z3deb",
+                                  "id": "m4mND",
                                   "type": "ref",
                                   "ref": "RSydl",
                                   "name": "Set as cover",
                                   "variant": {
                                     "tone": "meaningful",
                                     "state": "rest",
-                                    "size": "standard"
+                                    "size": "inline"
                                   },
                                   "width": "fit_content",
                                   "descendants": {
-                                    "B3szK": {
+                                    "i7NESS": {
                                       "enabled": false
                                     },
-                                    "K98UC": {
+                                    "CIPGA": {
                                       "content": "Set as cover"
                                     },
-                                    "j1OxZ": {
+                                    "dsRYf": {
                                       "enabled": false
                                     }
                                   }
                                 },
                                 {
-                                  "id": "ULhYm",
+                                  "id": "Wjp4w",
                                   "type": "ref",
                                   "ref": "RSydl",
                                   "name": "Delete photo",
                                   "variant": {
                                     "tone": "destructive",
                                     "state": "rest",
-                                    "size": "standard"
+                                    "size": "inline"
                                   },
                                   "width": "fit_content",
                                   "descendants": {
-                                    "ZDk1J": {
+                                    "dZR87": {
                                       "enabled": false
                                     },
-                                    "Jrvz5": {
+                                    "y37SZ": {
                                       "content": "Delete photo"
                                     },
-                                    "MWNbS": {
+                                    "yCfy5": {
                                       "enabled": false
                                     }
                                   }
@@ -212830,25 +213251,26 @@
                                 "layout": "stacked"
                               },
                               "width": "fill_container",
+                              "gap": -2,
                               "descendants": {
                                 "VynLE": {
-                                  "id": "fpFU2",
+                                  "id": "yBLkL",
                                   "type": "ref",
                                   "ref": "RSydl",
                                   "name": "Replace image",
                                   "variant": {
                                     "tone": "ordinary",
                                     "state": "rest",
-                                    "size": "standard"
+                                    "size": "inline"
                                   },
                                   "width": "fill_container",
                                   "descendants": {
-                                    "l2sjq": {
+                                    "nwDh1": {
                                       "width": "fill_container"
                                     },
-                                    "udvcb": {
+                                    "uljDu": {
                                       "type": "path",
-                                      "id": "B9SEI",
+                                      "id": "FUK3Y",
                                       "name": "Glyph",
                                       "width": 20,
                                       "height": 20,
@@ -212864,36 +213286,36 @@
                                         24
                                       ]
                                     },
-                                    "FT6SR": {
+                                    "LlkTl": {
                                       "content": "Replace image"
                                     },
-                                    "QdlUV": {
+                                    "T7BlLU": {
                                       "enabled": false
                                     }
                                   }
                                 },
                                 "OHC2M": {
-                                  "id": "KEcxC",
+                                  "id": "b8Oy6",
                                   "type": "ref",
                                   "ref": "RSydl",
                                   "name": "Remove image",
                                   "variant": {
                                     "tone": "destructive",
                                     "state": "rest",
-                                    "size": "standard"
+                                    "size": "inline"
                                   },
                                   "width": "fill_container",
                                   "descendants": {
-                                    "tfuCX": {
+                                    "W0263k": {
                                       "width": "fill_container"
                                     },
-                                    "ZDk1J": {
+                                    "dZR87": {
                                       "enabled": false
                                     },
-                                    "Jrvz5": {
+                                    "y37SZ": {
                                       "content": "Remove image"
                                     },
-                                    "MWNbS": {
+                                    "yCfy5": {
                                       "enabled": false
                                     }
                                   }
@@ -212997,15 +213419,38 @@
                                 {
                                   "id": "nQiWM",
                                   "type": "ref",
-                                  "ref": "xppxy",
+                                  "ref": "RSydl",
                                   "name": "Upload image",
                                   "variant": {
-                                    "state": "optional"
+                                    "tone": "ordinary",
+                                    "state": "rest",
+                                    "size": "inline"
                                   },
                                   "width": "fit_content",
                                   "descendants": {
-                                    "o4OER": {
+                                    "uljDu": {
+                                      "type": "path",
+                                      "id": "tThE8",
+                                      "name": "Glyph",
+                                      "width": 20,
+                                      "height": 20,
+                                      "stroke": "$command-neutral",
+                                      "strokeWidth": "$stroke-detail",
+                                      "strokeLinecap": "round",
+                                      "strokeLinejoin": "round",
+                                      "geometry": "M12 5l0 14m-7-7l14 0",
+                                      "viewBox": [
+                                        0,
+                                        0,
+                                        24,
+                                        24
+                                      ]
+                                    },
+                                    "LlkTl": {
                                       "content": "Upload image"
+                                    },
+                                    "T7BlLU": {
+                                      "enabled": false
                                     }
                                   }
                                 }
