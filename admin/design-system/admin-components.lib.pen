@@ -30587,7 +30587,7 @@
                   "fontSize": "$font-meta",
                   "fontWeight": "$weight-normal",
                   "lineHeight": "$leading-meta",
-                  "content": "Locale and accessible language name. Circular 20 px flag artwork. Show the language name alongside it when the context calls for text. The parent owns selection and disclosure.",
+                  "content": "Locale and accessible language name. Circular 24 × 24 px flag artwork. Show the language name alongside it when the context calls for text. The parent owns selection and disclosure.",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -30608,9 +30608,9 @@
                       "type": "frame",
                       "id": "PZ3UB",
                       "name": "cs · Czech",
-                      "width": 20,
-                      "height": 20,
-                      "cornerRadius": 10,
+                      "width": 24,
+                      "height": 24,
+                      "cornerRadius": 12,
                       "reusable": {
                         "locale": "cs"
                       },
@@ -30621,15 +30621,15 @@
                           "type": "rectangle",
                           "id": "p0poZt",
                           "name": "Flag",
-                          "width": 20,
-                          "height": 20,
+                          "width": 24,
+                          "height": 24,
                           "fill": {
                             "type": "image",
                             "enabled": true,
                             "url": "../../assets/icons/public/flag-cz.png",
                             "mode": "contain"
                           },
-                          "cornerRadius": 10
+                          "cornerRadius": 12
                         }
                       ]
                     },
@@ -30637,9 +30637,9 @@
                       "type": "frame",
                       "id": "Fwyp7",
                       "name": "en · English",
-                      "width": 20,
-                      "height": 20,
-                      "cornerRadius": 10,
+                      "width": 24,
+                      "height": 24,
+                      "cornerRadius": 12,
                       "reusable": {
                         "locale": "en"
                       },
@@ -30650,15 +30650,15 @@
                           "type": "rectangle",
                           "id": "bYR0S",
                           "name": "Flag",
-                          "width": 20,
-                          "height": 20,
+                          "width": 24,
+                          "height": 24,
                           "fill": {
                             "type": "image",
                             "enabled": true,
                             "url": "../../assets/icons/public/flag-gb.png",
                             "mode": "contain"
                           },
-                          "cornerRadius": 10
+                          "cornerRadius": 12
                         }
                       ]
                     },
@@ -30666,9 +30666,9 @@
                       "type": "frame",
                       "id": "eKUWM",
                       "name": "sv · Swedish",
-                      "width": 20,
-                      "height": 20,
-                      "cornerRadius": 10,
+                      "width": 24,
+                      "height": 24,
+                      "cornerRadius": 12,
                       "reusable": {
                         "locale": "sv"
                       },
@@ -30679,15 +30679,15 @@
                           "type": "rectangle",
                           "id": "A6Men",
                           "name": "Flag",
-                          "width": 20,
-                          "height": 20,
+                          "width": 24,
+                          "height": 24,
                           "fill": {
                             "type": "image",
                             "enabled": true,
                             "url": "../../assets/icons/public/flag-se.png",
                             "mode": "contain"
                           },
-                          "cornerRadius": 10
+                          "cornerRadius": 12
                         }
                       ]
                     }
@@ -33687,7 +33687,7 @@
                                       "y": 0,
                                       "name": "Language flag prefix",
                                       "enabled": false,
-                                      "width": 20,
+                                      "width": 24,
                                       "height": 28,
                                       "layout": "vertical",
                                       "justifyContent": "center",
@@ -33875,7 +33875,7 @@
                                       "y": 0,
                                       "name": "Language flag prefix",
                                       "enabled": false,
-                                      "width": 20,
+                                      "width": 24,
                                       "height": 28,
                                       "layout": "vertical",
                                       "justifyContent": "center",
@@ -34058,7 +34058,7 @@
                                       "y": 0,
                                       "name": "Language flag prefix",
                                       "enabled": false,
-                                      "width": 20,
+                                      "width": 24,
                                       "height": 28,
                                       "layout": "vertical",
                                       "justifyContent": "center",
@@ -34246,7 +34246,7 @@
                                       "y": 0,
                                       "name": "Language flag prefix",
                                       "enabled": false,
-                                      "width": 20,
+                                      "width": 24,
                                       "height": 28,
                                       "layout": "vertical",
                                       "justifyContent": "center",
@@ -34434,7 +34434,7 @@
                                       "y": 0,
                                       "name": "Language flag prefix",
                                       "enabled": false,
-                                      "width": 20,
+                                      "width": 24,
                                       "height": 28,
                                       "layout": "vertical",
                                       "justifyContent": "center",
@@ -34627,7 +34627,7 @@
                                       "y": 0,
                                       "name": "Language flag prefix",
                                       "enabled": false,
-                                      "width": 20,
+                                      "width": 24,
                                       "height": 28,
                                       "layout": "vertical",
                                       "justifyContent": "center",
@@ -34810,7 +34810,7 @@
                                       "y": 0,
                                       "name": "Language flag prefix",
                                       "enabled": false,
-                                      "width": 20,
+                                      "width": 24,
                                       "height": 28,
                                       "layout": "vertical",
                                       "justifyContent": "center",
@@ -34993,7 +34993,7 @@
                                       "y": 0,
                                       "name": "Language flag prefix",
                                       "enabled": false,
-                                      "width": 20,
+                                      "width": 24,
                                       "height": 28,
                                       "layout": "vertical",
                                       "justifyContent": "center",
@@ -35181,7 +35181,7 @@
                                       "y": 0,
                                       "name": "Language flag prefix",
                                       "enabled": false,
-                                      "width": 20,
+                                      "width": 24,
                                       "height": 28,
                                       "layout": "vertical",
                                       "justifyContent": "center",
@@ -35369,7 +35369,7 @@
                                       "y": 0,
                                       "name": "Language flag prefix",
                                       "enabled": false,
-                                      "width": 20,
+                                      "width": 24,
                                       "height": 28,
                                       "layout": "vertical",
                                       "justifyContent": "center",
@@ -35552,7 +35552,7 @@
                                       "y": 0,
                                       "name": "Language flag prefix",
                                       "enabled": false,
-                                      "width": 20,
+                                      "width": 24,
                                       "height": 28,
                                       "layout": "vertical",
                                       "justifyContent": "center",
@@ -35740,7 +35740,7 @@
                                       "y": 0,
                                       "name": "Language flag prefix",
                                       "enabled": false,
-                                      "width": 20,
+                                      "width": 24,
                                       "height": 28,
                                       "layout": "vertical",
                                       "justifyContent": "center",
@@ -35941,7 +35941,7 @@
                                       "y": 0,
                                       "name": "Language flag prefix",
                                       "enabled": false,
-                                      "width": 20,
+                                      "width": 24,
                                       "height": 28,
                                       "layout": "vertical",
                                       "justifyContent": "center",
@@ -36147,7 +36147,7 @@
                                       "y": 0,
                                       "name": "Language flag prefix",
                                       "enabled": false,
-                                      "width": 20,
+                                      "width": 24,
                                       "height": 28,
                                       "layout": "vertical",
                                       "justifyContent": "center",
@@ -36242,7 +36242,7 @@
                                       "y": 0,
                                       "name": "Language flag prefix",
                                       "enabled": false,
-                                      "width": 20,
+                                      "width": 24,
                                       "height": 28,
                                       "layout": "vertical",
                                       "justifyContent": "center",
@@ -36342,7 +36342,7 @@
                                       "y": 0,
                                       "name": "Language flag prefix",
                                       "enabled": false,
-                                      "width": 20,
+                                      "width": 24,
                                       "height": 28,
                                       "layout": "vertical",
                                       "justifyContent": "center",
@@ -36437,7 +36437,7 @@
                                       "y": 0,
                                       "name": "Language flag prefix",
                                       "enabled": false,
-                                      "width": 20,
+                                      "width": 24,
                                       "height": 28,
                                       "layout": "vertical",
                                       "justifyContent": "center",
@@ -36537,7 +36537,7 @@
                                       "y": 0,
                                       "name": "Language flag prefix",
                                       "enabled": false,
-                                      "width": 20,
+                                      "width": 24,
                                       "height": 28,
                                       "layout": "vertical",
                                       "justifyContent": "center",
@@ -36637,7 +36637,7 @@
                                       "y": 0,
                                       "name": "Language flag prefix",
                                       "enabled": false,
-                                      "width": 20,
+                                      "width": 24,
                                       "height": 28,
                                       "layout": "vertical",
                                       "justifyContent": "center",
@@ -36742,7 +36742,7 @@
                                       "y": 0,
                                       "name": "Language flag prefix",
                                       "enabled": false,
-                                      "width": 20,
+                                      "width": 24,
                                       "height": 28,
                                       "layout": "vertical",
                                       "justifyContent": "center",
@@ -36837,7 +36837,7 @@
                                       "y": 0,
                                       "name": "Language flag prefix",
                                       "enabled": false,
-                                      "width": 20,
+                                      "width": 24,
                                       "height": 28,
                                       "layout": "vertical",
                                       "justifyContent": "center",
@@ -36932,7 +36932,7 @@
                                       "y": 0,
                                       "name": "Language flag prefix",
                                       "enabled": false,
-                                      "width": 20,
+                                      "width": 24,
                                       "height": 28,
                                       "layout": "vertical",
                                       "justifyContent": "center",
@@ -37032,7 +37032,7 @@
                                       "y": 0,
                                       "name": "Language flag prefix",
                                       "enabled": false,
-                                      "width": 20,
+                                      "width": 24,
                                       "height": 28,
                                       "layout": "vertical",
                                       "justifyContent": "center",
@@ -37132,7 +37132,7 @@
                                       "y": 0,
                                       "name": "Language flag prefix",
                                       "enabled": false,
-                                      "width": 20,
+                                      "width": 24,
                                       "height": 28,
                                       "layout": "vertical",
                                       "justifyContent": "center",
@@ -37227,7 +37227,7 @@
                                       "y": 0,
                                       "name": "Language flag prefix",
                                       "enabled": false,
-                                      "width": 20,
+                                      "width": 24,
                                       "height": 28,
                                       "layout": "vertical",
                                       "justifyContent": "center",
@@ -37327,7 +37327,7 @@
                                       "y": 0,
                                       "name": "Language flag prefix",
                                       "enabled": false,
-                                      "width": 20,
+                                      "width": 24,
                                       "height": 28,
                                       "layout": "vertical",
                                       "justifyContent": "center",
@@ -37440,7 +37440,7 @@
                                       "y": 0,
                                       "name": "Language flag prefix",
                                       "enabled": false,
-                                      "width": 20,
+                                      "width": 24,
                                       "height": 28,
                                       "layout": "vertical",
                                       "justifyContent": "center",
@@ -37558,7 +37558,7 @@
                                       "y": 0,
                                       "name": "Language flag prefix",
                                       "enabled": false,
-                                      "width": 20,
+                                      "width": 24,
                                       "height": 28,
                                       "layout": "vertical",
                                       "justifyContent": "center",
@@ -72908,16 +72908,6 @@
                                           "name": "Existing language identity",
                                           "variant": {
                                             "locale": "cs"
-                                          },
-                                          "width": 24,
-                                          "height": 24,
-                                          "cornerRadius": 12,
-                                          "descendants": {
-                                            "p0poZt": {
-                                              "width": 24,
-                                              "height": 24,
-                                              "cornerRadius": 12
-                                            }
                                           }
                                         }
                                       ]
@@ -73030,16 +73020,6 @@
                                           "name": "Existing language identity",
                                           "variant": {
                                             "locale": "sv"
-                                          },
-                                          "width": 24,
-                                          "height": 24,
-                                          "cornerRadius": 12,
-                                          "descendants": {
-                                            "A6Men": {
-                                              "width": 24,
-                                              "height": 24,
-                                              "cornerRadius": 12
-                                            }
                                           }
                                         }
                                       ]
@@ -73162,16 +73142,6 @@
                                           "name": "Existing language identity",
                                           "variant": {
                                             "locale": "en"
-                                          },
-                                          "width": 24,
-                                          "height": 24,
-                                          "cornerRadius": 12,
-                                          "descendants": {
-                                            "bYR0S": {
-                                              "width": 24,
-                                              "height": 24,
-                                              "cornerRadius": 12
-                                            }
                                           }
                                         }
                                       ]
@@ -73285,17 +73255,7 @@
                                           "variant": {
                                             "locale": "sv"
                                           },
-                                          "opacity": "$general-disabled-opacity",
-                                          "width": 24,
-                                          "height": 24,
-                                          "cornerRadius": 12,
-                                          "descendants": {
-                                            "A6Men": {
-                                              "width": 24,
-                                              "height": 24,
-                                              "cornerRadius": 12
-                                            }
-                                          }
+                                          "opacity": "$general-disabled-opacity"
                                         }
                                       ]
                                     },
@@ -73384,7 +73344,7 @@
                                       "type": "frame",
                                       "id": "E8Dukf",
                                       "name": "Language flag prefix",
-                                      "width": 20,
+                                      "width": 24,
                                       "height": 28,
                                       "layout": "vertical",
                                       "justifyContent": "center",
@@ -74637,16 +74597,6 @@
                                       "name": "Existing language identity",
                                       "variant": {
                                         "locale": "sv"
-                                      },
-                                      "width": 24,
-                                      "height": 24,
-                                      "cornerRadius": 12,
-                                      "descendants": {
-                                        "A6Men": {
-                                          "width": 24,
-                                          "height": 24,
-                                          "cornerRadius": 12
-                                        }
                                       }
                                     }
                                   ]
@@ -74814,16 +74764,6 @@
                                       "name": "Existing language identity",
                                       "variant": {
                                         "locale": "sv"
-                                      },
-                                      "width": 24,
-                                      "height": 24,
-                                      "cornerRadius": 12,
-                                      "descendants": {
-                                        "A6Men": {
-                                          "width": 24,
-                                          "height": 24,
-                                          "cornerRadius": 12
-                                        }
                                       }
                                     }
                                   ]
@@ -74965,16 +74905,6 @@
                                       "name": "Existing language identity",
                                       "variant": {
                                         "locale": "sv"
-                                      },
-                                      "width": 24,
-                                      "height": 24,
-                                      "cornerRadius": 12,
-                                      "descendants": {
-                                        "A6Men": {
-                                          "width": 24,
-                                          "height": 24,
-                                          "cornerRadius": 12
-                                        }
                                       }
                                     }
                                   ]
@@ -75139,16 +75069,6 @@
                                       "name": "Existing language identity",
                                       "variant": {
                                         "locale": "sv"
-                                      },
-                                      "width": 24,
-                                      "height": 24,
-                                      "cornerRadius": 12,
-                                      "descendants": {
-                                        "A6Men": {
-                                          "width": 24,
-                                          "height": 24,
-                                          "cornerRadius": 12
-                                        }
                                       }
                                     }
                                   ]
@@ -75294,17 +75214,7 @@
                                       "variant": {
                                         "locale": "sv"
                                       },
-                                      "opacity": "$general-disabled-opacity",
-                                      "width": 24,
-                                      "height": 24,
-                                      "cornerRadius": 12,
-                                      "descendants": {
-                                        "A6Men": {
-                                          "width": 24,
-                                          "height": 24,
-                                          "cornerRadius": 12
-                                        }
-                                      }
+                                      "opacity": "$general-disabled-opacity"
                                     }
                                   ]
                                 },
@@ -75446,16 +75356,6 @@
                                       "name": "Existing language identity",
                                       "variant": {
                                         "locale": "sv"
-                                      },
-                                      "width": 24,
-                                      "height": 24,
-                                      "cornerRadius": 12,
-                                      "descendants": {
-                                        "A6Men": {
-                                          "width": 24,
-                                          "height": 24,
-                                          "cornerRadius": 12
-                                        }
                                       }
                                     }
                                   ]
@@ -115203,7 +115103,7 @@
                                               "type": "frame",
                                               "id": "W93rWI",
                                               "name": "First-line accessory",
-                                              "width": 20,
+                                              "width": 24,
                                               "height": 28,
                                               "layout": "vertical",
                                               "justifyContent": "center",
@@ -115568,7 +115468,7 @@
                                               "type": "frame",
                                               "id": "c69ay",
                                               "name": "First-line accessory",
-                                              "width": 20,
+                                              "width": 24,
                                               "height": 36,
                                               "layout": "vertical",
                                               "justifyContent": "center",
@@ -115906,7 +115806,7 @@
                                               "type": "frame",
                                               "id": "xV68q",
                                               "name": "First-line accessory",
-                                              "width": 20,
+                                              "width": 24,
                                               "height": 28,
                                               "layout": "vertical",
                                               "justifyContent": "center",
@@ -116321,7 +116221,7 @@
                                               "type": "frame",
                                               "id": "Hnhcf",
                                               "name": "First-line accessory",
-                                              "width": 20,
+                                              "width": 24,
                                               "height": 28,
                                               "layout": "vertical",
                                               "justifyContent": "center",
@@ -116664,7 +116564,7 @@
                                               "type": "frame",
                                               "id": "j74he",
                                               "name": "First-line accessory",
-                                              "width": 20,
+                                              "width": 24,
                                               "height": 36,
                                               "layout": "vertical",
                                               "justifyContent": "center",
@@ -117002,7 +116902,7 @@
                                               "type": "frame",
                                               "id": "YFskr",
                                               "name": "First-line accessory",
-                                              "width": 20,
+                                              "width": 24,
                                               "height": 28,
                                               "layout": "vertical",
                                               "justifyContent": "center",
@@ -141655,7 +141555,7 @@
                                               "type": "frame",
                                               "id": "y5Jbg9",
                                               "name": "First-line accessory",
-                                              "width": 20,
+                                              "width": 24,
                                               "height": 28,
                                               "layout": "vertical",
                                               "justifyContent": "center",
@@ -142149,7 +142049,7 @@
                                               "type": "frame",
                                               "id": "pT8DK",
                                               "name": "First-line accessory",
-                                              "width": 20,
+                                              "width": 24,
                                               "height": 28,
                                               "layout": "vertical",
                                               "justifyContent": "center",
@@ -142621,7 +142521,7 @@
                                               "type": "frame",
                                               "id": "XS7gf",
                                               "name": "First-line accessory",
-                                              "width": 20,
+                                              "width": 24,
                                               "height": 28,
                                               "layout": "vertical",
                                               "justifyContent": "center",
@@ -143174,7 +143074,7 @@
                                               "type": "frame",
                                               "id": "ehYJw",
                                               "name": "First-line accessory",
-                                              "width": 20,
+                                              "width": 24,
                                               "height": 28,
                                               "layout": "vertical",
                                               "justifyContent": "center",
@@ -143508,7 +143408,7 @@
                                               "type": "frame",
                                               "id": "Y0WcC",
                                               "name": "First-line accessory",
-                                              "width": 20,
+                                              "width": 24,
                                               "height": 28,
                                               "layout": "vertical",
                                               "justifyContent": "center",
@@ -143842,7 +143742,7 @@
                                               "type": "frame",
                                               "id": "uJn2C",
                                               "name": "First-line accessory",
-                                              "width": 20,
+                                              "width": 24,
                                               "height": 28,
                                               "layout": "vertical",
                                               "justifyContent": "center",
@@ -157046,7 +156946,7 @@
                                               "type": "frame",
                                               "id": "bXzga",
                                               "name": "Circular flag",
-                                              "width": 20,
+                                              "width": 24,
                                               "height": 28,
                                               "layout": "vertical",
                                               "justifyContent": "center",
@@ -157228,7 +157128,7 @@
                                               "type": "frame",
                                               "id": "TalJE",
                                               "name": "Circular flag",
-                                              "width": 20,
+                                              "width": 24,
                                               "height": 28,
                                               "layout": "vertical",
                                               "justifyContent": "center",
@@ -157416,7 +157316,7 @@
                                               "type": "frame",
                                               "id": "CFQXz",
                                               "name": "Circular flag",
-                                              "width": 20,
+                                              "width": 24,
                                               "height": 28,
                                               "layout": "vertical",
                                               "justifyContent": "center",
@@ -157672,7 +157572,7 @@
                                           "type": "frame",
                                           "id": "m5H4t",
                                           "name": "Circular flag",
-                                          "width": 20,
+                                          "width": 24,
                                           "height": 28,
                                           "layout": "vertical",
                                           "justifyContent": "center",
@@ -157839,7 +157739,7 @@
                                           "type": "frame",
                                           "id": "i1FcW",
                                           "name": "Circular flag",
-                                          "width": 20,
+                                          "width": 24,
                                           "height": 28,
                                           "layout": "vertical",
                                           "justifyContent": "center",
@@ -158015,7 +157915,7 @@
                                           "type": "frame",
                                           "id": "PTZKd",
                                           "name": "Circular flag",
-                                          "width": 20,
+                                          "width": 24,
                                           "height": 28,
                                           "layout": "vertical",
                                           "justifyContent": "center",
@@ -179215,7 +179115,7 @@
                                               "type": "frame",
                                               "id": "qJOMG",
                                               "name": "Circular flag",
-                                              "width": 20,
+                                              "width": 24,
                                               "height": 28,
                                               "layout": "vertical",
                                               "justifyContent": "center",
@@ -179382,7 +179282,7 @@
                                               "type": "frame",
                                               "id": "T0iiqj",
                                               "name": "Circular flag",
-                                              "width": 20,
+                                              "width": 24,
                                               "height": 28,
                                               "layout": "vertical",
                                               "justifyContent": "center",
@@ -179558,7 +179458,7 @@
                                               "type": "frame",
                                               "id": "JtXpd",
                                               "name": "Circular flag",
-                                              "width": 20,
+                                              "width": 24,
                                               "height": 28,
                                               "layout": "vertical",
                                               "justifyContent": "center",
@@ -179776,7 +179676,7 @@
                                               "type": "frame",
                                               "id": "SN86S",
                                               "name": "Circular flag",
-                                              "width": 20,
+                                              "width": 24,
                                               "height": 28,
                                               "layout": "vertical",
                                               "justifyContent": "center",
@@ -179955,7 +179855,7 @@
                                               "type": "frame",
                                               "id": "DSSen",
                                               "name": "Circular flag",
-                                              "width": 20,
+                                              "width": 24,
                                               "height": 28,
                                               "layout": "vertical",
                                               "justifyContent": "center",
@@ -180143,7 +180043,7 @@
                                               "type": "frame",
                                               "id": "iPdDE",
                                               "name": "Circular flag",
-                                              "width": 20,
+                                              "width": 24,
                                               "height": 28,
                                               "layout": "vertical",
                                               "justifyContent": "center",
@@ -196552,7 +196452,7 @@
                       "name": "Language title and approval controls",
                       "width": "fill_container",
                       "layout": "vertical",
-                      "gap": 2,
+                      "gap": 4,
                       "children": [
                         {
                           "type": "frame",
@@ -196928,7 +196828,7 @@
                                   "name": "Language title and approval controls",
                                   "width": "fill_container",
                                   "layout": "vertical",
-                                  "gap": 2,
+                                  "gap": 4,
                                   "children": [
                                     {
                                       "type": "frame",
@@ -199187,7 +199087,7 @@
                                   "name": "Language title and approval controls",
                                   "width": "fill_container",
                                   "layout": "vertical",
-                                  "gap": 2,
+                                  "gap": 4,
                                   "children": [
                                     {
                                       "type": "frame",
@@ -199728,7 +199628,7 @@
                                   "type": "frame",
                                   "id": "RV3R6",
                                   "x": 0,
-                                  "y": -64,
+                                  "y": -66,
                                   "name": "Scrolled content",
                                   "layoutPosition": "absolute",
                                   "width": 304,
@@ -199741,7 +199641,7 @@
                                       "name": "Language title and approval controls",
                                       "width": "fill_container",
                                       "layout": "vertical",
-                                      "gap": 2,
+                                      "gap": 4,
                                       "children": [
                                         {
                                           "type": "frame",
@@ -200689,16 +200589,6 @@
                                   "name": "Existing language identity",
                                   "variant": {
                                     "locale": "cs"
-                                  },
-                                  "width": 24,
-                                  "height": 24,
-                                  "cornerRadius": 12,
-                                  "descendants": {
-                                    "p0poZt": {
-                                      "width": 24,
-                                      "height": 24,
-                                      "cornerRadius": 12
-                                    }
                                   }
                                 }
                               ]
@@ -200809,17 +200699,7 @@
                                   "variant": {
                                     "locale": "sv"
                                   },
-                                  "opacity": "$general-disabled-opacity",
-                                  "width": 24,
-                                  "height": 24,
-                                  "cornerRadius": 12,
-                                  "descendants": {
-                                    "A6Men": {
-                                      "width": 24,
-                                      "height": 24,
-                                      "cornerRadius": 12
-                                    }
-                                  }
+                                  "opacity": "$general-disabled-opacity"
                                 }
                               ]
                             },
@@ -200929,16 +200809,6 @@
                                   "name": "Existing language identity",
                                   "variant": {
                                     "locale": "cs"
-                                  },
-                                  "width": 24,
-                                  "height": 24,
-                                  "cornerRadius": 12,
-                                  "descendants": {
-                                    "p0poZt": {
-                                      "width": 24,
-                                      "height": 24,
-                                      "cornerRadius": 12
-                                    }
                                   }
                                 }
                               ]
@@ -201637,7 +201507,7 @@
                                   "name": "Language title and approval controls",
                                   "width": "fill_container",
                                   "layout": "vertical",
-                                  "gap": 2,
+                                  "gap": 4,
                                   "children": [
                                     {
                                       "type": "frame",
@@ -201941,7 +201811,7 @@
                             "target": "raRUr"
                           },
                           "width": 368,
-                          "height": 316,
+                          "height": 318,
                           "stroke": "$selection-mark",
                           "strokeWidth": 1,
                           "strokeDash": [
@@ -202098,7 +201968,7 @@
                                   "name": "Language title and approval controls",
                                   "width": "fill_container",
                                   "layout": "vertical",
-                                  "gap": 2,
+                                  "gap": 4,
                                   "children": [
                                     {
                                       "type": "frame",
@@ -202402,7 +202272,7 @@
                             "target": "ebWXz"
                           },
                           "width": 368,
-                          "height": 316,
+                          "height": 318,
                           "stroke": "$selection-mark",
                           "strokeWidth": 1,
                           "strokeDash": [
@@ -202985,7 +202855,7 @@
                                       "name": "Language title and approval controls",
                                       "width": "fill_container",
                                       "layout": "vertical",
-                                      "gap": 2,
+                                      "gap": 4,
                                       "children": [
                                         {
                                           "type": "frame",
@@ -203331,7 +203201,7 @@
                                       "name": "Language title and approval controls",
                                       "width": "fill_container",
                                       "layout": "vertical",
-                                      "gap": 2,
+                                      "gap": 4,
                                       "children": [
                                         {
                                           "type": "frame",
