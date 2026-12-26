@@ -75403,11 +75403,11 @@
           "name": "A · Badge background study [owner review]",
           "metadata": {
             "type": "badge-background-review",
-            "base": "$overlay",
+            "treatment": "semantic fill alpha only",
             "options": [
-              6,
               10,
-              14
+              15,
+              20
             ]
           },
           "width": 784,
@@ -75452,7 +75452,7 @@
               "fontSize": "$font-meta",
               "fontWeight": "$weight-normal",
               "lineHeight": "$leading-meta",
-              "content": "The same badge and crop repeat in every column. Only the background changes.",
+              "content": "Only the badge fill changes. Border, icon and text stay at full opacity.",
               "textGrowth": "fixed-width"
             },
             {
@@ -75479,7 +75479,7 @@
                       "fontSize": "$font-panel",
                       "fontWeight": "$weight-medium",
                       "lineHeight": "$leading-panel",
-                      "content": "A · 6% tint",
+                      "content": "A · 10% opacity",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -75501,7 +75501,7 @@
                       "fontSize": "$font-panel",
                       "fontWeight": "$weight-medium",
                       "lineHeight": "$leading-panel",
-                      "content": "B · 10% tint",
+                      "content": "B · 15% opacity",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -75523,7 +75523,7 @@
                       "fontSize": "$font-panel",
                       "fontWeight": "$weight-medium",
                       "lineHeight": "$leading-panel",
-                      "content": "C · 14% tint",
+                      "content": "C · 20% opacity",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -75601,7 +75601,7 @@
                               "stroke": "$badge-neutral",
                               "strokeWidth": "$hairline",
                               "strokeAlignment": "inner",
-                              "fill": "#202628",
+                              "fill": "#97A2AB1A",
                               "cornerRadius": "$badge-radius",
                               "gap": "$badge-content-gap",
                               "layoutIncludeStroke": true,
@@ -75689,7 +75689,7 @@
                               "stroke": "$badge-neutral",
                               "strokeWidth": "$hairline",
                               "strokeAlignment": "inner",
-                              "fill": "#252B2E",
+                              "fill": "#97A2AB26",
                               "cornerRadius": "$badge-radius",
                               "gap": "$badge-content-gap",
                               "layoutIncludeStroke": true,
@@ -75777,7 +75777,7 @@
                               "stroke": "$badge-neutral",
                               "strokeWidth": "$hairline",
                               "strokeAlignment": "inner",
-                              "fill": "#2A3033",
+                              "fill": "#97A2AB33",
                               "cornerRadius": "$badge-radius",
                               "gap": "$badge-content-gap",
                               "layoutIncludeStroke": true,
@@ -75874,7 +75874,7 @@
                               "stroke": "$attention",
                               "strokeWidth": "$hairline",
                               "strokeAlignment": "inner",
-                              "fill": "#24261E",
+                              "fill": "#E5A0001A",
                               "cornerRadius": "$badge-radius",
                               "gap": "$badge-content-gap",
                               "layoutIncludeStroke": true,
@@ -75962,7 +75962,7 @@
                               "stroke": "$attention",
                               "strokeWidth": "$hairline",
                               "strokeAlignment": "inner",
-                              "fill": "#2D2B1D",
+                              "fill": "#E5A00026",
                               "cornerRadius": "$badge-radius",
                               "gap": "$badge-content-gap",
                               "layoutIncludeStroke": true,
@@ -76050,7 +76050,7 @@
                               "stroke": "$attention",
                               "strokeWidth": "$hairline",
                               "strokeAlignment": "inner",
-                              "fill": "#35301C",
+                              "fill": "#E5A00033",
                               "cornerRadius": "$badge-radius",
                               "gap": "$badge-content-gap",
                               "layoutIncludeStroke": true,
@@ -76170,7 +76170,7 @@
                               "stroke": "$badge-neutral",
                               "strokeWidth": "$hairline",
                               "strokeAlignment": "inner",
-                              "fill": "#202628",
+                              "fill": "#97A2AB1A",
                               "cornerRadius": "$badge-radius",
                               "gap": "$badge-content-gap",
                               "layoutIncludeStroke": true,
@@ -76258,7 +76258,7 @@
                               "stroke": "$badge-neutral",
                               "strokeWidth": "$hairline",
                               "strokeAlignment": "inner",
-                              "fill": "#252B2E",
+                              "fill": "#97A2AB26",
                               "cornerRadius": "$badge-radius",
                               "gap": "$badge-content-gap",
                               "layoutIncludeStroke": true,
@@ -76346,7 +76346,7 @@
                               "stroke": "$badge-neutral",
                               "strokeWidth": "$hairline",
                               "strokeAlignment": "inner",
-                              "fill": "#2A3033",
+                              "fill": "#97A2AB33",
                               "cornerRadius": "$badge-radius",
                               "gap": "$badge-content-gap",
                               "layoutIncludeStroke": true,
@@ -76443,7 +76443,7 @@
                               "stroke": "$attention",
                               "strokeWidth": "$hairline",
                               "strokeAlignment": "inner",
-                              "fill": "#24261E",
+                              "fill": "#E5A0001A",
                               "cornerRadius": "$badge-radius",
                               "gap": "$badge-content-gap",
                               "layoutIncludeStroke": true,
@@ -76531,7 +76531,7 @@
                               "stroke": "$attention",
                               "strokeWidth": "$hairline",
                               "strokeAlignment": "inner",
-                              "fill": "#2D2B1D",
+                              "fill": "#E5A00026",
                               "cornerRadius": "$badge-radius",
                               "gap": "$badge-content-gap",
                               "layoutIncludeStroke": true,
@@ -76619,7 +76619,7 @@
                               "stroke": "$attention",
                               "strokeWidth": "$hairline",
                               "strokeAlignment": "inner",
-                              "fill": "#35301C",
+                              "fill": "#E5A00033",
                               "cornerRadius": "$badge-radius",
                               "gap": "$badge-content-gap",
                               "layoutIncludeStroke": true,
