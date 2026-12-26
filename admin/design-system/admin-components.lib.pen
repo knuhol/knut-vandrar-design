@@ -215184,14 +215184,14 @@
                                                 {
                                                   "type": "text",
                                                   "id": "KRW25",
-                                                  "name": "Check highlighted fields",
+                                                  "name": "Contains errors",
                                                   "width": "fill_container",
                                                   "fill": "$validation-error",
                                                   "fontFamily": "$font-admin",
                                                   "fontSize": "$font-meta",
                                                   "fontWeight": "$weight-normal",
                                                   "lineHeight": "$leading-meta",
-                                                  "content": "Check highlighted fields",
+                                                  "content": "Contains errors",
                                                   "textGrowth": "fixed-width"
                                                 },
                                                 {
@@ -215616,14 +215616,14 @@
                                     {
                                       "type": "text",
                                       "id": "iMKRu",
-                                      "name": "Check highlighted fields",
+                                      "name": "Fix validation errors",
                                       "width": "fill_container",
                                       "fill": "$validation-error",
                                       "fontFamily": "$font-admin",
                                       "fontSize": "$font-meta",
                                       "fontWeight": "$weight-normal",
                                       "lineHeight": "$leading-meta",
-                                      "content": "Check highlighted fields",
+                                      "content": "Fix validation errors",
                                       "textGrowth": "fixed-width"
                                     }
                                   ]
@@ -226359,14 +226359,14 @@
                                         {
                                           "type": "text",
                                           "id": "VOLqF",
-                                          "name": "Check highlighted fields",
+                                          "name": "Contains errors",
                                           "width": "fill_container",
                                           "fill": "$validation-error",
                                           "fontFamily": "$font-admin",
                                           "fontSize": "$font-meta",
                                           "fontWeight": "$weight-normal",
                                           "lineHeight": "$leading-meta",
-                                          "content": "Check highlighted fields",
+                                          "content": "Contains errors",
                                           "textGrowth": "fixed-width"
                                         },
                                         {
