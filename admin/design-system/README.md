@@ -264,7 +264,7 @@ Open **B · Level 1 → M.00–M.01** in the [canonical Pencil library](admin-co
 
 ## Phase B · Level 1 · Batch K · Collection with selected detail
 
-Open **B · Level 1 → K.00–K.01** in the [canonical Pencil library](admin-components.lib.pen). The proposed `MasterDetail` master (`sXFcF`) has a required list slot and an optional detail slot. Both accept arbitrary content. The dashed annotations identify the complete proposed layout, including both slots when present. The panels, fields, records and actions shown inside the slots are caller content.
+**Accepted and closed.** Open **B · Level 1 → K.00–K.01** in the [canonical Pencil library](admin-components.lib.pen). The accepted `MasterDetail` master (`sXFcF`) has a required list slot and an optional detail slot. Both accept arbitrary content. Its boundary covers the complete layout. The panels, fields, records and actions shown inside its slots belong to their callers. K.90 retains the master and the fit and usage evidence. [Owner acceptance in Linear](https://linear.app/knutvandrar/issue/KV-74/reconcile-and-consolidate-the-pencil-design-system#comment-65942493-379d-46e5-9fc1-11c60ea6fc4e)
 
 | Layout responsibility | Caller responsibility |
 | --- | --- |
