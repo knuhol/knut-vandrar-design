@@ -233,6 +233,29 @@ The scalar, month, rating, choice and query specimens preserve the distinct exis
 
 [Entry and anchor decisions](kv-74-recovery/decisions.md) · [EditingTextField](https://github.com/knuhol/knut-vandrar/blob/ae667238d862552d6c065038ec35934c31a1036e/frontend/src/app/admin/ui/EditingTextField/EditingTextField.tsx) · [DateTimeField](https://github.com/knuhol/knut-vandrar/blob/ae667238d862552d6c065038ec35934c31a1036e/frontend/src/app/admin/ui/DateTimeField.tsx) · [TranslationPopover](https://github.com/knuhol/knut-vandrar/blob/ae667238d862552d6c065038ec35934c31a1036e/frontend/src/app/admin/ui/TranslationPopover/TranslationPopover.tsx) · [WandSourcePopover](https://github.com/knuhol/knut-vandrar/blob/ae667238d862552d6c065038ec35934c31a1036e/frontend/src/app/admin/ui/WandSourcePopover/WandSourcePopover.tsx)
 
+## Phase B · Level 1 · Batch M · Staged and previewed media
+
+Open **B · Level 1 → M.00–M.01** in the [canonical Pencil library](admin-components.lib.pen). Both candidates use atoms and ordinary internal elements. The gallery, logo editor, Hikes directory and route examples provide context.
+
+| Candidate | Owned presentation | Consumer responsibilities |
+| --- | --- | --- |
+| `PendingUploadRow` (`VreuL`) | A staged filename in IBM Plex Mono, optional inline validation and one linked compact Button. Use 4 px between filename and error. The line uses the available width, breaks long names and moves the whole action below when needed. Leave 8 px from the filename and issue track to the visible action face, including when stacked. Preserve the Button’s 40 px face and its focus clearance in every state. | Supply the file name, validation result, action callback and availability. Gallery uses Remove and ResourceImage uses Cancel. The parent owns the picker, file limits, row placement, preview results, persistence, pending progress and retry. |
+| `ImagePreview` (`X1qWy`) | A passive viewport with aspect-ratio-preserving contain or cover fitting and clipping. It can render a caller-supplied passive fallback. | Supply the source, accessible text, dimensions, fit, and the visibility or fallback policy. The gallery tile owns focus, selection, overlays, caption and commands. The directory owns its link and stable fallback footprint. The logo editor owns staging, confirmation, write results and version-specific preview suppression. |
+
+| Pencil location | Review and verification |
+| --- | --- |
+| **M.00** `j31UEO` | Isolated staged row, Gallery Remove, Logo Cancel, inline validation, busy removal and long names at narrow width. Dashed outlines identify the representative reusable units. |
+| **M.01** `D1Uyo` | Isolated contain and crop, selected Gallery thumbnail with independent cover states, Hikes directory fallback and narrow logo controls. |
+| **M.90** `f2rN6h` | Sources, 297/296 px keyboard-focus probes, interrupted Gallery upload and eligible retry, staged replacement and removal, hidden failed logo preview, and route staging evidence. |
+
+**Saved-design measurements.** The measured file and Remove example fits inline at 297 px and stacks at 296 px. Both retain an 8 px gap to the 40 px command face and the full focus clearance. The Gallery thumbnail keeps 4 px around the Cover pending badge horizontally. The Hikes directory comparison keeps 96 × 86 px cover and fallback footprints in 102 px rows with 4 px between rows. Live upload and preview behaviour are implementation checks.
+
+**Scoped progress.** The active request’s file index is an ordinal. Show it with the existing indeterminate save treatment. An acknowledged upload leaves the staged list. A validation rejection remains inline and is excluded from subsequent upload attempts. A transport interruption leaves the current and unattempted eligible files staged. Existing Save photos retries that remaining work. Saved files and acknowledged order are retained. The separate measurable-progress review stays in Batch S.
+
+**Visual boundary.** A location’s saved logo remains visible during a staged replacement unless its current image revision fails to load. Gallery cover status, featured status, selection and persistent deletion retain their current owners. Route preview requests, ZIP ordering and the GPX-only optional Plotaroute JSON companion remain evidence for the later route-preparation review. The pending file row does not establish a route-field master.
+
+[Pending row](https://github.com/knuhol/knut-vandrar/blob/df7fc7a30c8a50eac38bef6247b65c3ee72854c8/frontend/src/app/admin/ui/PendingUploadRow/PendingUploadRow.tsx) · [Gallery](https://github.com/knuhol/knut-vandrar/blob/df7fc7a30c8a50eac38bef6247b65c3ee72854c8/frontend/src/app/admin/ui/GalleryEditor/GalleryEditor.tsx) · [Logo editor](https://github.com/knuhol/knut-vandrar/blob/df7fc7a30c8a50eac38bef6247b65c3ee72854c8/frontend/src/app/admin/ui/ResourceEditor/ResourceImage.tsx) · [Hikes directory](https://github.com/knuhol/knut-vandrar/blob/df7fc7a30c8a50eac38bef6247b65c3ee72854c8/frontend/src/app/admin/ui/EntityList/Hikes/Hikes.tsx) · [Route staging and preparation evidence](kv-74-recovery/coverage.md)
+
 ## Phase B · Level 1 · Batch 5
 
 **Preservation checkpoint.** Batch 5 as a whole remains unaccepted. The preserved [revision `f8dc30a`](https://github.com/knuhol/knut-vandrar-design/commit/f8dc30aa093f4246f5e1ebc9a11607ea51aa7cd6) contains the original B5.00 review and B5.90 provisional sources. The library retains B5.01–.07 as historical specimens. Batch T uses the Table source and consolidates the former TableCell presentations as private structure.
