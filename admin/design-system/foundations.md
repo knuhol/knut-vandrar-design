@@ -60,7 +60,7 @@ Start disabled treatments at approximately 60%. Retain the entity or semantic hu
 
 Use the fixed selection fill `#1C3035` and indicator `#A7CFDB`. Keep the option or record text neutral and preserve its entity icon and status colours. Apply the same rule to selectable options, gallery items, directory rows and navigation. Pointer hover composites white at exactly 3% over the current surface. Hovering a selected item composites that same overlay over `#1C3035`. Keyboard focus remains an independent ring. Use the button-role colours below for command hover.
 
-Attach an open dropdown directly to its field. The inset field and overlay menu fill their respective boundaries. Pad their content and use a check on the selected option. For switches and checkboxes, apply 60% opacity to the complete corresponding active state, including the label, outline, track and thumb or check. Keep language flags circular at their established 20 px size.
+Attach an open dropdown directly to its field. The inset field and overlay menu fill their respective boundaries. Pad their content and use a check on the selected option. Use the same Switch atom for every setting, including Protected and Wand. Its borderless 46 × 26 px primary track and 20 px primary-foreground thumb keep the same dimensions across states. The on state uses both paints at full opacity and the off state at 60%. Centre the label and track vertically with an 8 px gap. The existing disabled opacity applies to the complete switch or checkbox. Keep language flags circular at their established 20 px size. The optional prefix in text and multiline TextField uses 8 px before the value and centres on its first line, with no change to the input’s minimum height or padding.
 
 ## Commands
 
@@ -84,6 +84,10 @@ Fill the primary action, with `#F1F4F4` foreground and `#9A9EA0` disabled foregr
 | Neutral | `#89949D` | `#97A2AB` | — |
 
 Informational badges are transparent pills. Use the same full-opacity semantic ink on the icon, text and 1 px outline, with 4 px vertical padding, 11 px horizontal padding and a 6 px gap. Readiness maps Ready to success, Incomplete / Missing / Missing translations to attention, Optional / Not assessed / Not yet available / Not applicable to neutral, and Action to information. Preserve all predicates and the target-gap override that can replace Ready or Optional. Preserve the heading and index’s distinct display rules. Keep eligibility, publication, lifecycle, persistence, credentials, operation outcomes and translation status independent.
+
+Use the translation status atom’s Approved badge for a positive approval, with the success colour and checked circle. Use its Not approved badge for a negative approval, with the neutral colour and empty circle. Freshness, queue and review workflow cues retain their own meanings.
+
+Use one bare key–value layout for standalone informational pairs. Left-align the muted labels and stronger values in consistent tracks, with 8 px between columns and 4 px between rows. The pairs inherit their parent surface.
 
 Inline feedback uses its full base colour on both icon and text. Unsaved is inline warning feedback beside the owning edit or save. A persistent status may coexist with a scoped operation failure. Every in-progress save needs a loading indicator. Show a manually initiated write within its control, with quiet inline feedback for autosave where there is no initiating control.
 
