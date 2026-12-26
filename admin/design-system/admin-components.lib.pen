@@ -207940,6 +207940,12 @@
                                   "width": 195,
                                   "layout": "vertical",
                                   "gap": 4,
+                                  "padding": [
+                                    5,
+                                    0,
+                                    0,
+                                    0
+                                  ],
                                   "children": [
                                     {
                                       "type": "text",
@@ -208049,7 +208055,7 @@
                           "fontSize": "$font-meta",
                           "fontWeight": "$weight-normal",
                           "lineHeight": "$leading-meta",
-                          "content": "Required file name and removal action. Optional per-file validation. The row owns wrapping and an 8 px gap to the visible action. The caller supplies the action label, availability and width, and owns upload, progress and save.",
+                          "content": "Required filename and removal action. Optional validation sits 4 px under the filename. The action stays aligned to the first line as content wraps. Leave 8 px to the visible button. The caller owns upload, progress and save.",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -208195,6 +208201,12 @@
                                       "width": 195,
                                       "layout": "vertical",
                                       "gap": 4,
+                                      "padding": [
+                                        5,
+                                        0,
+                                        0,
+                                        0
+                                      ],
                                       "children": [
                                         {
                                           "type": "text",
@@ -208262,6 +208274,12 @@
                                       "width": 314,
                                       "layout": "vertical",
                                       "gap": 4,
+                                      "padding": [
+                                        5,
+                                        0,
+                                        0,
+                                        0
+                                      ],
                                       "children": [
                                         {
                                           "type": "text",
@@ -208285,9 +208303,40 @@
                                             "severity": "error"
                                           },
                                           "width": "fill_container",
+                                          "alignItems": "start",
                                           "descendants": {
+                                            "HI22h": {
+                                              "type": "frame",
+                                              "id": "FSMtT",
+                                              "name": "Error icon aligned to the first line",
+                                              "width": 20,
+                                              "height": 28,
+                                              "layout": "vertical",
+                                              "justifyContent": "center",
+                                              "alignItems": "center",
+                                              "children": [
+                                                {
+                                                  "type": "path",
+                                                  "id": "N7C1U",
+                                                  "name": "Glyph",
+                                                  "width": 20,
+                                                  "height": 20,
+                                                  "stroke": "$critical",
+                                                  "strokeWidth": "$stroke-detail",
+                                                  "strokeLinecap": "round",
+                                                  "strokeLinejoin": "round",
+                                                  "geometry": "M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0m9-4v4m0 4h0.01",
+                                                  "viewBox": [
+                                                    0,
+                                                    0,
+                                                    24,
+                                                    24
+                                                  ]
+                                                }
+                                              ]
+                                            },
                                             "CKaeg": {
-                                              "content": "Photo exceeds 25 MB",
+                                              "content": "Photo exceeds 25 MB",
                                               "width": "fill_container",
                                               "textGrowth": "fixed-width"
                                             }
@@ -208332,7 +208381,7 @@
                                     "target": "Xej9E"
                                   },
                                   "width": 510,
-                                  "height": 74,
+                                  "height": 79,
                                   "stroke": "$selection-mark",
                                   "strokeWidth": 1,
                                   "strokeDash": [
@@ -208355,22 +208404,37 @@
                             {
                               "id": "WRzM1",
                               "type": "ref",
-                              "ref": "RSydl",
-                              "name": "Save photos",
+                              "ref": "Y8uNrC",
+                              "name": "EditorActionGroup · Save photos",
                               "variant": {
-                                "tone": "primary",
-                                "state": "rest",
-                                "size": "inline"
+                                "layout": "inline"
                               },
-                              "width": "fit_content",
+                              "width": "fill_container",
                               "descendants": {
-                                "vlWAu": {
-                                  "enabled": false
+                                "lRiPD": {
+                                  "id": "pZFky",
+                                  "type": "ref",
+                                  "ref": "RSydl",
+                                  "name": "Save photos",
+                                  "variant": {
+                                    "tone": "primary",
+                                    "state": "rest",
+                                    "size": "standard"
+                                  },
+                                  "width": "fit_content",
+                                  "descendants": {
+                                    "FvrBC": {
+                                      "enabled": false
+                                    },
+                                    "mhKpb": {
+                                      "content": "Save photos"
+                                    },
+                                    "eY4Ph": {
+                                      "enabled": false
+                                    }
+                                  }
                                 },
-                                "UP5HD": {
-                                  "content": "Save photos"
-                                },
-                                "hTd5K": {
+                                "J8rzZS": {
                                   "enabled": false
                                 }
                               }
@@ -208411,52 +208475,77 @@
                               "textGrowth": "fixed-width"
                             },
                             {
-                              "type": "frame",
                               "id": "eJV4P",
-                              "name": "Logo action cluster, supplied by editor",
+                              "type": "ref",
+                              "ref": "Y8uNrC",
+                              "name": "EditorActionGroup · Replace or remove saved image",
+                              "variant": {
+                                "layout": "inline"
+                              },
                               "width": "fill_container",
-                              "gap": 7,
-                              "alignItems": "center",
-                              "children": [
-                                {
-                                  "id": "h7h3GD",
+                              "descendants": {
+                                "lRiPD": {
+                                  "id": "fksMY",
                                   "type": "ref",
-                                  "ref": "xppxy",
+                                  "ref": "RSydl",
                                   "name": "Replace image",
                                   "variant": {
-                                    "state": "optional"
+                                    "tone": "ordinary",
+                                    "state": "rest",
+                                    "size": "standard"
                                   },
                                   "width": "fit_content",
                                   "descendants": {
-                                    "o4OER": {
+                                    "udvcb": {
+                                      "type": "path",
+                                      "id": "h4HLM",
+                                      "name": "Glyph",
+                                      "width": 20,
+                                      "height": 20,
+                                      "stroke": "$command-neutral",
+                                      "strokeWidth": "$stroke-detail",
+                                      "strokeLinecap": "round",
+                                      "strokeLinejoin": "round",
+                                      "geometry": "M12 5l0 14m-7-7l14 0",
+                                      "viewBox": [
+                                        0,
+                                        0,
+                                        24,
+                                        24
+                                      ]
+                                    },
+                                    "FT6SR": {
                                       "content": "Replace image"
+                                    },
+                                    "QdlUV": {
+                                      "enabled": false
                                     }
                                   }
                                 },
-                                {
-                                  "id": "IQ4yn",
+                                "J8rzZS": {
+                                  "id": "ZMTLn",
                                   "type": "ref",
                                   "ref": "RSydl",
                                   "name": "Remove image",
                                   "variant": {
-                                    "tone": "ordinary",
+                                    "tone": "destructive",
                                     "state": "rest",
-                                    "size": "inline"
+                                    "size": "standard"
                                   },
                                   "width": "fit_content",
                                   "descendants": {
-                                    "uljDu": {
+                                    "ZDk1J": {
                                       "enabled": false
                                     },
-                                    "LlkTl": {
+                                    "Jrvz5": {
                                       "content": "Remove image"
                                     },
-                                    "T7BlLU": {
+                                    "MWNbS": {
                                       "enabled": false
                                     }
                                   }
                                 }
-                              ]
+                              }
                             },
                             {
                               "type": "frame",
@@ -208482,6 +208571,12 @@
                                       "width": 173,
                                       "layout": "vertical",
                                       "gap": 4,
+                                      "padding": [
+                                        5,
+                                        0,
+                                        0,
+                                        0
+                                      ],
                                       "children": [
                                         {
                                           "type": "text",
@@ -208558,22 +208653,37 @@
                             {
                               "id": "Eu0sF",
                               "type": "ref",
-                              "ref": "RSydl",
-                              "name": "Save image",
+                              "ref": "Y8uNrC",
+                              "name": "EditorActionGroup · Save image",
                               "variant": {
-                                "tone": "primary",
-                                "state": "rest",
-                                "size": "inline"
+                                "layout": "inline"
                               },
-                              "width": "fit_content",
+                              "width": "fill_container",
                               "descendants": {
-                                "vlWAu": {
-                                  "enabled": false
+                                "lRiPD": {
+                                  "id": "lCuWN",
+                                  "type": "ref",
+                                  "ref": "RSydl",
+                                  "name": "Save image",
+                                  "variant": {
+                                    "tone": "primary",
+                                    "state": "rest",
+                                    "size": "standard"
+                                  },
+                                  "width": "fit_content",
+                                  "descendants": {
+                                    "FvrBC": {
+                                      "enabled": false
+                                    },
+                                    "mhKpb": {
+                                      "content": "Save image"
+                                    },
+                                    "eY4Ph": {
+                                      "enabled": false
+                                    }
+                                  }
                                 },
-                                "UP5HD": {
-                                  "content": "Save image"
-                                },
-                                "hTd5K": {
+                                "J8rzZS": {
                                   "enabled": false
                                 }
                               }
@@ -208684,6 +208794,12 @@
                                       "width": 324,
                                       "layout": "vertical",
                                       "gap": 4,
+                                      "padding": [
+                                        5,
+                                        0,
+                                        0,
+                                        0
+                                      ],
                                       "children": [
                                         {
                                           "type": "text",
@@ -208771,6 +208887,12 @@
                                       "width": 292,
                                       "layout": "vertical",
                                       "gap": 4,
+                                      "padding": [
+                                        5,
+                                        0,
+                                        0,
+                                        0
+                                      ],
                                       "children": [
                                         {
                                           "type": "text",
@@ -208827,22 +208949,37 @@
                             {
                               "id": "BJQ5Z",
                               "type": "ref",
-                              "ref": "RSydl",
-                              "name": "Save photos",
+                              "ref": "Y8uNrC",
+                              "name": "EditorActionGroup · Save photos",
                               "variant": {
-                                "tone": "primary",
-                                "state": "disabled",
-                                "size": "inline"
+                                "layout": "inline"
                               },
-                              "width": "fit_content",
+                              "width": "fill_container",
                               "descendants": {
-                                "OJGk3": {
-                                  "enabled": false
+                                "lRiPD": {
+                                  "id": "b7jWBB",
+                                  "type": "ref",
+                                  "ref": "RSydl",
+                                  "name": "Save photos",
+                                  "variant": {
+                                    "tone": "primary",
+                                    "state": "disabled",
+                                    "size": "standard"
+                                  },
+                                  "width": "fit_content",
+                                  "descendants": {
+                                    "leBmE": {
+                                      "enabled": false
+                                    },
+                                    "qGDCC": {
+                                      "content": "Save photos"
+                                    },
+                                    "XUGTY": {
+                                      "enabled": false
+                                    }
+                                  }
                                 },
-                                "L6Ag6": {
-                                  "content": "Save photos"
-                                },
-                                "O8T1c": {
+                                "J8rzZS": {
                                   "enabled": false
                                 }
                               }
@@ -208970,17 +209107,20 @@
                                   "ref": "VreuL",
                                   "name": "Staged file · kloten-kopparberg-gamla-järnvägsbanken-i-morgonljus.webp",
                                   "width": "fill_container",
-                                  "layout": "vertical",
-                                  "alignItems": "start",
-                                  "gap": 3,
                                   "descendants": {
                                     "L7OPm": {
                                       "type": "frame",
                                       "id": "aoQPj",
                                       "name": "File name and optional issue",
-                                      "width": "fill_container",
+                                      "width": 202,
                                       "layout": "vertical",
                                       "gap": 4,
+                                      "padding": [
+                                        5,
+                                        0,
+                                        0,
+                                        0
+                                      ],
                                       "children": [
                                         {
                                           "type": "text",
@@ -209034,7 +209174,7 @@
                                     "target": "JiLyO"
                                   },
                                   "width": 320,
-                                  "height": 147,
+                                  "height": 125,
                                   "stroke": "$selection-mark",
                                   "strokeWidth": 1,
                                   "strokeDash": [
@@ -209060,17 +209200,20 @@
                                   "ref": "VreuL",
                                   "name": "Staged file · vinterleden-panoramabild.webp",
                                   "width": "fill_container",
-                                  "layout": "vertical",
-                                  "alignItems": "start",
-                                  "gap": 3,
                                   "descendants": {
                                     "L7OPm": {
                                       "type": "frame",
                                       "id": "sZlTW",
                                       "name": "File name and optional issue",
-                                      "width": "fill_container",
+                                      "width": 202,
                                       "layout": "vertical",
                                       "gap": 4,
+                                      "padding": [
+                                        5,
+                                        0,
+                                        0,
+                                        0
+                                      ],
                                       "children": [
                                         {
                                           "type": "text",
@@ -209094,9 +209237,40 @@
                                             "severity": "error"
                                           },
                                           "width": "fill_container",
+                                          "alignItems": "start",
                                           "descendants": {
+                                            "HI22h": {
+                                              "type": "frame",
+                                              "id": "z4wd2M",
+                                              "name": "Error icon aligned to the first line",
+                                              "width": 20,
+                                              "height": 28,
+                                              "layout": "vertical",
+                                              "justifyContent": "center",
+                                              "alignItems": "center",
+                                              "children": [
+                                                {
+                                                  "type": "path",
+                                                  "id": "y3hRD",
+                                                  "name": "Glyph",
+                                                  "width": 20,
+                                                  "height": 20,
+                                                  "stroke": "$critical",
+                                                  "strokeWidth": "$stroke-detail",
+                                                  "strokeLinecap": "round",
+                                                  "strokeLinejoin": "round",
+                                                  "geometry": "M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0m9-4v4m0 4h0.01",
+                                                  "viewBox": [
+                                                    0,
+                                                    0,
+                                                    24,
+                                                    24
+                                                  ]
+                                                }
+                                              ]
+                                            },
                                             "CKaeg": {
-                                              "content": "Photo exceeds 25 MB",
+                                              "content": "Photo exceeds 25 MB",
                                               "width": "fill_container",
                                               "textGrowth": "fixed-width"
                                             }
@@ -209144,22 +209318,40 @@
                             {
                               "id": "L2HXLC",
                               "type": "ref",
-                              "ref": "RSydl",
-                              "name": "Save",
+                              "ref": "Y8uNrC",
+                              "name": "EditorActionGroup · Save",
                               "variant": {
-                                "tone": "primary",
-                                "state": "rest",
-                                "size": "inline"
+                                "layout": "stacked"
                               },
-                              "width": "fit_content",
+                              "width": "fill_container",
                               "descendants": {
-                                "vlWAu": {
-                                  "enabled": false
+                                "VynLE": {
+                                  "id": "osNCX",
+                                  "type": "ref",
+                                  "ref": "RSydl",
+                                  "name": "Save",
+                                  "variant": {
+                                    "tone": "primary",
+                                    "state": "rest",
+                                    "size": "standard"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "bF0bd": {
+                                      "width": "fill_container"
+                                    },
+                                    "FvrBC": {
+                                      "enabled": false
+                                    },
+                                    "mhKpb": {
+                                      "content": "Save"
+                                    },
+                                    "eY4Ph": {
+                                      "enabled": false
+                                    }
+                                  }
                                 },
-                                "UP5HD": {
-                                  "content": "Save"
-                                },
-                                "hTd5K": {
+                                "OHC2M": {
                                   "enabled": false
                                 }
                               }
@@ -209226,7 +209418,6 @@
               "width": 412,
               "reusable": true,
               "gap": 3,
-              "alignItems": "center",
               "children": [
                 {
                   "type": "frame",
@@ -209235,6 +209426,12 @@
                   "width": 195,
                   "layout": "vertical",
                   "gap": 4,
+                  "padding": [
+                    5,
+                    0,
+                    0,
+                    0
+                  ],
                   "children": [
                     {
                       "type": "text",
@@ -209379,6 +209576,12 @@
                                   "width": 292,
                                   "layout": "vertical",
                                   "gap": 4,
+                                  "padding": [
+                                    5,
+                                    0,
+                                    0,
+                                    0
+                                  ],
                                   "children": [
                                     {
                                       "type": "text",
@@ -209434,6 +209637,12 @@
                                   "width": 314,
                                   "layout": "vertical",
                                   "gap": 4,
+                                  "padding": [
+                                    5,
+                                    0,
+                                    0,
+                                    0
+                                  ],
                                   "children": [
                                     {
                                       "type": "text",
@@ -209457,9 +209666,40 @@
                                         "severity": "error"
                                       },
                                       "width": "fill_container",
+                                      "alignItems": "start",
                                       "descendants": {
+                                        "HI22h": {
+                                          "type": "frame",
+                                          "id": "azGY7",
+                                          "name": "Error icon aligned to the first line",
+                                          "width": 20,
+                                          "height": 28,
+                                          "layout": "vertical",
+                                          "justifyContent": "center",
+                                          "alignItems": "center",
+                                          "children": [
+                                            {
+                                              "type": "path",
+                                              "id": "zw9Ck",
+                                              "name": "Glyph",
+                                              "width": 20,
+                                              "height": 20,
+                                              "stroke": "$critical",
+                                              "strokeWidth": "$stroke-detail",
+                                              "strokeLinecap": "round",
+                                              "strokeLinejoin": "round",
+                                              "geometry": "M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0m9-4v4m0 4h0.01",
+                                              "viewBox": [
+                                                0,
+                                                0,
+                                                24,
+                                                24
+                                              ]
+                                            }
+                                          ]
+                                        },
                                         "CKaeg": {
-                                          "content": "Photo exceeds 25 MB",
+                                          "content": "Photo exceeds 25 MB",
                                           "width": "fill_container",
                                           "textGrowth": "fixed-width"
                                         }
@@ -209548,28 +209788,43 @@
                               "id": "PbIIF",
                               "name": "Existing save and scoped collection message",
                               "width": "fill_container",
-                              "gap": 3,
-                              "alignItems": "center",
+                              "layout": "vertical",
+                              "gap": 4,
                               "children": [
                                 {
-                                  "id": "Uj17f",
+                                  "id": "UUnqb",
                                   "type": "ref",
-                                  "ref": "RSydl",
-                                  "name": "Save photos",
+                                  "ref": "Y8uNrC",
+                                  "name": "EditorActionGroup · Save photos",
                                   "variant": {
-                                    "tone": "primary",
-                                    "state": "rest",
-                                    "size": "inline"
+                                    "layout": "inline"
                                   },
-                                  "width": "fit_content",
+                                  "width": "fill_container",
                                   "descendants": {
-                                    "vlWAu": {
-                                      "enabled": false
+                                    "lRiPD": {
+                                      "id": "IeMFr",
+                                      "type": "ref",
+                                      "ref": "RSydl",
+                                      "name": "Save photos",
+                                      "variant": {
+                                        "tone": "primary",
+                                        "state": "rest",
+                                        "size": "standard"
+                                      },
+                                      "width": "fit_content",
+                                      "descendants": {
+                                        "FvrBC": {
+                                          "enabled": false
+                                        },
+                                        "mhKpb": {
+                                          "content": "Save photos"
+                                        },
+                                        "eY4Ph": {
+                                          "enabled": false
+                                        }
+                                      }
                                     },
-                                    "UP5HD": {
-                                      "content": "Save photos"
-                                    },
-                                    "hTd5K": {
+                                    "J8rzZS": {
                                       "enabled": false
                                     }
                                   }
@@ -209634,17 +209889,20 @@
                               "ref": "VreuL",
                               "name": "Staged file · fäbodleden-vid-uthuset.webp",
                               "width": "fill_container",
-                              "layout": "vertical",
-                              "alignItems": "start",
-                              "gap": 3,
                               "descendants": {
                                 "L7OPm": {
                                   "type": "frame",
                                   "id": "edf1w",
                                   "name": "File name and optional issue",
-                                  "width": "fill_container",
+                                  "width": 186,
                                   "layout": "vertical",
                                   "gap": 4,
+                                  "padding": [
+                                    5,
+                                    0,
+                                    0,
+                                    0
+                                  ],
                                   "children": [
                                     {
                                       "type": "text",
@@ -209692,17 +209950,20 @@
                               "ref": "VreuL",
                               "name": "Staged file · vinterleden-panoramabild.webp",
                               "width": "fill_container",
-                              "layout": "vertical",
-                              "alignItems": "start",
-                              "gap": 3,
                               "descendants": {
                                 "L7OPm": {
                                   "type": "frame",
                                   "id": "eTymr",
                                   "name": "File name and optional issue",
-                                  "width": "fill_container",
+                                  "width": 186,
                                   "layout": "vertical",
                                   "gap": 4,
+                                  "padding": [
+                                    5,
+                                    0,
+                                    0,
+                                    0
+                                  ],
                                   "children": [
                                     {
                                       "type": "text",
@@ -209726,9 +209987,40 @@
                                         "severity": "error"
                                       },
                                       "width": "fill_container",
+                                      "alignItems": "start",
                                       "descendants": {
+                                        "HI22h": {
+                                          "type": "frame",
+                                          "id": "d2bTb",
+                                          "name": "Error icon aligned to the first line",
+                                          "width": 20,
+                                          "height": 28,
+                                          "layout": "vertical",
+                                          "justifyContent": "center",
+                                          "alignItems": "center",
+                                          "children": [
+                                            {
+                                              "type": "path",
+                                              "id": "gmnfV",
+                                              "name": "Glyph",
+                                              "width": 20,
+                                              "height": 20,
+                                              "stroke": "$critical",
+                                              "strokeWidth": "$stroke-detail",
+                                              "strokeLinecap": "round",
+                                              "strokeLinejoin": "round",
+                                              "geometry": "M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0m9-4v4m0 4h0.01",
+                                              "viewBox": [
+                                                0,
+                                                0,
+                                                24,
+                                                24
+                                              ]
+                                            }
+                                          ]
+                                        },
                                         "CKaeg": {
-                                          "content": "Photo exceeds 25 MB",
+                                          "content": "Photo exceeds 25 MB",
                                           "width": "fill_container",
                                           "textGrowth": "fixed-width"
                                         }
@@ -209815,22 +210107,40 @@
                             {
                               "id": "j6Chmm",
                               "type": "ref",
-                              "ref": "RSydl",
-                              "name": "Save",
+                              "ref": "Y8uNrC",
+                              "name": "EditorActionGroup · Save",
                               "variant": {
-                                "tone": "primary",
-                                "state": "disabled",
-                                "size": "inline"
+                                "layout": "stacked"
                               },
-                              "width": "fit_content",
+                              "width": "fill_container",
                               "descendants": {
-                                "OJGk3": {
-                                  "enabled": false
+                                "VynLE": {
+                                  "id": "M22rBL",
+                                  "type": "ref",
+                                  "ref": "RSydl",
+                                  "name": "Save",
+                                  "variant": {
+                                    "tone": "primary",
+                                    "state": "disabled",
+                                    "size": "standard"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "iR06S": {
+                                      "width": "fill_container"
+                                    },
+                                    "leBmE": {
+                                      "enabled": false
+                                    },
+                                    "qGDCC": {
+                                      "content": "Save"
+                                    },
+                                    "XUGTY": {
+                                      "enabled": false
+                                    }
+                                  }
                                 },
-                                "L6Ag6": {
-                                  "content": "Save"
-                                },
-                                "O8T1c": {
+                                "OHC2M": {
                                   "enabled": false
                                 }
                               }
@@ -210010,52 +210320,77 @@
                                   "gap": 8,
                                   "children": [
                                     {
-                                      "type": "frame",
                                       "id": "rr0WE",
-                                      "name": "Current image controls",
+                                      "type": "ref",
+                                      "ref": "Y8uNrC",
+                                      "name": "EditorActionGroup · Replace or remove saved image",
+                                      "variant": {
+                                        "layout": "inline"
+                                      },
                                       "width": "fill_container",
-                                      "gap": 3,
-                                      "alignItems": "center",
-                                      "children": [
-                                        {
-                                          "id": "ZMDNn",
+                                      "descendants": {
+                                        "lRiPD": {
+                                          "id": "UrsA6",
                                           "type": "ref",
-                                          "ref": "xppxy",
+                                          "ref": "RSydl",
                                           "name": "Replace image",
                                           "variant": {
-                                            "state": "optional"
+                                            "tone": "ordinary",
+                                            "state": "rest",
+                                            "size": "standard"
                                           },
                                           "width": "fit_content",
                                           "descendants": {
-                                            "o4OER": {
+                                            "udvcb": {
+                                              "type": "path",
+                                              "id": "qJrhA",
+                                              "name": "Glyph",
+                                              "width": 20,
+                                              "height": 20,
+                                              "stroke": "$command-neutral",
+                                              "strokeWidth": "$stroke-detail",
+                                              "strokeLinecap": "round",
+                                              "strokeLinejoin": "round",
+                                              "geometry": "M12 5l0 14m-7-7l14 0",
+                                              "viewBox": [
+                                                0,
+                                                0,
+                                                24,
+                                                24
+                                              ]
+                                            },
+                                            "FT6SR": {
                                               "content": "Replace image"
+                                            },
+                                            "QdlUV": {
+                                              "enabled": false
                                             }
                                           }
                                         },
-                                        {
-                                          "id": "KAAuy",
+                                        "J8rzZS": {
+                                          "id": "bMZaN",
                                           "type": "ref",
                                           "ref": "RSydl",
                                           "name": "Remove image",
                                           "variant": {
-                                            "tone": "ordinary",
+                                            "tone": "destructive",
                                             "state": "rest",
-                                            "size": "inline"
+                                            "size": "standard"
                                           },
                                           "width": "fit_content",
                                           "descendants": {
-                                            "uljDu": {
+                                            "ZDk1J": {
                                               "enabled": false
                                             },
-                                            "LlkTl": {
+                                            "Jrvz5": {
                                               "content": "Remove image"
                                             },
-                                            "T7BlLU": {
+                                            "MWNbS": {
                                               "enabled": false
                                             }
                                           }
                                         }
-                                      ]
+                                      }
                                     },
                                     {
                                       "id": "dNRzS",
@@ -210071,6 +210406,12 @@
                                           "width": 292,
                                           "layout": "vertical",
                                           "gap": 4,
+                                          "padding": [
+                                            5,
+                                            0,
+                                            0,
+                                            0
+                                          ],
                                           "children": [
                                             {
                                               "type": "text",
@@ -210129,22 +210470,37 @@
                             {
                               "id": "emxu8",
                               "type": "ref",
-                              "ref": "RSydl",
-                              "name": "Save image",
+                              "ref": "Y8uNrC",
+                              "name": "EditorActionGroup · Save image",
                               "variant": {
-                                "tone": "primary",
-                                "state": "rest",
-                                "size": "inline"
+                                "layout": "inline"
                               },
-                              "width": "fit_content",
+                              "width": "fill_container",
                               "descendants": {
-                                "vlWAu": {
-                                  "enabled": false
+                                "lRiPD": {
+                                  "id": "PWwEZ",
+                                  "type": "ref",
+                                  "ref": "RSydl",
+                                  "name": "Save image",
+                                  "variant": {
+                                    "tone": "primary",
+                                    "state": "rest",
+                                    "size": "standard"
+                                  },
+                                  "width": "fit_content",
+                                  "descendants": {
+                                    "FvrBC": {
+                                      "enabled": false
+                                    },
+                                    "mhKpb": {
+                                      "content": "Save image"
+                                    },
+                                    "eY4Ph": {
+                                      "enabled": false
+                                    }
+                                  }
                                 },
-                                "UP5HD": {
-                                  "content": "Save image"
-                                },
-                                "hTd5K": {
+                                "J8rzZS": {
                                   "enabled": false
                                 }
                               }
@@ -210187,38 +210543,79 @@
                             {
                               "id": "A0SxJH",
                               "type": "ref",
-                              "ref": "xppxy",
-                              "name": "Replace image",
+                              "ref": "Y8uNrC",
+                              "name": "EditorActionGroup · Replace or remove saved image",
                               "variant": {
-                                "state": "optional"
+                                "layout": "stacked"
                               },
-                              "width": "fit_content",
+                              "width": "fill_container",
                               "descendants": {
-                                "o4OER": {
-                                  "content": "Replace image"
-                                }
-                              }
-                            },
-                            {
-                              "id": "UAE3o",
-                              "type": "ref",
-                              "ref": "RSydl",
-                              "name": "Remove image",
-                              "variant": {
-                                "tone": "ordinary",
-                                "state": "rest",
-                                "size": "inline"
-                              },
-                              "width": "fit_content",
-                              "descendants": {
-                                "uljDu": {
-                                  "enabled": false
+                                "VynLE": {
+                                  "id": "MgAXk",
+                                  "type": "ref",
+                                  "ref": "RSydl",
+                                  "name": "Replace image",
+                                  "variant": {
+                                    "tone": "ordinary",
+                                    "state": "rest",
+                                    "size": "standard"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "l2sjq": {
+                                      "width": "fill_container"
+                                    },
+                                    "udvcb": {
+                                      "type": "path",
+                                      "id": "IwxRu",
+                                      "name": "Glyph",
+                                      "width": 20,
+                                      "height": 20,
+                                      "stroke": "$command-neutral",
+                                      "strokeWidth": "$stroke-detail",
+                                      "strokeLinecap": "round",
+                                      "strokeLinejoin": "round",
+                                      "geometry": "M12 5l0 14m-7-7l14 0",
+                                      "viewBox": [
+                                        0,
+                                        0,
+                                        24,
+                                        24
+                                      ]
+                                    },
+                                    "FT6SR": {
+                                      "content": "Replace image"
+                                    },
+                                    "QdlUV": {
+                                      "enabled": false
+                                    }
+                                  }
                                 },
-                                "LlkTl": {
-                                  "content": "Remove image"
-                                },
-                                "T7BlLU": {
-                                  "enabled": false
+                                "OHC2M": {
+                                  "id": "x0hxDm",
+                                  "type": "ref",
+                                  "ref": "RSydl",
+                                  "name": "Remove image",
+                                  "variant": {
+                                    "tone": "destructive",
+                                    "state": "rest",
+                                    "size": "standard"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "tfuCX": {
+                                      "width": "fill_container"
+                                    },
+                                    "ZDk1J": {
+                                      "enabled": false
+                                    },
+                                    "Jrvz5": {
+                                      "content": "Remove image"
+                                    },
+                                    "MWNbS": {
+                                      "enabled": false
+                                    }
+                                  }
                                 }
                               }
                             }
@@ -210235,22 +210632,40 @@
                             {
                               "id": "X7SI6",
                               "type": "ref",
-                              "ref": "RSydl",
-                              "name": "Save",
+                              "ref": "Y8uNrC",
+                              "name": "EditorActionGroup · Save",
                               "variant": {
-                                "tone": "primary",
-                                "state": "rest",
-                                "size": "inline"
+                                "layout": "stacked"
                               },
-                              "width": "fit_content",
+                              "width": "fill_container",
                               "descendants": {
-                                "vlWAu": {
-                                  "enabled": false
+                                "VynLE": {
+                                  "id": "SYwVo",
+                                  "type": "ref",
+                                  "ref": "RSydl",
+                                  "name": "Save",
+                                  "variant": {
+                                    "tone": "primary",
+                                    "state": "rest",
+                                    "size": "standard"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "bF0bd": {
+                                      "width": "fill_container"
+                                    },
+                                    "FvrBC": {
+                                      "enabled": false
+                                    },
+                                    "mhKpb": {
+                                      "content": "Save"
+                                    },
+                                    "eY4Ph": {
+                                      "enabled": false
+                                    }
+                                  }
                                 },
-                                "UP5HD": {
-                                  "content": "Save"
-                                },
-                                "hTd5K": {
+                                "OHC2M": {
                                   "enabled": false
                                 }
                               }
@@ -210330,38 +210745,79 @@
                         {
                           "id": "F88Dy",
                           "type": "ref",
-                          "ref": "xppxy",
-                          "name": "Replace image",
+                          "ref": "Y8uNrC",
+                          "name": "EditorActionGroup · Replace or remove saved image",
                           "variant": {
-                            "state": "optional"
+                            "layout": "stacked"
                           },
-                          "width": "fit_content",
+                          "width": "fill_container",
                           "descendants": {
-                            "o4OER": {
-                              "content": "Replace image"
-                            }
-                          }
-                        },
-                        {
-                          "id": "P3OxzC",
-                          "type": "ref",
-                          "ref": "RSydl",
-                          "name": "Remove image",
-                          "variant": {
-                            "tone": "ordinary",
-                            "state": "rest",
-                            "size": "inline"
-                          },
-                          "width": "fit_content",
-                          "descendants": {
-                            "uljDu": {
-                              "enabled": false
+                            "VynLE": {
+                              "id": "Mxsvx",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Replace image",
+                              "variant": {
+                                "tone": "ordinary",
+                                "state": "rest",
+                                "size": "standard"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "l2sjq": {
+                                  "width": "fill_container"
+                                },
+                                "udvcb": {
+                                  "type": "path",
+                                  "id": "DsiT4",
+                                  "name": "Glyph",
+                                  "width": 20,
+                                  "height": 20,
+                                  "stroke": "$command-neutral",
+                                  "strokeWidth": "$stroke-detail",
+                                  "strokeLinecap": "round",
+                                  "strokeLinejoin": "round",
+                                  "geometry": "M12 5l0 14m-7-7l14 0",
+                                  "viewBox": [
+                                    0,
+                                    0,
+                                    24,
+                                    24
+                                  ]
+                                },
+                                "FT6SR": {
+                                  "content": "Replace image"
+                                },
+                                "QdlUV": {
+                                  "enabled": false
+                                }
+                              }
                             },
-                            "LlkTl": {
-                              "content": "Remove image"
-                            },
-                            "T7BlLU": {
-                              "enabled": false
+                            "OHC2M": {
+                              "id": "u55cv4",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Remove image",
+                              "variant": {
+                                "tone": "destructive",
+                                "state": "rest",
+                                "size": "standard"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "tfuCX": {
+                                  "width": "fill_container"
+                                },
+                                "ZDk1J": {
+                                  "enabled": false
+                                },
+                                "Jrvz5": {
+                                  "content": "Remove image"
+                                },
+                                "MWNbS": {
+                                  "enabled": false
+                                }
+                              }
                             }
                           }
                         },
@@ -210424,22 +210880,40 @@
                         {
                           "id": "GWnZO",
                           "type": "ref",
-                          "ref": "RSydl",
-                          "name": "Save",
+                          "ref": "Y8uNrC",
+                          "name": "EditorActionGroup · Save",
                           "variant": {
-                            "tone": "primary",
-                            "state": "rest",
-                            "size": "inline"
+                            "layout": "stacked"
                           },
-                          "width": "fit_content",
+                          "width": "fill_container",
                           "descendants": {
-                            "vlWAu": {
-                              "enabled": false
+                            "VynLE": {
+                              "id": "P56nfx",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Save",
+                              "variant": {
+                                "tone": "primary",
+                                "state": "rest",
+                                "size": "standard"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "bF0bd": {
+                                  "width": "fill_container"
+                                },
+                                "FvrBC": {
+                                  "enabled": false
+                                },
+                                "mhKpb": {
+                                  "content": "Save"
+                                },
+                                "eY4Ph": {
+                                  "enabled": false
+                                }
+                              }
                             },
-                            "UP5HD": {
-                              "content": "Save"
-                            },
-                            "hTd5K": {
+                            "OHC2M": {
                               "enabled": false
                             }
                           }
@@ -210896,7 +211370,7 @@
                           "fontSize": "$font-meta",
                           "fontWeight": "$weight-normal",
                           "lineHeight": "$leading-meta",
-                          "content": "297 px · inline",
+                          "content": "297 px · filename on one line",
                           "textGrowth": "fixed-width"
                         },
                         {
@@ -210913,6 +211387,12 @@
                               "width": 195,
                               "layout": "vertical",
                               "gap": 4,
+                              "padding": [
+                                5,
+                                0,
+                                0,
+                                0
+                              ],
                               "children": [
                                 {
                                   "type": "text",
@@ -210974,26 +211454,29 @@
                           "fontSize": "$font-meta",
                           "fontWeight": "$weight-normal",
                           "lineHeight": "$leading-meta",
-                          "content": "296 px · stacked",
+                          "content": "296 px · filename wraps",
                           "textGrowth": "fixed-width"
                         },
                         {
                           "id": "mVKJO",
                           "type": "ref",
                           "ref": "VreuL",
-                          "name": "Staged file · 296 px, keyboard focus",
+                          "name": "Staged file · 296 px, wraps alongside focused action",
                           "width": 296,
-                          "layout": "vertical",
-                          "alignItems": "start",
-                          "gap": 3,
                           "descendants": {
                             "L7OPm": {
                               "type": "frame",
                               "id": "qC8X5",
                               "name": "File name and optional issue",
-                              "width": "fill_container",
+                              "width": 194,
                               "layout": "vertical",
                               "gap": 4,
+                              "padding": [
+                                5,
+                                0,
+                                0,
+                                0
+                              ],
                               "children": [
                                 {
                                   "type": "text",
@@ -211036,6 +211519,163 @@
                           }
                         }
                       ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "eBdCI",
+              "name": "Media actions at intermediate width",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "z8Dx88",
+                  "name": "Photo details · wrapped actions",
+                  "width": "fill_container",
+                  "fill": "$ink-primary",
+                  "fontFamily": "$font-admin",
+                  "fontSize": "$font-panel",
+                  "fontWeight": "$weight-medium",
+                  "lineHeight": "$leading-panel",
+                  "content": "Photo details · wrapped actions",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "p3IsoF",
+                  "name": "Photo details",
+                  "width": 482,
+                  "fill": "$shell",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Ra8ja",
+                      "name": "Photo details",
+                      "width": "fill_container",
+                      "fill": "$ink-primary",
+                      "fontFamily": "$font-admin",
+                      "fontSize": "$font-panel",
+                      "fontWeight": "$weight-medium",
+                      "lineHeight": "$leading-panel",
+                      "content": "Photo details",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "id": "OzcBX",
+                      "type": "ref",
+                      "ref": "Y8uNrC",
+                      "name": "EditorActionGroup · Photo details",
+                      "variant": {
+                        "layout": "stacked"
+                      },
+                      "width": 450,
+                      "descendants": {
+                        "VynLE": {
+                          "type": "frame",
+                          "id": "lyVwD",
+                          "name": "Inline row in linked action group",
+                          "width": "fill_container",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "id": "zHcpw",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Download original",
+                              "variant": {
+                                "tone": "ordinary",
+                                "state": "rest",
+                                "size": "standard"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "l2sjq": {
+                                  "width": "fill_container"
+                                },
+                                "udvcb": {
+                                  "enabled": false
+                                },
+                                "FT6SR": {
+                                  "content": "Download original"
+                                },
+                                "QdlUV": {
+                                  "enabled": false
+                                }
+                              }
+                            },
+                            {
+                              "id": "UfxVg",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Set as cover",
+                              "variant": {
+                                "tone": "meaningful",
+                                "state": "rest",
+                                "size": "standard"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "kAUvj": {
+                                  "width": "fill_container"
+                                },
+                                "B3szK": {
+                                  "enabled": false
+                                },
+                                "K98UC": {
+                                  "content": "Set as cover"
+                                },
+                                "j1OxZ": {
+                                  "enabled": false
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        "OHC2M": {
+                          "type": "frame",
+                          "id": "s6J82B",
+                          "name": "Wrapped trailing destructive action",
+                          "width": "fill_container",
+                          "gap": 2,
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "id": "GhRtG",
+                              "type": "ref",
+                              "ref": "RSydl",
+                              "name": "Delete photo",
+                              "variant": {
+                                "tone": "destructive",
+                                "state": "rest",
+                                "size": "standard"
+                              },
+                              "width": 229,
+                              "descendants": {
+                                "tfuCX": {
+                                  "width": "fill_container"
+                                },
+                                "ZDk1J": {
+                                  "enabled": false
+                                },
+                                "Jrvz5": {
+                                  "content": "Delete photo"
+                                },
+                                "MWNbS": {
+                                  "enabled": false
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      }
                     }
                   ]
                 }
@@ -211632,83 +212272,93 @@
                           ]
                         },
                         {
-                          "type": "frame",
                           "id": "luwqU",
-                          "name": "Existing commands, supplied by Gallery",
-                          "width": "fill_container",
-                          "gap": 2,
-                          "alignItems": "center",
-                          "children": [
-                            {
-                              "id": "dZV1h",
+                          "type": "ref",
+                          "ref": "Y8uNrC",
+                          "name": "EditorActionGroup · Photo details",
+                          "variant": {
+                            "layout": "inline"
+                          },
+                          "width": 616,
+                          "descendants": {
+                            "lRiPD": {
+                              "id": "oAOQB",
                               "type": "ref",
                               "ref": "RSydl",
                               "name": "Download original",
                               "variant": {
                                 "tone": "ordinary",
                                 "state": "rest",
-                                "size": "inline"
+                                "size": "standard"
                               },
                               "width": "fit_content",
                               "descendants": {
-                                "uljDu": {
+                                "udvcb": {
                                   "enabled": false
                                 },
-                                "LlkTl": {
+                                "FT6SR": {
                                   "content": "Download original"
                                 },
-                                "T7BlLU": {
+                                "QdlUV": {
                                   "enabled": false
                                 }
                               }
                             },
-                            {
-                              "id": "DGbaL",
-                              "type": "ref",
-                              "ref": "RSydl",
-                              "name": "Set as cover",
-                              "variant": {
-                                "tone": "meaningful",
-                                "state": "rest",
-                                "size": "inline"
-                              },
-                              "width": "fit_content",
-                              "descendants": {
-                                "i7NESS": {
-                                  "enabled": false
+                            "J8rzZS": {
+                              "type": "frame",
+                              "id": "phP5F",
+                              "name": "Meaningful action and required destructive separation",
+                              "gap": 22,
+                              "children": [
+                                {
+                                  "id": "z3deb",
+                                  "type": "ref",
+                                  "ref": "RSydl",
+                                  "name": "Set as cover",
+                                  "variant": {
+                                    "tone": "meaningful",
+                                    "state": "rest",
+                                    "size": "standard"
+                                  },
+                                  "width": "fit_content",
+                                  "descendants": {
+                                    "B3szK": {
+                                      "enabled": false
+                                    },
+                                    "K98UC": {
+                                      "content": "Set as cover"
+                                    },
+                                    "j1OxZ": {
+                                      "enabled": false
+                                    }
+                                  }
                                 },
-                                "CIPGA": {
-                                  "content": "Set as cover"
-                                },
-                                "dsRYf": {
-                                  "enabled": false
+                                {
+                                  "id": "ULhYm",
+                                  "type": "ref",
+                                  "ref": "RSydl",
+                                  "name": "Delete photo",
+                                  "variant": {
+                                    "tone": "destructive",
+                                    "state": "rest",
+                                    "size": "standard"
+                                  },
+                                  "width": "fit_content",
+                                  "descendants": {
+                                    "ZDk1J": {
+                                      "enabled": false
+                                    },
+                                    "Jrvz5": {
+                                      "content": "Delete photo"
+                                    },
+                                    "MWNbS": {
+                                      "enabled": false
+                                    }
+                                  }
                                 }
-                              }
-                            },
-                            {
-                              "id": "c1usuY",
-                              "type": "ref",
-                              "ref": "RSydl",
-                              "name": "Delete photo",
-                              "variant": {
-                                "tone": "destructive",
-                                "state": "rest",
-                                "size": "inline"
-                              },
-                              "width": "fit_content",
-                              "descendants": {
-                                "dZR87": {
-                                  "enabled": false
-                                },
-                                "y37SZ": {
-                                  "content": "Delete photo"
-                                },
-                                "yCfy5": {
-                                  "enabled": false
-                                }
-                              }
+                              ]
                             }
-                          ]
+                          }
                         }
                       ]
                     },
@@ -212172,52 +212822,83 @@
                               ]
                             },
                             {
-                              "type": "frame",
                               "id": "l76BZ",
-                              "name": "Existing image controls",
+                              "type": "ref",
+                              "ref": "Y8uNrC",
+                              "name": "EditorActionGroup · Replace or remove saved image",
+                              "variant": {
+                                "layout": "stacked"
+                              },
                               "width": "fill_container",
-                              "layout": "vertical",
-                              "gap": 3,
-                              "children": [
-                                {
-                                  "id": "Hgr1E",
+                              "descendants": {
+                                "VynLE": {
+                                  "id": "fpFU2",
                                   "type": "ref",
-                                  "ref": "xppxy",
+                                  "ref": "RSydl",
                                   "name": "Replace image",
                                   "variant": {
-                                    "state": "optional"
+                                    "tone": "ordinary",
+                                    "state": "rest",
+                                    "size": "standard"
                                   },
-                                  "width": "fit_content",
+                                  "width": "fill_container",
                                   "descendants": {
-                                    "o4OER": {
+                                    "l2sjq": {
+                                      "width": "fill_container"
+                                    },
+                                    "udvcb": {
+                                      "type": "path",
+                                      "id": "B9SEI",
+                                      "name": "Glyph",
+                                      "width": 20,
+                                      "height": 20,
+                                      "stroke": "$command-neutral",
+                                      "strokeWidth": "$stroke-detail",
+                                      "strokeLinecap": "round",
+                                      "strokeLinejoin": "round",
+                                      "geometry": "M12 5l0 14m-7-7l14 0",
+                                      "viewBox": [
+                                        0,
+                                        0,
+                                        24,
+                                        24
+                                      ]
+                                    },
+                                    "FT6SR": {
                                       "content": "Replace image"
+                                    },
+                                    "QdlUV": {
+                                      "enabled": false
                                     }
                                   }
                                 },
-                                {
-                                  "id": "xA0DB",
+                                "OHC2M": {
+                                  "id": "KEcxC",
                                   "type": "ref",
                                   "ref": "RSydl",
                                   "name": "Remove image",
                                   "variant": {
-                                    "tone": "ordinary",
+                                    "tone": "destructive",
                                     "state": "rest",
-                                    "size": "inline"
+                                    "size": "standard"
                                   },
-                                  "width": "fit_content",
+                                  "width": "fill_container",
                                   "descendants": {
-                                    "uljDu": {
+                                    "tfuCX": {
+                                      "width": "fill_container"
+                                    },
+                                    "ZDk1J": {
                                       "enabled": false
                                     },
-                                    "LlkTl": {
+                                    "Jrvz5": {
                                       "content": "Remove image"
                                     },
-                                    "T7BlLU": {
+                                    "MWNbS": {
                                       "enabled": false
                                     }
                                   }
                                 }
-                              ]
+                              }
                             }
                           ]
                         },
@@ -212232,22 +212913,40 @@
                             {
                               "id": "IEMhe",
                               "type": "ref",
-                              "ref": "RSydl",
-                              "name": "Save image",
+                              "ref": "Y8uNrC",
+                              "name": "EditorActionGroup · Save image",
                               "variant": {
-                                "tone": "primary",
-                                "state": "rest",
-                                "size": "inline"
+                                "layout": "stacked"
                               },
-                              "width": "fit_content",
+                              "width": "fill_container",
                               "descendants": {
-                                "vlWAu": {
-                                  "enabled": false
+                                "VynLE": {
+                                  "id": "KeyIT",
+                                  "type": "ref",
+                                  "ref": "RSydl",
+                                  "name": "Save image",
+                                  "variant": {
+                                    "tone": "primary",
+                                    "state": "rest",
+                                    "size": "standard"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "bF0bd": {
+                                      "width": "fill_container"
+                                    },
+                                    "FvrBC": {
+                                      "enabled": false
+                                    },
+                                    "mhKpb": {
+                                      "content": "Save image"
+                                    },
+                                    "eY4Ph": {
+                                      "enabled": false
+                                    }
+                                  }
                                 },
-                                "UP5HD": {
-                                  "content": "Save image"
-                                },
-                                "hTd5K": {
+                                "OHC2M": {
                                   "enabled": false
                                 }
                               }
@@ -212325,22 +213024,40 @@
                             {
                               "id": "BsVEN",
                               "type": "ref",
-                              "ref": "RSydl",
-                              "name": "Save image",
+                              "ref": "Y8uNrC",
+                              "name": "EditorActionGroup · Save image",
                               "variant": {
-                                "tone": "primary",
-                                "state": "rest",
-                                "size": "inline"
+                                "layout": "stacked"
                               },
-                              "width": "fit_content",
+                              "width": "fill_container",
                               "descendants": {
-                                "vlWAu": {
-                                  "enabled": false
+                                "VynLE": {
+                                  "id": "OF0RH",
+                                  "type": "ref",
+                                  "ref": "RSydl",
+                                  "name": "Save image",
+                                  "variant": {
+                                    "tone": "primary",
+                                    "state": "rest",
+                                    "size": "standard"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "bF0bd": {
+                                      "width": "fill_container"
+                                    },
+                                    "FvrBC": {
+                                      "enabled": false
+                                    },
+                                    "mhKpb": {
+                                      "content": "Save image"
+                                    },
+                                    "eY4Ph": {
+                                      "enabled": false
+                                    }
+                                  }
                                 },
-                                "UP5HD": {
-                                  "content": "Save image"
-                                },
-                                "hTd5K": {
+                                "OHC2M": {
                                   "enabled": false
                                 }
                               }

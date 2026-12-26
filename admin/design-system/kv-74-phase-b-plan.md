@@ -74,7 +74,7 @@ The four independent Batch 5 responsibilities are recovered in **T**, **P**, **U
 
 **Batch E closed.** The owner accepted the [entry and anchored contracts](README.md#phase-b--level-1--batch-e--entry-and-anchored-primitives) with final corrections to the square input prefixes, approval badge, and translation popover spacing and metadata fit. E.00, E.01 and the A control frames record the result. E.02–E.03 and E.90 retain consumer and fit evidence. The managed editing assemblies retain their H review gate. The owner authorised continuing with the Level 1 media slice in M.
 
-**Batch M Level 1 review.** [The staged row and image preview](README.md#phase-b--level-1--batch-m--staged-and-previewed-media) are the two review candidates. M.00 and M.01 show the review units, and M.90 holds lifecycle, route, and fit evidence. The owner gate covers these two contracts. Route preparation remains gated behind Level 1 acceptance, and the gallery and route workflows remain with their consuming designs.
+**Batch M Level 1 review.** [The staged row and image preview](README.md#phase-b--level-1--batch-m--staged-and-previewed-media) are the two review candidates. M.00 and M.01 show the review units. M.90 holds lifecycle, route and fit evidence. The owner directed the global 24 × 24 px flag correction, use of approved button atoms and EditorActionGroup in media contexts, and first-line alignment for staged-file removal. The owner gate covers these two contracts. Route preparation remains gated behind Level 1 acceptance, and the gallery and route workflows remain with their consuming designs.
 
 | Batch and dependencies | Scope and approved directions | Showcases and acceptance boundary for independent verification |
 | --- | --- | --- |
