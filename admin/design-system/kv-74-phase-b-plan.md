@@ -76,7 +76,9 @@ The four independent Batch 5 responsibilities are recovered in **T**, **P**, **U
 
 **Batch M Level 1 closed.** The owner accepted the [staged row and image preview](README.md#phase-b--level-1--batch-m--staged-and-previewed-media) and selected option B for the shared Badge atom’s optional background. M.00 and M.01 record the accepted components. M.90 retains lifecycle, route and fit evidence. The owner authorised continuing directly with K Level 1. M3 route preparation remains behind full Level 1 acceptance and separate Level 2 authorisation.
 
-**Batch K Level 1 closed.** The owner accepted [MasterDetail](README.md#phase-b--level-1--batch-k--collection-with-selected-detail), including independent unsaved and validation states, the current theme tokens and the final list and Save copy. K.00 and K.01 show the accepted layout and its Cards and Stays usage. K.90 retains the master and the breakpoint, sizing, state and caller evidence. Work pauses at this checkpoint. Level 2 requires full Level 1 acceptance and separate authorisation.
+**Batch K Level 1 closed.** The owner accepted [MasterDetail](README.md#phase-b--level-1--batch-k--collection-with-selected-detail), including independent unsaved and validation states, the current theme tokens and the final list and Save copy. K.00 and K.01 show the accepted layout and its Cards and Stays usage. K.90 retains the master and the breakpoint, sizing, state and caller evidence.
+
+**Batch U Level 2 closed. Batch G authorised for visual review.** The owner accepted [Ordered collections and find](README.md#phase-b--level-2--batch-u--ordered-collections-and-find), including the visible control alignment at the shared sources, the transparent 4 px Table row gaps, and the [375 px minimum supported viewport](foundations.md#responsive-layout). Batch G covers editor layout and orientation using the approved Level 1 components.
 
 | Batch and dependencies | Scope and approved directions | Showcases and acceptance boundary for independent verification |
 | --- | --- | --- |

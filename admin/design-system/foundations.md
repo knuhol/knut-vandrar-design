@@ -28,6 +28,12 @@ Use regular 400 and medium 500. Primary foreground is `#F1F4F4`, supporting fore
 
 Use the documented Tabler vocabulary. Detail icons are 20 px with 1.8 px strokes. Standard icons are 24 px with 2 px strokes. Centre the viewBox without a global scale multiplier. Align a multiline label’s icon to its first line. Preserve the eye, pencil, lock and shield distinctions, and the blue pencil for both write grants. Distinguish planned geometry, recorded files, live telemetry, imported files and automation sources. A user-selected tag or achievement glyph identifies the record. Region remains outside the canonical Standard Admin vocabulary. See PDF pages 21–22 for the symbol mappings.
 
+## Responsive layout
+
+The minimum supported Standard Admin viewport width is **375 CSS px**. Verify responsive compositions at that viewport inside their real page hierarchy. Use the width remaining after shell, section and panel insets to decide how each component reflows. Preserve the established control sizes, touch targets and keyboard focus clearance.
+
+Align Button faces and Select contours to their layout tracks. The 3 px keyboard focus ring and 2 px clearance paint outside the control without adding layout padding. Keep room for the ring around the control. Compact buttons retain their 44 px hit target around the 40 px face.
+
 ## Surfaces, identity and fields
 
 | Surface | Colour | Usage |
