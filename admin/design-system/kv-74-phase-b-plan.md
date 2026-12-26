@@ -72,7 +72,7 @@ The four independent Batch 5 responsibilities are recovered in **T**, **P**, **U
 
 **Batch P closed.** The owner accepted the [applied options and scoped read/recovery review](README.md#phase-b--level-1--batch-p--applied-options-and-read-recovery) at `3def04b` without changes. R8 defines the accepted Level 1 `AppliedOptions`. O5 uses the established initial loader, inline feedback and compact recovery layout at existing read scopes. The options dialog stays in J. The owner authorised continuing with E.
 
-**Batch E revised for final review.** The [entry and anchored contracts](README.md#phase-b--level-1--batch-e--entry-and-anchored-primitives) propose the Markdown-only `EditingTextField` and `AnchoredPopover` at Level 1. The existing TextField, Switch and TranslationStatus atoms carry the owner’s targeted corrections. Scalar, date, rating, month, choice and query controls remain with their current owners. The managed field, translation and wand assemblies retain their H review gate. E.00, E.01 and the A review frame form the owner review. E.02–E.03 and E.90 retain consumer and fit evidence.
+**Batch E closed.** The owner accepted the [entry and anchored contracts](README.md#phase-b--level-1--batch-e--entry-and-anchored-primitives) with final corrections to the square input prefixes, approval badge, and translation popover spacing and metadata fit. E.00, E.01 and the A control frames record the result. E.02–E.03 and E.90 retain consumer and fit evidence. The managed editing assemblies retain their H review gate. The owner authorised continuing with the Level 1 media slice in M.
 
 | Batch and dependencies | Scope and approved directions | Showcases and acceptance boundary for independent verification |
 | --- | --- | --- |

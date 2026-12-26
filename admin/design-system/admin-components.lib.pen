@@ -33605,11 +33605,10 @@
                                       "x": 1,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 47,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         3,
                                         0,
@@ -33794,11 +33793,10 @@
                                       "x": 2,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -33978,11 +33976,10 @@
                                       "x": 1,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 47,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         3,
                                         0,
@@ -34167,11 +34164,10 @@
                                       "x": 2,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -34356,11 +34352,10 @@
                                       "x": 1,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 47,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         3,
                                         0,
@@ -34550,11 +34545,10 @@
                                       "x": 2,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -34734,11 +34728,10 @@
                                       "x": 2,
                                       "y": 2,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 44,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -34918,11 +34911,10 @@
                                       "x": 2,
                                       "y": 2,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 44,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -35107,11 +35099,10 @@
                                       "x": 2,
                                       "y": 2,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 44,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -35296,11 +35287,10 @@
                                       "x": 2,
                                       "y": 2,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 44,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -35480,11 +35470,10 @@
                                       "x": 1,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 47,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         3,
                                         0,
@@ -35669,11 +35658,10 @@
                                       "x": 2,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -35853,11 +35841,10 @@
                                       "x": 1,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 47,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         3,
                                         0,
@@ -36060,11 +36047,10 @@
                                       "x": 2,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -37673,11 +37659,10 @@
                                       "x": 1,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 47,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         3,
                                         0,
@@ -37844,11 +37829,10 @@
                                       "x": 2,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -38010,11 +37994,10 @@
                                       "x": 1,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 47,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         3,
                                         0,
@@ -38181,11 +38164,10 @@
                                       "x": 2,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -38352,11 +38334,10 @@
                                       "x": 1,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 47,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         3,
                                         0,
@@ -38528,11 +38509,10 @@
                                       "x": 2,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -38694,11 +38674,10 @@
                                       "x": 2,
                                       "y": 2,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 44,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -38860,11 +38839,10 @@
                                       "x": 2,
                                       "y": 2,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 44,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -39031,11 +39009,10 @@
                                       "x": 2,
                                       "y": 2,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 44,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -39202,11 +39179,10 @@
                                       "x": 2,
                                       "y": 2,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 44,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -39368,11 +39344,10 @@
                                       "x": 1,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 47,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         3,
                                         0,
@@ -39539,11 +39514,10 @@
                                       "x": 2,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -39705,11 +39679,10 @@
                                       "x": 1,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 47,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         3,
                                         0,
@@ -39894,11 +39867,10 @@
                                       "x": 2,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -40078,11 +40050,10 @@
                                       "x": 1,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 47,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         3,
                                         0,
@@ -40249,11 +40220,10 @@
                                       "x": 2,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -40415,11 +40385,10 @@
                                       "x": 1,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 47,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         3,
                                         0,
@@ -40586,11 +40555,10 @@
                                       "x": 2,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -40757,11 +40725,10 @@
                                       "x": 1,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 47,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         3,
                                         0,
@@ -40933,11 +40900,10 @@
                                       "x": 2,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -41099,11 +41065,10 @@
                                       "x": 2,
                                       "y": 2,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 44,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -41265,11 +41230,10 @@
                                       "x": 2,
                                       "y": 2,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 44,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -41436,11 +41400,10 @@
                                       "x": 2,
                                       "y": 2,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 44,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -41607,11 +41570,10 @@
                                       "x": 2,
                                       "y": 2,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 44,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -41773,11 +41735,10 @@
                                       "x": 1,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 47,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         3,
                                         0,
@@ -41944,11 +41905,10 @@
                                       "x": 2,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -42110,11 +42070,10 @@
                                       "x": 1,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 47,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         3,
                                         0,
@@ -42299,11 +42258,10 @@
                                       "x": 2,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -42483,11 +42441,10 @@
                                       "x": 1,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 47,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         3,
                                         0,
@@ -42636,11 +42593,10 @@
                                       "x": 2,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -42784,11 +42740,10 @@
                                       "x": 1,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 47,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         3,
                                         0,
@@ -42937,11 +42892,10 @@
                                       "x": 2,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -43090,11 +43044,10 @@
                                       "x": 1,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 47,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         3,
                                         0,
@@ -43248,11 +43201,10 @@
                                       "x": 2,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -43396,11 +43348,10 @@
                                       "x": 2,
                                       "y": 2,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 44,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -43544,11 +43495,10 @@
                                       "x": 2,
                                       "y": 2,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 44,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -43697,11 +43647,10 @@
                                       "x": 2,
                                       "y": 2,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 44,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -43850,11 +43799,10 @@
                                       "x": 2,
                                       "y": 2,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 44,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -43998,11 +43946,10 @@
                                       "x": 1,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 47,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         3,
                                         0,
@@ -44151,11 +44098,10 @@
                                       "x": 2,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -44299,11 +44245,10 @@
                                       "x": 1,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 47,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         3,
                                         0,
@@ -44470,11 +44415,10 @@
                                       "x": 2,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -44636,11 +44580,10 @@
                                       "x": 1,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 47,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         3,
                                         0,
@@ -44807,11 +44750,10 @@
                                       "x": 2,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -44973,11 +44915,10 @@
                                       "x": 1,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 47,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         3,
                                         0,
@@ -45144,11 +45085,10 @@
                                       "x": 2,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -45315,11 +45255,10 @@
                                       "x": 1,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 47,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         3,
                                         0,
@@ -45491,11 +45430,10 @@
                                       "x": 2,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -45657,11 +45595,10 @@
                                       "x": 2,
                                       "y": 2,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 44,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -45823,11 +45760,10 @@
                                       "x": 2,
                                       "y": 2,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 44,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -45994,11 +45930,10 @@
                                       "x": 2,
                                       "y": 2,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 44,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -46165,11 +46100,10 @@
                                       "x": 2,
                                       "y": 2,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 44,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -46331,11 +46265,10 @@
                                       "x": 1,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 47,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         3,
                                         0,
@@ -46502,11 +46435,10 @@
                                       "x": 2,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -46668,11 +46600,10 @@
                                       "x": 1,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 47,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         3,
                                         0,
@@ -46839,11 +46770,10 @@
                                       "x": 2,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -47005,11 +46935,10 @@
                                       "x": 1,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 47,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         3,
                                         0,
@@ -47176,11 +47105,10 @@
                                       "x": 2,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -47342,11 +47270,10 @@
                                       "x": 1,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 47,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         3,
                                         0,
@@ -47513,11 +47440,10 @@
                                       "x": 2,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -47684,11 +47610,10 @@
                                       "x": 1,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 47,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         3,
                                         0,
@@ -47860,11 +47785,10 @@
                                       "x": 2,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -48026,11 +47950,10 @@
                                       "x": 2,
                                       "y": 2,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 44,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -48192,11 +48115,10 @@
                                       "x": 2,
                                       "y": 2,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 44,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -48363,11 +48285,10 @@
                                       "x": 2,
                                       "y": 2,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 44,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -48534,11 +48455,10 @@
                                       "x": 2,
                                       "y": 2,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 44,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -48700,11 +48620,10 @@
                                       "x": 1,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 47,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         3,
                                         0,
@@ -48871,11 +48790,10 @@
                                       "x": 2,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -49037,11 +48955,10 @@
                                       "x": 1,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 47,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         3,
                                         0,
@@ -49208,11 +49125,10 @@
                                       "x": 2,
                                       "y": 1,
                                       "name": "Square prefix surface",
-                                      "enabled": false,
                                       "layoutPosition": "absolute",
                                       "width": 46,
                                       "height": 46,
-                                      "fill": "$shell",
+                                      "fill": "$field-outline",
                                       "cornerRadius": [
                                         2,
                                         0,
@@ -67860,7 +67776,7 @@
                           "strokeWidth": "$stroke-standard",
                           "strokeLinecap": "round",
                           "strokeLinejoin": "round",
-                          "geometry": "M3 12a9 9 0 1 0 18 0 9 9 0 1 0-18 0",
+                          "geometry": "M8.56 3.69a9 9 0 0 0-2.92 1.95m-1.95 2.92a9 9 0 0 0-0.69 3.44m0.69 3.44a9 9 0 0 0 1.95 2.92m2.92 1.95a9 9 0 0 0 3.44 0.69m3.44-0.69a9 9 0 0 0 2.92-1.95m1.95-2.92a9 9 0 0 0 0.69-3.44m-0.69-3.44a9 9 0 0 0-1.95-2.92m-2.92-1.95a9 9 0 0 0-3.44-0.69",
                           "viewBox": [
                             0,
                             0,
@@ -72967,7 +72883,9 @@
                                       "enabled": true
                                     },
                                     "v5aSD": {
-                                      "fill": "$shell"
+                                      "fill": "$field-outline",
+                                      "enabled": true,
+                                      "opacity": 1
                                     },
                                     "fm6it": {
                                       "enabled": false
@@ -72990,6 +72908,16 @@
                                           "name": "Existing language identity",
                                           "variant": {
                                             "locale": "cs"
+                                          },
+                                          "width": 24,
+                                          "height": 24,
+                                          "cornerRadius": 12,
+                                          "descendants": {
+                                            "p0poZt": {
+                                              "width": 24,
+                                              "height": 24,
+                                              "cornerRadius": 12
+                                            }
                                           }
                                         }
                                       ]
@@ -73077,7 +73005,9 @@
                                       "enabled": true
                                     },
                                     "KcIQx": {
-                                      "fill": "$shell"
+                                      "fill": "$field-outline",
+                                      "enabled": true,
+                                      "opacity": 1
                                     },
                                     "eVahU": {
                                       "enabled": false
@@ -73100,6 +73030,16 @@
                                           "name": "Existing language identity",
                                           "variant": {
                                             "locale": "sv"
+                                          },
+                                          "width": 24,
+                                          "height": 24,
+                                          "cornerRadius": 12,
+                                          "descendants": {
+                                            "A6Men": {
+                                              "width": 24,
+                                              "height": 24,
+                                              "cornerRadius": 12
+                                            }
                                           }
                                         }
                                       ]
@@ -73197,7 +73137,9 @@
                                       "enabled": true
                                     },
                                     "A9mTaQ": {
-                                      "fill": "$shell"
+                                      "fill": "$field-outline",
+                                      "enabled": true,
+                                      "opacity": 1
                                     },
                                     "F5EYZF": {
                                       "enabled": false
@@ -73220,6 +73162,16 @@
                                           "name": "Existing language identity",
                                           "variant": {
                                             "locale": "en"
+                                          },
+                                          "width": 24,
+                                          "height": 24,
+                                          "cornerRadius": 12,
+                                          "descendants": {
+                                            "bYR0S": {
+                                              "width": 24,
+                                              "height": 24,
+                                              "cornerRadius": 12
+                                            }
                                           }
                                         }
                                       ]
@@ -73307,7 +73259,9 @@
                                       "enabled": true
                                     },
                                     "r2tRKJ": {
-                                      "fill": "$surface-disabled"
+                                      "fill": "$field-outline",
+                                      "enabled": true,
+                                      "opacity": 1
                                     },
                                     "brO6g": {
                                       "enabled": false
@@ -73331,7 +73285,17 @@
                                           "variant": {
                                             "locale": "sv"
                                           },
-                                          "opacity": "$general-disabled-opacity"
+                                          "opacity": "$general-disabled-opacity",
+                                          "width": 24,
+                                          "height": 24,
+                                          "cornerRadius": 12,
+                                          "descendants": {
+                                            "A6Men": {
+                                              "width": 24,
+                                              "height": 24,
+                                              "cornerRadius": 12
+                                            }
+                                          }
                                         }
                                       ]
                                     },
@@ -74444,7 +74408,9 @@
                                   "enabled": true
                                 },
                                 "zJXqu": {
-                                  "fill": "$shell"
+                                  "fill": "$field-outline",
+                                  "enabled": true,
+                                  "opacity": 1
                                 },
                                 "X4c3eV": {
                                   "enabled": false
@@ -74671,6 +74637,16 @@
                                       "name": "Existing language identity",
                                       "variant": {
                                         "locale": "sv"
+                                      },
+                                      "width": 24,
+                                      "height": 24,
+                                      "cornerRadius": 12,
+                                      "descendants": {
+                                        "A6Men": {
+                                          "width": 24,
+                                          "height": 24,
+                                          "cornerRadius": 12
+                                        }
                                       }
                                     }
                                   ]
@@ -74838,6 +74814,16 @@
                                       "name": "Existing language identity",
                                       "variant": {
                                         "locale": "sv"
+                                      },
+                                      "width": 24,
+                                      "height": 24,
+                                      "cornerRadius": 12,
+                                      "descendants": {
+                                        "A6Men": {
+                                          "width": 24,
+                                          "height": 24,
+                                          "cornerRadius": 12
+                                        }
                                       }
                                     }
                                   ]
@@ -74979,6 +74965,16 @@
                                       "name": "Existing language identity",
                                       "variant": {
                                         "locale": "sv"
+                                      },
+                                      "width": 24,
+                                      "height": 24,
+                                      "cornerRadius": 12,
+                                      "descendants": {
+                                        "A6Men": {
+                                          "width": 24,
+                                          "height": 24,
+                                          "cornerRadius": 12
+                                        }
                                       }
                                     }
                                   ]
@@ -75143,6 +75139,16 @@
                                       "name": "Existing language identity",
                                       "variant": {
                                         "locale": "sv"
+                                      },
+                                      "width": 24,
+                                      "height": 24,
+                                      "cornerRadius": 12,
+                                      "descendants": {
+                                        "A6Men": {
+                                          "width": 24,
+                                          "height": 24,
+                                          "cornerRadius": 12
+                                        }
                                       }
                                     }
                                   ]
@@ -75288,7 +75294,17 @@
                                       "variant": {
                                         "locale": "sv"
                                       },
-                                      "opacity": "$general-disabled-opacity"
+                                      "opacity": "$general-disabled-opacity",
+                                      "width": 24,
+                                      "height": 24,
+                                      "cornerRadius": 12,
+                                      "descendants": {
+                                        "A6Men": {
+                                          "width": 24,
+                                          "height": 24,
+                                          "cornerRadius": 12
+                                        }
+                                      }
                                     }
                                   ]
                                 },
@@ -75430,6 +75446,16 @@
                                       "name": "Existing language identity",
                                       "variant": {
                                         "locale": "sv"
+                                      },
+                                      "width": 24,
+                                      "height": 24,
+                                      "cornerRadius": 12,
+                                      "descendants": {
+                                        "A6Men": {
+                                          "width": 24,
+                                          "height": 24,
+                                          "cornerRadius": 12
+                                        }
                                       }
                                     }
                                   ]
@@ -196353,13 +196379,13 @@
             {
               "type": "frame",
               "id": "r85J4d",
-              "name": "EditingTextField · Markdown [B · Level 1 · Batch E · proposed]",
+              "name": "EditingTextField · Markdown [B · Level 1 · Batch E · accepted]",
               "metadata": {
                 "type": "design-system",
                 "classification": "B",
                 "level": 1,
                 "batch": "E",
-                "approval": "proposal",
+                "approval": "accepted",
                 "exportName": "EditingTextField",
                 "purpose": "Markdown input with optional inline rendered preview"
               },
@@ -196494,13 +196520,13 @@
             {
               "type": "frame",
               "id": "MCnhf",
-              "name": "AnchoredPopover [B · Level 1 · Batch E · proposed]",
+              "name": "AnchoredPopover [B · Level 1 · Batch E · accepted]",
               "metadata": {
                 "type": "design-system",
                 "classification": "B",
                 "level": 1,
                 "batch": "E",
-                "approval": "proposal",
+                "approval": "accepted",
                 "exportName": "AnchoredPopover"
               },
               "width": 352,
@@ -196517,7 +196543,7 @@
                   "name": "Arbitrary popup content",
                   "width": "fill_container",
                   "layout": "vertical",
-                  "gap": 8,
+                  "gap": 5,
                   "slot": [],
                   "children": [
                     {
@@ -196526,7 +196552,7 @@
                       "name": "Language title and approval controls",
                       "width": "fill_container",
                       "layout": "vertical",
-                      "gap": -6,
+                      "gap": 2,
                       "children": [
                         {
                           "type": "frame",
@@ -196600,7 +196626,7 @@
                           },
                           "width": "fill_container",
                           "layout": "vertical",
-                          "gap": 3,
+                          "gap": 11,
                           "children": [
                             {
                               "id": "QprWi",
@@ -196674,7 +196700,7 @@
                               "type": "text",
                               "id": "QdXIf",
                               "name": "Freshness",
-                              "width": 124,
+                              "width": 128,
                               "fill": "$ink-secondary",
                               "fontFamily": "$font-admin",
                               "fontSize": "$font-meta",
@@ -196712,7 +196738,7 @@
                               "type": "text",
                               "id": "cVHBt",
                               "name": "AI configuration",
-                              "width": 124,
+                              "width": 128,
                               "fill": "$ink-secondary",
                               "fontFamily": "$font-admin",
                               "fontSize": "$font-meta",
@@ -196750,7 +196776,7 @@
                               "type": "text",
                               "id": "NuINb",
                               "name": "Model",
-                              "width": 124,
+                              "width": 128,
                               "fill": "$ink-secondary",
                               "fontFamily": "$font-admin",
                               "fontSize": "$font-meta",
@@ -196788,7 +196814,7 @@
                               "type": "text",
                               "id": "i5SBEB",
                               "name": "Generated at",
-                              "width": 124,
+                              "width": 128,
                               "fill": "$ink-secondary",
                               "fontFamily": "$font-admin",
                               "fontSize": "$font-meta",
@@ -196893,7 +196919,7 @@
                               "width": "fill_container",
                               "height": "fill_container",
                               "layout": "vertical",
-                              "gap": 8,
+                              "gap": 5,
                               "clip": true,
                               "children": [
                                 {
@@ -196902,7 +196928,7 @@
                                   "name": "Language title and approval controls",
                                   "width": "fill_container",
                                   "layout": "vertical",
-                                  "gap": -6,
+                                  "gap": 2,
                                   "children": [
                                     {
                                       "type": "frame",
@@ -196976,7 +197002,7 @@
                                       },
                                       "width": "fill_container",
                                       "layout": "vertical",
-                                      "gap": 3,
+                                      "gap": 11,
                                       "children": [
                                         {
                                           "id": "jvhTi",
@@ -197050,7 +197076,7 @@
                                           "type": "text",
                                           "id": "mGbxC",
                                           "name": "Freshness",
-                                          "width": 124,
+                                          "width": 128,
                                           "fill": "$ink-secondary",
                                           "fontFamily": "$font-admin",
                                           "fontSize": "$font-meta",
@@ -197088,7 +197114,7 @@
                                           "type": "text",
                                           "id": "OK2dY",
                                           "name": "AI configuration",
-                                          "width": 124,
+                                          "width": 128,
                                           "fill": "$ink-secondary",
                                           "fontFamily": "$font-admin",
                                           "fontSize": "$font-meta",
@@ -197126,7 +197152,7 @@
                                           "type": "text",
                                           "id": "lH7pA",
                                           "name": "Model",
-                                          "width": 124,
+                                          "width": 128,
                                           "fill": "$ink-secondary",
                                           "fontFamily": "$font-admin",
                                           "fontSize": "$font-meta",
@@ -197164,7 +197190,7 @@
                                           "type": "text",
                                           "id": "P8D9Tt",
                                           "name": "Generated at",
-                                          "width": 124,
+                                          "width": 128,
                                           "fill": "$ink-secondary",
                                           "fontFamily": "$font-admin",
                                           "fontSize": "$font-meta",
@@ -198956,7 +198982,9 @@
                                   "enabled": true
                                 },
                                 "zJXqu": {
-                                  "fill": "$shell"
+                                  "fill": "$field-outline",
+                                  "enabled": true,
+                                  "opacity": 1
                                 },
                                 "X4c3eV": {
                                   "enabled": false
@@ -199151,7 +199179,7 @@
                               "name": "Arbitrary popup content",
                               "width": "fill_container",
                               "layout": "vertical",
-                              "gap": 8,
+                              "gap": 5,
                               "children": [
                                 {
                                   "type": "frame",
@@ -199159,7 +199187,7 @@
                                   "name": "Language title and approval controls",
                                   "width": "fill_container",
                                   "layout": "vertical",
-                                  "gap": -6,
+                                  "gap": 2,
                                   "children": [
                                     {
                                       "type": "frame",
@@ -199233,7 +199261,7 @@
                                       },
                                       "width": "fill_container",
                                       "layout": "vertical",
-                                      "gap": 3,
+                                      "gap": 11,
                                       "children": [
                                         {
                                           "id": "gPGDS",
@@ -199307,7 +199335,7 @@
                                           "type": "text",
                                           "id": "dllkV",
                                           "name": "Freshness",
-                                          "width": 124,
+                                          "width": 128,
                                           "fill": "$ink-secondary",
                                           "fontFamily": "$font-admin",
                                           "fontSize": "$font-meta",
@@ -199345,7 +199373,7 @@
                                           "type": "text",
                                           "id": "Kbem5",
                                           "name": "AI configuration",
-                                          "width": 124,
+                                          "width": 128,
                                           "fill": "$ink-secondary",
                                           "fontFamily": "$font-admin",
                                           "fontSize": "$font-meta",
@@ -199383,7 +199411,7 @@
                                           "type": "text",
                                           "id": "PBj1Y",
                                           "name": "Model",
-                                          "width": 124,
+                                          "width": 128,
                                           "fill": "$ink-secondary",
                                           "fontFamily": "$font-admin",
                                           "fontSize": "$font-meta",
@@ -199421,7 +199449,7 @@
                                           "type": "text",
                                           "id": "i9DqS4",
                                           "name": "Generated at",
-                                          "width": 124,
+                                          "width": 128,
                                           "fill": "$ink-secondary",
                                           "fontFamily": "$font-admin",
                                           "fontSize": "$font-meta",
@@ -199689,7 +199717,7 @@
                           "descendants": {
                             "c9tG1": {
                               "type": "frame",
-                              "id": "JoO2C",
+                              "id": "n43XU",
                               "name": "Visible popup content viewport",
                               "width": "fill_container",
                               "height": "fill_container",
@@ -199698,26 +199726,26 @@
                               "children": [
                                 {
                                   "type": "frame",
-                                  "id": "zv3lC",
+                                  "id": "RV3R6",
                                   "x": 0,
-                                  "y": -77,
+                                  "y": -64,
                                   "name": "Scrolled content",
                                   "layoutPosition": "absolute",
                                   "width": 304,
                                   "layout": "vertical",
-                                  "gap": 8,
+                                  "gap": 5,
                                   "children": [
                                     {
                                       "type": "frame",
-                                      "id": "TJsyi",
+                                      "id": "YRaVf",
                                       "name": "Language title and approval controls",
                                       "width": "fill_container",
                                       "layout": "vertical",
-                                      "gap": -6,
+                                      "gap": 2,
                                       "children": [
                                         {
                                           "type": "frame",
-                                          "id": "lOMmD",
+                                          "id": "X9otGk",
                                           "name": "Language identity and protection",
                                           "width": "fill_container",
                                           "gap": 8,
@@ -199725,14 +199753,14 @@
                                           "children": [
                                             {
                                               "type": "frame",
-                                              "id": "gYutG",
+                                              "id": "JjWCB",
                                               "name": "Swedish language identity",
                                               "width": "fill_container",
                                               "gap": 8,
                                               "alignItems": "center",
                                               "children": [
                                                 {
-                                                  "id": "T7eOc",
+                                                  "id": "T2NUAm",
                                                   "type": "ref",
                                                   "ref": "I2Hvz",
                                                   "name": "sv",
@@ -199742,7 +199770,7 @@
                                                 },
                                                 {
                                                   "type": "text",
-                                                  "id": "a7TBH",
+                                                  "id": "G4eV3",
                                                   "name": "Swedish",
                                                   "width": "fill_container",
                                                   "fill": "$ink-primary",
@@ -199756,7 +199784,7 @@
                                               ]
                                             },
                                             {
-                                              "id": "t6Fpr6",
+                                              "id": "X13zn",
                                               "type": "ref",
                                               "ref": "z9Qhw0",
                                               "name": "Protected switch",
@@ -199778,7 +199806,7 @@
                                         },
                                         {
                                           "type": "frame",
-                                          "id": "r8nLZ8",
+                                          "id": "Ct0Xr",
                                           "name": "Approval status and corresponding action",
                                           "metadata": {
                                             "type": "e-approval-stack",
@@ -199787,10 +199815,10 @@
                                           },
                                           "width": "fill_container",
                                           "layout": "vertical",
-                                          "gap": 3,
+                                          "gap": 11,
                                           "children": [
                                             {
-                                              "id": "M7buee",
+                                              "id": "OWQAO",
                                               "type": "ref",
                                               "ref": "Ismk4",
                                               "name": "Translation approval · Not approved",
@@ -199801,7 +199829,7 @@
                                             },
                                             {
                                               "type": "frame",
-                                              "id": "e3oUF",
+                                              "id": "xvEoG",
                                               "name": "Approval action and existing focus clearance",
                                               "width": "fill_container",
                                               "layout": "vertical",
@@ -199811,7 +199839,7 @@
                                               ],
                                               "children": [
                                                 {
-                                                  "id": "skkJ2",
+                                                  "id": "l6mKBU",
                                                   "type": "ref",
                                                   "ref": "RSydl",
                                                   "name": "Approve",
@@ -199841,7 +199869,7 @@
                                     },
                                     {
                                       "type": "frame",
-                                      "id": "XBhq1",
+                                      "id": "Y0Ah0F",
                                       "name": "Standard informational pairs",
                                       "width": "fill_container",
                                       "layout": "vertical",
@@ -199849,7 +199877,7 @@
                                       "children": [
                                         {
                                           "type": "frame",
-                                          "id": "DvUzs",
+                                          "id": "a9SDw",
                                           "name": "Freshness",
                                           "metadata": {
                                             "type": "info-pair"
@@ -199859,9 +199887,9 @@
                                           "children": [
                                             {
                                               "type": "text",
-                                              "id": "Qb9lk",
+                                              "id": "J5d5tv",
                                               "name": "Freshness",
-                                              "width": 124,
+                                              "width": 128,
                                               "fill": "$ink-secondary",
                                               "fontFamily": "$font-admin",
                                               "fontSize": "$font-meta",
@@ -199872,7 +199900,7 @@
                                             },
                                             {
                                               "type": "text",
-                                              "id": "BjKqt",
+                                              "id": "cPW95",
                                               "name": "Current",
                                               "width": "fill_container",
                                               "fill": "$ink-primary",
@@ -199887,7 +199915,7 @@
                                         },
                                         {
                                           "type": "frame",
-                                          "id": "l9euwc",
+                                          "id": "AJ2U3",
                                           "name": "AI configuration",
                                           "metadata": {
                                             "type": "info-pair"
@@ -199897,9 +199925,9 @@
                                           "children": [
                                             {
                                               "type": "text",
-                                              "id": "D51Yk7",
+                                              "id": "Clytd",
                                               "name": "AI configuration",
-                                              "width": 124,
+                                              "width": 128,
                                               "fill": "$ink-secondary",
                                               "fontFamily": "$font-admin",
                                               "fontSize": "$font-meta",
@@ -199910,7 +199938,7 @@
                                             },
                                             {
                                               "type": "text",
-                                              "id": "AuTP2",
+                                              "id": "eJfOK",
                                               "name": "Default Swedish",
                                               "width": "fill_container",
                                               "fill": "$ink-primary",
@@ -199925,7 +199953,7 @@
                                         },
                                         {
                                           "type": "frame",
-                                          "id": "sQHIF",
+                                          "id": "qiqtc",
                                           "name": "Model",
                                           "metadata": {
                                             "type": "info-pair"
@@ -199935,9 +199963,9 @@
                                           "children": [
                                             {
                                               "type": "text",
-                                              "id": "W5sZkq",
+                                              "id": "Xm9hJ",
                                               "name": "Model",
-                                              "width": 124,
+                                              "width": 128,
                                               "fill": "$ink-secondary",
                                               "fontFamily": "$font-admin",
                                               "fontSize": "$font-meta",
@@ -199948,7 +199976,7 @@
                                             },
                                             {
                                               "type": "text",
-                                              "id": "H6Oqe",
+                                              "id": "ty3Me",
                                               "name": "OpenAI · gpt-5.2",
                                               "width": "fill_container",
                                               "fill": "$ink-primary",
@@ -199963,7 +199991,7 @@
                                         },
                                         {
                                           "type": "frame",
-                                          "id": "wu5XR",
+                                          "id": "x2Ek8R",
                                           "name": "Generated at",
                                           "metadata": {
                                             "type": "info-pair"
@@ -199973,9 +200001,9 @@
                                           "children": [
                                             {
                                               "type": "text",
-                                              "id": "x2TTL",
+                                              "id": "uQkWf",
                                               "name": "Generated at",
-                                              "width": 124,
+                                              "width": 128,
                                               "fill": "$ink-secondary",
                                               "fontFamily": "$font-admin",
                                               "fontSize": "$font-meta",
@@ -199986,7 +200014,7 @@
                                             },
                                             {
                                               "type": "text",
-                                              "id": "Y5x5Sc",
+                                              "id": "ezD9A",
                                               "name": "17 Dec 2026, 14:32",
                                               "width": "fill_container",
                                               "fill": "$ink-primary",
@@ -200636,7 +200664,9 @@
                               "enabled": true
                             },
                             "cnjDP": {
-                              "fill": "$shell"
+                              "fill": "$field-outline",
+                              "enabled": true,
+                              "opacity": 1
                             },
                             "Z9weK": {
                               "enabled": false
@@ -200659,6 +200689,16 @@
                                   "name": "Existing language identity",
                                   "variant": {
                                     "locale": "cs"
+                                  },
+                                  "width": 24,
+                                  "height": 24,
+                                  "cornerRadius": 12,
+                                  "descendants": {
+                                    "p0poZt": {
+                                      "width": 24,
+                                      "height": 24,
+                                      "cornerRadius": 12
+                                    }
                                   }
                                 }
                               ]
@@ -200769,7 +200809,17 @@
                                   "variant": {
                                     "locale": "sv"
                                   },
-                                  "opacity": "$general-disabled-opacity"
+                                  "opacity": "$general-disabled-opacity",
+                                  "width": 24,
+                                  "height": 24,
+                                  "cornerRadius": 12,
+                                  "descendants": {
+                                    "A6Men": {
+                                      "width": 24,
+                                      "height": 24,
+                                      "cornerRadius": 12
+                                    }
+                                  }
                                 }
                               ]
                             },
@@ -200854,7 +200904,9 @@
                               "enabled": true
                             },
                             "kcZs0": {
-                              "fill": "$shell"
+                              "fill": "$field-outline",
+                              "enabled": true,
+                              "opacity": 1
                             },
                             "X9hr9": {
                               "enabled": false
@@ -200877,6 +200929,16 @@
                                   "name": "Existing language identity",
                                   "variant": {
                                     "locale": "cs"
+                                  },
+                                  "width": 24,
+                                  "height": 24,
+                                  "cornerRadius": 12,
+                                  "descendants": {
+                                    "p0poZt": {
+                                      "width": 24,
+                                      "height": 24,
+                                      "cornerRadius": 12
+                                    }
                                   }
                                 }
                               ]
@@ -201567,7 +201629,7 @@
                               "name": "Arbitrary popup content",
                               "width": "fill_container",
                               "layout": "vertical",
-                              "gap": 8,
+                              "gap": 5,
                               "children": [
                                 {
                                   "type": "frame",
@@ -201575,7 +201637,7 @@
                                   "name": "Language title and approval controls",
                                   "width": "fill_container",
                                   "layout": "vertical",
-                                  "gap": -6,
+                                  "gap": 2,
                                   "children": [
                                     {
                                       "type": "frame",
@@ -201649,7 +201711,7 @@
                                       },
                                       "width": "fill_container",
                                       "layout": "vertical",
-                                      "gap": 3,
+                                      "gap": 11,
                                       "children": [
                                         {
                                           "id": "dQ70P",
@@ -201723,7 +201785,7 @@
                                           "type": "text",
                                           "id": "p9tX6A",
                                           "name": "Freshness",
-                                          "width": 124,
+                                          "width": 128,
                                           "fill": "$ink-secondary",
                                           "fontFamily": "$font-admin",
                                           "fontSize": "$font-meta",
@@ -201761,7 +201823,7 @@
                                           "type": "text",
                                           "id": "jpeaA",
                                           "name": "AI configuration",
-                                          "width": 124,
+                                          "width": 128,
                                           "fill": "$ink-secondary",
                                           "fontFamily": "$font-admin",
                                           "fontSize": "$font-meta",
@@ -201799,7 +201861,7 @@
                                           "type": "text",
                                           "id": "grbHV",
                                           "name": "Model",
-                                          "width": 124,
+                                          "width": 128,
                                           "fill": "$ink-secondary",
                                           "fontFamily": "$font-admin",
                                           "fontSize": "$font-meta",
@@ -201837,7 +201899,7 @@
                                           "type": "text",
                                           "id": "G72ANN",
                                           "name": "Generated at",
-                                          "width": 124,
+                                          "width": 128,
                                           "fill": "$ink-secondary",
                                           "fontFamily": "$font-admin",
                                           "fontSize": "$font-meta",
@@ -201879,7 +201941,7 @@
                             "target": "raRUr"
                           },
                           "width": 368,
-                          "height": 329,
+                          "height": 316,
                           "stroke": "$selection-mark",
                           "strokeWidth": 1,
                           "strokeDash": [
@@ -202028,7 +202090,7 @@
                               "name": "Arbitrary popup content",
                               "width": "fill_container",
                               "layout": "vertical",
-                              "gap": 8,
+                              "gap": 5,
                               "children": [
                                 {
                                   "type": "frame",
@@ -202036,7 +202098,7 @@
                                   "name": "Language title and approval controls",
                                   "width": "fill_container",
                                   "layout": "vertical",
-                                  "gap": -6,
+                                  "gap": 2,
                                   "children": [
                                     {
                                       "type": "frame",
@@ -202110,7 +202172,7 @@
                                       },
                                       "width": "fill_container",
                                       "layout": "vertical",
-                                      "gap": 3,
+                                      "gap": 11,
                                       "children": [
                                         {
                                           "id": "pacoW",
@@ -202184,7 +202246,7 @@
                                           "type": "text",
                                           "id": "vM7DJ",
                                           "name": "Freshness",
-                                          "width": 124,
+                                          "width": 128,
                                           "fill": "$ink-secondary",
                                           "fontFamily": "$font-admin",
                                           "fontSize": "$font-meta",
@@ -202222,7 +202284,7 @@
                                           "type": "text",
                                           "id": "lZata",
                                           "name": "AI configuration",
-                                          "width": 124,
+                                          "width": 128,
                                           "fill": "$ink-secondary",
                                           "fontFamily": "$font-admin",
                                           "fontSize": "$font-meta",
@@ -202260,7 +202322,7 @@
                                           "type": "text",
                                           "id": "N6m69",
                                           "name": "Model",
-                                          "width": 124,
+                                          "width": 128,
                                           "fill": "$ink-secondary",
                                           "fontFamily": "$font-admin",
                                           "fontSize": "$font-meta",
@@ -202298,7 +202360,7 @@
                                           "type": "text",
                                           "id": "D6HsCs",
                                           "name": "Generated at",
-                                          "width": 124,
+                                          "width": 128,
                                           "fill": "$ink-secondary",
                                           "fontFamily": "$font-admin",
                                           "fontSize": "$font-meta",
@@ -202340,7 +202402,7 @@
                             "target": "ebWXz"
                           },
                           "width": 368,
-                          "height": 329,
+                          "height": 316,
                           "stroke": "$selection-mark",
                           "strokeWidth": 1,
                           "strokeDash": [
@@ -202840,6 +202902,730 @@
                       "lineHeight": "$leading-meta",
                       "content": "Wand uses the input, readout or heading as its anchor. It can open above with 8 px clearance. It has no hover opening.",
                       "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "b0GW4F",
+              "name": "Translation approval · narrow metadata",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "JCqgC",
+                  "name": "Translation approval · narrow available width",
+                  "width": "fill_container",
+                  "fill": "$ink-primary",
+                  "fontFamily": "$font-admin",
+                  "fontSize": "$font-panel",
+                  "fontWeight": "$weight-medium",
+                  "lineHeight": "$leading-panel",
+                  "content": "Translation approval · narrow available width",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "a3nXX",
+                  "name": "Same states at 304 px",
+                  "width": "fill_container",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "fQHiv",
+                      "name": "Not approved",
+                      "width": 304,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "WHOvn",
+                          "name": "Not approved",
+                          "width": "fill_container",
+                          "fill": "$ink-primary",
+                          "fontFamily": "$font-admin",
+                          "fontSize": "$font-panel",
+                          "fontWeight": "$weight-medium",
+                          "lineHeight": "$leading-panel",
+                          "content": "Not approved",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "l9B5e",
+                          "name": "Narrow popover footprint",
+                          "width": 304,
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "id": "m77kZ",
+                              "type": "ref",
+                              "ref": "MCnhf",
+                              "name": "Not approved · stacked metadata",
+                              "width": 304,
+                              "padding": 16,
+                              "descendants": {
+                                "c9tG1": {
+                                  "type": "frame",
+                                  "id": "b0jAIJ",
+                                  "name": "Arbitrary popup content",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 5,
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "bo6TT",
+                                      "name": "Language title and approval controls",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": 2,
+                                      "children": [
+                                        {
+                                          "type": "frame",
+                                          "id": "kfXOd",
+                                          "name": "Language identity and protection",
+                                          "width": "fill_container",
+                                          "gap": 8,
+                                          "alignItems": "center",
+                                          "children": [
+                                            {
+                                              "type": "frame",
+                                              "id": "gw5mc",
+                                              "name": "Swedish language identity",
+                                              "width": "fill_container",
+                                              "gap": 8,
+                                              "alignItems": "center",
+                                              "children": [
+                                                {
+                                                  "id": "n1CMpI",
+                                                  "type": "ref",
+                                                  "ref": "I2Hvz",
+                                                  "name": "sv",
+                                                  "variant": {
+                                                    "locale": "sv"
+                                                  }
+                                                },
+                                                {
+                                                  "type": "text",
+                                                  "id": "T2Pr2",
+                                                  "name": "Swedish",
+                                                  "width": "fill_container",
+                                                  "fill": "$ink-primary",
+                                                  "fontFamily": "$font-admin",
+                                                  "fontSize": "$font-panel",
+                                                  "fontWeight": "$weight-medium",
+                                                  "lineHeight": "$leading-panel",
+                                                  "content": "Swedish",
+                                                  "textGrowth": "fixed-width"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "id": "ROdrF",
+                                              "type": "ref",
+                                              "ref": "z9Qhw0",
+                                              "name": "Protected switch",
+                                              "variant": {
+                                                "value": "off",
+                                                "state": "rest"
+                                              },
+                                              "width": "fit_content",
+                                              "descendants": {
+                                                "I8COAU": {
+                                                  "padding": 0
+                                                },
+                                                "zOEKp": {
+                                                  "content": "Protected"
+                                                }
+                                              }
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "frame",
+                                          "id": "Z1wVS",
+                                          "name": "Approval status and corresponding action",
+                                          "metadata": {
+                                            "type": "e-approval-stack",
+                                            "approved": false,
+                                            "pending": false
+                                          },
+                                          "width": "fill_container",
+                                          "layout": "vertical",
+                                          "gap": 11,
+                                          "children": [
+                                            {
+                                              "id": "nIfy5",
+                                              "type": "ref",
+                                              "ref": "Ismk4",
+                                              "name": "Translation approval · Not approved",
+                                              "variant": {
+                                                "cue": "Not approved"
+                                              },
+                                              "width": "fit_content"
+                                            },
+                                            {
+                                              "type": "frame",
+                                              "id": "mjcmq",
+                                              "name": "Approval action and existing focus clearance",
+                                              "width": "fill_container",
+                                              "layout": "vertical",
+                                              "padding": [
+                                                0,
+                                                -5
+                                              ],
+                                              "children": [
+                                                {
+                                                  "id": "p0Ngn3",
+                                                  "type": "ref",
+                                                  "ref": "RSydl",
+                                                  "name": "Approve",
+                                                  "variant": {
+                                                    "tone": "primary",
+                                                    "state": "rest",
+                                                    "size": "inline"
+                                                  },
+                                                  "width": "fit_content",
+                                                  "descendants": {
+                                                    "vlWAu": {
+                                                      "enabled": false
+                                                    },
+                                                    "UP5HD": {
+                                                      "content": "Approve"
+                                                    },
+                                                    "hTd5K": {
+                                                      "enabled": false
+                                                    }
+                                                  }
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "ihlLM",
+                                      "name": "Standard informational pairs",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": 4,
+                                      "children": [
+                                        {
+                                          "type": "frame",
+                                          "id": "Asuo2",
+                                          "name": "Freshness",
+                                          "metadata": {
+                                            "type": "info-pair"
+                                          },
+                                          "width": "fill_container",
+                                          "layout": "vertical",
+                                          "children": [
+                                            {
+                                              "type": "text",
+                                              "id": "cLQeA",
+                                              "name": "Freshness",
+                                              "width": "fill_container",
+                                              "fill": "$ink-secondary",
+                                              "fontFamily": "$font-admin",
+                                              "fontSize": "$font-meta",
+                                              "fontWeight": "$weight-normal",
+                                              "lineHeight": "$leading-meta",
+                                              "content": "Freshness",
+                                              "textGrowth": "fixed-width"
+                                            },
+                                            {
+                                              "type": "text",
+                                              "id": "s8K0Cc",
+                                              "name": "Current",
+                                              "width": "fill_container",
+                                              "fill": "$ink-primary",
+                                              "fontFamily": "$font-admin",
+                                              "fontSize": "$font-meta",
+                                              "fontWeight": "$weight-normal",
+                                              "lineHeight": "$leading-meta",
+                                              "content": "Current",
+                                              "textGrowth": "fixed-width"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "frame",
+                                          "id": "nlsvG",
+                                          "name": "AI configuration",
+                                          "metadata": {
+                                            "type": "info-pair"
+                                          },
+                                          "width": "fill_container",
+                                          "layout": "vertical",
+                                          "children": [
+                                            {
+                                              "type": "text",
+                                              "id": "koI1m",
+                                              "name": "AI configuration",
+                                              "width": "fill_container",
+                                              "fill": "$ink-secondary",
+                                              "fontFamily": "$font-admin",
+                                              "fontSize": "$font-meta",
+                                              "fontWeight": "$weight-normal",
+                                              "lineHeight": "$leading-meta",
+                                              "content": "AI configuration",
+                                              "textGrowth": "fixed-width"
+                                            },
+                                            {
+                                              "type": "text",
+                                              "id": "J6Ndhf",
+                                              "name": "Default Swedish",
+                                              "width": "fill_container",
+                                              "fill": "$ink-primary",
+                                              "fontFamily": "$font-admin",
+                                              "fontSize": "$font-meta",
+                                              "fontWeight": "$weight-normal",
+                                              "lineHeight": "$leading-meta",
+                                              "content": "Default Swedish",
+                                              "textGrowth": "fixed-width"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "frame",
+                                          "id": "qi3JJ",
+                                          "name": "Model",
+                                          "metadata": {
+                                            "type": "info-pair"
+                                          },
+                                          "width": "fill_container",
+                                          "layout": "vertical",
+                                          "children": [
+                                            {
+                                              "type": "text",
+                                              "id": "G2m1D",
+                                              "name": "Model",
+                                              "width": "fill_container",
+                                              "fill": "$ink-secondary",
+                                              "fontFamily": "$font-admin",
+                                              "fontSize": "$font-meta",
+                                              "fontWeight": "$weight-normal",
+                                              "lineHeight": "$leading-meta",
+                                              "content": "Model",
+                                              "textGrowth": "fixed-width"
+                                            },
+                                            {
+                                              "type": "text",
+                                              "id": "jwE7j",
+                                              "name": "OpenAI · gpt-5.2",
+                                              "width": "fill_container",
+                                              "fill": "$ink-primary",
+                                              "fontFamily": "$font-admin",
+                                              "fontSize": "$font-meta",
+                                              "fontWeight": "$weight-normal",
+                                              "lineHeight": "$leading-meta",
+                                              "content": "OpenAI · gpt-5.2",
+                                              "textGrowth": "fixed-width"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "frame",
+                                          "id": "M0Myg",
+                                          "name": "Generated at",
+                                          "metadata": {
+                                            "type": "info-pair"
+                                          },
+                                          "width": "fill_container",
+                                          "layout": "vertical",
+                                          "children": [
+                                            {
+                                              "type": "text",
+                                              "id": "YCbuM",
+                                              "name": "Generated at",
+                                              "width": "fill_container",
+                                              "fill": "$ink-secondary",
+                                              "fontFamily": "$font-admin",
+                                              "fontSize": "$font-meta",
+                                              "fontWeight": "$weight-normal",
+                                              "lineHeight": "$leading-meta",
+                                              "content": "Generated at",
+                                              "textGrowth": "fixed-width"
+                                            },
+                                            {
+                                              "type": "text",
+                                              "id": "a1UqA",
+                                              "name": "17 Dec 2026, 14:32",
+                                              "width": "fill_container",
+                                              "fill": "$ink-primary",
+                                              "fontFamily": "$font-admin",
+                                              "fontSize": "$font-meta",
+                                              "fontWeight": "$weight-normal",
+                                              "lineHeight": "$leading-meta",
+                                              "content": "17 Dec 2026, 14:32",
+                                              "textGrowth": "fixed-width"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "I9Y0YN",
+                      "name": "Approved",
+                      "width": 304,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "y1giTN",
+                          "name": "Approved",
+                          "width": "fill_container",
+                          "fill": "$ink-primary",
+                          "fontFamily": "$font-admin",
+                          "fontSize": "$font-panel",
+                          "fontWeight": "$weight-medium",
+                          "lineHeight": "$leading-panel",
+                          "content": "Approved",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "jFR7d",
+                          "name": "Narrow popover footprint",
+                          "width": 304,
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "id": "P6b4V8",
+                              "type": "ref",
+                              "ref": "MCnhf",
+                              "name": "Approved · stacked metadata",
+                              "width": 304,
+                              "padding": 16,
+                              "descendants": {
+                                "c9tG1": {
+                                  "type": "frame",
+                                  "id": "bKZL1",
+                                  "name": "Arbitrary popup content",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 5,
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "QYs3h",
+                                      "name": "Language title and approval controls",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": 2,
+                                      "children": [
+                                        {
+                                          "type": "frame",
+                                          "id": "n8TnXn",
+                                          "name": "Language identity and protection",
+                                          "width": "fill_container",
+                                          "gap": 8,
+                                          "alignItems": "center",
+                                          "children": [
+                                            {
+                                              "type": "frame",
+                                              "id": "waJ2j",
+                                              "name": "Swedish language identity",
+                                              "width": "fill_container",
+                                              "gap": 8,
+                                              "alignItems": "center",
+                                              "children": [
+                                                {
+                                                  "id": "wJjm2",
+                                                  "type": "ref",
+                                                  "ref": "I2Hvz",
+                                                  "name": "sv",
+                                                  "variant": {
+                                                    "locale": "sv"
+                                                  }
+                                                },
+                                                {
+                                                  "type": "text",
+                                                  "id": "D991A",
+                                                  "name": "Swedish",
+                                                  "width": "fill_container",
+                                                  "fill": "$ink-primary",
+                                                  "fontFamily": "$font-admin",
+                                                  "fontSize": "$font-panel",
+                                                  "fontWeight": "$weight-medium",
+                                                  "lineHeight": "$leading-panel",
+                                                  "content": "Swedish",
+                                                  "textGrowth": "fixed-width"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "id": "Cxabc",
+                                              "type": "ref",
+                                              "ref": "z9Qhw0",
+                                              "name": "Protected switch",
+                                              "variant": {
+                                                "value": "off",
+                                                "state": "rest"
+                                              },
+                                              "width": "fit_content",
+                                              "descendants": {
+                                                "I8COAU": {
+                                                  "padding": 0
+                                                },
+                                                "zOEKp": {
+                                                  "content": "Protected"
+                                                }
+                                              }
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "frame",
+                                          "id": "N8MmlE",
+                                          "name": "Approval status and corresponding action",
+                                          "metadata": {
+                                            "type": "e-approval-stack",
+                                            "approved": true,
+                                            "pending": false
+                                          },
+                                          "width": "fill_container",
+                                          "layout": "vertical",
+                                          "gap": 11,
+                                          "children": [
+                                            {
+                                              "id": "fbflk",
+                                              "type": "ref",
+                                              "ref": "Ismk4",
+                                              "name": "Translation approval · Approved",
+                                              "variant": {
+                                                "cue": "Approved"
+                                              },
+                                              "width": "fit_content"
+                                            },
+                                            {
+                                              "type": "frame",
+                                              "id": "b9QXVL",
+                                              "name": "Approval action and existing focus clearance",
+                                              "width": "fill_container",
+                                              "layout": "vertical",
+                                              "padding": [
+                                                0,
+                                                -5
+                                              ],
+                                              "children": [
+                                                {
+                                                  "id": "r43cF",
+                                                  "type": "ref",
+                                                  "ref": "RSydl",
+                                                  "name": "Revoke approval",
+                                                  "variant": {
+                                                    "tone": "ordinary",
+                                                    "state": "rest",
+                                                    "size": "inline"
+                                                  },
+                                                  "width": "fit_content",
+                                                  "descendants": {
+                                                    "uljDu": {
+                                                      "enabled": false
+                                                    },
+                                                    "LlkTl": {
+                                                      "content": "Revoke approval"
+                                                    },
+                                                    "T7BlLU": {
+                                                      "enabled": false
+                                                    }
+                                                  }
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "rbJ5w",
+                                      "name": "Standard informational pairs",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": 4,
+                                      "children": [
+                                        {
+                                          "type": "frame",
+                                          "id": "D5qWuJ",
+                                          "name": "Freshness",
+                                          "metadata": {
+                                            "type": "info-pair"
+                                          },
+                                          "width": "fill_container",
+                                          "layout": "vertical",
+                                          "children": [
+                                            {
+                                              "type": "text",
+                                              "id": "Ev72R",
+                                              "name": "Freshness",
+                                              "width": "fill_container",
+                                              "fill": "$ink-secondary",
+                                              "fontFamily": "$font-admin",
+                                              "fontSize": "$font-meta",
+                                              "fontWeight": "$weight-normal",
+                                              "lineHeight": "$leading-meta",
+                                              "content": "Freshness",
+                                              "textGrowth": "fixed-width"
+                                            },
+                                            {
+                                              "type": "text",
+                                              "id": "JFVB1",
+                                              "name": "Current",
+                                              "width": "fill_container",
+                                              "fill": "$ink-primary",
+                                              "fontFamily": "$font-admin",
+                                              "fontSize": "$font-meta",
+                                              "fontWeight": "$weight-normal",
+                                              "lineHeight": "$leading-meta",
+                                              "content": "Current",
+                                              "textGrowth": "fixed-width"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "frame",
+                                          "id": "GnnbA",
+                                          "name": "AI configuration",
+                                          "metadata": {
+                                            "type": "info-pair"
+                                          },
+                                          "width": "fill_container",
+                                          "layout": "vertical",
+                                          "children": [
+                                            {
+                                              "type": "text",
+                                              "id": "IBEEF",
+                                              "name": "AI configuration",
+                                              "width": "fill_container",
+                                              "fill": "$ink-secondary",
+                                              "fontFamily": "$font-admin",
+                                              "fontSize": "$font-meta",
+                                              "fontWeight": "$weight-normal",
+                                              "lineHeight": "$leading-meta",
+                                              "content": "AI configuration",
+                                              "textGrowth": "fixed-width"
+                                            },
+                                            {
+                                              "type": "text",
+                                              "id": "O3PLzT",
+                                              "name": "Default Swedish",
+                                              "width": "fill_container",
+                                              "fill": "$ink-primary",
+                                              "fontFamily": "$font-admin",
+                                              "fontSize": "$font-meta",
+                                              "fontWeight": "$weight-normal",
+                                              "lineHeight": "$leading-meta",
+                                              "content": "Default Swedish",
+                                              "textGrowth": "fixed-width"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "frame",
+                                          "id": "TNIOs",
+                                          "name": "Model",
+                                          "metadata": {
+                                            "type": "info-pair"
+                                          },
+                                          "width": "fill_container",
+                                          "layout": "vertical",
+                                          "children": [
+                                            {
+                                              "type": "text",
+                                              "id": "lPENr",
+                                              "name": "Model",
+                                              "width": "fill_container",
+                                              "fill": "$ink-secondary",
+                                              "fontFamily": "$font-admin",
+                                              "fontSize": "$font-meta",
+                                              "fontWeight": "$weight-normal",
+                                              "lineHeight": "$leading-meta",
+                                              "content": "Model",
+                                              "textGrowth": "fixed-width"
+                                            },
+                                            {
+                                              "type": "text",
+                                              "id": "Jgy32",
+                                              "name": "OpenAI · gpt-5.2",
+                                              "width": "fill_container",
+                                              "fill": "$ink-primary",
+                                              "fontFamily": "$font-admin",
+                                              "fontSize": "$font-meta",
+                                              "fontWeight": "$weight-normal",
+                                              "lineHeight": "$leading-meta",
+                                              "content": "OpenAI · gpt-5.2",
+                                              "textGrowth": "fixed-width"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "frame",
+                                          "id": "cGd9M",
+                                          "name": "Generated at",
+                                          "metadata": {
+                                            "type": "info-pair"
+                                          },
+                                          "width": "fill_container",
+                                          "layout": "vertical",
+                                          "children": [
+                                            {
+                                              "type": "text",
+                                              "id": "l2mXJ",
+                                              "name": "Generated at",
+                                              "width": "fill_container",
+                                              "fill": "$ink-secondary",
+                                              "fontFamily": "$font-admin",
+                                              "fontSize": "$font-meta",
+                                              "fontWeight": "$weight-normal",
+                                              "lineHeight": "$leading-meta",
+                                              "content": "Generated at",
+                                              "textGrowth": "fixed-width"
+                                            },
+                                            {
+                                              "type": "text",
+                                              "id": "sy7a5",
+                                              "name": "17 Dec 2026, 14:32",
+                                              "width": "fill_container",
+                                              "fill": "$ink-primary",
+                                              "fontFamily": "$font-admin",
+                                              "fontSize": "$font-meta",
+                                              "fontWeight": "$weight-normal",
+                                              "lineHeight": "$leading-meta",
+                                              "content": "17 Dec 2026, 14:32",
+                                              "textGrowth": "fixed-width"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
                     }
                   ]
                 }
@@ -206765,7 +207551,9 @@
                                   "enabled": true
                                 },
                                 "zJXqu": {
-                                  "fill": "$shell"
+                                  "fill": "$field-outline",
+                                  "enabled": true,
+                                  "opacity": 1
                                 },
                                 "X4c3eV": {
                                   "enabled": false
@@ -206847,7 +207635,9 @@
                                   "enabled": true
                                 },
                                 "m2QlEs": {
-                                  "fill": "$shell"
+                                  "fill": "$field-outline",
+                                  "enabled": true,
+                                  "opacity": 1
                                 },
                                 "qICsi": {
                                   "enabled": false
@@ -207013,7 +207803,9 @@
                                   "enabled": true
                                 },
                                 "zJXqu": {
-                                  "fill": "$shell"
+                                  "fill": "$field-outline",
+                                  "enabled": true,
+                                  "opacity": 1
                                 },
                                 "X4c3eV": {
                                   "enabled": false
