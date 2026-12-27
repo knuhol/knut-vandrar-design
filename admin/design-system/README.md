@@ -366,6 +366,30 @@ The Wand popover uses the modal surface `$overlay` with `$surface` panel faces f
 
 [Field and overlay evidence](kv-74-recovery/evidence.md#responsive-and-interaction-evidence) · [Hike fields](https://github.com/knuhol/knut-vandrar/blob/9053e0603040392a7500ab08c2e5f9ca0eee94fe/frontend/src/app/admin/ui/HikeWorkspace/HikeFields/HikeFields.tsx) · [Translation actions](https://github.com/knuhol/knut-vandrar/blob/9053e0603040392a7500ab08c2e5f9ca0eee94fe/frontend/src/app/admin/ui/TranslationPopover/TranslationPopover.tsx) · [Automation sources](https://github.com/knuhol/knut-vandrar/blob/9053e0603040392a7500ab08c2e5f9ca0eee94fe/frontend/src/app/admin/ui/WandSourcePopover/WandSourcePopover.tsx)
 
+## Phase B · Level 2 · Batch J · Dialogs, confirmations and pickers
+
+**Accepted and closed.** Open **B · Level 2 → J.00–J.02** in the [canonical Pencil library](admin-components.lib.pen). Existing confirmation, options and picker bodies demonstrate the shell and retain their caller contracts. J.90 contains the accepted master and J.91 retains consumer evidence.
+
+| Component | Owned presentation | Caller responsibilities |
+| --- | --- | --- |
+| `AdminDialog` (`aW5Qn`) | A titled modal with optional leading artwork, bounded body and pinned footer. The footer requires the accepted `EditorActionGroup` (`Y8uNrC`). Apply an equal 18 px internal inset on all four sides. The shell traps focus and restores it to the invoker when available. `$overlay` and the standard corner token define the paper. | Supply title, accessible description when applicable, body, actions in reading order and initial focus target. Own confirmation, typed checks, live filters, pending and dismissal guards, operation results and tentative selections. |
+
+Use the existing 600 px standard paper at desktop width, with 32 px outside margins when space is constrained. The existing compact discovery presentation uses 16 px outside margins. Inside the paper, keep 16 px between the title and body, 20 px after the body content and 8 px before the actions. Keep 8 px between an optional icon and the title’s first line. Only the body scrolls when the shell is height-constrained. The footer positions one compact group at the end of its track. Approved visible face sizes, 12 px gaps and wrapping belong to the action group.
+
+| Pencil board | Scope |
+| --- | --- |
+| **J.00** `y0DPPY` | Keyboard shortcuts at desktop and 375 px demonstrates a single Close action and natural body fit. |
+| **J.01** `IjaEp` | Typed hike deletion at desktop and 375 px and the existing compact Garmin discovery prompt. Cancel has safe initial focus independently of its position. |
+| **J.02** `a8jRVb` | At 375 × 546 px the invalid Access log filter stays in a 280 px bounded body. The start and end specimens keep the same title and footer, with disabled Done and available Reset list. Both date labels are visible at the scroll end. The icon picker fits both actions side by side at 375 px with the standard 32 px outside gutter. Preview artwork uses `$primary-action` in both selected and unselected states. |
+| **J.90** `lzhdX` | Isolated shell source and responsibilities. |
+| **J.91** `IXUkW` | Supporting evidence for discard, the Create credential form and the one-time reveal with synthetic content. |
+
+**Saved measurements.** At 375 px the standard 32 px gutter leaves a 311 px paper and 275 px action track. The picker uses two 131.5 × 48 px faces with a 12 px gap. The Access log pair requires 278 px for equal faces and stacks in the same standard gutter. The existing compact discovery presentation is the 16 px gutter example. Independent review verified the saved insets, button footprints, scroll endpoint and narrow focus geometry. The approved primary artwork has 2.35:1 contrast against the selected icon tile. Its focus and selection indicators remain separate.
+
+Focus and dismissal follow the existing callers. Escape and backdrop dismissal respect the caller’s existing guard. Closing list options preserves live changes, and reversing the date range suspends the read and disables Done. The picker applies its selection only through Use icon, which precedes Cancel per D5. Level 3 confirmation, list options and picker masters follow Level 2 acceptance. Conflict choices, changed affected scope, paid consent and persistence remain at their existing gates.
+
+[Dialog source](https://github.com/knuhol/knut-vandrar/blob/9053e0603040392a7500ab08c2e5f9ca0eee94fe/frontend/src/app/admin/ui/AdminDialog/AdminDialog.tsx) · [Overlay coverage](kv-74-recovery/coverage.md#overlay-and-interaction-cross-check) · [D5 and D8 evidence](kv-74-recovery/decisions.md)
+
 ## Phase B · Level 1 · Batch 5
 
 **Preservation checkpoint.** Batch 5 as a whole remains unaccepted. The preserved [revision `f8dc30a`](https://github.com/knuhol/knut-vandrar-design/commit/f8dc30aa093f4246f5e1ebc9a11607ea51aa7cd6) contains the original B5.00 review and B5.90 provisional sources. The library retains B5.01–.07 as historical specimens. Batch T uses the Table source and consolidates the former TableCell presentations as private structure.

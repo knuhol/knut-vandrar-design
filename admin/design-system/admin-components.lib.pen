@@ -282970,6 +282970,3951 @@
               ]
             }
           ]
+        },
+        {
+          "type": "frame",
+          "id": "lzhdX",
+          "x": 18200,
+          "y": 1530,
+          "name": "J.90 · AdminDialog source",
+          "width": 1160,
+          "height": 478,
+          "fill": "$overlay",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 32,
+          "children": [
+            {
+              "type": "text",
+              "id": "dBBff",
+              "name": "J.90 · AdminDialog source",
+              "width": "fill_container",
+              "fill": "$ink-primary",
+              "fontFamily": "$font-admin",
+              "fontSize": "$font-title",
+              "fontWeight": "$weight-medium",
+              "lineHeight": "$leading-title",
+              "content": "J.90 · AdminDialog source",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "kD9ap",
+              "name": "Title and optional leading icon, scrollable content, pinned footer. Title and content can grow; the viewport limits the content region before the actions move out of reach.",
+              "width": "fill_container",
+              "fill": "$ink-secondary",
+              "fontFamily": "$font-admin",
+              "fontSize": "$font-meta",
+              "fontWeight": "$weight-normal",
+              "lineHeight": "$leading-meta",
+              "content": "Title and optional leading icon, scrollable content, pinned footer. Title and content can grow; the viewport limits the content region before the actions move out of reach.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "aW5Qn",
+              "name": "AdminDialog [B · Level 2]",
+              "width": 600,
+              "fill": "$overlay",
+              "cornerRadius": "$corner",
+              "reusable": true,
+              "layout": "vertical",
+              "padding": 18,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "hR74O",
+                  "name": "Dialog title track",
+                  "width": "fill_container",
+                  "gap": 8,
+                  "padding": [
+                    0,
+                    0,
+                    "$space-16",
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "H8cfC",
+                      "name": "Keyboard shortcuts",
+                      "width": "fill_container",
+                      "fill": "$ink-primary",
+                      "fontFamily": "$font-admin",
+                      "fontSize": "$font-section",
+                      "fontWeight": "$weight-medium",
+                      "lineHeight": "$leading-section",
+                      "content": "Keyboard shortcuts",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "hDmu1",
+                  "name": "Scrollable body viewport",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": [
+                    0,
+                    0,
+                    20,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "uMBpn",
+                      "name": "Command/Ctrl + K opens Search and focuses the field. Use the up and down arrow keys to browse results, Enter to follow a link, and Tab to reach all controls. Command/Ctrl + Enter saves the focused entity or settings form.",
+                      "width": "fill_container",
+                      "fill": "$ink-primary",
+                      "fontFamily": "$font-admin",
+                      "fontSize": "$font-body",
+                      "fontWeight": "$weight-normal",
+                      "lineHeight": "$leading-body",
+                      "content": "Command/Ctrl + K opens Search and focuses the field. Use the up and down arrow keys to browse results, Enter to follow a link, and Tab to reach all controls. Command/Ctrl + Enter saves the focused entity or settings form.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "SMGun",
+                  "name": "Pinned footer · standard action track",
+                  "width": "fill_container",
+                  "padding": [
+                    "$space-8",
+                    0,
+                    0,
+                    0
+                  ],
+                  "justifyContent": "end",
+                  "children": [
+                    {
+                      "id": "UzSpi",
+                      "type": "ref",
+                      "ref": "Y8uNrC",
+                      "name": "Approved EditorActionGroup",
+                      "variant": {
+                        "layout": "inline"
+                      },
+                      "width": "fit_content",
+                      "descendants": {
+                        "lRiPD": {
+                          "id": "qX5uj",
+                          "type": "ref",
+                          "ref": "RSydl",
+                          "name": "Close",
+                          "variant": {
+                            "tone": "primary",
+                            "state": "rest",
+                            "size": "standard"
+                          },
+                          "width": "fit_content",
+                          "descendants": {
+                            "FvrBC": {
+                              "enabled": false
+                            },
+                            "mhKpb": {
+                              "content": "Close"
+                            },
+                            "eY4Ph": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        "J8rzZS": {
+                          "enabled": false
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "y0DPPY",
+          "x": 18200,
+          "y": 0,
+          "name": "J.00 · Shared dialog shell",
+          "width": 1248,
+          "height": 746,
+          "fill": "$overlay",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 32,
+          "children": [
+            {
+              "type": "text",
+              "id": "E8TDk",
+              "name": "J.00 · Shared dialog shell",
+              "width": "fill_container",
+              "fill": "$ink-primary",
+              "fontFamily": "$font-admin",
+              "fontSize": "$font-title",
+              "fontWeight": "$weight-medium",
+              "lineHeight": "$leading-title",
+              "content": "J.00 · Shared dialog shell",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "dPpU9",
+              "name": "Keyboard shortcuts at two widths",
+              "width": "fill_container",
+              "gap": "$space-24",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ODTfZ",
+                  "name": "Desktop",
+                  "width": 720,
+                  "layout": "vertical",
+                  "gap": "$space-12",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "JzeLA",
+                      "name": "Desktop",
+                      "width": "fill_container",
+                      "fill": "$ink-primary",
+                      "fontFamily": "$font-admin",
+                      "fontSize": "$font-panel",
+                      "fontWeight": "$weight-medium",
+                      "lineHeight": "$leading-panel",
+                      "content": "Desktop",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "QbT0m",
+                      "name": "720 px dialog viewport",
+                      "width": 720,
+                      "height": 504,
+                      "fill": "$canvas",
+                      "layout": "vertical",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Yehn7",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Existing workspace · showcase context",
+                          "layoutPosition": "absolute",
+                          "width": 720,
+                          "height": 504,
+                          "fill": "$canvas",
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 16,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "FXLDa",
+                              "name": "Knut vandrar",
+                              "width": "fill_container",
+                              "fill": "$ink-primary",
+                              "fontFamily": "$font-admin",
+                              "fontSize": "$font-panel",
+                              "fontWeight": "$weight-medium",
+                              "lineHeight": "$leading-panel",
+                              "content": "Knut vandrar",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "B5p9BK",
+                              "name": "Workspace content",
+                              "width": "fill_container",
+                              "fill": "$shell",
+                              "layout": "vertical",
+                              "padding": 16,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "EqZ79",
+                                  "name": "Search",
+                                  "width": "fill_container",
+                                  "fill": "$ink-primary",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-section",
+                                  "fontWeight": "$weight-medium",
+                                  "lineHeight": "$leading-section",
+                                  "content": "Search",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "O2YHdw",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Modal backdrop · context",
+                          "opacity": 0.5,
+                          "layoutPosition": "absolute",
+                          "width": 720,
+                          "height": 504,
+                          "fill": "#000000"
+                        },
+                        {
+                          "id": "LCdZu",
+                          "type": "ref",
+                          "ref": "aW5Qn",
+                          "name": "AdminDialog · Keyboard shortcuts",
+                          "width": 600,
+                          "descendants": {
+                            "hR74O": {
+                              "type": "frame",
+                              "id": "ne4LC",
+                              "name": "Dialog title track",
+                              "width": "fill_container",
+                              "gap": 8,
+                              "padding": [
+                                0,
+                                0,
+                                "$space-16",
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "FXcc2",
+                                  "name": "Keyboard shortcuts",
+                                  "width": "fill_container",
+                                  "fill": "$ink-primary",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-section",
+                                  "fontWeight": "$weight-medium",
+                                  "lineHeight": "$leading-section",
+                                  "content": "Keyboard shortcuts",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            "hDmu1": {
+                              "type": "frame",
+                              "id": "UraPy",
+                              "name": "Scrollable body viewport",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 12,
+                              "padding": [
+                                0,
+                                0,
+                                20,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "ikkMo",
+                                  "name": "Command/Ctrl + K opens Search and focuses the field. Use the up and down arrow keys to browse results, Enter to follow a link, and Tab to reach all controls. Command/Ctrl + Enter saves the focused entity or settings form.",
+                                  "width": "fill_container",
+                                  "fill": "$ink-primary",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-body",
+                                  "fontWeight": "$weight-normal",
+                                  "lineHeight": "$leading-body",
+                                  "content": "Command/Ctrl + K opens Search and focuses the field. Use the up and down arrow keys to browse results, Enter to follow a link, and Tab to reach all controls. Command/Ctrl + Enter saves the focused entity or settings form.",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            "SMGun": {
+                              "type": "frame",
+                              "id": "Ecwv8",
+                              "name": "Pinned footer · standard action track",
+                              "width": "fill_container",
+                              "padding": [
+                                "$space-8",
+                                0,
+                                0,
+                                0
+                              ],
+                              "justifyContent": "end",
+                              "children": [
+                                {
+                                  "id": "O53fE",
+                                  "type": "ref",
+                                  "ref": "Y8uNrC",
+                                  "name": "Approved EditorActionGroup",
+                                  "variant": {
+                                    "layout": "inline"
+                                  },
+                                  "width": "fit_content",
+                                  "descendants": {
+                                    "lRiPD": {
+                                      "id": "o0PTdF",
+                                      "type": "ref",
+                                      "ref": "RSydl",
+                                      "name": "Close",
+                                      "variant": {
+                                        "tone": "primary",
+                                        "state": "rest",
+                                        "size": "standard"
+                                      },
+                                      "width": "fit_content",
+                                      "descendants": {
+                                        "FvrBC": {
+                                          "enabled": false
+                                        },
+                                        "mhKpb": {
+                                          "content": "Close"
+                                        },
+                                        "eY4Ph": {
+                                          "enabled": false
+                                        }
+                                      }
+                                    },
+                                    "J8rzZS": {
+                                      "enabled": false
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "LIS7m",
+                  "name": "375 px",
+                  "width": 375,
+                  "layout": "vertical",
+                  "gap": "$space-12",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "g5O0W",
+                      "name": "375 px",
+                      "width": "fill_container",
+                      "fill": "$ink-primary",
+                      "fontFamily": "$font-admin",
+                      "fontSize": "$font-panel",
+                      "fontWeight": "$weight-medium",
+                      "lineHeight": "$leading-panel",
+                      "content": "375 px",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "c6yngf",
+                      "name": "375 px dialog viewport",
+                      "width": 375,
+                      "height": 576,
+                      "fill": "$canvas",
+                      "layout": "vertical",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "JmyJs",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Existing workspace · showcase context",
+                          "layoutPosition": "absolute",
+                          "width": 375,
+                          "height": 576,
+                          "fill": "$canvas",
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 16,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "impXX",
+                              "name": "Knut vandrar",
+                              "width": "fill_container",
+                              "fill": "$ink-primary",
+                              "fontFamily": "$font-admin",
+                              "fontSize": "$font-panel",
+                              "fontWeight": "$weight-medium",
+                              "lineHeight": "$leading-panel",
+                              "content": "Knut vandrar",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "cebi8",
+                              "name": "Workspace content",
+                              "width": "fill_container",
+                              "fill": "$shell",
+                              "layout": "vertical",
+                              "padding": 16,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "TH1Hv",
+                                  "name": "Search",
+                                  "width": "fill_container",
+                                  "fill": "$ink-primary",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-section",
+                                  "fontWeight": "$weight-medium",
+                                  "lineHeight": "$leading-section",
+                                  "content": "Search",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "H60129",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Modal backdrop · context",
+                          "opacity": 0.5,
+                          "layoutPosition": "absolute",
+                          "width": 375,
+                          "height": 576,
+                          "fill": "#000000"
+                        },
+                        {
+                          "id": "MH7TN",
+                          "type": "ref",
+                          "ref": "aW5Qn",
+                          "name": "AdminDialog · Keyboard shortcuts",
+                          "width": 311,
+                          "descendants": {
+                            "hR74O": {
+                              "type": "frame",
+                              "id": "I4Kav",
+                              "name": "Dialog title track",
+                              "width": "fill_container",
+                              "gap": 8,
+                              "padding": [
+                                0,
+                                0,
+                                "$space-16",
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "nQAXU",
+                                  "name": "Keyboard shortcuts",
+                                  "width": "fill_container",
+                                  "fill": "$ink-primary",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-section",
+                                  "fontWeight": "$weight-medium",
+                                  "lineHeight": "$leading-section",
+                                  "content": "Keyboard shortcuts",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            "hDmu1": {
+                              "type": "frame",
+                              "id": "x0OC9",
+                              "name": "Scrollable body viewport",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 12,
+                              "padding": [
+                                0,
+                                0,
+                                20,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "dYduT",
+                                  "name": "Command/Ctrl + K opens Search and focuses the field. Use the up and down arrow keys to browse results, Enter to follow a link, and Tab to reach all controls. Command/Ctrl + Enter saves the focused entity or settings form.",
+                                  "width": "fill_container",
+                                  "fill": "$ink-primary",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-body",
+                                  "fontWeight": "$weight-normal",
+                                  "lineHeight": "$leading-body",
+                                  "content": "Command/Ctrl + K opens Search and focuses the field. Use the up and down arrow keys to browse results, Enter to follow a link, and Tab to reach all controls. Command/Ctrl + Enter saves the focused entity or settings form.",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            "SMGun": {
+                              "type": "frame",
+                              "id": "TB53g",
+                              "name": "Pinned footer · standard action track",
+                              "width": "fill_container",
+                              "padding": [
+                                "$space-8",
+                                0,
+                                0,
+                                0
+                              ],
+                              "justifyContent": "end",
+                              "children": [
+                                {
+                                  "id": "J0G5w",
+                                  "type": "ref",
+                                  "ref": "Y8uNrC",
+                                  "name": "Approved EditorActionGroup",
+                                  "variant": {
+                                    "layout": "stacked"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "VynLE": {
+                                      "id": "Vs1YR",
+                                      "type": "ref",
+                                      "ref": "RSydl",
+                                      "name": "Close",
+                                      "variant": {
+                                        "tone": "primary",
+                                        "state": "rest",
+                                        "size": "standard"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "bF0bd": {
+                                          "width": "fill_container"
+                                        },
+                                        "FvrBC": {
+                                          "enabled": false
+                                        },
+                                        "mhKpb": {
+                                          "content": "Close"
+                                        },
+                                        "eY4Ph": {
+                                          "enabled": false
+                                        }
+                                      }
+                                    },
+                                    "OHC2M": {
+                                      "enabled": false
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "IjaEp",
+          "x": 19545,
+          "y": 0,
+          "name": "J.01 · Confirmations in the shared shell",
+          "width": 1620,
+          "height": 820,
+          "fill": "$overlay",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 32,
+          "children": [
+            {
+              "type": "text",
+              "id": "W76dQ",
+              "name": "J.01 · Confirmations in the shared shell",
+              "width": "fill_container",
+              "fill": "$ink-primary",
+              "fontFamily": "$font-admin",
+              "fontSize": "$font-title",
+              "fontWeight": "$weight-medium",
+              "lineHeight": "$leading-title",
+              "content": "J.01 · Confirmations in the shared shell",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "AEEJP",
+              "name": "Existing confirmation layouts",
+              "width": "fill_container",
+              "gap": "$space-24",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "eyznT",
+                  "name": "Typed deletion · desktop",
+                  "width": 720,
+                  "layout": "vertical",
+                  "gap": "$space-12",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "n0g7gI",
+                      "name": "Typed deletion · desktop",
+                      "width": "fill_container",
+                      "fill": "$ink-primary",
+                      "fontFamily": "$font-admin",
+                      "fontSize": "$font-panel",
+                      "fontWeight": "$weight-medium",
+                      "lineHeight": "$leading-panel",
+                      "content": "Typed deletion · desktop",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "QHau2",
+                      "name": "720 px dialog viewport",
+                      "width": 720,
+                      "height": 570,
+                      "fill": "$canvas",
+                      "layout": "vertical",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "y49r1V",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Existing workspace · showcase context",
+                          "layoutPosition": "absolute",
+                          "width": 720,
+                          "height": 570,
+                          "fill": "$canvas",
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 16,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "pW7EJ",
+                              "name": "Knut vandrar",
+                              "width": "fill_container",
+                              "fill": "$ink-primary",
+                              "fontFamily": "$font-admin",
+                              "fontSize": "$font-panel",
+                              "fontWeight": "$weight-medium",
+                              "lineHeight": "$leading-panel",
+                              "content": "Knut vandrar",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "x8lcbY",
+                              "name": "Workspace content",
+                              "width": "fill_container",
+                              "fill": "$shell",
+                              "layout": "vertical",
+                              "padding": 16,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "eB8CS",
+                                  "name": "Hikes",
+                                  "width": "fill_container",
+                                  "fill": "$ink-primary",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-section",
+                                  "fontWeight": "$weight-medium",
+                                  "lineHeight": "$leading-section",
+                                  "content": "Hikes",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "p9edXN",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Modal backdrop · context",
+                          "opacity": 0.5,
+                          "layoutPosition": "absolute",
+                          "width": 720,
+                          "height": 570,
+                          "fill": "#000000"
+                        },
+                        {
+                          "id": "XbMWY",
+                          "type": "ref",
+                          "ref": "aW5Qn",
+                          "name": "AdminDialog · Delete hike?",
+                          "width": 600,
+                          "descendants": {
+                            "hR74O": {
+                              "type": "frame",
+                              "id": "ZS4xz",
+                              "name": "Dialog title track",
+                              "width": "fill_container",
+                              "gap": 8,
+                              "padding": [
+                                0,
+                                0,
+                                "$space-16",
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "cJKK8",
+                                  "name": "Optional leading icon",
+                                  "width": 24,
+                                  "height": 34,
+                                  "layout": "vertical",
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "path",
+                                      "id": "fiBvo",
+                                      "name": "IconAlertTriangle",
+                                      "width": 24,
+                                      "height": 24,
+                                      "stroke": "$critical",
+                                      "strokeWidth": 1.1666666666666667,
+                                      "strokeLinecap": "round",
+                                      "strokeLinejoin": "round",
+                                      "geometry": "M12 9v4m-1.637-9.409l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636-2.87l-8.106-13.536a1.914 1.914 0 0 0-3.274 0m1.637 12.41h0.01",
+                                      "viewBox": [
+                                        0,
+                                        0,
+                                        24,
+                                        24
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "p296DA",
+                                  "name": "Delete hike?",
+                                  "width": "fill_container",
+                                  "fill": "$ink-primary",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-section",
+                                  "fontWeight": "$weight-medium",
+                                  "lineHeight": "$leading-section",
+                                  "content": "Delete hike?",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            "hDmu1": {
+                              "type": "frame",
+                              "id": "uyjwY",
+                              "name": "Scrollable body viewport",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 12,
+                              "padding": [
+                                0,
+                                0,
+                                20,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "h75N8",
+                                  "name": "Deleting “Kungsleden – Abisko to Nikkaluokta via the high route” permanently removes its translations, photos, achievements, overnight stays and stage overrides.",
+                                  "width": "fill_container",
+                                  "fill": "$ink-primary",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-body",
+                                  "fontWeight": "$weight-normal",
+                                  "lineHeight": "$leading-body",
+                                  "content": "Deleting “Kungsleden – Abisko to Nikkaluokta via the high route” permanently removes its translations, photos, achievements, overnight stays and stage overrides.",
+                                  "textGrowth": "fixed-width"
+                                },
+                                {
+                                  "id": "XqZyY",
+                                  "type": "ref",
+                                  "ref": "Acuqx",
+                                  "name": "EditorFieldRow · Type the hike name",
+                                  "variant": {
+                                    "placement": "stacked"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "XymVz": {
+                                      "enabled": false
+                                    },
+                                    "G3roF": {
+                                      "variant": {
+                                        "state": "required"
+                                      }
+                                    },
+                                    "G3roF/K5Nkdm": {
+                                      "content": "Type the hike name"
+                                    },
+                                    "GV0US": {
+                                      "id": "ZocNQ",
+                                      "type": "ref",
+                                      "ref": "JvpSE",
+                                      "name": "",
+                                      "variant": {
+                                        "kind": "text",
+                                        "state": "rest",
+                                        "requirement": "required"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "DPysw": {
+                                          "content": ""
+                                        }
+                                      }
+                                    },
+                                    "hAyJv": {
+                                      "enabled": false
+                                    },
+                                    "h3O4H": {
+                                      "enabled": false
+                                    }
+                                  }
+                                }
+                              ]
+                            },
+                            "SMGun": {
+                              "type": "frame",
+                              "id": "eIuer",
+                              "name": "Pinned footer · standard action track",
+                              "width": "fill_container",
+                              "padding": [
+                                "$space-8",
+                                0,
+                                0,
+                                0
+                              ],
+                              "justifyContent": "end",
+                              "children": [
+                                {
+                                  "id": "A8dSAI",
+                                  "type": "ref",
+                                  "ref": "Y8uNrC",
+                                  "name": "Approved EditorActionGroup",
+                                  "variant": {
+                                    "layout": "inline"
+                                  },
+                                  "width": "fit_content",
+                                  "descendants": {
+                                    "lRiPD": {
+                                      "id": "s31pv",
+                                      "type": "ref",
+                                      "ref": "RSydl",
+                                      "name": "Delete hike",
+                                      "variant": {
+                                        "tone": "destructive",
+                                        "state": "disabled",
+                                        "size": "standard"
+                                      },
+                                      "width": "fit_content",
+                                      "descendants": {
+                                        "N2SRTO": {
+                                          "enabled": false
+                                        },
+                                        "lSK5x": {
+                                          "content": "Delete hike"
+                                        },
+                                        "X14Buy": {
+                                          "enabled": false
+                                        }
+                                      }
+                                    },
+                                    "J8rzZS": {
+                                      "id": "dWcWV",
+                                      "type": "ref",
+                                      "ref": "RSydl",
+                                      "name": "Cancel",
+                                      "variant": {
+                                        "tone": "ordinary",
+                                        "state": "focus",
+                                        "size": "standard"
+                                      },
+                                      "width": "fit_content",
+                                      "descendants": {
+                                        "VhUES": {
+                                          "enabled": false
+                                        },
+                                        "gJ6YD": {
+                                          "content": "Cancel"
+                                        },
+                                        "jaObx": {
+                                          "enabled": false
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Ahela",
+                  "name": "Typed deletion · 375 px",
+                  "width": 375,
+                  "layout": "vertical",
+                  "gap": "$space-12",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "gMi35",
+                      "name": "Typed deletion · 375 px",
+                      "width": "fill_container",
+                      "fill": "$ink-primary",
+                      "fontFamily": "$font-admin",
+                      "fontSize": "$font-panel",
+                      "fontWeight": "$weight-medium",
+                      "lineHeight": "$leading-panel",
+                      "content": "Typed deletion · 375 px",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "oRz6I",
+                      "name": "375 px dialog viewport",
+                      "width": 375,
+                      "height": 650,
+                      "fill": "$canvas",
+                      "layout": "vertical",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "AenpE",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Existing workspace · showcase context",
+                          "layoutPosition": "absolute",
+                          "width": 375,
+                          "height": 650,
+                          "fill": "$canvas",
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 16,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "i37dN",
+                              "name": "Knut vandrar",
+                              "width": "fill_container",
+                              "fill": "$ink-primary",
+                              "fontFamily": "$font-admin",
+                              "fontSize": "$font-panel",
+                              "fontWeight": "$weight-medium",
+                              "lineHeight": "$leading-panel",
+                              "content": "Knut vandrar",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "sCCx3",
+                              "name": "Workspace content",
+                              "width": "fill_container",
+                              "fill": "$shell",
+                              "layout": "vertical",
+                              "padding": 16,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "x9EjTA",
+                                  "name": "Hikes",
+                                  "width": "fill_container",
+                                  "fill": "$ink-primary",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-section",
+                                  "fontWeight": "$weight-medium",
+                                  "lineHeight": "$leading-section",
+                                  "content": "Hikes",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "iQs7B",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Modal backdrop · context",
+                          "opacity": 0.5,
+                          "layoutPosition": "absolute",
+                          "width": 375,
+                          "height": 650,
+                          "fill": "#000000"
+                        },
+                        {
+                          "id": "EbvIe",
+                          "type": "ref",
+                          "ref": "aW5Qn",
+                          "name": "AdminDialog · Delete hike?",
+                          "width": 311,
+                          "descendants": {
+                            "hR74O": {
+                              "type": "frame",
+                              "id": "yTX9r",
+                              "name": "Dialog title track",
+                              "width": "fill_container",
+                              "gap": 8,
+                              "padding": [
+                                0,
+                                0,
+                                "$space-16",
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "P6vq5c",
+                                  "name": "Optional leading icon",
+                                  "width": 24,
+                                  "height": 34,
+                                  "layout": "vertical",
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "path",
+                                      "id": "J8aEh",
+                                      "name": "IconAlertTriangle",
+                                      "width": 24,
+                                      "height": 24,
+                                      "stroke": "$critical",
+                                      "strokeWidth": 1.1666666666666667,
+                                      "strokeLinecap": "round",
+                                      "strokeLinejoin": "round",
+                                      "geometry": "M12 9v4m-1.637-9.409l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636-2.87l-8.106-13.536a1.914 1.914 0 0 0-3.274 0m1.637 12.41h0.01",
+                                      "viewBox": [
+                                        0,
+                                        0,
+                                        24,
+                                        24
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "e3rVO",
+                                  "name": "Delete hike?",
+                                  "width": "fill_container",
+                                  "fill": "$ink-primary",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-section",
+                                  "fontWeight": "$weight-medium",
+                                  "lineHeight": "$leading-section",
+                                  "content": "Delete hike?",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            "hDmu1": {
+                              "type": "frame",
+                              "id": "U9Ihfh",
+                              "name": "Scrollable body viewport",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 12,
+                              "padding": [
+                                0,
+                                0,
+                                20,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "ErNZJ",
+                                  "name": "Deleting “Kungsleden – Abisko to Nikkaluokta via the high route” permanently removes its translations, photos, achievements, overnight stays and stage overrides.",
+                                  "width": "fill_container",
+                                  "fill": "$ink-primary",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-body",
+                                  "fontWeight": "$weight-normal",
+                                  "lineHeight": "$leading-body",
+                                  "content": "Deleting “Kungsleden – Abisko to Nikkaluokta via the high route” permanently removes its translations, photos, achievements, overnight stays and stage overrides.",
+                                  "textGrowth": "fixed-width"
+                                },
+                                {
+                                  "id": "YrUdZ",
+                                  "type": "ref",
+                                  "ref": "Acuqx",
+                                  "name": "EditorFieldRow · Type the hike name",
+                                  "variant": {
+                                    "placement": "stacked"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "XymVz": {
+                                      "enabled": false
+                                    },
+                                    "G3roF": {
+                                      "variant": {
+                                        "state": "required"
+                                      }
+                                    },
+                                    "G3roF/K5Nkdm": {
+                                      "content": "Type the hike name"
+                                    },
+                                    "GV0US": {
+                                      "id": "Q46I8Z",
+                                      "type": "ref",
+                                      "ref": "JvpSE",
+                                      "name": "",
+                                      "variant": {
+                                        "kind": "text",
+                                        "state": "rest",
+                                        "requirement": "required"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "DPysw": {
+                                          "content": ""
+                                        }
+                                      }
+                                    },
+                                    "hAyJv": {
+                                      "enabled": false
+                                    },
+                                    "h3O4H": {
+                                      "enabled": false
+                                    }
+                                  }
+                                }
+                              ]
+                            },
+                            "SMGun": {
+                              "type": "frame",
+                              "id": "OpeIq",
+                              "name": "Pinned footer · standard action track",
+                              "width": "fill_container",
+                              "padding": [
+                                "$space-8",
+                                0,
+                                0,
+                                0
+                              ],
+                              "justifyContent": "end",
+                              "children": [
+                                {
+                                  "id": "BCKEQ",
+                                  "type": "ref",
+                                  "ref": "Y8uNrC",
+                                  "name": "Approved EditorActionGroup",
+                                  "variant": {
+                                    "layout": "stacked"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "VynLE": {
+                                      "id": "lTyI7",
+                                      "type": "ref",
+                                      "ref": "RSydl",
+                                      "name": "Delete hike",
+                                      "variant": {
+                                        "tone": "destructive",
+                                        "state": "disabled",
+                                        "size": "standard"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "ekqlK": {
+                                          "width": "fill_container"
+                                        },
+                                        "N2SRTO": {
+                                          "enabled": false
+                                        },
+                                        "lSK5x": {
+                                          "content": "Delete hike"
+                                        },
+                                        "X14Buy": {
+                                          "enabled": false
+                                        }
+                                      }
+                                    },
+                                    "OHC2M": {
+                                      "id": "QIzuL",
+                                      "type": "ref",
+                                      "ref": "RSydl",
+                                      "name": "Cancel",
+                                      "variant": {
+                                        "tone": "ordinary",
+                                        "state": "focus",
+                                        "size": "standard"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "H5T1MU": {
+                                          "width": "fill_container"
+                                        },
+                                        "sSmFX": {
+                                          "width": "fill_container"
+                                        },
+                                        "VhUES": {
+                                          "enabled": false
+                                        },
+                                        "gJ6YD": {
+                                          "content": "Cancel"
+                                        },
+                                        "jaObx": {
+                                          "enabled": false
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "u6oiQ",
+                  "name": "Compact discovery · 375 px",
+                  "width": 375,
+                  "layout": "vertical",
+                  "gap": "$space-12",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "P06k87",
+                      "name": "Compact discovery · 375 px",
+                      "width": "fill_container",
+                      "fill": "$ink-primary",
+                      "fontFamily": "$font-admin",
+                      "fontSize": "$font-panel",
+                      "fontWeight": "$weight-medium",
+                      "lineHeight": "$leading-panel",
+                      "content": "Compact discovery · 375 px",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "u40wn0",
+                      "name": "375 px dialog viewport",
+                      "width": 375,
+                      "height": 552,
+                      "fill": "$canvas",
+                      "layout": "vertical",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "DmoUC",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Existing workspace · showcase context",
+                          "layoutPosition": "absolute",
+                          "width": 375,
+                          "height": 552,
+                          "fill": "$canvas",
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 16,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "EWPR3",
+                              "name": "Knut vandrar",
+                              "width": "fill_container",
+                              "fill": "$ink-primary",
+                              "fontFamily": "$font-admin",
+                              "fontSize": "$font-panel",
+                              "fontWeight": "$weight-medium",
+                              "lineHeight": "$leading-panel",
+                              "content": "Knut vandrar",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "OislV",
+                              "name": "Workspace content",
+                              "width": "fill_container",
+                              "fill": "$shell",
+                              "layout": "vertical",
+                              "padding": 16,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "h6hyw",
+                                  "name": "Garmin inReach",
+                                  "width": "fill_container",
+                                  "fill": "$ink-primary",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-section",
+                                  "fontWeight": "$weight-medium",
+                                  "lineHeight": "$leading-section",
+                                  "content": "Garmin inReach",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "csASJ",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Modal backdrop · context",
+                          "opacity": 0.5,
+                          "layoutPosition": "absolute",
+                          "width": 375,
+                          "height": 552,
+                          "fill": "#000000"
+                        },
+                        {
+                          "id": "ROgxg",
+                          "type": "ref",
+                          "ref": "aW5Qn",
+                          "name": "AdminDialog · Arm automatic discovery?",
+                          "width": 343,
+                          "descendants": {
+                            "hR74O": {
+                              "type": "frame",
+                              "id": "ULR3g",
+                              "name": "Dialog title track",
+                              "width": "fill_container",
+                              "gap": 8,
+                              "padding": [
+                                0,
+                                0,
+                                "$space-16",
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "FONiT",
+                                  "name": "Arm automatic discovery?",
+                                  "width": "fill_container",
+                                  "fill": "$ink-primary",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-section",
+                                  "fontWeight": "$weight-medium",
+                                  "lineHeight": "$leading-section",
+                                  "content": "Arm automatic discovery?",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            "hDmu1": {
+                              "type": "frame",
+                              "id": "EvO3v",
+                              "name": "Scrollable body viewport",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 12,
+                              "padding": [
+                                0,
+                                0,
+                                20,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "ylWaU",
+                                  "name": "Verify the saved MapShare connection and start watching for the first new inReach point. That point will start a new hike.",
+                                  "width": "fill_container",
+                                  "fill": "$ink-primary",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-body",
+                                  "fontWeight": "$weight-normal",
+                                  "lineHeight": "$leading-body",
+                                  "content": "Verify the saved MapShare connection and start watching for the first new inReach point. That point will start a new hike.",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            "SMGun": {
+                              "type": "frame",
+                              "id": "Ck9WW",
+                              "name": "Pinned footer · standard action track",
+                              "width": "fill_container",
+                              "padding": [
+                                "$space-8",
+                                0,
+                                0,
+                                0
+                              ],
+                              "justifyContent": "end",
+                              "children": [
+                                {
+                                  "id": "wkmGM",
+                                  "type": "ref",
+                                  "ref": "Y8uNrC",
+                                  "name": "Approved EditorActionGroup",
+                                  "variant": {
+                                    "layout": "stacked"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "VynLE": {
+                                      "id": "G6xynq",
+                                      "type": "ref",
+                                      "ref": "RSydl",
+                                      "name": "Arm discovery",
+                                      "variant": {
+                                        "tone": "primary",
+                                        "state": "rest",
+                                        "size": "standard"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "bF0bd": {
+                                          "width": "fill_container"
+                                        },
+                                        "FvrBC": {
+                                          "enabled": false
+                                        },
+                                        "mhKpb": {
+                                          "content": "Arm discovery"
+                                        },
+                                        "eY4Ph": {
+                                          "enabled": false
+                                        }
+                                      }
+                                    },
+                                    "OHC2M": {
+                                      "id": "NndGv",
+                                      "type": "ref",
+                                      "ref": "RSydl",
+                                      "name": "Cancel",
+                                      "variant": {
+                                        "tone": "ordinary",
+                                        "state": "focus",
+                                        "size": "standard"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "H5T1MU": {
+                                          "width": "fill_container"
+                                        },
+                                        "sSmFX": {
+                                          "width": "fill_container"
+                                        },
+                                        "VhUES": {
+                                          "enabled": false
+                                        },
+                                        "gJ6YD": {
+                                          "content": "Cancel"
+                                        },
+                                        "jaObx": {
+                                          "enabled": false
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "a8jRVb",
+          "x": 21300,
+          "y": 0,
+          "name": "J.02 · Bounded body and narrow footer",
+          "width": 1232,
+          "height": 1282,
+          "fill": "$overlay",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 32,
+          "children": [
+            {
+              "type": "text",
+              "id": "wlxWT",
+              "name": "J.02 · Bounded body and narrow footer",
+              "width": "fill_container",
+              "fill": "$ink-primary",
+              "fontFamily": "$font-admin",
+              "fontSize": "$font-title",
+              "fontWeight": "$weight-medium",
+              "lineHeight": "$leading-title",
+              "content": "J.02 · Bounded body and narrow footer",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "BuTkS",
+              "name": "Access log · independent body scroll",
+              "width": "fill_container",
+              "gap": "$space-24",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Vqno7",
+                  "name": "List options · start",
+                  "width": 375,
+                  "layout": "vertical",
+                  "gap": "$space-12",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Vwl3r",
+                      "name": "List options · start",
+                      "width": "fill_container",
+                      "fill": "$ink-primary",
+                      "fontFamily": "$font-admin",
+                      "fontSize": "$font-panel",
+                      "fontWeight": "$weight-medium",
+                      "lineHeight": "$leading-panel",
+                      "content": "List options · start",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "fMQ6W",
+                      "name": "375 px dialog viewport",
+                      "width": 375,
+                      "height": 546,
+                      "fill": "$canvas",
+                      "layout": "vertical",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "iNKAf",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Existing workspace · showcase context",
+                          "layoutPosition": "absolute",
+                          "width": 375,
+                          "height": 546,
+                          "fill": "$canvas",
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 16,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "fKh3i",
+                              "name": "Knut vandrar",
+                              "width": "fill_container",
+                              "fill": "$ink-primary",
+                              "fontFamily": "$font-admin",
+                              "fontSize": "$font-panel",
+                              "fontWeight": "$weight-medium",
+                              "lineHeight": "$leading-panel",
+                              "content": "Knut vandrar",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "xI7t0",
+                              "name": "Workspace content",
+                              "width": "fill_container",
+                              "fill": "$shell",
+                              "layout": "vertical",
+                              "padding": 16,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "fGwX4",
+                                  "name": "Access log",
+                                  "width": "fill_container",
+                                  "fill": "$ink-primary",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-section",
+                                  "fontWeight": "$weight-medium",
+                                  "lineHeight": "$leading-section",
+                                  "content": "Access log",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "eAXiX",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Modal backdrop · context",
+                          "opacity": 0.5,
+                          "layoutPosition": "absolute",
+                          "width": 375,
+                          "height": 546,
+                          "fill": "#000000"
+                        },
+                        {
+                          "id": "aGsrU",
+                          "type": "ref",
+                          "ref": "aW5Qn",
+                          "name": "AdminDialog · List options",
+                          "width": 311,
+                          "descendants": {
+                            "hR74O": {
+                              "type": "frame",
+                              "id": "OK61K",
+                              "name": "Dialog title track",
+                              "width": "fill_container",
+                              "gap": 8,
+                              "padding": [
+                                0,
+                                0,
+                                "$space-16",
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "k4g6M",
+                                  "name": "List options",
+                                  "width": "fill_container",
+                                  "fill": "$ink-primary",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-section",
+                                  "fontWeight": "$weight-medium",
+                                  "lineHeight": "$leading-section",
+                                  "content": "List options",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            "hDmu1": {
+                              "type": "frame",
+                              "id": "AtcpU",
+                              "name": "Scrollable body viewport",
+                              "width": "fill_container",
+                              "height": 280,
+                              "layout": "none",
+                              "clip": true,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "TTL4R",
+                                  "x": 0,
+                                  "y": 0,
+                                  "name": "Scrollable dialog content",
+                                  "layoutPosition": "absolute",
+                                  "width": 275,
+                                  "layout": "vertical",
+                                  "gap": 12,
+                                  "padding": [
+                                    0,
+                                    0,
+                                    20,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "yD6kK",
+                                      "type": "ref",
+                                      "ref": "Acuqx",
+                                      "name": "EditorFieldRow · Credential",
+                                      "variant": {
+                                        "placement": "stacked"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "XymVz": {
+                                          "enabled": false
+                                        },
+                                        "G3roF": {
+                                          "variant": {
+                                            "state": "optional"
+                                          }
+                                        },
+                                        "G3roF/XfhPi": {
+                                          "content": "Credential"
+                                        },
+                                        "zyNls": {
+                                          "padding": [
+                                            5,
+                                            0
+                                          ]
+                                        },
+                                        "GV0US": {
+                                          "id": "TL8S9",
+                                          "type": "ref",
+                                          "ref": "CbgSU",
+                                          "name": "All credentials",
+                                          "variant": {
+                                            "kind": "select",
+                                            "state": "rest",
+                                            "requirement": "optional"
+                                          },
+                                          "width": "fill_container",
+                                          "descendants": {
+                                            "Q7BXaF": {
+                                              "content": "All credentials"
+                                            }
+                                          }
+                                        },
+                                        "hAyJv": {
+                                          "enabled": false
+                                        },
+                                        "h3O4H": {
+                                          "enabled": false
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "v98xvA",
+                                      "type": "ref",
+                                      "ref": "Acuqx",
+                                      "name": "EditorFieldRow · Outcome",
+                                      "variant": {
+                                        "placement": "stacked"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "XymVz": {
+                                          "enabled": false
+                                        },
+                                        "G3roF": {
+                                          "variant": {
+                                            "state": "optional"
+                                          }
+                                        },
+                                        "G3roF/XfhPi": {
+                                          "content": "Outcome"
+                                        },
+                                        "zyNls": {
+                                          "padding": [
+                                            5,
+                                            0
+                                          ]
+                                        },
+                                        "GV0US": {
+                                          "id": "x7EhsU",
+                                          "type": "ref",
+                                          "ref": "CbgSU",
+                                          "name": "All outcomes",
+                                          "variant": {
+                                            "kind": "select",
+                                            "state": "rest",
+                                            "requirement": "optional"
+                                          },
+                                          "width": "fill_container",
+                                          "descendants": {
+                                            "Q7BXaF": {
+                                              "content": "All outcomes"
+                                            }
+                                          }
+                                        },
+                                        "hAyJv": {
+                                          "enabled": false
+                                        },
+                                        "h3O4H": {
+                                          "enabled": false
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "ww36z",
+                                      "type": "ref",
+                                      "ref": "Acuqx",
+                                      "name": "EditorFieldRow · From",
+                                      "variant": {
+                                        "placement": "stacked"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "XymVz": {
+                                          "enabled": false
+                                        },
+                                        "G3roF": {
+                                          "variant": {
+                                            "state": "optional"
+                                          }
+                                        },
+                                        "G3roF/XfhPi": {
+                                          "content": "From"
+                                        },
+                                        "GV0US": {
+                                          "id": "k4QYNU",
+                                          "type": "ref",
+                                          "ref": "JvpSE",
+                                          "name": "28 Dec 2026",
+                                          "variant": {
+                                            "kind": "date",
+                                            "state": "rest",
+                                            "requirement": "optional"
+                                          },
+                                          "width": "fill_container",
+                                          "descendants": {
+                                            "WWkBv": {
+                                              "content": "28 Dec 2026"
+                                            }
+                                          }
+                                        },
+                                        "hAyJv": {
+                                          "enabled": false
+                                        },
+                                        "h3O4H": {
+                                          "enabled": false
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "UfIa1",
+                                      "type": "ref",
+                                      "ref": "Acuqx",
+                                      "name": "EditorFieldRow · Through",
+                                      "variant": {
+                                        "placement": "stacked"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "XymVz": {
+                                          "enabled": false
+                                        },
+                                        "G3roF": {
+                                          "variant": {
+                                            "state": "optional"
+                                          }
+                                        },
+                                        "G3roF/XfhPi": {
+                                          "content": "Through"
+                                        },
+                                        "GV0US": {
+                                          "id": "VKSu7",
+                                          "type": "ref",
+                                          "ref": "JvpSE",
+                                          "name": "26 Dec 2026",
+                                          "variant": {
+                                            "kind": "date",
+                                            "state": "invalid",
+                                            "requirement": "optional"
+                                          },
+                                          "width": "fill_container",
+                                          "descendants": {
+                                            "f5qx4c": {
+                                              "content": "26 Dec 2026"
+                                            }
+                                          }
+                                        },
+                                        "hAyJv": {
+                                          "enabled": false
+                                        },
+                                        "h3O4H": {
+                                          "enabled": true
+                                        },
+                                        "mhLcw": {
+                                          "enabled": true
+                                        },
+                                        "mhLcw/sa51i": {
+                                          "content": "Choose an end date on or after the start date."
+                                        },
+                                        "dZ7os": {
+                                          "enabled": false
+                                        },
+                                        "dZ7os/h258Du": {
+                                          "content": ""
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            "SMGun": {
+                              "type": "frame",
+                              "id": "a70aR",
+                              "name": "Pinned footer · standard action track",
+                              "width": "fill_container",
+                              "padding": [
+                                "$space-8",
+                                0,
+                                0,
+                                0
+                              ],
+                              "justifyContent": "end",
+                              "children": [
+                                {
+                                  "id": "tBupD",
+                                  "type": "ref",
+                                  "ref": "Y8uNrC",
+                                  "name": "Approved EditorActionGroup",
+                                  "variant": {
+                                    "layout": "stacked"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "VynLE": {
+                                      "id": "a4vLJ",
+                                      "type": "ref",
+                                      "ref": "RSydl",
+                                      "name": "Done",
+                                      "variant": {
+                                        "tone": "primary",
+                                        "state": "disabled",
+                                        "size": "standard"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "iR06S": {
+                                          "width": "fill_container"
+                                        },
+                                        "leBmE": {
+                                          "enabled": false
+                                        },
+                                        "qGDCC": {
+                                          "content": "Done"
+                                        },
+                                        "XUGTY": {
+                                          "enabled": false
+                                        }
+                                      }
+                                    },
+                                    "OHC2M": {
+                                      "id": "d3Duba",
+                                      "type": "ref",
+                                      "ref": "RSydl",
+                                      "name": "Reset list",
+                                      "variant": {
+                                        "tone": "ordinary",
+                                        "state": "rest",
+                                        "size": "standard"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "l2sjq": {
+                                          "width": "fill_container"
+                                        },
+                                        "udvcb": {
+                                          "enabled": false
+                                        },
+                                        "FT6SR": {
+                                          "content": "Reset list"
+                                        },
+                                        "QdlUV": {
+                                          "enabled": false
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "K3p3uQ",
+                  "name": "List options · after scrolling",
+                  "width": 375,
+                  "layout": "vertical",
+                  "gap": "$space-12",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "VMFVt",
+                      "name": "List options · after scrolling",
+                      "width": "fill_container",
+                      "fill": "$ink-primary",
+                      "fontFamily": "$font-admin",
+                      "fontSize": "$font-panel",
+                      "fontWeight": "$weight-medium",
+                      "lineHeight": "$leading-panel",
+                      "content": "List options · after scrolling",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "EaGXI",
+                      "name": "375 px dialog viewport",
+                      "width": 375,
+                      "height": 546,
+                      "fill": "$canvas",
+                      "layout": "vertical",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "R8lrFU",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Existing workspace · showcase context",
+                          "layoutPosition": "absolute",
+                          "width": 375,
+                          "height": 546,
+                          "fill": "$canvas",
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 16,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "RLPUK",
+                              "name": "Knut vandrar",
+                              "width": "fill_container",
+                              "fill": "$ink-primary",
+                              "fontFamily": "$font-admin",
+                              "fontSize": "$font-panel",
+                              "fontWeight": "$weight-medium",
+                              "lineHeight": "$leading-panel",
+                              "content": "Knut vandrar",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "R0zAy",
+                              "name": "Workspace content",
+                              "width": "fill_container",
+                              "fill": "$shell",
+                              "layout": "vertical",
+                              "padding": 16,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "QzKFc",
+                                  "name": "Access log",
+                                  "width": "fill_container",
+                                  "fill": "$ink-primary",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-section",
+                                  "fontWeight": "$weight-medium",
+                                  "lineHeight": "$leading-section",
+                                  "content": "Access log",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "qmTkk",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Modal backdrop · context",
+                          "opacity": 0.5,
+                          "layoutPosition": "absolute",
+                          "width": 375,
+                          "height": 546,
+                          "fill": "#000000"
+                        },
+                        {
+                          "id": "XTmRb",
+                          "type": "ref",
+                          "ref": "aW5Qn",
+                          "name": "AdminDialog · List options",
+                          "width": 311,
+                          "descendants": {
+                            "hR74O": {
+                              "type": "frame",
+                              "id": "z12vjV",
+                              "name": "Dialog title track",
+                              "width": "fill_container",
+                              "gap": 8,
+                              "padding": [
+                                0,
+                                0,
+                                "$space-16",
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "eny0d",
+                                  "name": "List options",
+                                  "width": "fill_container",
+                                  "fill": "$ink-primary",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-section",
+                                  "fontWeight": "$weight-medium",
+                                  "lineHeight": "$leading-section",
+                                  "content": "List options",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            "hDmu1": {
+                              "type": "frame",
+                              "id": "bwDZl",
+                              "name": "Scrollable body viewport",
+                              "width": "fill_container",
+                              "height": 280,
+                              "layout": "none",
+                              "clip": true,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "I1M8h6",
+                                  "x": 0,
+                                  "y": -192,
+                                  "name": "Scrollable dialog content",
+                                  "layoutPosition": "absolute",
+                                  "width": 275,
+                                  "layout": "vertical",
+                                  "gap": 12,
+                                  "padding": [
+                                    0,
+                                    0,
+                                    20,
+                                    0
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "aThNP",
+                                      "type": "ref",
+                                      "ref": "Acuqx",
+                                      "name": "EditorFieldRow · Credential",
+                                      "variant": {
+                                        "placement": "stacked"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "XymVz": {
+                                          "enabled": false
+                                        },
+                                        "G3roF": {
+                                          "variant": {
+                                            "state": "optional"
+                                          }
+                                        },
+                                        "G3roF/XfhPi": {
+                                          "content": "Credential"
+                                        },
+                                        "zyNls": {
+                                          "padding": [
+                                            5,
+                                            0
+                                          ]
+                                        },
+                                        "GV0US": {
+                                          "id": "BIj9D",
+                                          "type": "ref",
+                                          "ref": "CbgSU",
+                                          "name": "All credentials",
+                                          "variant": {
+                                            "kind": "select",
+                                            "state": "rest",
+                                            "requirement": "optional"
+                                          },
+                                          "width": "fill_container",
+                                          "descendants": {
+                                            "Q7BXaF": {
+                                              "content": "All credentials"
+                                            }
+                                          }
+                                        },
+                                        "hAyJv": {
+                                          "enabled": false
+                                        },
+                                        "h3O4H": {
+                                          "enabled": false
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "A4KjOi",
+                                      "type": "ref",
+                                      "ref": "Acuqx",
+                                      "name": "EditorFieldRow · Outcome",
+                                      "variant": {
+                                        "placement": "stacked"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "XymVz": {
+                                          "enabled": false
+                                        },
+                                        "G3roF": {
+                                          "variant": {
+                                            "state": "optional"
+                                          }
+                                        },
+                                        "G3roF/XfhPi": {
+                                          "content": "Outcome"
+                                        },
+                                        "zyNls": {
+                                          "padding": [
+                                            5,
+                                            0
+                                          ]
+                                        },
+                                        "GV0US": {
+                                          "id": "pw41q",
+                                          "type": "ref",
+                                          "ref": "CbgSU",
+                                          "name": "All outcomes",
+                                          "variant": {
+                                            "kind": "select",
+                                            "state": "rest",
+                                            "requirement": "optional"
+                                          },
+                                          "width": "fill_container",
+                                          "descendants": {
+                                            "Q7BXaF": {
+                                              "content": "All outcomes"
+                                            }
+                                          }
+                                        },
+                                        "hAyJv": {
+                                          "enabled": false
+                                        },
+                                        "h3O4H": {
+                                          "enabled": false
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "hkKH1",
+                                      "type": "ref",
+                                      "ref": "Acuqx",
+                                      "name": "EditorFieldRow · From",
+                                      "variant": {
+                                        "placement": "stacked"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "XymVz": {
+                                          "enabled": false
+                                        },
+                                        "G3roF": {
+                                          "variant": {
+                                            "state": "optional"
+                                          }
+                                        },
+                                        "G3roF/XfhPi": {
+                                          "content": "From"
+                                        },
+                                        "GV0US": {
+                                          "id": "eWzwi",
+                                          "type": "ref",
+                                          "ref": "JvpSE",
+                                          "name": "28 Dec 2026",
+                                          "variant": {
+                                            "kind": "date",
+                                            "state": "rest",
+                                            "requirement": "optional"
+                                          },
+                                          "width": "fill_container",
+                                          "descendants": {
+                                            "WWkBv": {
+                                              "content": "28 Dec 2026"
+                                            }
+                                          }
+                                        },
+                                        "hAyJv": {
+                                          "enabled": false
+                                        },
+                                        "h3O4H": {
+                                          "enabled": false
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "id": "FActd",
+                                      "type": "ref",
+                                      "ref": "Acuqx",
+                                      "name": "EditorFieldRow · Through",
+                                      "variant": {
+                                        "placement": "stacked"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "XymVz": {
+                                          "enabled": false
+                                        },
+                                        "G3roF": {
+                                          "variant": {
+                                            "state": "optional"
+                                          }
+                                        },
+                                        "G3roF/XfhPi": {
+                                          "content": "Through"
+                                        },
+                                        "GV0US": {
+                                          "id": "ekjrc",
+                                          "type": "ref",
+                                          "ref": "JvpSE",
+                                          "name": "26 Dec 2026",
+                                          "variant": {
+                                            "kind": "date",
+                                            "state": "invalid",
+                                            "requirement": "optional"
+                                          },
+                                          "width": "fill_container",
+                                          "descendants": {
+                                            "f5qx4c": {
+                                              "content": "26 Dec 2026"
+                                            }
+                                          }
+                                        },
+                                        "hAyJv": {
+                                          "enabled": false
+                                        },
+                                        "h3O4H": {
+                                          "enabled": true
+                                        },
+                                        "mhLcw": {
+                                          "enabled": true
+                                        },
+                                        "mhLcw/sa51i": {
+                                          "content": "Choose an end date on or after the start date."
+                                        },
+                                        "dZ7os": {
+                                          "enabled": false
+                                        },
+                                        "dZ7os/h258Du": {
+                                          "content": ""
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            "SMGun": {
+                              "type": "frame",
+                              "id": "V4J7s",
+                              "name": "Pinned footer · standard action track",
+                              "width": "fill_container",
+                              "padding": [
+                                "$space-8",
+                                0,
+                                0,
+                                0
+                              ],
+                              "justifyContent": "end",
+                              "children": [
+                                {
+                                  "id": "n6KXS",
+                                  "type": "ref",
+                                  "ref": "Y8uNrC",
+                                  "name": "Approved EditorActionGroup",
+                                  "variant": {
+                                    "layout": "stacked"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "VynLE": {
+                                      "id": "VI3TT",
+                                      "type": "ref",
+                                      "ref": "RSydl",
+                                      "name": "Done",
+                                      "variant": {
+                                        "tone": "primary",
+                                        "state": "disabled",
+                                        "size": "standard"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "iR06S": {
+                                          "width": "fill_container"
+                                        },
+                                        "leBmE": {
+                                          "enabled": false
+                                        },
+                                        "qGDCC": {
+                                          "content": "Done"
+                                        },
+                                        "XUGTY": {
+                                          "enabled": false
+                                        }
+                                      }
+                                    },
+                                    "OHC2M": {
+                                      "id": "YSXjX",
+                                      "type": "ref",
+                                      "ref": "RSydl",
+                                      "name": "Reset list",
+                                      "variant": {
+                                        "tone": "ordinary",
+                                        "state": "rest",
+                                        "size": "standard"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "l2sjq": {
+                                          "width": "fill_container"
+                                        },
+                                        "udvcb": {
+                                          "enabled": false
+                                        },
+                                        "FT6SR": {
+                                          "content": "Reset list"
+                                        },
+                                        "QdlUV": {
+                                          "enabled": false
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "QrbFC",
+              "name": "Icon picker · narrow viewport",
+              "width": "fill_container",
+              "gap": "$space-24",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "oDrCP",
+                  "name": "Icon picker · 375 px",
+                  "width": 375,
+                  "layout": "vertical",
+                  "gap": "$space-12",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "X5X51h",
+                      "name": "Icon picker · 375 px",
+                      "width": "fill_container",
+                      "fill": "$ink-primary",
+                      "fontFamily": "$font-admin",
+                      "fontSize": "$font-panel",
+                      "fontWeight": "$weight-medium",
+                      "lineHeight": "$leading-panel",
+                      "content": "Icon picker · 375 px",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "d2io9",
+                      "name": "375 px dialog viewport",
+                      "width": 375,
+                      "height": 500,
+                      "fill": "$canvas",
+                      "layout": "vertical",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "SRZDw",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Existing workspace · showcase context",
+                          "layoutPosition": "absolute",
+                          "width": 375,
+                          "height": 500,
+                          "fill": "$canvas",
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 16,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "x6Uqx",
+                              "name": "Knut vandrar",
+                              "width": "fill_container",
+                              "fill": "$ink-primary",
+                              "fontFamily": "$font-admin",
+                              "fontSize": "$font-panel",
+                              "fontWeight": "$weight-medium",
+                              "lineHeight": "$leading-panel",
+                              "content": "Knut vandrar",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "P6kD5",
+                              "name": "Workspace content",
+                              "width": "fill_container",
+                              "fill": "$shell",
+                              "layout": "vertical",
+                              "padding": 16,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "SKsbE",
+                                  "name": "Tags",
+                                  "width": "fill_container",
+                                  "fill": "$ink-primary",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-section",
+                                  "fontWeight": "$weight-medium",
+                                  "lineHeight": "$leading-section",
+                                  "content": "Tags",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "iB7C9",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Modal backdrop · context",
+                          "opacity": 0.5,
+                          "layoutPosition": "absolute",
+                          "width": 375,
+                          "height": 500,
+                          "fill": "#000000"
+                        },
+                        {
+                          "id": "qWXob",
+                          "type": "ref",
+                          "ref": "aW5Qn",
+                          "name": "AdminDialog · Choose an icon",
+                          "width": 311,
+                          "descendants": {
+                            "hR74O": {
+                              "type": "frame",
+                              "id": "c8YNg",
+                              "name": "Dialog title track",
+                              "width": "fill_container",
+                              "gap": 8,
+                              "padding": [
+                                0,
+                                0,
+                                "$space-16",
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "tFL4j",
+                                  "name": "Choose an icon",
+                                  "width": "fill_container",
+                                  "fill": "$ink-primary",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-section",
+                                  "fontWeight": "$weight-medium",
+                                  "lineHeight": "$leading-section",
+                                  "content": "Choose an icon",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            "hDmu1": {
+                              "type": "frame",
+                              "id": "s41ufv",
+                              "name": "Scrollable body viewport",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 12,
+                              "padding": [
+                                0,
+                                0,
+                                20,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "id": "aKRj9",
+                                  "type": "ref",
+                                  "ref": "Acuqx",
+                                  "name": "EditorFieldRow · Search icons",
+                                  "variant": {
+                                    "placement": "stacked"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "XymVz": {
+                                      "enabled": false
+                                    },
+                                    "G3roF": {
+                                      "variant": {
+                                        "state": "optional"
+                                      }
+                                    },
+                                    "G3roF/XfhPi": {
+                                      "content": "Search icons"
+                                    },
+                                    "GV0US": {
+                                      "id": "iHiRP",
+                                      "type": "ref",
+                                      "ref": "JvpSE",
+                                      "name": "mountain",
+                                      "variant": {
+                                        "kind": "text",
+                                        "state": "focus",
+                                        "requirement": "optional"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "ln432": {
+                                          "content": "mountain"
+                                        }
+                                      }
+                                    },
+                                    "hAyJv": {
+                                      "enabled": false
+                                    },
+                                    "h3O4H": {
+                                      "enabled": false
+                                    }
+                                  }
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "LAUjj",
+                                  "name": "Existing two-column icon grid",
+                                  "width": "fill_container",
+                                  "gap": 8,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "aNTVg",
+                                      "name": "Picker result · mountain",
+                                      "width": "fill_container",
+                                      "height": 76,
+                                      "stroke": "$selection-mark",
+                                      "strokeWidth": 1,
+                                      "strokeAlignment": "inner",
+                                      "fill": "$surface-selected",
+                                      "cornerRadius": "$corner",
+                                      "layout": "vertical",
+                                      "gap": 4,
+                                      "padding": 4,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "path",
+                                          "id": "a3e83j",
+                                          "name": "mountain",
+                                          "width": 24,
+                                          "height": 24,
+                                          "stroke": "$primary-action",
+                                          "strokeWidth": "$stroke-standard",
+                                          "strokeLinecap": "round",
+                                          "strokeLinejoin": "round",
+                                          "geometry": "M3 20h18l-6.921-14.612a2.3 2.3 0 0 0-4.158 0l-6.921 14.612m4.5-9l2 2.5 2.5-2.5 2 3 2.5-2",
+                                          "viewBox": [
+                                            0,
+                                            0,
+                                            24,
+                                            24
+                                          ]
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "t6r0Jl",
+                                          "name": "mountain",
+                                          "width": "fill_container",
+                                          "fill": "$ink-secondary",
+                                          "fontFamily": "Inter",
+                                          "fontSize": "$font-meta",
+                                          "fontWeight": "$weight-normal",
+                                          "lineHeight": "$leading-meta",
+                                          "textAlign": "center",
+                                          "content": "mountain",
+                                          "textGrowth": "fixed-width"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "oiN9V",
+                                      "name": "Picker result · mountain-off",
+                                      "width": "fill_container",
+                                      "height": 76,
+                                      "fill": "$canvas",
+                                      "cornerRadius": "$corner",
+                                      "layout": "vertical",
+                                      "gap": 4,
+                                      "padding": 4,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "path",
+                                          "id": "yS3Nw",
+                                          "name": "mountain-off",
+                                          "width": 24,
+                                          "height": 24,
+                                          "stroke": "$primary-action",
+                                          "strokeWidth": "$stroke-standard",
+                                          "strokeLinecap": "round",
+                                          "strokeLinejoin": "round",
+                                          "geometry": "M18.281 14.26l-4.201-8.872a2.3 2.3 0 0 0-4.158 0l-0.165 0.349m-1.289 2.719l-5.468 11.544h17m-12.5-9l2 2.5 2-2m-8.5-8.5l18 18",
+                                          "viewBox": [
+                                            0,
+                                            0,
+                                            24,
+                                            24
+                                          ]
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "l9lPEk",
+                                          "name": "mountain-off",
+                                          "width": "fill_container",
+                                          "fill": "$ink-secondary",
+                                          "fontFamily": "Inter",
+                                          "fontSize": "$font-meta",
+                                          "fontWeight": "$weight-normal",
+                                          "lineHeight": "$leading-meta",
+                                          "textAlign": "center",
+                                          "content": "mountain-off",
+                                          "textGrowth": "fixed-width"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            "SMGun": {
+                              "type": "frame",
+                              "id": "Yexul",
+                              "name": "Pinned footer · standard action track",
+                              "width": "fill_container",
+                              "padding": [
+                                "$space-8",
+                                0,
+                                0,
+                                0
+                              ],
+                              "justifyContent": "end",
+                              "children": [
+                                {
+                                  "id": "l0nqOH",
+                                  "type": "ref",
+                                  "ref": "Y8uNrC",
+                                  "name": "Approved EditorActionGroup",
+                                  "variant": {
+                                    "layout": "inline"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "lRiPD": {
+                                      "id": "GSLah",
+                                      "type": "ref",
+                                      "ref": "RSydl",
+                                      "name": "Use icon",
+                                      "variant": {
+                                        "tone": "primary",
+                                        "state": "rest",
+                                        "size": "standard"
+                                      },
+                                      "width": 131.5,
+                                      "descendants": {
+                                        "bF0bd": {
+                                          "width": 131.5
+                                        },
+                                        "FvrBC": {
+                                          "enabled": false
+                                        },
+                                        "mhKpb": {
+                                          "content": "Use icon"
+                                        },
+                                        "eY4Ph": {
+                                          "enabled": false
+                                        }
+                                      }
+                                    },
+                                    "J8rzZS": {
+                                      "id": "NcK9K",
+                                      "type": "ref",
+                                      "ref": "RSydl",
+                                      "name": "Cancel",
+                                      "variant": {
+                                        "tone": "ordinary",
+                                        "state": "rest",
+                                        "size": "standard"
+                                      },
+                                      "width": 131.5,
+                                      "descendants": {
+                                        "l2sjq": {
+                                          "width": 131.5
+                                        },
+                                        "udvcb": {
+                                          "enabled": false
+                                        },
+                                        "FT6SR": {
+                                          "content": "Cancel"
+                                        },
+                                        "QdlUV": {
+                                          "enabled": false
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "IXUkW",
+          "x": 21300,
+          "y": 1640,
+          "name": "J.91 · Dialog consumer evidence",
+          "width": 1232,
+          "height": 1498,
+          "fill": "$overlay",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 32,
+          "children": [
+            {
+              "type": "text",
+              "id": "vZwsG",
+              "name": "J.91 · Dialog consumer evidence",
+              "width": "fill_container",
+              "fill": "$ink-primary",
+              "fontFamily": "$font-admin",
+              "fontSize": "$font-title",
+              "fontWeight": "$weight-medium",
+              "lineHeight": "$leading-title",
+              "content": "J.91 · Dialog consumer evidence",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "T1VF1",
+              "name": "Verification only · Existing confirmation and one-time credential reveal. The synthetic value is a wrapping fixture.",
+              "width": "fill_container",
+              "fill": "$ink-secondary",
+              "fontFamily": "$font-admin",
+              "fontSize": "$font-meta",
+              "fontWeight": "$weight-normal",
+              "lineHeight": "$leading-meta",
+              "content": "Verification only · Existing confirmation and one-time credential reveal. The synthetic value is a wrapping fixture.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "GHGp2",
+              "name": "Separate decision and read-only result",
+              "width": "fill_container",
+              "gap": "$space-24",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "u62e3f",
+                  "name": "Discard changes · existing confirmation",
+                  "width": 720,
+                  "layout": "vertical",
+                  "gap": "$space-12",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "MdVuQ",
+                      "name": "Discard changes · existing confirmation",
+                      "width": "fill_container",
+                      "fill": "$ink-primary",
+                      "fontFamily": "$font-admin",
+                      "fontSize": "$font-panel",
+                      "fontWeight": "$weight-medium",
+                      "lineHeight": "$leading-panel",
+                      "content": "Discard changes · existing confirmation",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "O0jnG3",
+                      "name": "720 px dialog viewport",
+                      "width": 720,
+                      "height": 464,
+                      "fill": "$canvas",
+                      "layout": "vertical",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "BWhT0",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Existing workspace · showcase context",
+                          "layoutPosition": "absolute",
+                          "width": 720,
+                          "height": 464,
+                          "fill": "$canvas",
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 16,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "mE4Pu",
+                              "name": "Knut vandrar",
+                              "width": "fill_container",
+                              "fill": "$ink-primary",
+                              "fontFamily": "$font-admin",
+                              "fontSize": "$font-panel",
+                              "fontWeight": "$weight-medium",
+                              "lineHeight": "$leading-panel",
+                              "content": "Knut vandrar",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "W9aev5",
+                              "name": "Workspace content",
+                              "width": "fill_container",
+                              "fill": "$shell",
+                              "layout": "vertical",
+                              "padding": 16,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "hwo6o",
+                                  "name": "Hikes",
+                                  "width": "fill_container",
+                                  "fill": "$ink-primary",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-section",
+                                  "fontWeight": "$weight-medium",
+                                  "lineHeight": "$leading-section",
+                                  "content": "Hikes",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "hME2f",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Modal backdrop · context",
+                          "opacity": 0.5,
+                          "layoutPosition": "absolute",
+                          "width": 720,
+                          "height": 464,
+                          "fill": "#000000"
+                        },
+                        {
+                          "id": "Fnw57",
+                          "type": "ref",
+                          "ref": "aW5Qn",
+                          "name": "AdminDialog · Discard unsaved changes?",
+                          "width": 600,
+                          "descendants": {
+                            "hR74O": {
+                              "type": "frame",
+                              "id": "I2beOY",
+                              "name": "Dialog title track",
+                              "width": "fill_container",
+                              "gap": 8,
+                              "padding": [
+                                0,
+                                0,
+                                "$space-16",
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "A6LBT",
+                                  "name": "Optional leading icon",
+                                  "width": 24,
+                                  "height": 34,
+                                  "layout": "vertical",
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "path",
+                                      "id": "umzIX",
+                                      "name": "IconAlertTriangle",
+                                      "width": 24,
+                                      "height": 24,
+                                      "stroke": "$critical",
+                                      "strokeWidth": 1.1666666666666667,
+                                      "strokeLinecap": "round",
+                                      "strokeLinejoin": "round",
+                                      "geometry": "M12 9v4m-1.637-9.409l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636-2.87l-8.106-13.536a1.914 1.914 0 0 0-3.274 0m1.637 12.41h0.01",
+                                      "viewBox": [
+                                        0,
+                                        0,
+                                        24,
+                                        24
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "ZpRMV",
+                                  "name": "Discard unsaved changes?",
+                                  "width": "fill_container",
+                                  "fill": "$ink-primary",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-section",
+                                  "fontWeight": "$weight-medium",
+                                  "lineHeight": "$leading-section",
+                                  "content": "Discard unsaved changes?",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            "hDmu1": {
+                              "type": "frame",
+                              "id": "z1a0v",
+                              "name": "Scrollable body viewport",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 12,
+                              "padding": [
+                                0,
+                                0,
+                                20,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "QnEzq",
+                                  "name": "Your unsaved changes will be lost.",
+                                  "width": "fill_container",
+                                  "fill": "$ink-primary",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-body",
+                                  "fontWeight": "$weight-normal",
+                                  "lineHeight": "$leading-body",
+                                  "content": "Your unsaved changes will be lost.",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            "SMGun": {
+                              "type": "frame",
+                              "id": "w5JOf",
+                              "name": "Pinned footer · standard action track",
+                              "width": "fill_container",
+                              "padding": [
+                                "$space-8",
+                                0,
+                                0,
+                                0
+                              ],
+                              "justifyContent": "end",
+                              "children": [
+                                {
+                                  "id": "ENyz2",
+                                  "type": "ref",
+                                  "ref": "Y8uNrC",
+                                  "name": "Approved EditorActionGroup",
+                                  "variant": {
+                                    "layout": "inline"
+                                  },
+                                  "width": "fit_content",
+                                  "descendants": {
+                                    "lRiPD": {
+                                      "id": "sdo1k",
+                                      "type": "ref",
+                                      "ref": "RSydl",
+                                      "name": "Discard changes",
+                                      "variant": {
+                                        "tone": "destructive",
+                                        "state": "rest",
+                                        "size": "standard"
+                                      },
+                                      "width": "fit_content",
+                                      "descendants": {
+                                        "ZDk1J": {
+                                          "enabled": false
+                                        },
+                                        "Jrvz5": {
+                                          "content": "Discard changes"
+                                        },
+                                        "MWNbS": {
+                                          "enabled": false
+                                        }
+                                      }
+                                    },
+                                    "J8rzZS": {
+                                      "id": "HcOcx",
+                                      "type": "ref",
+                                      "ref": "RSydl",
+                                      "name": "Cancel",
+                                      "variant": {
+                                        "tone": "ordinary",
+                                        "state": "focus",
+                                        "size": "standard"
+                                      },
+                                      "width": "fit_content",
+                                      "descendants": {
+                                        "VhUES": {
+                                          "enabled": false
+                                        },
+                                        "gJ6YD": {
+                                          "content": "Cancel"
+                                        },
+                                        "jaObx": {
+                                          "enabled": false
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "qNraz",
+                  "name": "One-time reveal · 375 px",
+                  "width": 375,
+                  "layout": "vertical",
+                  "gap": "$space-12",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "pP4Zg",
+                      "name": "One-time reveal · 375 px",
+                      "width": "fill_container",
+                      "fill": "$ink-primary",
+                      "fontFamily": "$font-admin",
+                      "fontSize": "$font-panel",
+                      "fontWeight": "$weight-medium",
+                      "lineHeight": "$leading-panel",
+                      "content": "One-time reveal · 375 px",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "BM4rS",
+                      "name": "375 px dialog viewport",
+                      "width": 375,
+                      "height": 594,
+                      "fill": "$canvas",
+                      "layout": "vertical",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "NN3xg",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Existing workspace · showcase context",
+                          "layoutPosition": "absolute",
+                          "width": 375,
+                          "height": 594,
+                          "fill": "$canvas",
+                          "layout": "vertical",
+                          "gap": 16,
+                          "padding": 16,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "TlOVX",
+                              "name": "Knut vandrar",
+                              "width": "fill_container",
+                              "fill": "$ink-primary",
+                              "fontFamily": "$font-admin",
+                              "fontSize": "$font-panel",
+                              "fontWeight": "$weight-medium",
+                              "lineHeight": "$leading-panel",
+                              "content": "Knut vandrar",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "WbFXi",
+                              "name": "Workspace content",
+                              "width": "fill_container",
+                              "fill": "$shell",
+                              "layout": "vertical",
+                              "padding": 16,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "tOfwg",
+                                  "name": "API access",
+                                  "width": "fill_container",
+                                  "fill": "$ink-primary",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-section",
+                                  "fontWeight": "$weight-medium",
+                                  "lineHeight": "$leading-section",
+                                  "content": "API access",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "DtOfq",
+                          "x": 0,
+                          "y": 0,
+                          "name": "Modal backdrop · context",
+                          "opacity": 0.5,
+                          "layoutPosition": "absolute",
+                          "width": 375,
+                          "height": 594,
+                          "fill": "#000000"
+                        },
+                        {
+                          "id": "PWD9m",
+                          "type": "ref",
+                          "ref": "aW5Qn",
+                          "name": "AdminDialog · Save your credential",
+                          "width": 311,
+                          "descendants": {
+                            "hR74O": {
+                              "type": "frame",
+                              "id": "N0Sr9H",
+                              "name": "Dialog title track",
+                              "width": "fill_container",
+                              "gap": 8,
+                              "padding": [
+                                0,
+                                0,
+                                "$space-16",
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "yeVkf",
+                                  "name": "Save your credential",
+                                  "width": "fill_container",
+                                  "fill": "$ink-primary",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-section",
+                                  "fontWeight": "$weight-medium",
+                                  "lineHeight": "$leading-section",
+                                  "content": "Save your credential",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            "hDmu1": {
+                              "type": "frame",
+                              "id": "GBb2R",
+                              "name": "Scrollable body viewport",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 12,
+                              "padding": [
+                                0,
+                                0,
+                                20,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "zkxVE",
+                                  "name": "Save the token in this environment’s private curl configuration. You can see the token only once.",
+                                  "width": "fill_container",
+                                  "fill": "$ink-primary",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-body",
+                                  "fontWeight": "$weight-normal",
+                                  "lineHeight": "$leading-body",
+                                  "content": "Save the token in this environment’s private curl configuration. You can see the token only once.",
+                                  "textGrowth": "fixed-width"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "v1Xou",
+                                  "name": "Existing token reveal and local action",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 8,
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "Vg0Vo",
+                                      "name": "Credential token",
+                                      "width": "fill_container",
+                                      "fill": "$ink-primary",
+                                      "fontFamily": "$font-admin",
+                                      "fontSize": "$font-panel",
+                                      "fontWeight": "$weight-medium",
+                                      "lineHeight": "$leading-panel",
+                                      "content": "Credential token",
+                                      "textGrowth": "fixed-width"
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "wcQtJ",
+                                      "name": "Read-only synthetic credential proof",
+                                      "width": "fill_container",
+                                      "fill": "$field-surface",
+                                      "cornerRadius": "$corner",
+                                      "layout": "vertical",
+                                      "padding": 8,
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "fAfPS",
+                                          "name": "SYNTHETIC-DEMO-NOT-A-CREDENTIAL",
+                                          "width": "fill_container",
+                                          "fill": "$ink-secondary",
+                                          "fontFamily": "$font-technical",
+                                          "fontSize": "$font-meta",
+                                          "fontWeight": "$weight-normal",
+                                          "lineHeight": "$leading-meta",
+                                          "content": "SYNTHETIC-DEMO-NOT-A-CREDENTIAL",
+                                          "textGrowth": "fixed-width"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "FJQg6",
+                                      "type": "ref",
+                                      "ref": "RSydl",
+                                      "name": "Copy token",
+                                      "variant": {
+                                        "tone": "ordinary",
+                                        "state": "rest",
+                                        "size": "inline"
+                                      },
+                                      "width": "fit_content",
+                                      "descendants": {
+                                        "uljDu": {
+                                          "enabled": false
+                                        },
+                                        "LlkTl": {
+                                          "content": "Copy token"
+                                        },
+                                        "T7BlLU": {
+                                          "enabled": false
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            "SMGun": {
+                              "type": "frame",
+                              "id": "N4fx5r",
+                              "name": "Pinned footer · standard action track",
+                              "width": "fill_container",
+                              "padding": [
+                                "$space-8",
+                                0,
+                                0,
+                                0
+                              ],
+                              "justifyContent": "end",
+                              "children": [
+                                {
+                                  "id": "tr4UC",
+                                  "type": "ref",
+                                  "ref": "Y8uNrC",
+                                  "name": "Approved EditorActionGroup",
+                                  "variant": {
+                                    "layout": "stacked"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "VynLE": {
+                                      "id": "U3iwp",
+                                      "type": "ref",
+                                      "ref": "RSydl",
+                                      "name": "Done",
+                                      "variant": {
+                                        "tone": "primary",
+                                        "state": "rest",
+                                        "size": "standard"
+                                      },
+                                      "width": "fill_container",
+                                      "descendants": {
+                                        "bF0bd": {
+                                          "width": "fill_container"
+                                        },
+                                        "FvrBC": {
+                                          "enabled": false
+                                        },
+                                        "mhKpb": {
+                                          "content": "Done"
+                                        },
+                                        "eY4Ph": {
+                                          "enabled": false
+                                        }
+                                      }
+                                    },
+                                    "OHC2M": {
+                                      "enabled": false
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "tdzhS",
+              "name": "Credential form · existing permissions",
+              "width": 720,
+              "layout": "vertical",
+              "gap": "$space-12",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "HvaN3",
+                  "name": "Credential form · existing permissions",
+                  "width": "fill_container",
+                  "fill": "$ink-primary",
+                  "fontFamily": "$font-admin",
+                  "fontSize": "$font-panel",
+                  "fontWeight": "$weight-medium",
+                  "lineHeight": "$leading-panel",
+                  "content": "Credential form · existing permissions",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "lJeB3",
+                  "name": "720 px dialog viewport",
+                  "width": 720,
+                  "height": 618,
+                  "fill": "$canvas",
+                  "layout": "vertical",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "clip": true,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "MYqYh",
+                      "x": 0,
+                      "y": 0,
+                      "name": "Existing workspace · showcase context",
+                      "layoutPosition": "absolute",
+                      "width": 720,
+                      "height": 618,
+                      "fill": "$canvas",
+                      "layout": "vertical",
+                      "gap": 16,
+                      "padding": 16,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "XamVB",
+                          "name": "Knut vandrar",
+                          "width": "fill_container",
+                          "fill": "$ink-primary",
+                          "fontFamily": "$font-admin",
+                          "fontSize": "$font-panel",
+                          "fontWeight": "$weight-medium",
+                          "lineHeight": "$leading-panel",
+                          "content": "Knut vandrar",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Wln4Z",
+                          "name": "Workspace content",
+                          "width": "fill_container",
+                          "fill": "$shell",
+                          "layout": "vertical",
+                          "padding": 16,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "jbZxd",
+                              "name": "API access",
+                              "width": "fill_container",
+                              "fill": "$ink-primary",
+                              "fontFamily": "$font-admin",
+                              "fontSize": "$font-section",
+                              "fontWeight": "$weight-medium",
+                              "lineHeight": "$leading-section",
+                              "content": "API access",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "tOr6J",
+                      "x": 0,
+                      "y": 0,
+                      "name": "Modal backdrop · context",
+                      "opacity": 0.5,
+                      "layoutPosition": "absolute",
+                      "width": 720,
+                      "height": 618,
+                      "fill": "#000000"
+                    },
+                    {
+                      "id": "H0ZPKM",
+                      "type": "ref",
+                      "ref": "aW5Qn",
+                      "name": "AdminDialog · Create credential",
+                      "width": 600,
+                      "descendants": {
+                        "hR74O": {
+                          "type": "frame",
+                          "id": "OUi27",
+                          "name": "Dialog title track",
+                          "width": "fill_container",
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            0,
+                            "$space-16",
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "UYIQs",
+                              "name": "Create credential",
+                              "width": "fill_container",
+                              "fill": "$ink-primary",
+                              "fontFamily": "$font-admin",
+                              "fontSize": "$font-section",
+                              "fontWeight": "$weight-medium",
+                              "lineHeight": "$leading-section",
+                              "content": "Create credential",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        },
+                        "hDmu1": {
+                          "type": "frame",
+                          "id": "sjRQL",
+                          "name": "Scrollable body viewport",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 12,
+                          "padding": [
+                            0,
+                            0,
+                            20,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "id": "mX6a0",
+                              "type": "ref",
+                              "ref": "Acuqx",
+                              "name": "EditorFieldRow · Credential name",
+                              "variant": {
+                                "placement": "aligned"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "erqOa": {
+                                  "enabled": false
+                                },
+                                "ox4SM": {
+                                  "variant": {
+                                    "state": "optional"
+                                  }
+                                },
+                                "ox4SM/XfhPi": {
+                                  "content": "Credential name"
+                                },
+                                "bye0C": {
+                                  "id": "t71bEn",
+                                  "type": "ref",
+                                  "ref": "JvpSE",
+                                  "name": "Draft hike notes",
+                                  "variant": {
+                                    "kind": "text",
+                                    "state": "rest",
+                                    "requirement": "optional"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "BPs2g": {
+                                      "content": "Draft hike notes"
+                                    }
+                                  }
+                                },
+                                "GEVqP": {
+                                  "enabled": false
+                                },
+                                "UZtiD": {
+                                  "enabled": false
+                                }
+                              }
+                            },
+                            {
+                              "id": "Tg2Oy",
+                              "type": "ref",
+                              "ref": "Acuqx",
+                              "name": "EditorFieldRow · Expiry date (optional)",
+                              "variant": {
+                                "placement": "aligned"
+                              },
+                              "width": "fill_container",
+                              "descendants": {
+                                "erqOa": {
+                                  "enabled": false
+                                },
+                                "ox4SM": {
+                                  "variant": {
+                                    "state": "optional"
+                                  }
+                                },
+                                "ox4SM/XfhPi": {
+                                  "content": "Expiry date (optional)"
+                                },
+                                "bye0C": {
+                                  "id": "fpYki",
+                                  "type": "ref",
+                                  "ref": "JvpSE",
+                                  "name": "30 Dec 2026",
+                                  "variant": {
+                                    "kind": "date",
+                                    "state": "rest",
+                                    "requirement": "optional"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "WWkBv": {
+                                      "content": "30 Dec 2026"
+                                    }
+                                  }
+                                },
+                                "GEVqP": {
+                                  "enabled": false
+                                },
+                                "UZtiD": {
+                                  "enabled": false
+                                }
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "zVzc7",
+                              "name": "Existing credential permissions",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 4,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "mqmS1",
+                                  "name": "Permissions",
+                                  "width": "fill_container",
+                                  "fill": "$ink-primary",
+                                  "fontFamily": "$font-admin",
+                                  "fontSize": "$font-panel",
+                                  "fontWeight": "$weight-medium",
+                                  "lineHeight": "$leading-panel",
+                                  "content": "Permissions",
+                                  "textGrowth": "fixed-width"
+                                },
+                                {
+                                  "id": "MCWK9",
+                                  "type": "ref",
+                                  "ref": "MEu9B",
+                                  "name": "Read hikes",
+                                  "variant": {
+                                    "value": "on",
+                                    "state": "disabled"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "T2Rih": {
+                                      "content": "Read hikes"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "pxgF2",
+                                  "type": "ref",
+                                  "ref": "bSEhk",
+                                  "name": "Required for write permissions.",
+                                  "variant": {
+                                    "tone": "disabled"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "QYDaO": {
+                                      "content": "Required for write permissions."
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "vJVMG",
+                                  "type": "ref",
+                                  "ref": "MEu9B",
+                                  "name": "Write draft hikes",
+                                  "variant": {
+                                    "value": "on",
+                                    "state": "rest"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "qKIZK": {
+                                      "content": "Write draft hikes"
+                                    }
+                                  }
+                                },
+                                {
+                                  "id": "H70GYX",
+                                  "type": "ref",
+                                  "ref": "MEu9B",
+                                  "name": "Write published hikes",
+                                  "variant": {
+                                    "value": "off",
+                                    "state": "rest"
+                                  },
+                                  "width": "fill_container",
+                                  "descendants": {
+                                    "lEAw1": {
+                                      "content": "Write published hikes"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        "SMGun": {
+                          "type": "frame",
+                          "id": "NRJyL",
+                          "name": "Pinned footer · standard action track",
+                          "width": "fill_container",
+                          "padding": [
+                            "$space-8",
+                            0,
+                            0,
+                            0
+                          ],
+                          "justifyContent": "end",
+                          "children": [
+                            {
+                              "id": "DCOTq",
+                              "type": "ref",
+                              "ref": "Y8uNrC",
+                              "name": "Approved EditorActionGroup",
+                              "variant": {
+                                "layout": "inline"
+                              },
+                              "width": "fit_content",
+                              "descendants": {
+                                "lRiPD": {
+                                  "id": "yhf2q",
+                                  "type": "ref",
+                                  "ref": "RSydl",
+                                  "name": "Create credential",
+                                  "variant": {
+                                    "tone": "primary",
+                                    "state": "rest",
+                                    "size": "standard"
+                                  },
+                                  "width": "fit_content",
+                                  "descendants": {
+                                    "FvrBC": {
+                                      "enabled": false
+                                    },
+                                    "mhKpb": {
+                                      "content": "Create credential"
+                                    },
+                                    "eY4Ph": {
+                                      "enabled": false
+                                    }
+                                  }
+                                },
+                                "J8rzZS": {
+                                  "id": "u2oCd",
+                                  "type": "ref",
+                                  "ref": "RSydl",
+                                  "name": "Cancel",
+                                  "variant": {
+                                    "tone": "ordinary",
+                                    "state": "rest",
+                                    "size": "standard"
+                                  },
+                                  "width": "fit_content",
+                                  "descendants": {
+                                    "udvcb": {
+                                      "enabled": false
+                                    },
+                                    "FT6SR": {
+                                      "content": "Cancel"
+                                    },
+                                    "QdlUV": {
+                                      "enabled": false
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     }
