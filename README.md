@@ -22,7 +22,7 @@ Design system, UI/UX mockups, interaction specifications and visual assets for t
 
 ## Open designs in Pencil
 
-Open the `.pen` file from your local checkout using **File → Open** in Pencil. Start with [`admin.lib.pen`](admin/design-system/admin.lib.pen) for the reusable admin components and shared variables. Open [`reference.pen`](admin/design-system/reference.pen) for editable examples and verification captures. Keep its `captures/` directory beside it so the relative image paths resolve.
+Open the `.pen` file from your local checkout using **File → Open** in Pencil. Start with [`admin-components.lib.pen`](admin/design-system/admin-components.lib.pen) and the [implementation map](admin/design-system/README.md#implementation-entry-point) for Standard Admin. The earlier [`admin.lib.pen`](admin/design-system/admin.lib.pen) and [`reference.pen`](admin/design-system/reference.pen) provide historical examples and verification captures. Keep its `captures/` directory beside it so the relative image paths resolve.
 
 For public work, open [`public.lib.pen`](public/design-system/public.lib.pen) for reusable components and [`reference.pen`](public/design-system/reference.pen) for the public website examples. Keep the Pencil files and the repository’s shared asset directories in the checkout so relative references resolve. See the [public design-system guide](public/design-system/README.md) for the source baseline, component inventory and responsive conventions.
 

@@ -6,9 +6,39 @@ The [canonical Pencil library](admin-components.lib.pen) contains the approved *
 
 **KV-74 scope.** Start from the established application. Preserve working hierarchy, compactness, arrangements, functionality and workflows. Choose the smallest change that addresses the issue. Distinguish unchanged reuse, adoption of approved theme and tokens, geometry or responsive corrections, and architectural consolidation with unchanged presentation. A new component can preserve the existing layout. Reserve substantive visual redesign for a demonstrated deficiency, a provisional design or an explicit owner rejection. Additional redesign requires owner approval. Reclassification leaves all approved visual decisions and exceptions intact. See [KV-74, especially C4 and the scope clarification](https://linear.app/knutvandrar/issue/KV-74/reconcile-and-consolidate-the-pencil-design-system).
 
+## Implementation entry point
+
+Use the Foundations page (`page`) for theme, typography and geometry. Use the 53 registered masters below for reusable UI. The corresponding contracts carry the required children, layout ownership, states and responsive constraints. Native variant IDs and existing links carry forward from the accepted Phase A/B snapshot at `824d765`. The library is undergoing production-readiness review on `codex/kv-74-phase-2`.
+
+| Level | Canonical Pencil masters | Contract |
+| --- | --- | --- |
+| A | `Typography` `AazWk`, `FormLabel` `tvnoy`, `LanguageIndicator` `I2Hvz`, `Tabler icon` `Imx1x` | [Text, labels and icons](#approved-atomic-components) |
+| A | `TextField` `JvpSE`, `Select` `CbgSU`, `Autocomplete` `yNBE6`, `FieldHelp` `bSEhk`, `Checkbox` `MEu9B`, `Radio` `jfhWX`, `Switch` `z9Qhw0` | [Fields and choices](#approved-atomic-components) |
+| A | `Button` `RSydl`, `IconButton` `v7KrAC`, `UploadButton` `xppxy`, `TertiaryButton` `qH2cT` | [Actions](#approved-atomic-components) |
+| A | `DraftBadge` `VksmB`, `LifecycleStatus` `nnJ0Q`, `ReadinessBadge` `f3uVm`, `PersistenceStatus` `gENdV`, `CredentialStatus` `jHbL8`, `AccessOutcome` `tgQsK`, `TranslationStatus` `Ismk4`, `EnvironmentBadge` `XGf0H`, `Badge` `IwUFp` | [Status](#approved-atomic-components) |
+| A | `AdminMessage` `Wak9L`, `InlineFeedback` `W6F6kQ`, `LinearProgress` `J4IBY`, `AdminPageLoader` `a4SQXq` | [Feedback and progress](#approved-atomic-components) |
+| B · Level 1 | `EditorFieldRow` `Acuqx`, `EditorChoiceGroup` `vObnl`, `EditorReadOnlyFields` `I3QUe6` | [Fields and choice groups](#phase-b--level-1--batch-1) |
+| B · Level 1 | `EditorActionGroup` `Y8uNrC` | [Action groups](#phase-b--level-1--batch-2) |
+| B · Level 1 | `RelationshipPanel` `AfBYx`, `Breadcrumbs` `bfBul`, `TabStrip` `Q4TyY`, `EditorSectionIndex` `DGxAf`, `SurfaceLayout` `mFlOG` | [Orientation and surfaces](#phase-b--level-1--batch-4) |
+| B · Level 1 | `Table` `gPnJj` | [Tables](#phase-b--level-1--batch-t) |
+| B · Level 1 | `EditorTablePagination` `G1OBWO` | [Pagination](#phase-b--level-1--batch-p--finite-paging) |
+| B · Level 1 | `AppliedOptions` `t3hko` | [Applied options](#phase-b--level-1--batch-p--applied-options-and-read-recovery) |
+| B · Level 1 | `EditingTextField` `r85J4d`, `AnchoredPopover` `MCnhf` | [Markdown and popovers](#phase-b--level-1--batch-e--entry-and-anchored-primitives) |
+| B · Level 1 | `PendingUploadRow` `VreuL`, `ImagePreview` `X1qWy` | [Media](#phase-b--level-1--batch-m--staged-and-previewed-media) |
+| B · Level 1 | `MasterDetail` `sXFcF` | [Selected detail](#phase-b--level-1--batch-k--collection-with-selected-detail) |
+| B · Level 2 | `OrderedTable` `AXNU7` | [Ordering](#phase-b--level-2--batch-u--ordered-collections-and-find) |
+| B · Level 2 | `AdminHeader` `hffcM`, `EditorSections` `YgWQs` | [Editor shell](#phase-b--level-2--batch-g--editor-layout-and-orientation) |
+| B · Level 2 | `EditorFormGroup` `em3wb`, `TranslationPopover` `BtWSP`, `HikeAutomationIndicator` `jguVn` | [Grouped and multilingual editing](#phase-b--level-2--batch-h--grouped-and-multilingual-editing) |
+| B · Level 2 | `AdminDialog` `aW5Qn` | [Modal shell](#phase-b--level-2--batch-j--dialogs-confirmations-and-pickers) |
+| B · Level 2 | `PersistenceControls` `Iozqs` | [Persistence](#phase-b--level-2--batch-s--persistence-and-progress) |
+
+Instantiate a master by ID, choose its published variant and supply its documented content. A specimen can contain parent layout or internal parts that lack a separate consumer interface. Generic content and optional caller composition do not add mandatory component dependencies. Implement the supported responsive rules at the component that owns the layout.
+
+Historical proposal boards remain available in Git at `824d765`. The active library retains the approved mobile translation-job feature reference (`VGRui`, specimen `cKj4o`) for later Phase C work. It also retains the unresolved fixed-width RelationshipPanel comparison (`OnE0S`) as decision evidence. Use the accepted contracts as the implementation source.
+
 ## Approved atomic components
 
-Open page `siBxy` for the masters and specimens. The five master frames hold 26 native variant sets. Each set has an adjacent component contract and application mapping.
+Open page `siBxy` for the masters and specimens. The library contains 28 atomic master sets. Each set has an adjacent component contract and application mapping.
 
 | Master family | Pencil frame | Contents |
 | --- | --- | --- |
@@ -59,7 +89,7 @@ The owner accepted **EditorActionGroup** at checkpoint `28f5d39` on `codex/kv-74
 - Keep commands in one compact cluster. The parent positions the whole group. The group preserves command order and handles wrapping internally. Wide buttons retain intrinsic sizing and the 128 px standard minimum. Narrow rows give their buttons equal widths, and a lone button fills its narrow row.
 - Automatically use 32 px immediately before a trailing destructive action when the group has at least three buttons and fits on one row with that gap. Wrapped groups and two-button groups use their size-based gap throughout. The group exposes no switch or flexible spacer for this rule.
 - When a trailing destructive action wraps alone below a row of multiple equal-width buttons, it automatically matches the width and rightmost alignment of that row. Keep the 12 px standard or 8 px small vertical gap. This rule takes precedence over lone-button fill. Fully stacked groups retain full-width buttons.
-- The 8 px clearance inside the dashed boundary belongs to the review annotation. Panel, dialog and operation feedback compositions remain outside this master.
+- Panel, dialog and operation feedback compositions remain with their corresponding components.
 
 ## Phase B · Level 1 · Batch 3
 
@@ -186,7 +216,7 @@ Finite paging is closed. Append and Save and advance keep their existing owners.
 
 ## Phase B · Level 1 · Batch P · Applied options and read recovery
 
-Open **B · Level 1 → P.04** (`aXq0o`) in the [canonical Pencil library](admin-components.lib.pen). The dashed outline in the preserved review identifies the complete accepted `AppliedOptions` (`t3hko`), containing the applied summary and its Reset action.
+Open **B · Level 1 → P.04** (`aXq0o`) in the [canonical Pencil library](admin-components.lib.pen). The accepted `AppliedOptions` (`t3hko`) contains the applied summary and its Reset action.
 
 | Responsibility | AppliedOptions | Caller |
 | --- | --- | --- |
@@ -416,7 +446,7 @@ Focus and dismissal follow the existing callers. Escape and backdrop dismissal r
 
 ## Phase B · Level 1 · Batch 5
 
-**Historical checkpoint.** The accepted recovery batches supersede the original Batch 5 proposals. The preserved [revision `f8dc30a`](https://github.com/knuhol/knut-vandrar-design/commit/f8dc30aa093f4246f5e1ebc9a11607ea51aa7cd6) contains the original B5.00 review and B5.90 provisional sources. The library retains B5.01–.07 as historical specimens. Batch T uses the Table source and consolidates the former TableCell presentations as private structure.
+**Historical checkpoint.** The accepted recovery batches supersede the original Batch 5 proposals. The preserved [revision `f8dc30a`](https://github.com/knuhol/knut-vandrar-design/commit/f8dc30aa093f4246f5e1ebc9a11607ea51aa7cd6) contains the original B5.00 review and B5.90 provisional sources. The full B5.01–.07 set is available at the approved Phase A/B checkpoint `824d765`. The active library retains the approved mobile translation-job reference. Batch T uses the Table source and consolidates the former TableCell presentations as private structure.
 
 ### Visual decisions at the preservation checkpoint
 
