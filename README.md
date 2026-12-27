@@ -13,7 +13,7 @@ Design system, UI/UX mockups, interaction specifications and visual assets for t
 
 | Directory | Contents |
 | --- | --- |
-| [`admin/design-system/`](admin/design-system/) | KV-37 admin component library, editable reference screens, verification captures and [library documentation](admin/design-system/README.md) |
+| [`admin/design-system/`](admin/design-system/) | Standard Admin Pencil library and [implementation reference](admin/design-system/README.md) |
 | [`admin/features/`](admin/features/) | Admin feature mockups, including [KV-48](admin/features/kv-48.pen) |
 | [`public/design-system/`](public/design-system/) | Public website component library, editable reference screens, and [source mappings](public/design-system/README.md) |
 | `public/features/` | Public-site feature mockups |
