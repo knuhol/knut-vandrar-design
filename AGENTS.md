@@ -1,9 +1,12 @@
 # Working in knut-vandrar-design
 
+Before any Pencil design task follow [Start a Pencil task](README.md#start-a-pencil-task).
+Stop if the current repository skill or applicable instructions are unavailable.
+
 ## Workflow
 
 - Keep work in this repository focused on design. Implement approved designs in the separate `knut-vandrar` application repository.
-- Read the relevant Linear issue before designing. Work through consolidated design instructions in batches and stay within the agreed scope. Obtain the owner's approval before introducing functionality.
+- Work through consolidated design instructions in batches and stay within the agreed scope. Obtain the owner's approval before introducing functionality.
 - Preserve existing approved designs unless instructed otherwise. Leave unrelated mockups alone. Report inconsistencies for review.
 - Focus the Pencil canvas on modified designs after each batch. Obtain explicit visual approval before treating a design as final.
 
@@ -14,6 +17,8 @@
 - Place related screens and interaction states next to each other. Use clear group headings and enough space between mockups.
 - Update existing mockups. Add a mockup only when needed to show a distinct interaction state.
 - Reuse components and shared variables. Use portable, relative library and asset references where supported and verify them from the saved file.
+
+For KV-74 Phase C, follow the approved [screen-file organization and acceptance plan](admin/design-system/kv-74-phase-c-plan.md#pencil-organization). Each stop is a distinct review scope.
 
 ## Admin design
 
@@ -33,11 +38,11 @@ Use the [owner-approved KV-74 Foundations](admin/design-system/foundations.md) f
 ## Linear and publication
 
 - Associate every feature design with a Linear issue. Linear governs functional requirements and approved product decisions. Approved Pencil mockups govern visual specifications.
-- Record functional decisions discovered during design refinement in Linear. Attach authorized Pencil cloud share links to the corresponding issues.
+- With authorization, record functional decisions and attach published Pencil links to the issue. Otherwise prepare the exact handover for the owner.
 - Treat shared Pencil snapshots as explicitly published design revisions. Obtain authorization before publishing unfinished or unapproved designs. Preserve existing share URLs when updating snapshots.
 
 ## Git
 
 - Commit related changes at meaningful design milestones with the owner's authorization. Obtain authorization before committing or pushing design iterations.
-- Keep unrelated changes outside each commit. Preserve owner control over publication and versioning.
+- Keep required assets with their source files. Exclude unrelated changes and temporary exports. Preserve owner control over publication and versioning.
 - Add CI/CD, Git hooks or other automation only when explicitly requested.

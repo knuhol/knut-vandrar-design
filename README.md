@@ -20,6 +20,18 @@ Design system, UI/UX mockups, interaction specifications and visual assets for t
 | `branding/` | Brand source files and guidelines |
 | `assets/icons/` and `assets/illustrations/` | Shared source assets |
 
+## Start a Pencil task
+
+Open this checkout as the Pencil workspace. **Select `/knut-vandrar-design` in the composer
+at the start of every design task**, including in an existing chat. Supply the Linear issue
+and the target surface. A previous conversation or the built-in pen.dev skill is insufficient.
+
+If the skill is missing or stale, use **Add SKILL.md file…** with the
+[workspace skill](.agents/skills/knut-vandrar-design/SKILL.md) from this checkout and
+select it again. Before any canvas edits, check the agent’s reply against the current files.
+If it cannot identify the applicable rules and design source, stop and resolve the missing context.
+For external agents using Pencil tools, explicitly invoke the same repository skill.
+
 ## Open designs in Pencil
 
 Open the `.pen` file from your local checkout using **File → Open** in Pencil. Start with [`admin-components.lib.pen`](admin/design-system/admin-components.lib.pen) and the [implementation map](admin/design-system/README.md#implementation-entry-point) for Standard Admin. The earlier [`admin.lib.pen`](admin/design-system/admin.lib.pen) and [`reference.pen`](admin/design-system/reference.pen) provide historical examples and verification captures. Keep its `captures/` directory beside it so the relative image paths resolve.
