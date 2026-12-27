@@ -2370,9 +2370,6 @@
               "y": 0,
               "layoutPosition": "absolute",
               "descendants": {
-                "E:kv9be5922c53717f": {
-                  "enabled": false
-                },
                 "E:kvedb91f87a67a9b": {
                   "enabled": false
                 },
@@ -4528,73 +4525,16 @@
                   "alignItems": "center",
                   "children": [
                     {
-                      "type": "frame",
-                      "id": "ELjSo",
-                      "name": "← Previous",
-                      "opacity": 0.45,
-                      "fill": "$color-forest",
-                      "cornerRadius": "$radius-sm",
-                      "gap": 12,
-                      "padding": [
-                        8,
-                        16
-                      ],
-                      "justifyContent": "center",
-                      "alignItems": "center",
-                      "children": [
-                        {
-                          "type": "text",
-                          "id": "TX1Od",
-                          "name": "Button label",
-                          "fill": "$color-cream",
-                          "fontFamily": "$font-body",
-                          "fontSize": "$text-base",
-                          "fontWeight": "$font-body-semibold",
-                          "lineHeight": "$leading-reading",
-                          "content": "← Previous"
+                      "id": "hATuw",
+                      "type": "ref",
+                      "ref": "E:FL5RK",
+                      "name": "Shared Hike card browse navigation",
+                      "width": 712,
+                      "descendants": {
+                        "E:GjkZs": {
+                          "content": "1–2 of 3"
                         }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "id": "RX1lO",
-                      "name": "Visible hikes",
-                      "width": 65,
-                      "fill": "$color-forest",
-                      "fontFamily": "$font-body",
-                      "fontSize": "$text-sm",
-                      "fontWeight": "$font-body-regular",
-                      "lineHeight": 1.28,
-                      "textAlign": "center",
-                      "content": "1–2 of 3",
-                      "textGrowth": "fixed-width"
-                    },
-                    {
-                      "type": "frame",
-                      "id": "m8JCjc",
-                      "name": "Next →",
-                      "fill": "$color-forest",
-                      "cornerRadius": "$radius-sm",
-                      "gap": 12,
-                      "padding": [
-                        8,
-                        16
-                      ],
-                      "justifyContent": "center",
-                      "alignItems": "center",
-                      "children": [
-                        {
-                          "type": "text",
-                          "id": "fSi08",
-                          "name": "Button label",
-                          "fill": "$color-cream",
-                          "fontFamily": "$font-body",
-                          "fontSize": "$text-base",
-                          "fontWeight": "$font-body-semibold",
-                          "lineHeight": "$leading-reading",
-                          "content": "Next →"
-                        }
-                      ]
+                      }
                     }
                   ]
                 }
@@ -4793,9 +4733,6 @@
               "y": 0,
               "layoutPosition": "absolute",
               "descendants": {
-                "E:kv5fd4a735985d86": {
-                  "enabled": false
-                },
                 "E:kv233f023a1c8bbe": {
                   "enabled": false
                 },
@@ -6951,73 +6888,16 @@
                   "alignItems": "center",
                   "children": [
                     {
-                      "type": "frame",
-                      "id": "ORtV9",
-                      "name": "← Previous",
-                      "opacity": 0.45,
-                      "fill": "$color-forest",
-                      "cornerRadius": "$radius-sm",
-                      "gap": 12,
-                      "padding": [
-                        8,
-                        16
-                      ],
-                      "justifyContent": "center",
-                      "alignItems": "center",
-                      "children": [
-                        {
-                          "type": "text",
-                          "id": "meOJW",
-                          "name": "Button label",
-                          "fill": "$color-cream",
-                          "fontFamily": "$font-body",
-                          "fontSize": "$text-base",
-                          "fontWeight": "$font-body-semibold",
-                          "lineHeight": "$leading-reading",
-                          "content": "← Previous"
+                      "id": "itdgg",
+                      "type": "ref",
+                      "ref": "E:FL5RK",
+                      "name": "Shared Hike card browse navigation",
+                      "width": 350,
+                      "descendants": {
+                        "E:GjkZs": {
+                          "content": "1 of 3"
                         }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "id": "VQxtY",
-                      "name": "Visible hikes",
-                      "width": 65,
-                      "fill": "$color-forest",
-                      "fontFamily": "$font-body",
-                      "fontSize": "$text-sm",
-                      "fontWeight": "$font-body-regular",
-                      "lineHeight": 1.28,
-                      "textAlign": "center",
-                      "content": "1 of 3",
-                      "textGrowth": "fixed-width"
-                    },
-                    {
-                      "type": "frame",
-                      "id": "R8IEXp",
-                      "name": "Next →",
-                      "fill": "$color-forest",
-                      "cornerRadius": "$radius-sm",
-                      "gap": 12,
-                      "padding": [
-                        8,
-                        16
-                      ],
-                      "justifyContent": "center",
-                      "alignItems": "center",
-                      "children": [
-                        {
-                          "type": "text",
-                          "id": "do7Xn",
-                          "name": "Button label",
-                          "fill": "$color-cream",
-                          "fontFamily": "$font-body",
-                          "fontSize": "$text-base",
-                          "fontWeight": "$font-body-semibold",
-                          "lineHeight": "$leading-reading",
-                          "content": "Next →"
-                        }
-                      ]
+                      }
                     }
                   ]
                 }
@@ -7213,9 +7093,6 @@
               "y": 0,
               "layoutPosition": "absolute",
               "descendants": {
-                "E:kv13306f2ecac7f1": {
-                  "enabled": false
-                },
                 "E:kv35588bc1d92011": {
                   "fill": {
                     "type": "image",
@@ -16891,9 +16768,6 @@
               "y": 0,
               "name": "Site header",
               "descendants": {
-                "E:kv9e5fc0d1f303e5": {
-                  "enabled": false
-                },
                 "E:kv5ce496863dd857": {
                   "enabled": false
                 }
@@ -18661,9 +18535,6 @@
               "y": 0,
               "name": "Site header",
               "descendants": {
-                "E:kv1cb62e919f268c": {
-                  "enabled": false
-                },
                 "E:kv78b74c6d2f5a96": {
                   "fill": "$color-glass-control-surface"
                 }
@@ -22094,9 +21965,6 @@
                       "width": 1440,
                       "height": 89,
                       "descendants": {
-                        "E:kv9be5922c53717f": {
-                          "enabled": false
-                        },
                         "E:kvedb91f87a67a9b": {
                           "enabled": false
                         },
@@ -27511,9 +27379,6 @@
                       "width": 768,
                       "height": 89,
                       "descendants": {
-                        "E:kv5fd4a735985d86": {
-                          "enabled": false
-                        },
                         "E:kv233f023a1c8bbe": {
                           "enabled": false
                         },
@@ -32866,9 +32731,6 @@
                       "width": 390,
                       "height": 69,
                       "descendants": {
-                        "E:kv13306f2ecac7f1": {
-                          "enabled": false
-                        },
                         "E:kv35588bc1d92011": {
                           "fill": {
                             "type": "image",
