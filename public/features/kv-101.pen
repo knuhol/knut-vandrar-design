@@ -1,0 +1,2906 @@
+{
+  "version": "2.28",
+  "children": [
+    {
+      "type": "page",
+      "id": "gQ9OJ",
+      "name": "KV-101 · Public error pages",
+      "children": [
+        {
+          "type": "frame",
+          "id": "jam000g",
+          "x": 0,
+          "y": 0,
+          "name": "KV-101 · Out on the trail",
+          "width": 1882,
+          "height": 310,
+          "fill": "#192F24",
+          "cornerRadius": 12,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "jam0001",
+              "x": 50,
+              "y": 40,
+              "name": "Issue identifier",
+              "fill": "#F39200",
+              "fontFamily": "Barlow Condensed",
+              "fontSize": 25,
+              "fontWeight": "600",
+              "letterSpacing": 1.5,
+              "lineHeight": 1.2,
+              "content": "KV-101  /  PUBLIC WEBSITE"
+            },
+            {
+              "type": "text",
+              "id": "jam0002",
+              "x": 47,
+              "y": 77,
+              "name": "Jam title",
+              "width": 1750,
+              "fill": "#FFFBF0",
+              "fontFamily": "Montserrat",
+              "fontSize": 76,
+              "fontWeight": "700",
+              "letterSpacing": -2.66,
+              "lineHeight": 1.07,
+              "content": "Out on the trail",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "jam0003",
+              "x": 50,
+              "y": 178,
+              "name": "Review status",
+              "fill": "#DBE3D3",
+              "fontFamily": "Source Sans 3",
+              "fontSize": 25,
+              "fontWeight": "600",
+              "lineHeight": 1.2,
+              "content": "Approved direction · public error pages"
+            },
+            {
+              "type": "text",
+              "id": "jam0004",
+              "x": 50,
+              "y": 241,
+              "name": "How to read the canvas",
+              "width": 1300,
+              "fill": "#E6EADA",
+              "fontFamily": "Source Sans 3",
+              "fontSize": 24,
+              "fontWeight": "400",
+              "lineHeight": 1.42,
+              "content": "Both 404s share the same photo and Home action. The recoverable 500 uses the camp photo and Try again. Desktop and mobile show different crops of each source photograph.",
+              "textGrowth": "fixed-width"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "jam000s",
+          "x": 0,
+          "y": 370,
+          "name": "Out on the trail · Localized 404 labels",
+          "width": 1882,
+          "height": 47,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "jam000q",
+              "x": 0,
+              "y": 9,
+              "name": "Case and desktop locale",
+              "fill": "#2F4F3E",
+              "fontFamily": "Barlow Condensed",
+              "fontSize": 20,
+              "fontWeight": "600",
+              "letterSpacing": 1.5,
+              "lineHeight": 1.2,
+              "content": "LOCALIZED 404   /   DESKTOP · EN"
+            },
+            {
+              "type": "text",
+              "id": "jam000r",
+              "x": 1492,
+              "y": 9,
+              "name": "Mobile locale",
+              "fill": "#2F4F3E",
+              "fontFamily": "Barlow Condensed",
+              "fontSize": 20,
+              "fontWeight": "600",
+              "letterSpacing": 1.5,
+              "lineHeight": 1.2,
+              "content": "MOBILE · CS"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "jam001v",
+          "x": 0,
+          "y": 420,
+          "name": "Localized 404 / Desktop EN",
+          "width": 1440,
+          "height": 900,
+          "fill": "#FAF4E5",
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "jam0015",
+              "x": 0,
+              "y": 89,
+              "name": "Photo story",
+              "width": 1440,
+              "height": 682,
+              "fill": "$E:color-forest-dark",
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "jam000t",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Path into the Jämtland fells",
+                  "width": 1440,
+                  "height": 682,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "../../assets/photos/public/jamtland-triangle-4.webp",
+                    "mode": "cover"
+                  }
+                },
+                {
+                  "type": "rectangle",
+                  "id": "jam000u",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Forest gradient for foreground contrast",
+                  "width": 1440,
+                  "height": 682,
+                  "fill": {
+                    "type": "gradient",
+                    "gradientType": "linear",
+                    "enabled": true,
+                    "rotation": 270,
+                    "size": {
+                      "height": 1
+                    },
+                    "colors": [
+                      {
+                        "color": "#29392F",
+                        "position": 0
+                      },
+                      {
+                        "color": "#29392FFA",
+                        "position": 0.24
+                      },
+                      {
+                        "color": "#29392FE8",
+                        "position": 0.41
+                      },
+                      {
+                        "color": "#29392F63",
+                        "position": 0.64
+                      },
+                      {
+                        "color": "#29392F00",
+                        "position": 0.91
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "jam0012",
+                  "x": 132,
+                  "y": 234,
+                  "name": "Error message and recovery",
+                  "width": 570,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "sSZfg",
+                      "name": "Shared page heading and eyebrow",
+                      "width": 570,
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "jam000x",
+                          "name": "Heading eyebrow · HTTP status",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "jam000v",
+                              "name": "Trail blaze",
+                              "width": 32,
+                              "height": 2,
+                              "fill": "$E:color-orange"
+                            },
+                            {
+                              "type": "text",
+                              "id": "jam000w",
+                              "name": "HTTP status",
+                              "fill": "$E:color-cream",
+                              "fontFamily": "Barlow Condensed",
+                              "fontSize": 12,
+                              "fontWeight": "700",
+                              "letterSpacing": 1.92,
+                              "lineHeight": 1.55,
+                              "content": "404"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "jam000y",
+                          "name": "Error heading",
+                          "width": 570,
+                          "fill": "$E:color-cream",
+                          "fontFamily": "Montserrat",
+                          "fontSize": 64.8,
+                          "fontWeight": "700",
+                          "letterSpacing": -2.2680000000000002,
+                          "lineHeight": 1.12,
+                          "content": "Page not found",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "jam000z",
+                      "name": "Error explanation",
+                      "width": 570,
+                      "fill": "$E:color-beige",
+                      "fontFamily": "Source Sans 3",
+                      "fontSize": 18,
+                      "fontWeight": "400",
+                      "lineHeight": 1.55,
+                      "content": "The page you’re looking for doesn’t exist or has moved.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "jam0011",
+                      "name": "Recovery action",
+                      "padding": [
+                        12,
+                        0,
+                        0,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "id": "jam0010",
+                          "type": "ref",
+                          "ref": "E:kvd322a68125db81",
+                          "name": "Home · home link",
+                          "descendants": {
+                            "E:kvfd0f92109cb948": {
+                              "content": "Home",
+                              "name": "Home"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "rectangle",
+                  "id": "jam0013",
+                  "x": 1148,
+                  "y": 624,
+                  "name": "Photograph label background",
+                  "width": 160,
+                  "height": 32,
+                  "fill": "$E:color-forest-dark",
+                  "cornerRadius": 8
+                },
+                {
+                  "type": "text",
+                  "id": "jam0014",
+                  "x": 1151,
+                  "y": 631,
+                  "name": "Photo location",
+                  "width": 154,
+                  "fill": "$E:color-cream",
+                  "fontFamily": "Source Sans 3",
+                  "fontSize": 14,
+                  "fontWeight": "600",
+                  "lineHeight": 1.2,
+                  "textAlign": "center",
+                  "content": "Jämtland Triangle",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "id": "jam001t",
+              "type": "ref",
+              "ref": "jam001h",
+              "name": "Site header",
+              "x": 0,
+              "y": 0
+            },
+            {
+              "id": "jam001u",
+              "type": "ref",
+              "ref": "jam001s",
+              "name": "Site footer",
+              "x": 0,
+              "y": 771
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "jam002v",
+          "x": 1492,
+          "y": 420,
+          "name": "Localized 404 / Mobile CS",
+          "width": 390,
+          "height": 844,
+          "fill": "#FAF4E5",
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "jam0027",
+              "x": 0,
+              "y": 69,
+              "name": "Photo story",
+              "width": 390,
+              "height": 554,
+              "fill": "$E:color-forest-dark",
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "jam0023",
+                  "x": 20,
+                  "y": 36,
+                  "name": "Error message and recovery",
+                  "width": 350,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "UtwRm",
+                      "name": "Shared page heading and eyebrow",
+                      "width": 350,
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "jam001y",
+                          "name": "Heading eyebrow · HTTP status",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "jam001w",
+                              "name": "Trail blaze",
+                              "width": 32,
+                              "height": 2,
+                              "fill": "$E:color-orange"
+                            },
+                            {
+                              "type": "text",
+                              "id": "jam001x",
+                              "name": "HTTP status",
+                              "fill": "$E:color-cream",
+                              "fontFamily": "Barlow Condensed",
+                              "fontSize": 12,
+                              "fontWeight": "700",
+                              "letterSpacing": 1.92,
+                              "lineHeight": 1.55,
+                              "content": "404"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "jam001z",
+                          "name": "Error heading",
+                          "width": 350,
+                          "fill": "$E:color-cream",
+                          "fontFamily": "Montserrat",
+                          "fontSize": 32,
+                          "fontWeight": "700",
+                          "letterSpacing": -1.12,
+                          "lineHeight": 1.12,
+                          "content": "Stránka nebyla nalezena",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "jam0020",
+                      "name": "Error explanation",
+                      "width": 350,
+                      "fill": "$E:color-beige",
+                      "fontFamily": "Source Sans 3",
+                      "fontSize": 18,
+                      "fontWeight": "400",
+                      "lineHeight": 1.55,
+                      "content": "Stránka, kterou hledáš, neexistuje nebo byla přesunuta.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "jam0022",
+                      "name": "Recovery action",
+                      "padding": [
+                        12,
+                        0,
+                        0,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "id": "jam0021",
+                          "type": "ref",
+                          "ref": "E:kvd322a68125db81",
+                          "name": "Domů · home link",
+                          "descendants": {
+                            "E:kvfd0f92109cb948": {
+                              "content": "Domů",
+                              "name": "Domů"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "rectangle",
+                  "id": "jam0024",
+                  "x": 0,
+                  "y": 306,
+                  "name": "Path into the Jämtland fells",
+                  "width": 390,
+                  "height": 248,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "../../assets/photos/public/jamtland-triangle-4.webp",
+                    "mode": "cover"
+                  }
+                },
+                {
+                  "type": "rectangle",
+                  "id": "jam0025",
+                  "x": 20,
+                  "y": 509,
+                  "name": "Photograph label background",
+                  "width": 172,
+                  "height": 32,
+                  "fill": "$E:color-forest-dark",
+                  "cornerRadius": 8
+                },
+                {
+                  "type": "text",
+                  "id": "jam0026",
+                  "x": 30,
+                  "y": 516,
+                  "name": "Photo location",
+                  "fill": "$E:color-cream",
+                  "fontFamily": "Source Sans 3",
+                  "fontSize": 14,
+                  "fontWeight": "600",
+                  "lineHeight": 1.2,
+                  "content": "Jämtlandský trojúhelník"
+                }
+              ]
+            },
+            {
+              "id": "jam002t",
+              "type": "ref",
+              "ref": "jam002g",
+              "name": "Site header",
+              "x": 0,
+              "y": 0
+            },
+            {
+              "id": "jam002u",
+              "type": "ref",
+              "ref": "jam002s",
+              "name": "Site footer",
+              "x": 0,
+              "y": 623
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "jam002y",
+          "x": 0,
+          "y": 1410,
+          "name": "Out on the trail · Routing-level 404 labels",
+          "width": 1882,
+          "height": 47,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "jam002w",
+              "x": 0,
+              "y": 9,
+              "name": "Case and desktop locale",
+              "fill": "#2F4F3E",
+              "fontFamily": "Barlow Condensed",
+              "fontSize": 20,
+              "fontWeight": "600",
+              "letterSpacing": 1.5,
+              "lineHeight": 1.2,
+              "content": "ROUTING-LEVEL 404   /   DESKTOP · SV"
+            },
+            {
+              "type": "text",
+              "id": "jam002x",
+              "x": 1492,
+              "y": 9,
+              "name": "Mobile locale",
+              "fill": "#2F4F3E",
+              "fontFamily": "Barlow Condensed",
+              "fontSize": 20,
+              "fontWeight": "600",
+              "letterSpacing": 1.5,
+              "lineHeight": 1.2,
+              "content": "MOBILE · EN"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "jam0041",
+          "x": 0,
+          "y": 1460,
+          "name": "Routing-level 404 / Desktop SV",
+          "width": 1440,
+          "height": 900,
+          "fill": "#FAF4E5",
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "jam003b",
+              "x": 0,
+              "y": 89,
+              "name": "Photo story",
+              "width": 1440,
+              "height": 682,
+              "fill": "$E:color-forest-dark",
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "jam002z",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Path into the Jämtland fells",
+                  "width": 1440,
+                  "height": 682,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "../../assets/photos/public/jamtland-triangle-4.webp",
+                    "mode": "cover"
+                  }
+                },
+                {
+                  "type": "rectangle",
+                  "id": "jam0030",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Forest gradient for foreground contrast",
+                  "width": 1440,
+                  "height": 682,
+                  "fill": {
+                    "type": "gradient",
+                    "gradientType": "linear",
+                    "enabled": true,
+                    "rotation": 270,
+                    "size": {
+                      "height": 1
+                    },
+                    "colors": [
+                      {
+                        "color": "#29392F",
+                        "position": 0
+                      },
+                      {
+                        "color": "#29392FFA",
+                        "position": 0.24
+                      },
+                      {
+                        "color": "#29392FE8",
+                        "position": 0.41
+                      },
+                      {
+                        "color": "#29392F63",
+                        "position": 0.64
+                      },
+                      {
+                        "color": "#29392F00",
+                        "position": 0.91
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "jam0038",
+                  "x": 132,
+                  "y": 198,
+                  "name": "Error message and recovery",
+                  "width": 570,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "bHldN",
+                      "name": "Shared page heading and eyebrow",
+                      "width": 570,
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "jam0033",
+                          "name": "Heading eyebrow · HTTP status",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "jam0031",
+                              "name": "Trail blaze",
+                              "width": 32,
+                              "height": 2,
+                              "fill": "$E:color-orange"
+                            },
+                            {
+                              "type": "text",
+                              "id": "jam0032",
+                              "name": "HTTP status",
+                              "fill": "$E:color-cream",
+                              "fontFamily": "Barlow Condensed",
+                              "fontSize": 12,
+                              "fontWeight": "700",
+                              "letterSpacing": 1.92,
+                              "lineHeight": 1.55,
+                              "content": "404"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "jam0034",
+                          "name": "Error heading",
+                          "width": 570,
+                          "fill": "$E:color-cream",
+                          "fontFamily": "Montserrat",
+                          "fontSize": 64.8,
+                          "fontWeight": "700",
+                          "letterSpacing": -2.2680000000000002,
+                          "lineHeight": 1.12,
+                          "content": "Sidan kunde inte hittas",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "jam0035",
+                      "name": "Error explanation",
+                      "width": 570,
+                      "fill": "$E:color-beige",
+                      "fontFamily": "Source Sans 3",
+                      "fontSize": 18,
+                      "fontWeight": "400",
+                      "lineHeight": 1.55,
+                      "content": "Sidan du letar efter finns inte eller har flyttats.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "jam0037",
+                      "name": "Recovery action",
+                      "padding": [
+                        12,
+                        0,
+                        0,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "id": "jam0036",
+                          "type": "ref",
+                          "ref": "E:kvd322a68125db81",
+                          "name": "Hem · home link",
+                          "descendants": {
+                            "E:kvfd0f92109cb948": {
+                              "content": "Hem",
+                              "name": "Hem"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "rectangle",
+                  "id": "jam0039",
+                  "x": 1148,
+                  "y": 624,
+                  "name": "Photograph label background",
+                  "width": 160,
+                  "height": 32,
+                  "fill": "$E:color-forest-dark",
+                  "cornerRadius": 8
+                },
+                {
+                  "type": "text",
+                  "id": "jam003a",
+                  "x": 1151,
+                  "y": 631,
+                  "name": "Photo location",
+                  "width": 154,
+                  "fill": "$E:color-cream",
+                  "fontFamily": "Source Sans 3",
+                  "fontSize": 14,
+                  "fontWeight": "600",
+                  "lineHeight": 1.2,
+                  "textAlign": "center",
+                  "content": "Jämtlandstriangeln",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "id": "jam003z",
+              "type": "ref",
+              "ref": "jam003n",
+              "name": "Site header",
+              "x": 0,
+              "y": 0
+            },
+            {
+              "id": "jam0040",
+              "type": "ref",
+              "ref": "jam003y",
+              "name": "Site footer",
+              "x": 0,
+              "y": 771
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "jam0051",
+          "x": 1492,
+          "y": 1460,
+          "name": "Routing-level 404 / Mobile EN",
+          "width": 390,
+          "height": 844,
+          "fill": "#FAF4E5",
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "jam004d",
+              "x": 0,
+              "y": 69,
+              "name": "Photo story",
+              "width": 390,
+              "height": 554,
+              "fill": "$E:color-forest-dark",
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "jam0049",
+                  "x": 20,
+                  "y": 36,
+                  "name": "Error message and recovery",
+                  "width": 350,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "gbfT2",
+                      "name": "Shared page heading and eyebrow",
+                      "width": 350,
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "jam0044",
+                          "name": "Heading eyebrow · HTTP status",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "jam0042",
+                              "name": "Trail blaze",
+                              "width": 32,
+                              "height": 2,
+                              "fill": "$E:color-orange"
+                            },
+                            {
+                              "type": "text",
+                              "id": "jam0043",
+                              "name": "HTTP status",
+                              "fill": "$E:color-cream",
+                              "fontFamily": "Barlow Condensed",
+                              "fontSize": 12,
+                              "fontWeight": "700",
+                              "letterSpacing": 1.92,
+                              "lineHeight": 1.55,
+                              "content": "404"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "jam0045",
+                          "name": "Error heading",
+                          "width": 350,
+                          "fill": "$E:color-cream",
+                          "fontFamily": "Montserrat",
+                          "fontSize": 32,
+                          "fontWeight": "700",
+                          "letterSpacing": -1.12,
+                          "lineHeight": 1.12,
+                          "content": "Page not found",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "jam0046",
+                      "name": "Error explanation",
+                      "width": 350,
+                      "fill": "$E:color-beige",
+                      "fontFamily": "Source Sans 3",
+                      "fontSize": 18,
+                      "fontWeight": "400",
+                      "lineHeight": 1.55,
+                      "content": "The page you’re looking for doesn’t exist or has moved.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "jam0048",
+                      "name": "Recovery action",
+                      "padding": [
+                        12,
+                        0,
+                        0,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "id": "jam0047",
+                          "type": "ref",
+                          "ref": "E:kvd322a68125db81",
+                          "name": "Home · home link",
+                          "descendants": {
+                            "E:kvfd0f92109cb948": {
+                              "content": "Home",
+                              "name": "Home"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "rectangle",
+                  "id": "jam004a",
+                  "x": 0,
+                  "y": 306,
+                  "name": "Path into the Jämtland fells",
+                  "width": 390,
+                  "height": 248,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "../../assets/photos/public/jamtland-triangle-4.webp",
+                    "mode": "cover"
+                  }
+                },
+                {
+                  "type": "rectangle",
+                  "id": "jam004b",
+                  "x": 20,
+                  "y": 509,
+                  "name": "Photograph label background",
+                  "width": 172,
+                  "height": 32,
+                  "fill": "$E:color-forest-dark",
+                  "cornerRadius": 8
+                },
+                {
+                  "type": "text",
+                  "id": "jam004c",
+                  "x": 30,
+                  "y": 516,
+                  "name": "Photo location",
+                  "fill": "$E:color-cream",
+                  "fontFamily": "Source Sans 3",
+                  "fontSize": 14,
+                  "fontWeight": "600",
+                  "lineHeight": 1.2,
+                  "content": "Jämtland Triangle"
+                }
+              ]
+            },
+            {
+              "id": "jam004z",
+              "type": "ref",
+              "ref": "jam004m",
+              "name": "Site header",
+              "x": 0,
+              "y": 0
+            },
+            {
+              "id": "jam0050",
+              "type": "ref",
+              "ref": "jam004y",
+              "name": "Site footer",
+              "x": 0,
+              "y": 623
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "jam0054",
+          "x": 0,
+          "y": 2450,
+          "name": "Out on the trail · Recoverable 500 labels",
+          "width": 1882,
+          "height": 47,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "jam0052",
+              "x": 0,
+              "y": 9,
+              "name": "Case and desktop locale",
+              "fill": "#2F4F3E",
+              "fontFamily": "Barlow Condensed",
+              "fontSize": 20,
+              "fontWeight": "600",
+              "letterSpacing": 1.5,
+              "lineHeight": 1.2,
+              "content": "RECOVERABLE 500   /   DESKTOP · EN"
+            },
+            {
+              "type": "text",
+              "id": "jam0053",
+              "x": 1492,
+              "y": 9,
+              "name": "Mobile locale",
+              "fill": "#2F4F3E",
+              "fontFamily": "Barlow Condensed",
+              "fontSize": 20,
+              "fontWeight": "600",
+              "letterSpacing": 1.5,
+              "lineHeight": 1.2,
+              "content": "MOBILE · SV"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "jam005k",
+          "x": 0,
+          "y": 2500,
+          "name": "Recoverable 500 / Desktop EN",
+          "width": 1440,
+          "height": 900,
+          "fill": "#FAF4E5",
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "jam005h",
+              "x": 0,
+              "y": 89,
+              "name": "Photo story",
+              "width": 1440,
+              "height": 682,
+              "fill": "$E:color-forest-dark",
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "jam0055",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Tent in the Jämtland fells",
+                  "width": 1440,
+                  "height": 682,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "../../assets/photos/public/jamtland-triangle-5.webp",
+                    "mode": "cover"
+                  }
+                },
+                {
+                  "type": "rectangle",
+                  "id": "jam0056",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Forest gradient for foreground contrast",
+                  "width": 1440,
+                  "height": 682,
+                  "fill": {
+                    "type": "gradient",
+                    "gradientType": "linear",
+                    "enabled": true,
+                    "rotation": 270,
+                    "size": {
+                      "height": 1
+                    },
+                    "colors": [
+                      {
+                        "color": "#29392F",
+                        "position": 0
+                      },
+                      {
+                        "color": "#29392FFA",
+                        "position": 0.24
+                      },
+                      {
+                        "color": "#29392FE8",
+                        "position": 0.41
+                      },
+                      {
+                        "color": "#29392F63",
+                        "position": 0.64
+                      },
+                      {
+                        "color": "#29392F00",
+                        "position": 0.91
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "jam005e",
+                  "x": 132,
+                  "y": 198,
+                  "name": "Error message and recovery",
+                  "width": 570,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "WS0tZ",
+                      "name": "Shared page heading and eyebrow",
+                      "width": 570,
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "jam0059",
+                          "name": "Heading eyebrow · HTTP status",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "jam0057",
+                              "name": "Trail blaze",
+                              "width": 32,
+                              "height": 2,
+                              "fill": "$E:color-orange"
+                            },
+                            {
+                              "type": "text",
+                              "id": "jam0058",
+                              "name": "HTTP status",
+                              "fill": "$E:color-cream",
+                              "fontFamily": "Barlow Condensed",
+                              "fontSize": 12,
+                              "fontWeight": "700",
+                              "letterSpacing": 1.92,
+                              "lineHeight": 1.55,
+                              "content": "500"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "jam005a",
+                          "name": "Error heading",
+                          "width": 570,
+                          "fill": "$E:color-cream",
+                          "fontFamily": "Montserrat",
+                          "fontSize": 64.8,
+                          "fontWeight": "700",
+                          "letterSpacing": -2.2680000000000002,
+                          "lineHeight": 1.12,
+                          "content": "Temporarily unavailable",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "jam005b",
+                      "name": "Error explanation",
+                      "width": 570,
+                      "fill": "$E:color-beige",
+                      "fontFamily": "Source Sans 3",
+                      "fontSize": 18,
+                      "fontWeight": "400",
+                      "lineHeight": 1.55,
+                      "content": "Couldn’t load the hikes.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "jam005d",
+                      "name": "Recovery action",
+                      "padding": [
+                        12,
+                        0,
+                        0,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "id": "jam005c",
+                          "type": "ref",
+                          "ref": "E:kvd322a68125db81",
+                          "name": "Try again · retry button",
+                          "descendants": {
+                            "E:kvfd0f92109cb948": {
+                              "content": "Try again",
+                              "name": "Try again"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "rectangle",
+                  "id": "jam005f",
+                  "x": 1148,
+                  "y": 624,
+                  "name": "Photograph label background",
+                  "width": 160,
+                  "height": 32,
+                  "fill": "$E:color-forest-dark",
+                  "cornerRadius": 8
+                },
+                {
+                  "type": "text",
+                  "id": "jam005g",
+                  "x": 1151,
+                  "y": 631,
+                  "name": "Photo location",
+                  "width": 154,
+                  "fill": "$E:color-cream",
+                  "fontFamily": "Source Sans 3",
+                  "fontSize": 14,
+                  "fontWeight": "600",
+                  "lineHeight": 1.2,
+                  "textAlign": "center",
+                  "content": "Jämtland Triangle",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "id": "jam005i",
+              "type": "ref",
+              "ref": "jam001h",
+              "name": "Site header",
+              "x": 0,
+              "y": 0
+            },
+            {
+              "id": "jam005j",
+              "type": "ref",
+              "ref": "jam001s",
+              "name": "Site footer",
+              "x": 0,
+              "y": 771
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "jam006k",
+          "x": 1492,
+          "y": 2500,
+          "name": "Recoverable 500 / Mobile SV",
+          "width": 390,
+          "height": 844,
+          "fill": "#FAF4E5",
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "jam005w",
+              "x": 0,
+              "y": 69,
+              "name": "Photo story",
+              "width": 390,
+              "height": 554,
+              "fill": "$E:color-forest-dark",
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "jam005s",
+                  "x": 20,
+                  "y": 36,
+                  "name": "Error message and recovery",
+                  "width": 350,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "i2yhGM",
+                      "name": "Shared page heading and eyebrow",
+                      "width": 350,
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "jam005n",
+                          "name": "Heading eyebrow · HTTP status",
+                          "gap": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "jam005l",
+                              "name": "Trail blaze",
+                              "width": 32,
+                              "height": 2,
+                              "fill": "$E:color-orange"
+                            },
+                            {
+                              "type": "text",
+                              "id": "jam005m",
+                              "name": "HTTP status",
+                              "fill": "$E:color-cream",
+                              "fontFamily": "Barlow Condensed",
+                              "fontSize": 12,
+                              "fontWeight": "700",
+                              "letterSpacing": 1.92,
+                              "lineHeight": 1.55,
+                              "content": "500"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "jam005o",
+                          "name": "Error heading",
+                          "width": 350,
+                          "fill": "$E:color-cream",
+                          "fontFamily": "Montserrat",
+                          "fontSize": 32,
+                          "fontWeight": "700",
+                          "letterSpacing": -1.12,
+                          "lineHeight": 1.12,
+                          "content": "Tillfälligt otillgängligt",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "jam005p",
+                      "name": "Error explanation",
+                      "width": 350,
+                      "fill": "$E:color-beige",
+                      "fontFamily": "Source Sans 3",
+                      "fontSize": 18,
+                      "fontWeight": "400",
+                      "lineHeight": 1.55,
+                      "content": "Det gick inte att hämta vandringarna.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "jam005r",
+                      "name": "Recovery action",
+                      "padding": [
+                        12,
+                        0,
+                        0,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "id": "jam005q",
+                          "type": "ref",
+                          "ref": "E:kvd322a68125db81",
+                          "name": "Försök igen · retry button",
+                          "descendants": {
+                            "E:kvfd0f92109cb948": {
+                              "content": "Försök igen",
+                              "name": "Försök igen"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "rectangle",
+                  "id": "jam005t",
+                  "x": 0,
+                  "y": 306,
+                  "name": "Tent in the Jämtland fells",
+                  "width": 390,
+                  "height": 248,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "../../assets/photos/public/jamtland-triangle-5.webp",
+                    "mode": "cover"
+                  }
+                },
+                {
+                  "type": "rectangle",
+                  "id": "jam005u",
+                  "x": 20,
+                  "y": 509,
+                  "name": "Photograph label background",
+                  "width": 172,
+                  "height": 32,
+                  "fill": "$E:color-forest-dark",
+                  "cornerRadius": 8
+                },
+                {
+                  "type": "text",
+                  "id": "jam005v",
+                  "x": 30,
+                  "y": 516,
+                  "name": "Photo location",
+                  "fill": "$E:color-cream",
+                  "fontFamily": "Source Sans 3",
+                  "fontSize": 14,
+                  "fontWeight": "600",
+                  "lineHeight": 1.2,
+                  "content": "Jämtlandstriangeln"
+                }
+              ]
+            },
+            {
+              "id": "jam006i",
+              "type": "ref",
+              "ref": "jam0065",
+              "name": "Site header",
+              "x": 0,
+              "y": 0
+            },
+            {
+              "id": "jam006j",
+              "type": "ref",
+              "ref": "jam006h",
+              "name": "Site footer",
+              "x": 0,
+              "y": 623
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "jam00h1",
+          "x": 0,
+          "y": 3540,
+          "name": "Shared public chrome · localized specimens",
+          "width": 1882,
+          "height": 1106,
+          "fill": "#EEE6D3",
+          "cornerRadius": 10,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "jam00gz",
+              "x": 36,
+              "y": 27,
+              "name": "Support frame title",
+              "width": 1200,
+              "fill": "#2F4F3E",
+              "fontFamily": "Montserrat",
+              "fontSize": 40,
+              "fontWeight": "700",
+              "letterSpacing": -1.4000000000000001,
+              "lineHeight": 1.07,
+              "content": "Shared public chrome",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "jam00h0",
+              "x": 36,
+              "y": 79,
+              "name": "Support frame description",
+              "fill": "#4F5950",
+              "fontFamily": "Source Sans 3",
+              "fontSize": 20,
+              "fontWeight": "400",
+              "lineHeight": 1.2,
+              "content": "Localized header and footer components used throughout the jam"
+            },
+            {
+              "type": "frame",
+              "id": "jam001h",
+              "x": 24,
+              "y": 116,
+              "name": "Public header · EN",
+              "width": 1440,
+              "height": 89,
+              "fill": "#FAF4E5",
+              "reusable": true,
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "jam0016",
+                  "x": 0,
+                  "y": 88,
+                  "name": "Header divider",
+                  "width": 1440,
+                  "height": 1,
+                  "fill": "#DBD0B7"
+                },
+                {
+                  "id": "jam0017",
+                  "type": "ref",
+                  "ref": "E:aPi48",
+                  "name": "Knut vandrar wordmark",
+                  "x": 132,
+                  "y": 26
+                },
+                {
+                  "type": "frame",
+                  "id": "jam001c",
+                  "x": 813,
+                  "y": 32,
+                  "name": "Public navigation links",
+                  "gap": 28,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "jam0018",
+                      "name": "Home",
+                      "fill": "#222222",
+                      "fontFamily": "Source Sans 3",
+                      "fontSize": 18,
+                      "fontWeight": "600",
+                      "lineHeight": 1.2,
+                      "content": "Home"
+                    },
+                    {
+                      "type": "text",
+                      "id": "jam0019",
+                      "name": "Hikes",
+                      "fill": "#222222",
+                      "fontFamily": "Source Sans 3",
+                      "fontSize": 18,
+                      "fontWeight": "600",
+                      "lineHeight": 1.2,
+                      "content": "Hikes"
+                    },
+                    {
+                      "type": "text",
+                      "id": "jam001a",
+                      "name": "Locations",
+                      "fill": "#222222",
+                      "fontFamily": "Source Sans 3",
+                      "fontSize": 18,
+                      "fontWeight": "600",
+                      "lineHeight": 1.2,
+                      "content": "Locations"
+                    },
+                    {
+                      "type": "text",
+                      "id": "jam001b",
+                      "name": "About me",
+                      "fill": "#222222",
+                      "fontFamily": "Source Sans 3",
+                      "fontSize": 18,
+                      "fontWeight": "600",
+                      "lineHeight": 1.2,
+                      "content": "About me"
+                    }
+                  ]
+                },
+                {
+                  "type": "rectangle",
+                  "id": "jam001d",
+                  "x": 1187,
+                  "y": 24,
+                  "name": "Language control surface",
+                  "width": 121,
+                  "height": 40,
+                  "stroke": "#DBD0B7",
+                  "strokeWidth": 1,
+                  "fill": "#FFFBF0",
+                  "cornerRadius": 8
+                },
+                {
+                  "type": "rectangle",
+                  "id": "jam001e",
+                  "x": 1201,
+                  "y": 36,
+                  "name": "Language flag",
+                  "width": 16,
+                  "height": 16,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "../../assets/icons/public/flag-gb.png",
+                    "mode": "contain"
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "jam001f",
+                  "x": 1227,
+                  "y": 35,
+                  "name": "Current language",
+                  "fill": "#222222",
+                  "fontFamily": "Source Sans 3",
+                  "fontSize": 14,
+                  "fontWeight": "600",
+                  "lineHeight": 1.2,
+                  "content": "English"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "jam001g",
+                  "x": 1282,
+                  "y": 38,
+                  "name": "Language dropdown",
+                  "width": 12,
+                  "height": 12,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "../../assets/icons/public/chevron-down-c133fde2bca1.png",
+                    "mode": "contain"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "jam001s",
+              "x": 24,
+              "y": 326,
+              "name": "Public footer · EN",
+              "width": 1440,
+              "height": 129,
+              "fill": "#2F4F3E",
+              "reusable": true,
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "jam001i",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Forest landscape footer",
+                  "width": 1440,
+                  "height": 129,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "../../assets/illustrations/public/surface-a6eaeaba7fbb.webp",
+                    "mode": "stretch"
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "jam001l",
+                  "x": 0,
+                  "y": 20,
+                  "name": "Wordmark and tagline",
+                  "width": 1440,
+                  "gap": 16,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "jam001j",
+                      "name": "Footer wordmark",
+                      "width": 224,
+                      "height": 25,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "../../assets/icons/public/icon-f0137332ad35.png",
+                        "mode": "contain"
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "id": "jam001k",
+                      "name": "Site tagline",
+                      "fill": "#F5EACC",
+                      "fontFamily": "Source Sans 3",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "lineHeight": 1.2,
+                      "content": "Out on the trail. At home in Sweden."
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "jam001q",
+                  "x": 0,
+                  "y": 58,
+                  "name": "Footer resources",
+                  "width": 1440,
+                  "gap": 20,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "jam001m",
+                      "name": "Source code",
+                      "fill": "#FFFBF0",
+                      "fontFamily": "Source Sans 3",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "lineHeight": 1.2,
+                      "content": "Source code"
+                    },
+                    {
+                      "type": "text",
+                      "id": "jam001n",
+                      "name": "Software licence (AGPL-3.0-only)",
+                      "fill": "#FFFBF0",
+                      "fontFamily": "Source Sans 3",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "lineHeight": 1.2,
+                      "content": "Software licence (AGPL-3.0-only)"
+                    },
+                    {
+                      "type": "text",
+                      "id": "jam001o",
+                      "name": "Privacy policy",
+                      "fill": "#FFFBF0",
+                      "fontFamily": "Source Sans 3",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "lineHeight": 1.2,
+                      "content": "Privacy policy"
+                    },
+                    {
+                      "type": "text",
+                      "id": "jam001p",
+                      "name": "Keyboard shortcuts",
+                      "fill": "#FFFBF0",
+                      "fontFamily": "Source Sans 3",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "lineHeight": 1.2,
+                      "content": "Keyboard shortcuts"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "jam001r",
+                  "x": 140,
+                  "y": 92,
+                  "name": "Copyright and licence",
+                  "width": 1160,
+                  "fill": "#F5EACC",
+                  "fontFamily": "Source Sans 3",
+                  "fontSize": 12,
+                  "fontWeight": "400",
+                  "lineHeight": 1.2,
+                  "textAlign": "center",
+                  "content": "© 2026 Knut Holm   The software is provided without warranty under AGPL-3.0-only. You may convey it under this licence.",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "jam002g",
+              "x": 1470,
+              "y": 116,
+              "name": "Public header · CS",
+              "width": 390,
+              "height": 69,
+              "fill": "#FAF4E5",
+              "reusable": true,
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "jam0028",
+                  "x": 0,
+                  "y": 68,
+                  "name": "Header divider",
+                  "width": 390,
+                  "height": 1,
+                  "fill": "#DBD0B7"
+                },
+                {
+                  "id": "jam0029",
+                  "type": "ref",
+                  "ref": "E:aLxSz",
+                  "name": "Knut vandrar wordmark",
+                  "x": 16,
+                  "y": 24
+                },
+                {
+                  "type": "rectangle",
+                  "id": "jam002a",
+                  "x": 252,
+                  "y": 14,
+                  "name": "Language control surface",
+                  "width": 72,
+                  "height": 40,
+                  "stroke": "#DBD0B7",
+                  "strokeWidth": 1,
+                  "fill": "#FFFBF0",
+                  "cornerRadius": 8
+                },
+                {
+                  "type": "rectangle",
+                  "id": "jam002b",
+                  "x": 262,
+                  "y": 26,
+                  "name": "Language flag",
+                  "width": 16,
+                  "height": 16,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "../../assets/icons/public/flag-cz.png",
+                    "mode": "contain"
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "jam002c",
+                  "x": 283,
+                  "y": 25,
+                  "name": "Current language",
+                  "fill": "#222222",
+                  "fontFamily": "Source Sans 3",
+                  "fontSize": 14,
+                  "fontWeight": "600",
+                  "lineHeight": 1.2,
+                  "content": "CS"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "jam002d",
+                  "x": 305,
+                  "y": 27,
+                  "name": "Language dropdown",
+                  "width": 12,
+                  "height": 12,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "../../assets/icons/public/chevron-down-c133fde2bca1.png",
+                    "mode": "contain"
+                  }
+                },
+                {
+                  "type": "rectangle",
+                  "id": "jam002e",
+                  "x": 334,
+                  "y": 14,
+                  "name": "Menu control surface",
+                  "width": 40,
+                  "height": 40,
+                  "stroke": "#DBD0B7",
+                  "strokeWidth": 1,
+                  "fill": "#FFFBF0",
+                  "cornerRadius": 8
+                },
+                {
+                  "type": "rectangle",
+                  "id": "jam002f",
+                  "x": 343,
+                  "y": 23,
+                  "name": "Site menu",
+                  "width": 22,
+                  "height": 22,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "../../assets/icons/public/menu-2-c16fc0363f5f.png",
+                    "mode": "contain"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "jam002s",
+              "x": 1470,
+              "y": 371,
+              "name": "Public footer · CS",
+              "width": 390,
+              "height": 221,
+              "fill": "#2F4F3E",
+              "reusable": true,
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "jam002h",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Forest landscape footer",
+                  "width": 390,
+                  "height": 221,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "../../assets/illustrations/public/surface-0dceaac13b91.webp",
+                    "mode": "stretch"
+                  }
+                },
+                {
+                  "type": "rectangle",
+                  "id": "jam002i",
+                  "x": 107,
+                  "y": 20,
+                  "name": "Footer wordmark",
+                  "width": 176,
+                  "height": 20,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "../../assets/icons/public/icon-f0137332ad35.png",
+                    "mode": "contain"
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "jam002j",
+                  "x": 20,
+                  "y": 46,
+                  "name": "Site tagline",
+                  "width": 350,
+                  "fill": "#F5EACC",
+                  "fontFamily": "Source Sans 3",
+                  "fontSize": 14,
+                  "fontWeight": "400",
+                  "lineHeight": 1.2,
+                  "textAlign": "center",
+                  "content": "Venku na trailu. Doma ve Švédsku.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "jam002m",
+                  "x": 20,
+                  "y": 76,
+                  "name": "Source and licence",
+                  "width": 350,
+                  "gap": 18,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "jam002k",
+                      "name": "Zdrojový kód",
+                      "fill": "#FFFBF0",
+                      "fontFamily": "Source Sans 3",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "lineHeight": 1.2,
+                      "content": "Zdrojový kód"
+                    },
+                    {
+                      "type": "text",
+                      "id": "jam002l",
+                      "name": "Licence softwaru (AGPL-3.0-only)",
+                      "fill": "#FFFBF0",
+                      "fontFamily": "Source Sans 3",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "lineHeight": 1.2,
+                      "content": "Licence softwaru (AGPL-3.0-only)"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "jam002p",
+                  "x": 20,
+                  "y": 105,
+                  "name": "Privacy and shortcuts",
+                  "width": 350,
+                  "gap": 18,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "jam002n",
+                      "name": "Zásady ochrany soukromí",
+                      "fill": "#FFFBF0",
+                      "fontFamily": "Source Sans 3",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "lineHeight": 1.2,
+                      "content": "Zásady ochrany soukromí"
+                    },
+                    {
+                      "type": "text",
+                      "id": "jam002o",
+                      "name": "Klávesové zkratky",
+                      "fill": "#FFFBF0",
+                      "fontFamily": "Source Sans 3",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "lineHeight": 1.2,
+                      "content": "Klávesové zkratky"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "jam002q",
+                  "x": 20,
+                  "y": 143,
+                  "name": "Copyright",
+                  "width": 350,
+                  "fill": "#F5EACC",
+                  "fontFamily": "Source Sans 3",
+                  "fontSize": 12,
+                  "fontWeight": "400",
+                  "lineHeight": 1.2,
+                  "textAlign": "center",
+                  "content": "© 2026 Knut Holm",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "jam002r",
+                  "x": 20,
+                  "y": 165,
+                  "name": "Licence notice",
+                  "width": 350,
+                  "fill": "#F5EACC",
+                  "fontFamily": "Source Sans 3",
+                  "fontSize": 12,
+                  "fontWeight": "400",
+                  "lineHeight": 1.5,
+                  "textAlign": "center",
+                  "content": "Software je poskytován bez záruky pod licencí AGPL-3.0-only. Můžete jej šířit podle této licence.",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "jam003n",
+              "x": 24,
+              "y": 221,
+              "name": "Public header · SV",
+              "width": 1440,
+              "height": 89,
+              "fill": "#FAF4E5",
+              "reusable": true,
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "jam003c",
+                  "x": 0,
+                  "y": 88,
+                  "name": "Header divider",
+                  "width": 1440,
+                  "height": 1,
+                  "fill": "#DBD0B7"
+                },
+                {
+                  "id": "jam003d",
+                  "type": "ref",
+                  "ref": "E:aPi48",
+                  "name": "Knut vandrar wordmark",
+                  "x": 132,
+                  "y": 26
+                },
+                {
+                  "type": "frame",
+                  "id": "jam003i",
+                  "x": 813,
+                  "y": 32,
+                  "name": "Public navigation links",
+                  "gap": 28,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "jam003e",
+                      "name": "Hem",
+                      "fill": "#222222",
+                      "fontFamily": "Source Sans 3",
+                      "fontSize": 18,
+                      "fontWeight": "600",
+                      "lineHeight": 1.2,
+                      "content": "Hem"
+                    },
+                    {
+                      "type": "text",
+                      "id": "jam003f",
+                      "name": "Vandringar",
+                      "fill": "#222222",
+                      "fontFamily": "Source Sans 3",
+                      "fontSize": 18,
+                      "fontWeight": "600",
+                      "lineHeight": 1.2,
+                      "content": "Vandringar"
+                    },
+                    {
+                      "type": "text",
+                      "id": "jam003g",
+                      "name": "Platser",
+                      "fill": "#222222",
+                      "fontFamily": "Source Sans 3",
+                      "fontSize": 18,
+                      "fontWeight": "600",
+                      "lineHeight": 1.2,
+                      "content": "Platser"
+                    },
+                    {
+                      "type": "text",
+                      "id": "jam003h",
+                      "name": "Om mig",
+                      "fill": "#222222",
+                      "fontFamily": "Source Sans 3",
+                      "fontSize": 18,
+                      "fontWeight": "600",
+                      "lineHeight": 1.2,
+                      "content": "Om mig"
+                    }
+                  ]
+                },
+                {
+                  "type": "rectangle",
+                  "id": "jam003j",
+                  "x": 1187,
+                  "y": 24,
+                  "name": "Language control surface",
+                  "width": 121,
+                  "height": 40,
+                  "stroke": "#DBD0B7",
+                  "strokeWidth": 1,
+                  "fill": "#FFFBF0",
+                  "cornerRadius": 8
+                },
+                {
+                  "type": "rectangle",
+                  "id": "jam003k",
+                  "x": 1201,
+                  "y": 36,
+                  "name": "Language flag",
+                  "width": 16,
+                  "height": 16,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "../../assets/icons/public/flag-se.png",
+                    "mode": "contain"
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "jam003l",
+                  "x": 1227,
+                  "y": 35,
+                  "name": "Current language",
+                  "fill": "#222222",
+                  "fontFamily": "Source Sans 3",
+                  "fontSize": 14,
+                  "fontWeight": "600",
+                  "lineHeight": 1.2,
+                  "content": "Svenska"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "jam003m",
+                  "x": 1282,
+                  "y": 38,
+                  "name": "Language dropdown",
+                  "width": 12,
+                  "height": 12,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "../../assets/icons/public/chevron-down-c133fde2bca1.png",
+                    "mode": "contain"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "jam003y",
+              "x": 24,
+              "y": 471,
+              "name": "Public footer · SV",
+              "width": 1440,
+              "height": 129,
+              "fill": "#2F4F3E",
+              "reusable": true,
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "jam003o",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Forest landscape footer",
+                  "width": 1440,
+                  "height": 129,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "../../assets/illustrations/public/surface-a6eaeaba7fbb.webp",
+                    "mode": "stretch"
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "jam003r",
+                  "x": 0,
+                  "y": 20,
+                  "name": "Wordmark and tagline",
+                  "width": 1440,
+                  "gap": 16,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "jam003p",
+                      "name": "Footer wordmark",
+                      "width": 224,
+                      "height": 25,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "../../assets/icons/public/icon-f0137332ad35.png",
+                        "mode": "contain"
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "id": "jam003q",
+                      "name": "Site tagline",
+                      "fill": "#F5EACC",
+                      "fontFamily": "Source Sans 3",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "lineHeight": 1.2,
+                      "content": "Ute på leden. Hemma i Sverige."
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "jam003w",
+                  "x": 0,
+                  "y": 58,
+                  "name": "Footer resources",
+                  "width": 1440,
+                  "gap": 20,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "jam003s",
+                      "name": "Källkod",
+                      "fill": "#FFFBF0",
+                      "fontFamily": "Source Sans 3",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "lineHeight": 1.2,
+                      "content": "Källkod"
+                    },
+                    {
+                      "type": "text",
+                      "id": "jam003t",
+                      "name": "Programvarulicens (AGPL-3.0-only)",
+                      "fill": "#FFFBF0",
+                      "fontFamily": "Source Sans 3",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "lineHeight": 1.2,
+                      "content": "Programvarulicens (AGPL-3.0-only)"
+                    },
+                    {
+                      "type": "text",
+                      "id": "jam003u",
+                      "name": "Integritetspolicy",
+                      "fill": "#FFFBF0",
+                      "fontFamily": "Source Sans 3",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "lineHeight": 1.2,
+                      "content": "Integritetspolicy"
+                    },
+                    {
+                      "type": "text",
+                      "id": "jam003v",
+                      "name": "Kortkommandon",
+                      "fill": "#FFFBF0",
+                      "fontFamily": "Source Sans 3",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "lineHeight": 1.2,
+                      "content": "Kortkommandon"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "jam003x",
+                  "x": 140,
+                  "y": 92,
+                  "name": "Copyright and licence",
+                  "width": 1160,
+                  "fill": "#F5EACC",
+                  "fontFamily": "Source Sans 3",
+                  "fontSize": 12,
+                  "fontWeight": "400",
+                  "lineHeight": 1.2,
+                  "textAlign": "center",
+                  "content": "© 2026 Knut Holm   Programvaran tillhandahålls utan garanti enligt AGPL-3.0-only. Du får sprida den enligt licensen.",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "jam004m",
+              "x": 1470,
+              "y": 201,
+              "name": "Public header · EN",
+              "width": 390,
+              "height": 69,
+              "fill": "#FAF4E5",
+              "reusable": true,
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "jam004e",
+                  "x": 0,
+                  "y": 68,
+                  "name": "Header divider",
+                  "width": 390,
+                  "height": 1,
+                  "fill": "#DBD0B7"
+                },
+                {
+                  "id": "jam004f",
+                  "type": "ref",
+                  "ref": "E:aLxSz",
+                  "name": "Knut vandrar wordmark",
+                  "x": 16,
+                  "y": 24
+                },
+                {
+                  "type": "rectangle",
+                  "id": "jam004g",
+                  "x": 252,
+                  "y": 14,
+                  "name": "Language control surface",
+                  "width": 72,
+                  "height": 40,
+                  "stroke": "#DBD0B7",
+                  "strokeWidth": 1,
+                  "fill": "#FFFBF0",
+                  "cornerRadius": 8
+                },
+                {
+                  "type": "rectangle",
+                  "id": "jam004h",
+                  "x": 262,
+                  "y": 26,
+                  "name": "Language flag",
+                  "width": 16,
+                  "height": 16,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "../../assets/icons/public/flag-gb.png",
+                    "mode": "contain"
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "jam004i",
+                  "x": 283,
+                  "y": 25,
+                  "name": "Current language",
+                  "fill": "#222222",
+                  "fontFamily": "Source Sans 3",
+                  "fontSize": 14,
+                  "fontWeight": "600",
+                  "lineHeight": 1.2,
+                  "content": "EN"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "jam004j",
+                  "x": 305,
+                  "y": 27,
+                  "name": "Language dropdown",
+                  "width": 12,
+                  "height": 12,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "../../assets/icons/public/chevron-down-c133fde2bca1.png",
+                    "mode": "contain"
+                  }
+                },
+                {
+                  "type": "rectangle",
+                  "id": "jam004k",
+                  "x": 334,
+                  "y": 14,
+                  "name": "Menu control surface",
+                  "width": 40,
+                  "height": 40,
+                  "stroke": "#DBD0B7",
+                  "strokeWidth": 1,
+                  "fill": "#FFFBF0",
+                  "cornerRadius": 8
+                },
+                {
+                  "type": "rectangle",
+                  "id": "jam004l",
+                  "x": 343,
+                  "y": 23,
+                  "name": "Site menu",
+                  "width": 22,
+                  "height": 22,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "../../assets/icons/public/menu-2-c16fc0363f5f.png",
+                    "mode": "contain"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "jam004y",
+              "x": 1470,
+              "y": 608,
+              "name": "Public footer · EN",
+              "width": 390,
+              "height": 221,
+              "fill": "#2F4F3E",
+              "reusable": true,
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "jam004n",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Forest landscape footer",
+                  "width": 390,
+                  "height": 221,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "../../assets/illustrations/public/surface-0dceaac13b91.webp",
+                    "mode": "stretch"
+                  }
+                },
+                {
+                  "type": "rectangle",
+                  "id": "jam004o",
+                  "x": 107,
+                  "y": 20,
+                  "name": "Footer wordmark",
+                  "width": 176,
+                  "height": 20,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "../../assets/icons/public/icon-f0137332ad35.png",
+                    "mode": "contain"
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "jam004p",
+                  "x": 20,
+                  "y": 46,
+                  "name": "Site tagline",
+                  "width": 350,
+                  "fill": "#F5EACC",
+                  "fontFamily": "Source Sans 3",
+                  "fontSize": 14,
+                  "fontWeight": "400",
+                  "lineHeight": 1.2,
+                  "textAlign": "center",
+                  "content": "Out on the trail. At home in Sweden.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "jam004s",
+                  "x": 20,
+                  "y": 76,
+                  "name": "Source and licence",
+                  "width": 350,
+                  "gap": 18,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "jam004q",
+                      "name": "Source code",
+                      "fill": "#FFFBF0",
+                      "fontFamily": "Source Sans 3",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "lineHeight": 1.2,
+                      "content": "Source code"
+                    },
+                    {
+                      "type": "text",
+                      "id": "jam004r",
+                      "name": "Software licence (AGPL-3.0-only)",
+                      "fill": "#FFFBF0",
+                      "fontFamily": "Source Sans 3",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "lineHeight": 1.2,
+                      "content": "Software licence (AGPL-3.0-only)"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "jam004v",
+                  "x": 20,
+                  "y": 105,
+                  "name": "Privacy and shortcuts",
+                  "width": 350,
+                  "gap": 18,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "jam004t",
+                      "name": "Privacy policy",
+                      "fill": "#FFFBF0",
+                      "fontFamily": "Source Sans 3",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "lineHeight": 1.2,
+                      "content": "Privacy policy"
+                    },
+                    {
+                      "type": "text",
+                      "id": "jam004u",
+                      "name": "Keyboard shortcuts",
+                      "fill": "#FFFBF0",
+                      "fontFamily": "Source Sans 3",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "lineHeight": 1.2,
+                      "content": "Keyboard shortcuts"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "jam004w",
+                  "x": 20,
+                  "y": 143,
+                  "name": "Copyright",
+                  "width": 350,
+                  "fill": "#F5EACC",
+                  "fontFamily": "Source Sans 3",
+                  "fontSize": 12,
+                  "fontWeight": "400",
+                  "lineHeight": 1.2,
+                  "textAlign": "center",
+                  "content": "© 2026 Knut Holm",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "jam004x",
+                  "x": 20,
+                  "y": 165,
+                  "name": "Licence notice",
+                  "width": 350,
+                  "fill": "#F5EACC",
+                  "fontFamily": "Source Sans 3",
+                  "fontSize": 12,
+                  "fontWeight": "400",
+                  "lineHeight": 1.5,
+                  "textAlign": "center",
+                  "content": "The software is provided without warranty under AGPL-3.0-only. You may convey it under this licence.",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "jam0065",
+              "x": 1470,
+              "y": 286,
+              "name": "Public header · SV",
+              "width": 390,
+              "height": 69,
+              "fill": "#FAF4E5",
+              "reusable": true,
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "jam005x",
+                  "x": 0,
+                  "y": 68,
+                  "name": "Header divider",
+                  "width": 390,
+                  "height": 1,
+                  "fill": "#DBD0B7"
+                },
+                {
+                  "id": "jam005y",
+                  "type": "ref",
+                  "ref": "E:aLxSz",
+                  "name": "Knut vandrar wordmark",
+                  "x": 16,
+                  "y": 24
+                },
+                {
+                  "type": "rectangle",
+                  "id": "jam005z",
+                  "x": 252,
+                  "y": 14,
+                  "name": "Language control surface",
+                  "width": 72,
+                  "height": 40,
+                  "stroke": "#DBD0B7",
+                  "strokeWidth": 1,
+                  "fill": "#FFFBF0",
+                  "cornerRadius": 8
+                },
+                {
+                  "type": "rectangle",
+                  "id": "jam0060",
+                  "x": 262,
+                  "y": 26,
+                  "name": "Language flag",
+                  "width": 16,
+                  "height": 16,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "../../assets/icons/public/flag-se.png",
+                    "mode": "contain"
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "jam0061",
+                  "x": 283,
+                  "y": 25,
+                  "name": "Current language",
+                  "fill": "#222222",
+                  "fontFamily": "Source Sans 3",
+                  "fontSize": 14,
+                  "fontWeight": "600",
+                  "lineHeight": 1.2,
+                  "content": "SV"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "jam0062",
+                  "x": 305,
+                  "y": 27,
+                  "name": "Language dropdown",
+                  "width": 12,
+                  "height": 12,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "../../assets/icons/public/chevron-down-c133fde2bca1.png",
+                    "mode": "contain"
+                  }
+                },
+                {
+                  "type": "rectangle",
+                  "id": "jam0063",
+                  "x": 334,
+                  "y": 14,
+                  "name": "Menu control surface",
+                  "width": 40,
+                  "height": 40,
+                  "stroke": "#DBD0B7",
+                  "strokeWidth": 1,
+                  "fill": "#FFFBF0",
+                  "cornerRadius": 8
+                },
+                {
+                  "type": "rectangle",
+                  "id": "jam0064",
+                  "x": 343,
+                  "y": 23,
+                  "name": "Site menu",
+                  "width": 22,
+                  "height": 22,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "../../assets/icons/public/menu-2-c16fc0363f5f.png",
+                    "mode": "contain"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "jam006h",
+              "x": 1470,
+              "y": 845,
+              "name": "Public footer · SV",
+              "width": 390,
+              "height": 221,
+              "fill": "#2F4F3E",
+              "reusable": true,
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "jam0066",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Forest landscape footer",
+                  "width": 390,
+                  "height": 221,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "../../assets/illustrations/public/surface-0dceaac13b91.webp",
+                    "mode": "stretch"
+                  }
+                },
+                {
+                  "type": "rectangle",
+                  "id": "jam0067",
+                  "x": 107,
+                  "y": 20,
+                  "name": "Footer wordmark",
+                  "width": 176,
+                  "height": 20,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "../../assets/icons/public/icon-f0137332ad35.png",
+                    "mode": "contain"
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "jam0068",
+                  "x": 20,
+                  "y": 46,
+                  "name": "Site tagline",
+                  "width": 350,
+                  "fill": "#F5EACC",
+                  "fontFamily": "Source Sans 3",
+                  "fontSize": 14,
+                  "fontWeight": "400",
+                  "lineHeight": 1.2,
+                  "textAlign": "center",
+                  "content": "Ute på leden. Hemma i Sverige.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "jam006b",
+                  "x": 20,
+                  "y": 76,
+                  "name": "Source and licence",
+                  "width": 350,
+                  "gap": 18,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "jam0069",
+                      "name": "Källkod",
+                      "fill": "#FFFBF0",
+                      "fontFamily": "Source Sans 3",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "lineHeight": 1.2,
+                      "content": "Källkod"
+                    },
+                    {
+                      "type": "text",
+                      "id": "jam006a",
+                      "name": "Programvarulicens (AGPL-3.0-only)",
+                      "fill": "#FFFBF0",
+                      "fontFamily": "Source Sans 3",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "lineHeight": 1.2,
+                      "content": "Programvarulicens (AGPL-3.0-only)"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "jam006e",
+                  "x": 20,
+                  "y": 105,
+                  "name": "Privacy and shortcuts",
+                  "width": 350,
+                  "gap": 18,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "jam006c",
+                      "name": "Integritetspolicy",
+                      "fill": "#FFFBF0",
+                      "fontFamily": "Source Sans 3",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "lineHeight": 1.2,
+                      "content": "Integritetspolicy"
+                    },
+                    {
+                      "type": "text",
+                      "id": "jam006d",
+                      "name": "Kortkommandon",
+                      "fill": "#FFFBF0",
+                      "fontFamily": "Source Sans 3",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "lineHeight": 1.2,
+                      "content": "Kortkommandon"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "jam006f",
+                  "x": 20,
+                  "y": 143,
+                  "name": "Copyright",
+                  "width": 350,
+                  "fill": "#F5EACC",
+                  "fontFamily": "Source Sans 3",
+                  "fontSize": 12,
+                  "fontWeight": "400",
+                  "lineHeight": 1.2,
+                  "textAlign": "center",
+                  "content": "© 2026 Knut Holm",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "jam006g",
+                  "x": 20,
+                  "y": 165,
+                  "name": "Licence notice",
+                  "width": 350,
+                  "fill": "#F5EACC",
+                  "fontFamily": "Source Sans 3",
+                  "fontSize": 12,
+                  "fontWeight": "400",
+                  "lineHeight": 1.5,
+                  "textAlign": "center",
+                  "content": "Programvaran tillhandahålls utan garanti enligt AGPL-3.0-only. Du får sprida den enligt licensen.",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "imports": {
+    "E": "../design-system/public.lib.pen"
+  },
+  "fileToken": "a14a5e21-a2cf-405a-bd12-20570f70f604"
+}
