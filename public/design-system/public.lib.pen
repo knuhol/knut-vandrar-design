@@ -3793,6 +3793,7 @@
               "x": 12,
               "y": 42,
               "name": "Button / Primary / extra small",
+              "context": "KV-19 · Public primary button. Use color-orange at rest and color-primary-hover on hover and keyboard focus on every surface. Keep the ink label. Use duration-control-color for hover entry and exit. Use ease-button-fill for the background only. Keyboard focus and reduced motion are instant. Disabled controls stay inert. See ../features/kv-19.md#button-hover-transitions.",
               "fill": "$color-orange",
               "cornerRadius": "$radius-sm",
               "reusable": true,
@@ -3854,6 +3855,7 @@
               "x": 12,
               "y": 42,
               "name": "Button / Primary / small",
+              "context": "KV-19 · Public primary button. Use color-orange at rest and color-primary-hover on hover and keyboard focus on every surface. Keep the ink label. Use duration-control-color for hover entry and exit. Use ease-button-fill for the background only. Keyboard focus and reduced motion are instant. Disabled controls stay inert. See ../features/kv-19.md#button-hover-transitions.",
               "fill": "$color-orange",
               "cornerRadius": "$radius-sm",
               "reusable": true,
@@ -3915,6 +3917,7 @@
               "x": 12,
               "y": 42,
               "name": "Button / Primary / medium",
+              "context": "KV-19 · Public primary button. Use color-orange at rest and color-primary-hover on hover and keyboard focus on every surface. Keep the ink label. Use duration-control-color for hover entry and exit. Use ease-button-fill for the background only. Keyboard focus and reduced motion are instant. Disabled controls stay inert. See ../features/kv-19.md#button-hover-transitions.",
               "fill": "$color-orange",
               "cornerRadius": "$radius-sm",
               "reusable": true,
@@ -3976,7 +3979,8 @@
               "x": 12,
               "y": 42,
               "name": "Button / Primary / medium / hover",
-              "fill": "$color-orange-dark",
+              "context": "KV-19 · Public primary button. Use color-orange at rest and color-primary-hover on hover and keyboard focus on every surface. Keep the ink label. Use duration-control-color for hover entry and exit. Use ease-button-fill for the background only. Keyboard focus and reduced motion are instant. Disabled controls stay inert. See ../features/kv-19.md#button-hover-transitions.",
+              "fill": "$color-primary-hover",
               "cornerRadius": "$radius-sm",
               "reusable": true,
               "gap": 12,
@@ -4037,6 +4041,7 @@
               "x": 12,
               "y": 42,
               "name": "Button / Primary / medium / keyboard focus",
+              "context": "KV-19 · Public primary button. Use color-orange at rest and color-primary-hover on hover and keyboard focus on every surface. Keep the ink label. Use duration-control-color for hover entry and exit. Use ease-button-fill for the background only. Keyboard focus and reduced motion are instant. Disabled controls stay inert. See ../features/kv-19.md#button-hover-transitions.",
               "width": 209,
               "height": 63,
               "reusable": true,
@@ -4063,7 +4068,7 @@
                   "name": "Button surface",
                   "width": 188,
                   "height": 54,
-                  "fill": "$color-orange-dark",
+                  "fill": "$color-primary-hover",
                   "cornerRadius": "$radius-sm",
                   "layout": "none",
                   "children": [
@@ -4121,6 +4126,7 @@
               "x": 12,
               "y": 42,
               "name": "Button / Primary / medium / disabled",
+              "context": "KV-19 · Public primary button. Use color-orange at rest and color-primary-hover on hover and keyboard focus on every surface. Keep the ink label. Use duration-control-color for hover entry and exit. Use ease-button-fill for the background only. Keyboard focus and reduced motion are instant. Disabled controls stay inert. See ../features/kv-19.md#button-hover-transitions.",
               "opacity": 0.4,
               "fill": "$color-orange",
               "cornerRadius": "$radius-sm",
@@ -4183,6 +4189,7 @@
               "x": 12,
               "y": 42,
               "name": "Button / Primary / large",
+              "context": "KV-19 · Public primary button. Use color-orange at rest and color-primary-hover on hover and keyboard focus on every surface. Keep the ink label. Use duration-control-color for hover entry and exit. Use ease-button-fill for the background only. Keyboard focus and reduced motion are instant. Disabled controls stay inert. See ../features/kv-19.md#button-hover-transitions.",
               "fill": "$color-orange",
               "cornerRadius": "$radius-sm",
               "reusable": true,
@@ -4244,6 +4251,7 @@
               "x": 12,
               "y": 42,
               "name": "Button / Secondary / extra small",
+              "context": "KV-19 · Public solid secondary button. Use color-forest at rest and color-secondary-hover on hover and keyboard focus on every surface. Keep the cream label and icons. Use duration-control-color for hover entry and exit. Use ease-button-fill for the background only. Keyboard focus and reduced motion are instant. Disabled controls stay inert. See ../features/kv-19.md#button-hover-transitions.",
               "fill": "$color-forest",
               "cornerRadius": "$radius-sm",
               "reusable": true,
@@ -4305,6 +4313,7 @@
               "x": 12,
               "y": 42,
               "name": "Button / Secondary / small",
+              "context": "KV-19 · Public solid secondary button. Use color-forest at rest and color-secondary-hover on hover and keyboard focus on every surface. Keep the cream label and icons. Use duration-control-color for hover entry and exit. Use ease-button-fill for the background only. Keyboard focus and reduced motion are instant. Disabled controls stay inert. See ../features/kv-19.md#button-hover-transitions.",
               "fill": "$color-forest",
               "cornerRadius": "$radius-sm",
               "reusable": true,
@@ -4366,6 +4375,7 @@
               "x": 12,
               "y": 42,
               "name": "Button / Secondary / medium",
+              "context": "KV-19 · Public solid secondary button. Use color-forest at rest and color-secondary-hover on hover and keyboard focus on every surface. Keep the cream label and icons. Use duration-control-color for hover entry and exit. Use ease-button-fill for the background only. Keyboard focus and reduced motion are instant. Disabled controls stay inert. See ../features/kv-19.md#button-hover-transitions.",
               "fill": "$color-forest",
               "cornerRadius": "$radius-sm",
               "reusable": true,
@@ -4427,7 +4437,8 @@
               "x": 12,
               "y": 42,
               "name": "Button / Secondary / medium / hover",
-              "fill": "$color-forest-dark",
+              "context": "KV-19 · Public solid secondary button. Use color-forest at rest and color-secondary-hover on hover and keyboard focus on every surface. Keep the cream label and icons. Use duration-control-color for hover entry and exit. Use ease-button-fill for the background only. Keyboard focus and reduced motion are instant. Disabled controls stay inert. See ../features/kv-19.md#button-hover-transitions.",
+              "fill": "$color-secondary-hover",
               "cornerRadius": "$radius-sm",
               "reusable": true,
               "gap": 12,
@@ -4488,6 +4499,7 @@
               "x": 12,
               "y": 42,
               "name": "Button / Secondary / medium / keyboard focus",
+              "context": "KV-19 · Public solid secondary button. Use color-forest at rest and color-secondary-hover on hover and keyboard focus on every surface. Keep the cream label and icons. Use duration-control-color for hover entry and exit. Use ease-button-fill for the background only. Keyboard focus and reduced motion are instant. Disabled controls stay inert. See ../features/kv-19.md#button-hover-transitions.",
               "width": 209,
               "height": 63,
               "reusable": true,
@@ -4499,7 +4511,7 @@
                   "x": 0,
                   "y": 0,
                   "name": "Orange outline",
-                  "width": 196,
+                  "width": 207,
                   "height": 62,
                   "stroke": "$color-orange",
                   "strokeWidth": 2,
@@ -4512,9 +4524,9 @@
                   "x": 4,
                   "y": 4,
                   "name": "Button surface",
-                  "width": 188,
+                  "width": 199,
                   "height": 54,
-                  "fill": "$color-forest-dark",
+                  "fill": "$color-secondary-hover",
                   "cornerRadius": "$radius-sm",
                   "layout": "none",
                   "children": [
@@ -4526,10 +4538,10 @@
                       "name": "Button label",
                       "fill": "$color-cream",
                       "fontFamily": "$font-body",
-                      "fontSize": 18,
+                      "fontSize": "$text-lg",
                       "fontWeight": "$font-body-semibold",
-                      "lineHeight": 1.55,
-                      "content": "Explore the hikes"
+                      "lineHeight": "$leading-reading",
+                      "content": "More about the trail"
                     }
                   ]
                 }
@@ -4572,6 +4584,7 @@
               "x": 12,
               "y": 42,
               "name": "Button / Secondary / medium / disabled",
+              "context": "KV-19 · Public solid secondary button. Use color-forest at rest and color-secondary-hover on hover and keyboard focus on every surface. Keep the cream label and icons. Use duration-control-color for hover entry and exit. Use ease-button-fill for the background only. Keyboard focus and reduced motion are instant. Disabled controls stay inert. See ../features/kv-19.md#button-hover-transitions.",
               "opacity": 0.4,
               "fill": "$color-forest",
               "cornerRadius": "$radius-sm",
@@ -4634,6 +4647,7 @@
               "x": 12,
               "y": 42,
               "name": "Button / Secondary / large",
+              "context": "KV-19 · Public solid secondary button. Use color-forest at rest and color-secondary-hover on hover and keyboard focus on every surface. Keep the cream label and icons. Use duration-control-color for hover entry and exit. Use ease-button-fill for the background only. Keyboard focus and reduced motion are instant. Disabled controls stay inert. See ../features/kv-19.md#button-hover-transitions.",
               "fill": "$color-forest",
               "cornerRadius": "$radius-sm",
               "reusable": true,
@@ -4695,6 +4709,7 @@
               "x": 12,
               "y": 42,
               "name": "Button / Tertial / extra small",
+              "context": "KV-19 · Public outline button. Use duration-control-color for hover entry and exit. Use ease-button-fill for the background and ease-button-label for the label and icon. Keyboard focus and reduced motion are instant. Disabled controls stay inert. See ../features/kv-19.md#button-hover-transitions.",
               "stroke": "$color-forest",
               "strokeWidth": 2,
               "strokeAlignment": "inner",
@@ -4758,6 +4773,7 @@
               "x": 12,
               "y": 42,
               "name": "Button / Tertial / small",
+              "context": "KV-19 · Public outline button. Use duration-control-color for hover entry and exit. Use ease-button-fill for the background and ease-button-label for the label and icon. Keyboard focus and reduced motion are instant. Disabled controls stay inert. See ../features/kv-19.md#button-hover-transitions.",
               "stroke": "$color-forest",
               "strokeWidth": 2,
               "strokeAlignment": "inner",
@@ -4821,6 +4837,7 @@
               "x": 12,
               "y": 42,
               "name": "Button / Tertial / medium",
+              "context": "KV-19 · Public outline button. Use duration-control-color for hover entry and exit. Use ease-button-fill for the background and ease-button-label for the label and icon. Keyboard focus and reduced motion are instant. Disabled controls stay inert. See ../features/kv-19.md#button-hover-transitions.",
               "stroke": "$color-forest",
               "strokeWidth": 2,
               "strokeAlignment": "inner",
@@ -4884,9 +4901,11 @@
               "x": 12,
               "y": 42,
               "name": "Button / Tertial / medium / hover",
-              "stroke": "$color-forest-dark",
+              "context": "KV-19 · Public outline button. Use duration-control-color for hover entry and exit. Use ease-button-fill for the background and ease-button-label for the label and icon. Keyboard focus and reduced motion are instant. Disabled controls stay inert. See ../features/kv-19.md#button-hover-transitions.",
+              "stroke": "$color-forest",
               "strokeWidth": 2,
               "strokeAlignment": "inner",
+              "fill": "$color-forest",
               "cornerRadius": "$radius-sm",
               "reusable": true,
               "gap": 12,
@@ -4901,7 +4920,7 @@
                   "type": "text",
                   "id": "kv2ad56869298226",
                   "name": "Button label",
-                  "fill": "$color-forest-dark",
+                  "fill": "$color-cream",
                   "fontFamily": "$font-body",
                   "fontSize": "$text-lg",
                   "fontWeight": "$font-body-semibold",
@@ -4947,6 +4966,7 @@
               "x": 12,
               "y": 42,
               "name": "Button / Tertial / medium / keyboard focus",
+              "context": "KV-19 · Public outline button. Use duration-control-color for hover entry and exit. Use ease-button-fill for the background and ease-button-label for the label and icon. Keyboard focus and reduced motion are instant. Disabled controls stay inert. See ../features/kv-19.md#button-hover-transitions.",
               "width": 209,
               "height": 63,
               "reusable": true,
@@ -4983,7 +5003,7 @@
                       "x": 23,
                       "y": 13,
                       "name": "Button label",
-                      "fill": "$color-forest",
+                      "fill": "$color-cream",
                       "fontFamily": "$font-body",
                       "fontSize": 18,
                       "fontWeight": "$font-body-semibold",
@@ -5031,6 +5051,7 @@
               "x": 12,
               "y": 42,
               "name": "Button / Tertial / medium / disabled",
+              "context": "KV-19 · Public outline button. Use duration-control-color for hover entry and exit. Use ease-button-fill for the background and ease-button-label for the label and icon. Keyboard focus and reduced motion are instant. Disabled controls stay inert. See ../features/kv-19.md#button-hover-transitions.",
               "opacity": 0.4,
               "stroke": "$color-forest",
               "strokeWidth": 2,
@@ -5095,6 +5116,7 @@
               "x": 12,
               "y": 42,
               "name": "Button / Tertial / large",
+              "context": "KV-19 · Public outline button. Use duration-control-color for hover entry and exit. Use ease-button-fill for the background and ease-button-label for the label and icon. Keyboard focus and reduced motion are instant. Disabled controls stay inert. See ../features/kv-19.md#button-hover-transitions.",
               "stroke": "$color-forest",
               "strokeWidth": 2,
               "strokeAlignment": "inner",
@@ -5158,6 +5180,7 @@
               "x": 12,
               "y": 42,
               "name": "Button / Secondary inverted / extra small",
+              "context": "KV-19 · Public solid button. Use duration-control-color for hover entry and exit. Use ease-button-fill for the background only. Keyboard focus and reduced motion are instant. Disabled controls stay inert. See ../features/kv-19.md#button-hover-transitions.",
               "fill": "$color-cream",
               "cornerRadius": "$radius-sm",
               "reusable": true,
@@ -5219,6 +5242,7 @@
               "x": 12,
               "y": 42,
               "name": "Button / Secondary inverted / small",
+              "context": "KV-19 · Public solid button. Use duration-control-color for hover entry and exit. Use ease-button-fill for the background only. Keyboard focus and reduced motion are instant. Disabled controls stay inert. See ../features/kv-19.md#button-hover-transitions.",
               "fill": "$color-cream",
               "cornerRadius": "$radius-sm",
               "reusable": true,
@@ -5280,6 +5304,7 @@
               "x": 12,
               "y": 42,
               "name": "Button / Secondary inverted / medium",
+              "context": "KV-19 · Public solid button. Use duration-control-color for hover entry and exit. Use ease-button-fill for the background only. Keyboard focus and reduced motion are instant. Disabled controls stay inert. See ../features/kv-19.md#button-hover-transitions.",
               "fill": "$color-cream",
               "cornerRadius": "$radius-sm",
               "reusable": true,
@@ -5341,6 +5366,7 @@
               "x": 12,
               "y": 42,
               "name": "Button / Secondary inverted / medium / hover",
+              "context": "KV-19 · Public solid button. Use duration-control-color for hover entry and exit. Use ease-button-fill for the background only. Keyboard focus and reduced motion are instant. Disabled controls stay inert. See ../features/kv-19.md#button-hover-transitions.",
               "fill": "$color-beige",
               "cornerRadius": "$radius-sm",
               "reusable": true,
@@ -5402,6 +5428,7 @@
               "x": 12,
               "y": 42,
               "name": "Button / Secondary inverted / medium / keyboard focus",
+              "context": "KV-19 · Public solid button. Use duration-control-color for hover entry and exit. Use ease-button-fill for the background only. Keyboard focus and reduced motion are instant. Disabled controls stay inert. See ../features/kv-19.md#button-hover-transitions.",
               "width": 209,
               "height": 63,
               "reusable": true,
@@ -5486,6 +5513,7 @@
               "x": 12,
               "y": 42,
               "name": "Button / Secondary inverted / medium / disabled",
+              "context": "KV-19 · Public solid button. Use duration-control-color for hover entry and exit. Use ease-button-fill for the background only. Keyboard focus and reduced motion are instant. Disabled controls stay inert. See ../features/kv-19.md#button-hover-transitions.",
               "opacity": 0.4,
               "fill": "$color-cream",
               "cornerRadius": "$radius-sm",
@@ -5548,6 +5576,7 @@
               "x": 12,
               "y": 42,
               "name": "Button / Secondary inverted / large",
+              "context": "KV-19 · Public solid button. Use duration-control-color for hover entry and exit. Use ease-button-fill for the background only. Keyboard focus and reduced motion are instant. Disabled controls stay inert. See ../features/kv-19.md#button-hover-transitions.",
               "fill": "$color-cream",
               "cornerRadius": "$radius-sm",
               "reusable": true,
@@ -66601,6 +66630,7 @@
                   "x": 14,
                   "y": 48,
                   "name": "Button / Secondary outline on dark / extra small",
+                  "context": "KV-19 · Public outline button. Use duration-control-color for hover entry and exit. Use ease-button-fill for the background and ease-button-label for the label and icon. Keyboard focus and reduced motion are instant. Disabled controls stay inert. See ../features/kv-19.md#button-hover-transitions.",
                   "metadata": {
                     "type": "public-button-variant",
                     "variant": "Neutral secondary outline",
@@ -66688,8 +66718,16 @@
                   "name": "Hover",
                   "x": 14,
                   "y": 48,
-                  "fill": "#FAF4E51A",
-                  "stroke": "$color-beige"
+                  "fill": "$color-beige",
+                  "stroke": "$color-beige",
+                  "descendants": {
+                    "YJgx8": {
+                      "fill": "$color-forest"
+                    },
+                    "XXcQW": {
+                      "stroke": "$color-forest"
+                    }
+                  }
                 }
               ]
             },
@@ -66737,7 +66775,17 @@
                       "ref": "uvaam",
                       "name": "Keyboard focus",
                       "x": 4,
-                      "y": 4
+                      "y": 4,
+                      "fill": "$color-beige",
+                      "stroke": "$color-beige",
+                      "descendants": {
+                        "YJgx8": {
+                          "fill": "$color-forest"
+                        },
+                        "XXcQW": {
+                          "stroke": "$color-forest"
+                        }
+                      }
                     }
                   ]
                 }
@@ -68158,6 +68206,22 @@
     "map-marker-stroke-width": {
       "type": "number",
       "value": 3
+    },
+    "ease-button-fill": {
+      "type": "string",
+      "value": "ease-in-out"
+    },
+    "ease-button-label": {
+      "type": "string",
+      "value": "steps(2, jump-none)"
+    },
+    "color-primary-hover": {
+      "type": "color",
+      "value": "#f5b450"
+    },
+    "color-secondary-hover": {
+      "type": "color",
+      "value": "#446550"
     }
   },
   "fileToken": "36f5f228-616a-4bb6-975d-931c2cd8480e"

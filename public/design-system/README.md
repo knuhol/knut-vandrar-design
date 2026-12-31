@@ -2,7 +2,7 @@
 
 The extraction uses application commit `166aec9986ad00663e572a03afee8920ead9972d`. That was the checked-out `dev` baseline. The live application and its CSS define the public visual system. The Pencil files record representative compositions for design review.
 
-- [Public component library](public.lib.pen) contains 211 reusable components and state specimens, with 174 design variables.
+- [Public component library](public.lib.pen) contains 211 reusable components and state specimens, with 178 design variables.
 - [Public reference canvas](reference.pen) contains 28 editable screens on one canvas. Its 181 instances reference the adjacent library through a relative import. The canvas includes 17 desktop, 1 tablet, and 10 mobile examples.
 - [Icons and flags](../../assets/icons/public/), [landscape and map artwork](../../assets/illustrations/public/), and [photo samples](../../assets/photos/public/) are part of the checkout. Their paths are relative to the Pencil files.
 
@@ -20,6 +20,41 @@ Paths below are relative to the [application baseline](https://github.com/knuhol
 | Maps and tracking | Inline and fullscreen map frames, camera controls, selected and resting toggles, route and position indicators, endpoint and overnight detail, stale position, expanded and collapsed progress, conflict, unavailable warning, position resource and copyable password | `DynamicHikeMap`, `RouteMap`, `MapFrame`, `MapCameraControls`, `HikeProgressPanel`, `useStageLayer`, `useOvernightLayer`, `mapDetailsPopup`, `MapUnavailable`, `TrackingPassword`, `InfoCards`, `maps/config.json` |
 | Editorial | Display type and prose, paragraphs, Markdown links, lists, quotations and tables, collapse and expand, gallery grid, thumbnail, caption, previous and next controls, photo viewer, film player shell | `Heading`, `Markdown`, `Chapter`, `ChapterControls`, `HikeSection`, `HikeGallery`, `MediaModal`, `MediaControl`, `VideoModal` |
 | Shared controls and feedback | Primary, secondary, tertial and inverted actions in four sizes, pills, resting and active links, hover, keyboard focus, disabled controls, semantic alerts, message pages, empty collections | `Button`, `Pill`, `Alert`, `MessagePage`, `styles/interactions.css`, `[locale]/error.tsx`, `[locale]/not-found.tsx` |
+
+## Outline buttons
+
+Knut approved **B · Fill on hover** for the entire public website in [KV-19](../features/kv-19.md#site-wide-outline-buttons). This decision supersedes the older shade-only hover examples. It applies to every size of outlined action in every locale. Ordinary links, pills and map controls keep their existing states.
+
+At rest, keep a transparent background. On hover or keyboard focus, fill the button with its resting border colour and keep that border colour. Give the label and icons the same contrasting colour. Keep dimensions, border width, padding and hit area unchanged.
+
+| Public variant | Resting border and text → active fill | Label and icons on fill | Example |
+| --- | --- | --- | --- |
+| `tertial` | Forest `#2f4f3e` | Cream `#faf4e5` | Explore all locations |
+| `primaryOutline` | Orange `#f39200` | Ink `#1b211e` | Watch the trailer |
+| Cream outline on dark | Cream `#faf4e5` | Forest `#2f4f3e` | Plan a hike |
+| `beigeOutline` | Beige `#e8dec4` | Forest `#2f4f3e` | Trailer ↗ and More about my hikes |
+
+Use the public colour tokens and `currentColor` for icons. Restrict pointer hover to `@media (hover: hover)`. Apply the filled state to `:focus-visible` independently and retain the standard 2 px orange focus ring with a 2 px gap. Disabled actions keep their disabled appearance. Restore the resting appearance when neither hover nor keyboard focus applies.
+
+In [public.lib.pen](public.lib.pen), the forest examples are `kvb111576825ffdc` (rest), `kv24f6f16307a3bb` (hover) and `kvb927c4a1286c87` (focus). The compact beige examples are `uvaam` (rest), `ZUkpD` (hover) and `NUet7` (focus) in `z5IJg`.
+
+## Button motion
+
+Knut approved the [KV-19 button transitions](../features/kv-19.md#button-hover-transitions) for **all public solid and outline buttons**. Apply them to `Button`, `ButtonLink` and `ExternalButtonLink` in every locale and size, including `feature`. The library records these rules in each button master’s context. Pencil specimens show the resting and final states.
+
+| Pencil variable | Value | Use |
+| --- | --- | --- |
+| `duration-control-color` | 150 ms | Pointer entry and exit, with no delay |
+| `ease-button-fill` | `ease-in-out` | Background colour on all buttons |
+| `ease-button-label` | `steps(2, jump-none)` | Outline labels and icons change together halfway through the fill |
+
+Every solid primary button uses the same colours on every background. Use `color-orange` (`#f39200`) at rest and `color-primary-hover` (`#f5b450`, 65% orange and 35% cream in sRGB) for hover and keyboard focus. Keep the ink label and icons unchanged. The shared Pencil examples are `kvd322a68125db81` (rest), `kv95c5b4c7e53ccd` (hover) and `kvdb3f59d0b69c71` (focus).
+
+Every solid green secondary button uses `color-forest` (`#2f4f3e`) at rest and `color-secondary-hover` (`#446550`, 65% forest and 35% sage in sRGB) on hover and keyboard focus. Keep the label and icons cream (`#faf4e5`) throughout. The shared Pencil examples are `kv8a67fb0c627d96` (rest), `kvd84faf27ecea4a` (hover) and `kvb58970a5e899ee` (focus).
+
+Keep the existing inverted secondary fills and fixed outline borders. Preserve `color-forest-dark` and `color-orange-dark` for their other uses.
+
+Animate only on hover-capable devices with motion enabled. Show keyboard focus and reduced-motion states immediately. Keep touch free of persistent hover and disabled controls inert. Preserve pressed states, dimensions and hit areas.
 
 ## Design variables
 
