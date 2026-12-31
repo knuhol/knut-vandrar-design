@@ -2,9 +2,9 @@
 
 [Linear](https://linear.app/knutvandrar/issue/KV-19) · [Pencil](kv-19.pen) · [Interactive design](kv-19/README.md) · [Implementation notes](kv-19.md)
 
-The owner locked the visuals for bug fixes only. All sample copy remains subject to review. The [pre-cleanup checkpoint](https://github.com/knuhol/knut-vandrar-design/tree/7f7751070e69a62873c8beded0814558596c596a/public/features) preserves the original editable explorations and discarded variants. Use the current captures for composition and the interactive reference for behavior. Keep the public site navigation unchanged.
+Knut approved the visuals, motion, lettering, English, Czech and Swedish copy and field notes on 31 December 2026. Bug fixes only. The [pre-cleanup checkpoint](https://github.com/knuhol/knut-vandrar-design/tree/7f7751070e69a62873c8beded0814558596c596a/public/features) preserves the original editable explorations and discarded variants. Use the current captures for composition and the interactive reference for behavior. Keep the public site navigation unchanged.
 
-The browser reference embeds the current paths, masks, timing and artwork. Confirm the final handwritten captions in each locale during copy review. Earlier standalone trail, caption and photo experiments are historical. The three source illustrations are [Rasbackstjärn](images/kv-19/rasbackstjarn-quilt-study.svg), [fjäll](images/kv-19/fjall-study.svg) and [bog](images/kv-19/bog-study.svg). Use their own palette within the artwork only.
+The browser reference embeds the current paths, masks, timing and artwork. Preserve the handwritten lettering in the interactive reference, including the Swedish bog line “Mötesfri väg. Hoppas jag.” Earlier standalone trail, caption and photo experiments are historical. The three source illustrations are [Rasbackstjärn](images/kv-19/rasbackstjarn-quilt-study.svg), [fjäll](images/kv-19/fjall-study.svg) and [bog](images/kv-19/bog-study.svg). Use their own palette within the artwork only.
 
 ## Walking through the three scenes
 
@@ -63,6 +63,18 @@ The footer navigation uses the primary navigation size. The place label uses the
 
 For comparison, a 390 px viewport gives a 32 px greeting and 28.8 px section headings. At 768 px these are 34.56 px and 28.8 px. At 1440 px they are 64.8 px and 40 px. Both wide hero studies reach the same 70.4 px and 40 px limits.
 
+## Czech line breaks
+
+In Czech homepage text, bind the single-letter prepositions k, s, v, z, o and u to the following word with a nonbreaking space, including uppercase forms. Apply this at display time to preserve the original quoted passages. Keep “z první ruky” together so the tile can wrap after “Příběhy” or stay on one line when there is room. For live and paused heroes on narrow phones, reserve room for “v Glaskogenu” by adjusting the photo, gap and trail curve without reducing the heading size.
+
+## Czech greeting
+
+Keep “Jeden hike za druhým.” on two lines with the break after “hike” at the default text size. Preserve the public heading scale. Allow 6em for the title on phones and cap it at 9em above 640 px. Adjust the portrait and gap on narrow phones and keep the trail clear of the second line. Apply this only to the regular Czech hero.
+
+## Swedish mobile greeting
+
+Keep “En vandring” together on the first line and “i taget.” on the second through 640 px. Retain the 32 px heading size at the default root. Give this heading 6.25em of space. Through 420 px, adjust the portrait and its gap and use the outer trail curve to clear the final letter. This applies only to the regular Swedish greeting. Keep the existing live and paused layouts.
+
 ## Wide hero spacing
 
 Switch to the longer introduction with the wide hero at 1920 CSS px. Keep the short introduction through 1919 px. The side illustrations still appear independently at 2386 px.
@@ -75,9 +87,11 @@ The photograph, mist and treeline still fill the viewport. Keep the production t
 
 Only the redesigned footer changes type sizes. Move the tagline and social links from `--text-sm` to `--text-base` (14 to 16 px at the default root size). Keep the primary links at 18 px, resource links at 14 px and copyright and warranty text at 12 px. Use the same sizes across all widths.
 
-The spacing keeps the campsite and type sizes fixed. Below 640 px, leave 4 px between the wordmark and tagline, then 4 px before the first navigation row. Keep 44 px rows for navigation and social links. Leave 6 px above the divider and 4 px below it. Use 36 px rows for resource links and 16 px of bottom padding. Let the warranty wrap into balanced lines. At 390 px the English footer measures 437 px below the ridge, down from 486 px. Let content determine the footer height.
+The spacing keeps the campsite and type sizes fixed. Below 640 px, leave 4 px between the wordmark and tagline, then 4 px before the first navigation row. Keep 44 px rows for navigation and social links. Leave 6 px above the divider and 4 px below it. Use 36 px rows for resource links and 16 px of bottom padding. Let the warranty wrap into balanced lines. At 390 px the two-line English closing brings the footer below the ridge to 461 px. Keep “Be my guest.” on its own line. Let content determine the footer height.
 
 From 640 through 899 px, use 12 px above the divider and 6 px below it. From 900 through 1799 px, use 12 px below the divider and 18 px of bottom padding. Retain the existing layout from 1800 px.
+
+Where the tagline sits beside the wordmark, align the first line with the visible top of the lettering, allowing for the logo’s internal whitespace. Preserve the separate closing line in every locale.
 
 ## Blue hour
 
@@ -109,16 +123,18 @@ Use the same trail positions in both scroll directions. Return to the still artw
 
 Keep the dark green stroke continuous from the label to the arrowhead. Clip only the pale stroke underneath it to each scene’s ground contour. Use the clearing for the shelter, the open fell for the tent and the peatland for the bog. Follow the actual curve wherever a loop crosses the edge. Apply this to both layouts and all languages.
 
+For the bog, match the tail to the localized heading. On phones and tablets, curve back to the right of the final letter. On desktop, start just left of the first letter. Leave a small gap so the stroke reads as part of the annotation without touching the text. Keep the arrowhead fixed at the water. Use the paired paths in each localized `*-bog-note` group in [the reference](kv-19/index.html).
+
 ## Homepage action hierarchy
 
-Give the hero one public medium primary and the three trail sections one public small primary each. Keep the hero's Plan a hike action outlined and About me a compact link.
+Give the hero one public medium primary and the three trail sections one public small primary each. Keep the hero's Plan your own hike action outlined and About me a compact link.
 
 | Section | Primary action | Supporting actions |
 | --- | --- | --- |
-| Hero | Explore my hikes, shortened to My hikes on narrow screens | Plan a hike uses a transparent button with a cream outline. About me uses a plain text link with an arrow. |
-| Walk with me | Explore all my hikes | Each story row links to one hike. |
+| Hero | Explore my hikes, shortened to My hikes on narrow screens | Plan your own hike uses a transparent button with a cream outline. About me uses a plain text link with an arrow. |
+| Walk with me | Explore all hikes | Each story row links to one hike. |
 | Learn along the way | Read the full story | Keep the signature beside the button where space allows. |
-| Plan your own hike | Explore trails and hiking areas | Each card links to one destination. |
+| Plan your own hike | Explore your options | Each card links to one destination. |
 
 Keep the compact film and next hike links at 16 px. At 340 px and below, reduce the story button’s horizontal padding to 16 px. Let long labels wrap into balanced lines and grow the button vertically.
 
@@ -140,7 +156,7 @@ Use the production `--link-underline-offset` of 8 px for every text underline in
 | --- | --- |
 | Header | Keep the current Home underline orange. Underline the other links in forest green with the public 8 px offset. Use the glass control hover surface on the language and menu buttons. Shift the wordmark to forest green. |
 | Solid primary buttons | Use the same orange `#f39200` at rest and light orange `#f5b450` on hover and keyboard focus across the public website. Use the shared 150 ms background transition on pointer entry and exit. |
-| Plan a hike | Keep the 2 px cream outline. On hover and keyboard focus, fill with cream and set the label in forest green. |
+| Plan your own hike | Keep the 2 px cream outline. On hover and keyboard focus, fill with cream and set the label in forest green. |
 | Pinned portrait | Keep the pin, paper, signature and layered shadow fixed on entry and exit. Zoom only the photo to 1.025× inside its crop over 300 ms with ease. With reduced motion, use 1.04× brightness and no zoom. |
 | About me | Underline the label on hover and keyboard focus. Keep both the label and arrow cream in every state. See Featured film and next hike. |
 | Stories and destinations | Treat each whole row or card as a single link, including the arrow. Zoom the photo to 1.06× within its crop over 300 ms. Keep titles still and free of underlines. Use standard orange for the hovered arrow. On story rows, move it 3 px to the right over 150 ms. |
@@ -168,17 +184,19 @@ Track opening the film player, following the trailer link and visiting the plan 
 
 Place a short list of features directly below each section heading, before any introduction, story, quotation or card. Keep these lists informational, with no hover state or tab stop. Pair each forest green icon with a 15 px semibold label. Use a small orange detail within the icon, such as the camera lens or a map fold. Hide the decorative icons from screen readers and retain the labels in reading order.
 
-| Section | Working labels |
+| Section | Approved English labels |
 | --- | --- |
-| Walk with me | Firsthand stories · Daily notes · Photos · Films |
-| Learn along the way | Gear choices · Campsite tips · Weather · Navigation |
-| Plan your own hike | Maps · Seasons · Difficulty · Overnight · Ratings |
+| Walk with me | First-hand stories · Maps & stats · High-res photos · Experiments in filmmaking |
+| Learn along the way | Gear hits & misses · Camping tips & tricks · Adapting to weather · Route choices |
+| Plan your own hike | Interactive maps · Seasonal data · Trail profiles · Hiking logistics · In-depth ratings |
 
-The first two rows use placeholder copy for review. Keep these at section level so individual hikes and locations need no new data. Retain the planning features even with zero seasonal picks.
+Use the notebook for First-hand stories, the folded map for Maps & stats, the elevation chart for Trail profiles and the winding route with an orange pin for Hiking logistics. Keep these at section level so individual hikes and locations need no new data. Retain the planning features even with zero seasonal picks.
 
 Give each feature an equal share of the row and match tile heights within a list. Use a 7% forest green tint, 8 px corners and 6 px gaps in both directions. Omit borders, dividers and shadows. Leave 10 px between the heading and list. Below the list, leave 10 px before introductory prose or 16 px before the field-note title (14 px at 640 px and below).
 
-On wide layouts, centre icons above their labels in a single row of four or five tiles. When space is tight, arrange the first two lists in two columns and the planning list in groups of three and two, centring the final pair. Place icons beside the labels where they fit. Allow wrapping for narrow screens, translations and enlarged text. Keep each icon with its label and clear of the moving trail marker.
+On wide layouts, centre icons above their labels in a single row of four or five tiles. When space is tight, arrange the first two lists in two columns and the planning list in groups of three and two, centring the final pair. At the narrowest widths, allow two, two and a centred final item when required by the localized labels. Place icons beside the labels where they fit. Allow wrapping for narrow screens, translations and enlarged text. Keep each icon with its label and clear of the moving trail marker.
+
+Keep “Fotky ve vysokém rozlišení” to two lines at most at the default text size. Measure the Czech story feature row itself. At 32 rem and above, use four equal columns with 3 px side padding. Below 32 rem, switch to two columns. Below 20.5 rem, place icons above labels again. Preserve whole words and allow extra lines for enlarged text.
 
 ## Field note quotation
 

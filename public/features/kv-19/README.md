@@ -1,16 +1,23 @@
 # KV-19 interactive reference
 
-Knut locked the visual design for bug fixes only. The copywriting pass and implementation handoff are pending. The example content, links and simulated hiking activity are fixtures.
+Knut approved the design and all three languages on 31 December 2026. The hiking status, promotional combinations and seasonal results are examples. The three stories and seven field notes are the approved editorial selections.
 
-From the design checkout, serve just this directory on loopback.
+From the design checkout, serve this directory locally.
 
 ```sh
 python3 -m http.server 51994 --bind 127.0.0.1 --directory public/features/kv-19
 ```
 
-Open [the preview](http://127.0.0.1:51994/) in a browser. The HTML embeds the artwork, photographs, styles, fonts and interaction logic. It has no build step. External destinations and film playback need a network connection. Keep the preview in the design repository. Use production components, responsive images, data sources and localized links in the application.
+| Language | Homepage | All seven field notes |
+| --- | --- | --- |
+| English · approved | [Home](http://127.0.0.1:51994/?lang=en&note=0) | [Read all](notes-en.html) |
+| Czech · approved | [Home](http://127.0.0.1:51994/?lang=cs&note=0) | [Read all](notes-cs.html) |
+| Swedish · approved | [Home](http://127.0.0.1:51994/?lang=sv&note=0) | [Read all](notes-sv.html) |
 
-- Use **My screen** for native scrolling. Use a preset for a scaled overview. Compare 390, 768, 1440, 1920 and 3840 px. The wide reference is **B · Closer together**. Other compositions and motion options are comparisons. Use **Mixed** for the locked behavior.
-- Scroll in both directions. Use **Walk trail** or the slider to inspect occlusion, including the end behind the footer. Reload to see either campsite. The toolbar and controls are for review only.
-- Compare [film and plan](http://127.0.0.1:51994/?content=film-plan), [film and seasonal pick](http://127.0.0.1:51994/?content=film-pick), [pick and plan](http://127.0.0.1:51994/?content=pick-plan), [pick and latest hike](http://127.0.0.1:51994/?content=pick-latest), [live](http://127.0.0.1:51994/?content=live) and [ongoing without live updates](http://127.0.0.1:51994/?content=ongoing). Test planning with [zero](http://127.0.0.1:51994/?picks=0), [one](http://127.0.0.1:51994/?picks=1) and [two](http://127.0.0.1:51994/?picks=2) results.
-- The [Pencil canvas](../kv-19.pen) records the visual reference. Use this prototype for motion, responsive relationships and state changes. See [KV-19](https://linear.app/knutvandrar/issue/KV-19) for authorized scope and pending decisions.
+Use the language and note selectors to compare the same excerpt. Omit `note` for a random choice on load or use `note=0` through `note=6`. The selectors are for review only. The [copy](copy.json) and [story links](storyLinks.json) are snapshots of the embedded content.
+
+Compare [film and plan](?lang=en&content=film-plan), [film and pick](?lang=en&content=film-pick), [pick and plan](?lang=en&content=pick-plan), [pick and latest](?lang=en&content=pick-latest), [live](?lang=en&content=live) and [ongoing without live updates](?lang=en&content=ongoing). Test planning with [zero](?lang=en&picks=0), [one](?lang=en&picks=1) and [two](?lang=en&picks=2) results. See [between hikes](../kv-19.md#between-hikes) for sparse hero data beyond these six examples.
+
+Scroll in both directions. Check the last dot behind the footer and both campsite variants on reload. Use native width to verify the longer introduction from 1920 px and the flocks from 2386 px. The desktop toolbar also supports a trail walkthrough. External story destinations and video require a network connection.
+
+Use the [Pen](../kv-19.pen) for visual review and the [implementation notes](../kv-19.md) for reuse, authorised changes and data rules. The HTML is a local design reference. Use the application's own components and data sources for delivery.
