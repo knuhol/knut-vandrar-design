@@ -5772,6 +5772,110 @@
               ]
             }
           ]
+        },
+        {
+          "type": "frame",
+          "id": "c6qRS8",
+          "x": 0,
+          "y": 8780,
+          "name": "12 · Approved sharing images / Rámsojávrre, Muddus",
+          "context": "Approved KV-19 homepage and generic social previews. Serve the localized PNG unchanged. Keep page-specific covers when available.",
+          "width": 1200,
+          "height": 138,
+          "fill": "#293930",
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "HgkrW",
+              "x": 32,
+              "y": 34,
+              "name": "Section number",
+              "fill": "#f39200",
+              "fontFamily": "Barlow Condensed",
+              "fontSize": 48,
+              "fontWeight": "700",
+              "content": "12"
+            },
+            {
+              "type": "text",
+              "id": "MN6Ev",
+              "x": 116,
+              "y": 25,
+              "name": "Title",
+              "fill": "#faf4e5",
+              "fontFamily": "Montserrat",
+              "fontSize": 32,
+              "fontWeight": "700",
+              "content": "Sharing   /   Rámsojávrre, Muddus"
+            },
+            {
+              "type": "text",
+              "id": "dIWEj",
+              "x": 116,
+              "y": 78,
+              "name": "Design reference",
+              "fill": "#faf4e5",
+              "fontFamily": "Source Sans 3",
+              "fontSize": 20,
+              "fontWeight": "400",
+              "content": "Approved   •   1200 × 630 px   •   English, Swedish, Czech   •   Homepage and generic fallback"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "WhV8I",
+          "x": 0,
+          "y": 8958,
+          "name": "12 · Sharing / EN · One hike at a time.",
+          "context": "Approved Open Graph and Twitter default for /brand/sharing/en.png. Use the full-colour production wordmark. Keep dedicated covers where supplied.",
+          "width": 1200,
+          "height": 630,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "images/kv-19/sharing/en.png",
+            "mode": "contain"
+          },
+          "layout": "none",
+          "clip": true
+        },
+        {
+          "type": "frame",
+          "id": "LXtVF",
+          "x": 0,
+          "y": 9628,
+          "name": "12 · Sharing / SV · En vandring i taget.",
+          "context": "Approved Open Graph and Twitter default for /brand/sharing/sv.png. Use the full-colour production wordmark. Keep dedicated covers where supplied.",
+          "width": 1200,
+          "height": 630,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "images/kv-19/sharing/sv.png",
+            "mode": "contain"
+          },
+          "layout": "none",
+          "clip": true
+        },
+        {
+          "type": "frame",
+          "id": "rVLzj",
+          "x": 0,
+          "y": 10298,
+          "name": "12 · Sharing / CS · Jeden hike za druhým.",
+          "context": "Approved Open Graph and Twitter default for /brand/sharing/cs.png. Use the full-colour production wordmark. Keep dedicated covers where supplied.",
+          "width": 1200,
+          "height": 630,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "images/kv-19/sharing/cs.png",
+            "mode": "contain"
+          },
+          "layout": "none",
+          "clip": true
         }
       ]
     }
