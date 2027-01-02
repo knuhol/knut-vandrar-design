@@ -175,16 +175,25 @@
               "cornerRadius": 12
             },
             {
-              "type": "icon",
+              "type": "path",
               "id": "KOqjZ",
               "x": 385.5,
               "y": 302.5,
-              "name": "Decorative file-search status icon",
+              "name": "Tabler file-search status icon",
               "width": 29,
               "height": 29,
-              "library": "lucide",
-              "icon": "file-search",
-              "fill": "$infra-blue"
+              "stroke": "$infra-blue",
+              "strokeWidth": 2.4166666666666665,
+              "strokeLinecap": "round",
+              "strokeLinejoin": "round",
+              "geometry": "M14 3v4a1 1 0 0 0 1 1h4m-7 13h-5a2 2 0 0 1-2-2v-14a2 2 0 0 1 2-2h7l5 5v4.5m-5 5a2.5 2.5 0 1 0 5 0 2.5 2.5 0 1 0-5 0m4.5 2l2.5 2.5",
+              "viewBox": [
+                0,
+                0,
+                24,
+                24
+              ],
+              "strokeAlignment": "center"
             }
           ]
         },
@@ -304,16 +313,25 @@
               "cornerRadius": 12
             },
             {
-              "type": "icon",
+              "type": "path",
               "id": "HiEsz",
               "x": 37,
               "y": 200,
-              "name": "Decorative file-search status icon",
+              "name": "Tabler file-search status icon",
               "width": 26,
               "height": 26,
-              "library": "lucide",
-              "icon": "file-search",
-              "fill": "$infra-blue"
+              "stroke": "$infra-blue",
+              "strokeWidth": 2.1666666666666665,
+              "strokeLinecap": "round",
+              "strokeLinejoin": "round",
+              "geometry": "M14 3v4a1 1 0 0 0 1 1h4m-7 13h-5a2 2 0 0 1-2-2v-14a2 2 0 0 1 2-2h7l5 5v4.5m-5 5a2.5 2.5 0 1 0 5 0 2.5 2.5 0 1 0-5 0m4.5 2l2.5 2.5",
+              "viewBox": [
+                0,
+                0,
+                24,
+                24
+              ],
+              "strokeAlignment": "center"
             }
           ]
         },
@@ -454,16 +472,25 @@
               "cornerRadius": 12
             },
             {
-              "type": "icon",
+              "type": "path",
               "id": "SjwVX",
               "x": 385.5,
               "y": 302.5,
-              "name": "Decorative unplug status icon",
+              "name": "Tabler plug-off status icon",
               "width": 29,
               "height": 29,
-              "library": "lucide",
-              "icon": "unplug",
-              "fill": "$infra-blue"
+              "stroke": "$infra-blue",
+              "strokeWidth": 2.4166666666666665,
+              "strokeLinecap": "round",
+              "strokeLinejoin": "round",
+              "geometry": "M16.123 16.092l-0.177 0.177a5.81 5.81 0 1 1-8.215-8.215l0.159-0.159m-3.89 12.105l3.5-3.5m7.5-12.5l-3.5 3.5m8.5 1.5l-3.5 3.5m-13.5-9.5l18 18",
+              "viewBox": [
+                0,
+                0,
+                24,
+                24
+              ],
+              "strokeAlignment": "center"
             }
           ]
         },
@@ -593,16 +620,25 @@
               "cornerRadius": 12
             },
             {
-              "type": "icon",
+              "type": "path",
               "id": "F5gPLf",
               "x": 37,
               "y": 200,
-              "name": "Decorative unplug status icon",
+              "name": "Tabler plug-off status icon",
               "width": 26,
               "height": 26,
-              "library": "lucide",
-              "icon": "unplug",
-              "fill": "$infra-blue"
+              "stroke": "$infra-blue",
+              "strokeWidth": 2.1666666666666665,
+              "strokeLinecap": "round",
+              "strokeLinejoin": "round",
+              "geometry": "M16.123 16.092l-0.177 0.177a5.81 5.81 0 1 1-8.215-8.215l0.159-0.159m-3.89 12.105l3.5-3.5m7.5-12.5l-3.5 3.5m8.5 1.5l-3.5 3.5m-13.5-9.5l18 18",
+              "viewBox": [
+                0,
+                0,
+                24,
+                24
+              ],
+              "strokeAlignment": "center"
             }
           ]
         },
@@ -743,16 +779,25 @@
               "cornerRadius": 12
             },
             {
-              "type": "icon",
+              "type": "path",
               "id": "f0ObN4",
               "x": 385.5,
               "y": 302.5,
-              "name": "Decorative server-off status icon",
+              "name": "Tabler server-off status icon",
               "width": 29,
               "height": 29,
-              "library": "lucide",
-              "icon": "server-off",
-              "fill": "$infra-blue"
+              "stroke": "$infra-blue",
+              "strokeWidth": 2.4166666666666665,
+              "strokeLinecap": "round",
+              "strokeLinejoin": "round",
+              "geometry": "M12 12h-6a3 3 0 0 1-3-3v-2c0-1.083 0.574-2.033 1.435-2.56m3.565-0.44h10a3 3 0 0 1 3 3v2a3 3 0 0 1-3 3h-2m0 0h2a3 3 0 0 1 3 3v2m-1.448 2.568a2.986 2.986 0 0 1-1.552 0.432h-12a3 3 0 0 1-3-3v-2a3 3 0 0 1 3-3h6m-5-4v0.01m0 7.99v0.01m-4-13.01l18 18",
+              "viewBox": [
+                0,
+                0,
+                24,
+                24
+              ],
+              "strokeAlignment": "center"
             }
           ]
         },
@@ -882,16 +927,25 @@
               "cornerRadius": 12
             },
             {
-              "type": "icon",
+              "type": "path",
               "id": "V6gcTu",
               "x": 37,
               "y": 200,
-              "name": "Decorative server-off status icon",
+              "name": "Tabler server-off status icon",
               "width": 26,
               "height": 26,
-              "library": "lucide",
-              "icon": "server-off",
-              "fill": "$infra-blue"
+              "stroke": "$infra-blue",
+              "strokeWidth": 2.1666666666666665,
+              "strokeLinecap": "round",
+              "strokeLinejoin": "round",
+              "geometry": "M12 12h-6a3 3 0 0 1-3-3v-2c0-1.083 0.574-2.033 1.435-2.56m3.565-0.44h10a3 3 0 0 1 3 3v2a3 3 0 0 1-3 3h-2m0 0h2a3 3 0 0 1 3 3v2m-1.448 2.568a2.986 2.986 0 0 1-1.552 0.432h-12a3 3 0 0 1-3-3v-2a3 3 0 0 1 3-3h6m-5-4v0.01m0 7.99v0.01m-4-13.01l18 18",
+              "viewBox": [
+                0,
+                0,
+                24,
+                24
+              ],
+              "strokeAlignment": "center"
             }
           ]
         },
@@ -1032,16 +1086,25 @@
               "cornerRadius": 12
             },
             {
-              "type": "icon",
+              "type": "path",
               "id": "k5KZ9",
               "x": 385.5,
               "y": 302.5,
-              "name": "Decorative timer-off status icon",
+              "name": "Tabler clock-exclamation status icon",
               "width": 29,
               "height": 29,
-              "library": "lucide",
-              "icon": "timer-off",
-              "fill": "$infra-blue"
+              "stroke": "$infra-blue",
+              "strokeWidth": 2.4166666666666665,
+              "strokeLinecap": "round",
+              "strokeLinejoin": "round",
+              "geometry": "M20.986 12.502a9 9 0 1 0-5.973 7.98m-3.013-13.482v5l3 3m4 1v3m0 3v0.01",
+              "viewBox": [
+                0,
+                0,
+                24,
+                24
+              ],
+              "strokeAlignment": "center"
             }
           ]
         },
@@ -1171,16 +1234,25 @@
               "cornerRadius": 12
             },
             {
-              "type": "icon",
+              "type": "path",
               "id": "a2JHt",
               "x": 37,
               "y": 200,
-              "name": "Decorative timer-off status icon",
+              "name": "Tabler clock-exclamation status icon",
               "width": 26,
               "height": 26,
-              "library": "lucide",
-              "icon": "timer-off",
-              "fill": "$infra-blue"
+              "stroke": "$infra-blue",
+              "strokeWidth": 2.1666666666666665,
+              "strokeLinecap": "round",
+              "strokeLinejoin": "round",
+              "geometry": "M20.986 12.502a9 9 0 1 0-5.973 7.98m-3.013-13.482v5l3 3m4 1v3m0 3v0.01",
+              "viewBox": [
+                0,
+                0,
+                24,
+                24
+              ],
+              "strokeAlignment": "center"
             }
           ]
         },
@@ -1321,16 +1393,25 @@
               "cornerRadius": 12
             },
             {
-              "type": "icon",
+              "type": "path",
               "id": "AEAvb",
               "x": 385.5,
               "y": 302.5,
-              "name": "Decorative triangle-alert status icon",
+              "name": "Tabler alert-circle status icon",
               "width": 29,
               "height": 29,
-              "library": "lucide",
-              "icon": "triangle-alert",
-              "fill": "$infra-blue"
+              "stroke": "$infra-blue",
+              "strokeWidth": 2.4166666666666665,
+              "strokeLinecap": "round",
+              "strokeLinejoin": "round",
+              "geometry": "M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0m9-4v4m0 4h0.01",
+              "viewBox": [
+                0,
+                0,
+                24,
+                24
+              ],
+              "strokeAlignment": "center"
             }
           ]
         },
@@ -1460,16 +1541,25 @@
               "cornerRadius": 12
             },
             {
-              "type": "icon",
+              "type": "path",
               "id": "dX6hU",
               "x": 37,
               "y": 200,
-              "name": "Decorative triangle-alert status icon",
+              "name": "Tabler alert-circle status icon",
               "width": 26,
               "height": 26,
-              "library": "lucide",
-              "icon": "triangle-alert",
-              "fill": "$infra-blue"
+              "stroke": "$infra-blue",
+              "strokeWidth": 2.1666666666666665,
+              "strokeLinecap": "round",
+              "strokeLinejoin": "round",
+              "geometry": "M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0m9-4v4m0 4h0.01",
+              "viewBox": [
+                0,
+                0,
+                24,
+                24
+              ],
+              "strokeAlignment": "center"
             }
           ]
         },
