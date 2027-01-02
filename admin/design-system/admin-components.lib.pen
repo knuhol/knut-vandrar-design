@@ -58307,24 +58307,35 @@
                                   "name": "Feedback heading",
                                   "width": "fill_container",
                                   "gap": "$space-12",
-                                  "alignItems": "center",
                                   "children": [
                                     {
-                                      "type": "path",
-                                      "id": "dmKqS",
-                                      "name": "Glyph",
+                                      "type": "frame",
+                                      "id": "lv93S",
+                                      "name": "First-line icon slot",
                                       "width": 24,
-                                      "height": 24,
-                                      "stroke": "$information",
-                                      "strokeWidth": "$stroke-standard",
-                                      "strokeLinecap": "round",
-                                      "strokeLinejoin": "round",
-                                      "geometry": "M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0m9-3h0.01m-1.01 3h1v4h1",
-                                      "viewBox": [
-                                        0,
-                                        0,
-                                        24,
-                                        24
+                                      "height": 30,
+                                      "layout": "vertical",
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "path",
+                                          "id": "dmKqS",
+                                          "name": "Glyph",
+                                          "width": 24,
+                                          "height": 24,
+                                          "stroke": "$information",
+                                          "strokeWidth": "$stroke-standard",
+                                          "strokeLinecap": "round",
+                                          "strokeLinejoin": "round",
+                                          "geometry": "M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0m9-3h0.01m-1.01 3h1v4h1",
+                                          "viewBox": [
+                                            0,
+                                            0,
+                                            24,
+                                            24
+                                          ]
+                                        }
                                       ]
                                     },
                                     {
@@ -58394,24 +58405,35 @@
                                   "name": "Feedback heading",
                                   "width": "fill_container",
                                   "gap": "$space-12",
-                                  "alignItems": "center",
                                   "children": [
                                     {
-                                      "type": "path",
-                                      "id": "lG4KH",
-                                      "name": "Glyph",
+                                      "type": "frame",
+                                      "id": "jlTqe",
+                                      "name": "First-line icon slot",
                                       "width": 24,
-                                      "height": 24,
-                                      "stroke": "$positive",
-                                      "strokeWidth": "$stroke-standard",
-                                      "strokeLinecap": "round",
-                                      "strokeLinejoin": "round",
-                                      "geometry": "M3 12a9 9 0 1 0 18 0 9 9 0 1 0-18 0m6 0l2 2 4-4",
-                                      "viewBox": [
-                                        0,
-                                        0,
-                                        24,
-                                        24
+                                      "height": 30,
+                                      "layout": "vertical",
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "path",
+                                          "id": "lG4KH",
+                                          "name": "Glyph",
+                                          "width": 24,
+                                          "height": 24,
+                                          "stroke": "$positive",
+                                          "strokeWidth": "$stroke-standard",
+                                          "strokeLinecap": "round",
+                                          "strokeLinejoin": "round",
+                                          "geometry": "M3 12a9 9 0 1 0 18 0 9 9 0 1 0-18 0m6 0l2 2 4-4",
+                                          "viewBox": [
+                                            0,
+                                            0,
+                                            24,
+                                            24
+                                          ]
+                                        }
                                       ]
                                     },
                                     {
@@ -58479,24 +58501,35 @@
                                   "name": "Feedback heading",
                                   "width": "fill_container",
                                   "gap": "$space-12",
-                                  "alignItems": "center",
                                   "children": [
                                     {
-                                      "type": "path",
-                                      "id": "svLcc",
-                                      "name": "Glyph",
+                                      "type": "frame",
+                                      "id": "ssQJJ",
+                                      "name": "First-line icon slot",
                                       "width": 24,
-                                      "height": 24,
-                                      "stroke": "$attention",
-                                      "strokeWidth": "$stroke-standard",
-                                      "strokeLinecap": "round",
-                                      "strokeLinejoin": "round",
-                                      "geometry": "M12 9v4m-1.637-9.409l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636-2.87l-8.106-13.536a1.914 1.914 0 0 0-3.274 0m1.637 12.41h0.01",
-                                      "viewBox": [
-                                        0,
-                                        0,
-                                        24,
-                                        24
+                                      "height": 30,
+                                      "layout": "vertical",
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "path",
+                                          "id": "svLcc",
+                                          "name": "Glyph",
+                                          "width": 24,
+                                          "height": 24,
+                                          "stroke": "$attention",
+                                          "strokeWidth": "$stroke-standard",
+                                          "strokeLinecap": "round",
+                                          "strokeLinejoin": "round",
+                                          "geometry": "M12 9v4m-1.637-9.409l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636-2.87l-8.106-13.536a1.914 1.914 0 0 0-3.274 0m1.637 12.41h0.01",
+                                          "viewBox": [
+                                            0,
+                                            0,
+                                            24,
+                                            24
+                                          ]
+                                        }
                                       ]
                                     },
                                     {
@@ -58564,24 +58597,35 @@
                                   "name": "Feedback heading",
                                   "width": "fill_container",
                                   "gap": "$space-12",
-                                  "alignItems": "center",
                                   "children": [
                                     {
-                                      "type": "path",
-                                      "id": "jofIB",
-                                      "name": "Glyph",
+                                      "type": "frame",
+                                      "id": "TtCjd",
+                                      "name": "First-line icon slot",
                                       "width": 24,
-                                      "height": 24,
-                                      "stroke": "$critical",
-                                      "strokeWidth": "$stroke-standard",
-                                      "strokeLinecap": "round",
-                                      "strokeLinejoin": "round",
-                                      "geometry": "M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0m9-4v4m0 4h0.01",
-                                      "viewBox": [
-                                        0,
-                                        0,
-                                        24,
-                                        24
+                                      "height": 30,
+                                      "layout": "vertical",
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "path",
+                                          "id": "jofIB",
+                                          "name": "Glyph",
+                                          "width": 24,
+                                          "height": 24,
+                                          "stroke": "$critical",
+                                          "strokeWidth": "$stroke-standard",
+                                          "strokeLinecap": "round",
+                                          "strokeLinejoin": "round",
+                                          "geometry": "M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0m9-4v4m0 4h0.01",
+                                          "viewBox": [
+                                            0,
+                                            0,
+                                            24,
+                                            24
+                                          ]
+                                        }
                                       ]
                                     },
                                     {
